@@ -1,13 +1,99 @@
 Catalog of every wiki page, grouped by folder.
 
 ## Sources
-_None yet._
+- [[2026-11-28 Warp Cloud Software Factories Talk]]: Zach Lloyd (Warp) on cloud software factories: sandboxed agent loops defined in code, scored and self-improving.
+- [[2026-11-28 TypeSafe AI Jev Talk]]: Diego Almeida (TypeSafe AI) on assistance vs automation and reliable machine-native models.
+- [[2026-11-28 Poteto Slop Into Gold Talk]]: poteto's talk on trustworthy agent output: encode corrections as deterministic checks first.
+- [[2026-11-28 Pocock vs pstack vs Osmani Skill Packs]]: Video comparing the Matt Pocock, pstack and Addy Osmani skill packs.
+- [[2026-11-28 LLM Wiki Pattern]]: Notes on Karpathy's idea file for an LLM-maintained markdown wiki.
+- [[2026-11-28 Factory Dashboard Design]]: Clickable HTML prototype of the Factory Project dashboard (eight views, sample data).
+- [[2026-11-28 Confirmed Past Session Conclusions]]: 15 past-session conclusions the vault owner confirmed on 2026-11-28, all POC choices in the kitchen, factory and acr POCs.
+- [[2026-11-27 Matt Pocock Skills Repo]]: Snapshot of mattpocock/skills: 39 composable skills encoding classic engineering practice.
+- [[2026-11-26 pstack Repo]]: Snapshot of pstack: poteto's 59 skills, subagents and automations for Cursor and Claude Code.
+- [[2026-11-25 Software Factory Deck]]: The vault owner's 6-slide internal proposal for a Kubernetes-based software factory.
+- [[2026-11-23 Addy Osmani Agent Skills Repo]]: Snapshot of addyosmani/agent-skills: 26 lifecycle skills, commands, personas, hooks, evals.
+- [[2026-11-22 Factory Project Docs Snapshot]]: Docs of the vault owner's factory repo: queue-fed agent loops, run records, scoring, dashboard.
+- [[2026-11-18 Addy Osmani Agent Skills Philosophies and Tips]]: Digest of the philosophies and per-skill techniques in Addy Osmani's agent-skills pack.
+- [[2026-11-14 Stage 3 Factory Design]]: The vault owner's Stage 3 design: loops move to the cloud, runs recorded, scored and improved.
+- [[2026-10-16 AI Kitchen Operating Model]]: The vault owner's operating model for AI Kitchen: agents code, a tech lead keeps three gates.
+- [[2026-10-13 Modern AI Engineering Workbook]]: The vault owner's research workbook on the software-factory and Michelin Kitchen model.
+- [[2026-10-13 Michelin Kitchen Not Software Factory]]: The vault owner's report on the Pocock and poteto talk; origin of the kitchen metaphor.
+- [[2026-10-08 AI Engineering Disciplines]]: Teaching deck splitting agent-workflow engineering into eleven disciplines.
 
 ## Entities
-_None yet._
+- [[Addy Osmani]]: Long-time Google engineer, reportedly now at Anthropic; author of the agent-skills pack and the lint ratchet idea.
+- [[Addy Osmani Agent Skills]]: Addy Osmani's MIT pack of 26 lifecycle skills, 10 commands, 5 personas and three-tier CI evals
+- [[ai-code-review]]: The vault owner's typed pydantic-ai code-review tool (acr), a POC; Code reviewer and first project of the AI Kitchen.
+- [[Andrej Karpathy]]: Author of the LLM Wiki idea; coined "vibe coding" and "agentic engineering".
+- [[Benny]]: Dormant Cursor-only pstack automation pack that triages Slack bug reports and reproduces them before a draft fix PR.
+- [[Claude Code]]: Anthropic's coding CLI; main host for Pocock and Osmani packs, second pstack harness, Warp's example of interactive prompting.
+- [[Cursor]]: AI code editor whose Projects, Automations, cloud agents and Bugbot power pstack and poteto's outer loop.
+- [[Diego Almeida]]: TypeSafe AI speaker (name as transcribed) who claims RLHF co-creation and calls it part of the problem.
+- [[Dune Framework]]: poteto's closed-source "Next.js for Electron apps" that encodes constraints so bad code is hard to write.
+- [[Factory Project]]: the vault owner's cloud software factory POC repo (Stage 3), its design history from kitchen to factory, first build and dashboard
+- [[Hermes]]: Agent harness the AI Kitchen runs on today (sessions, headless runs, kanban, cron, Honcho memory); kept replaceable.
+- [[Honcho]]: Personal memory store in the owner's designs; person-only, never read by unattended factory loops.
+- [[Kitchen Project]]: the vault owner's local `kitchen` POC repo and AI Kitchen operating model (Stage 2); name kept for the factory CLI and KITCHEN.md
+- [[LiteLLM]]: Model proxy in front of the factory's self-hosted models; purpose-based model mapping and per-run keys.
+- [[Matt Pocock]]: TypeScript educator and author of Matt Pocock Skills; grilling, door/blast-radius PRs, retro to checks.
+- [[Matt Pocock Skills]]: Matt Pocock's composable skills (grilling, spec, tickets, TDD, review) for agreeing what to build before coding
+- [[Obsidian]]: markdown note app used as the wiki viewer.
+- [[Open WebUI]]: Chat client used as a factory entry point for planning and starting loops; stateless, extended by functions only.
+- [[OpenCode]]: Terminal coding agent; generic pre-factory tool, second kitchen harness, planned first factory coding harness.
+- [[poteto]]: Lauren Tan, author of pstack; trust-first agent engineering with deterministic guardrails and verification.
+- [[pstack]]: poteto's Cursor plugin of 59 skills centred on verification, multi-model review and overnight runs; no up-front planning
+- [[qmd]]: local hybrid search engine for markdown, for wikis that outgrow the index.
+- [[Superpowers]]: obra's skill pack for long autonomous runs (brainstorm, plan, subagent execution), known only via competitors' comparisons
+- [[TypeSafe AI]]: AI company behind "Jev", pitched as reliable machine-native intelligence for automation, not assistance.
+- [[Warp]]: Agentic dev company (Warp Terminal, Warp Factories) whose talk gives the factory's seven layers and improvement loop.
+- [[Warp Factories]]: Warp's cloud software factory platform (seven-layer stack, scorers, private benchmarks, self-improvement); model for the Factory Project
+- [[Zach Lloyd]]: Founder and CEO of Warp, ex-Google; frames the software factory as code-defined, measured infrastructure.
 
 ## Concepts
-_None yet._
+- [[Agent Evaluation]]: scoring agent runs offline and online (code checks, LLM judge on another model, human sample) to tell if a change helped.
+- [[Agent Gateway]]: one MCP server hosting all connectors, with identity, secrets, guard and call log; record and replay modes.
+- [[Agent Loop]]: act-observe-adjust cycle with an exit predicate, verifier and budgets; also the factory's unit of work.
+- [[Agent Orchestration Patterns]]: How agents work as a team; person-as-orchestrator with shallow fan-out (Osmani, Pocock) vs coordinator agents (poteto, the vault owner)
+- [[Agent Skills]]: SKILL.md process files loaded by invocation or description match; anatomy, triggering, sizing and rank across three packs
+- [[Agent Verification]]: Evidence-based proof a change works, by a non-author verifier; app-driving skill, verification levels, computer-use evidence
+- [[AI Engineering Disciplines]]: eleven-layer taxonomy (prompt to evaluation) for diagnosing agent failures by symptom.
+- [[Anti-Rationalization Tables]]: Osmani's per-skill table of agent excuses with rebuttals, plus red flags and pressure-case evals
+- [[Assistance vs Automation]]: TypeSafe AI thesis that LLMs suit human-in-the-loop assistance, not reliable automation; doing the right task; smart software
+- [[Code Review Agents]]: Independent, often multi-model AI reviewers in lanes, axes or personas, measured as a loop
+- [[Constraint-Driven Development]]: Osmani's CONSTRAINTS.md quality bar, enforced by tools and guarded against weakening
+- [[Context Engineering]]: Managing what fills the agent's context window; small focused context, pointers not pastes, fresh context over compaction
+- [[Dark Factory]]: Shapiro's level 5, nobody writes or reads code; the pole poteto and Pocock decline for a dimmer switch.
+- [[Decision Log]]: pstack's append-only, transcript-audited, cross-vendor-reviewed log of agent decisions in unattended runs
+- [[Deep Modules]]: Ousterhout's deep modules as Pocock's antidote to agent-driven software entropy
+- [[Deterministic Agent Guardrails]]: Turn each agent correction into a check and move mechanical work into code (determinism gradient)
+- [[Doubt-Driven Development]]: Osmani's in-flight adversarial review of non-trivial claims by a fresh-context reviewer
+- [[Encode Lessons in Structure]]: Fix repeated agent mistakes in the environment, ranked structure, checks, prose last; the guardrail loop
+- [[Factory Benchmarks]]: replaying frozen past runs with one change to pick models and prove factory changes.
+- [[Factory Engineering]]: improving the factory itself; factories as code in a repo changed by reviewed PRs.
+- [[Gardening Loops]]: scheduled scans that keep a codebase clean, buffering findings for root-cause fixes.
+- [[Grilling]]: Pocock's relentless design-tree interview of the user before building, adopted in the vault owner's planning
+- [[Harness Engineering]]: the shell around the model (tools, permissions, sandbox, limits); a swappable part of each factory agent.
+- [[Inner Loop and Outer Loop]]: agents building toward a snapshot of intent vs connectors feeding new context; build inner first.
+- [[LLM Wiki]]: LLM-maintained linked markdown wiki; also Pocock's chief-of-staff agent memory (updated).
+- [[Loop Contracts]]: typed results plus a common envelope through which factory loops hand work to each other.
+- [[Memex]]: Vannevar Bush's 1945 personal document store with associative trails.
+- [[Michelin Kitchen]]: poteto's craft-keeping counter-metaphor to the factory; the vault owner's chain, restaurant, chef tiers.
+- [[One-Way and Two-Way Doors]]: Reversibility as the lever for review depth, approval, doubt and ADRs; verification turns one-way doors two-way
+- [[Ontology Engineering]]: one shared vocabulary of entities and relations for every tool, prompt and validator.
+- [[Pathfinder]]: the vault owner's map-of-question-nodes planner for multi-session efforts, adapted from Pocock's wayfinder.
+- [[Progressive Autonomy]]: loops earn autonomy one risk tier, gate or project at a time; poteto's trust ladder.
+- [[Project Readiness]]: how well a codebase is prepared for agents; assessed and raised before feature work.
+- [[Retrieval-Augmented Generation]]: Query-time retrieval of document chunks; alternative to the LLM Wiki; worked RAG agent example in the AI Engineering Disciplines deck (updated)
+- [[Retrospective Loop]]: mining runs and transcripts for failures and corrections, proposing fixes at the most durable layer.
+- [[Run Record]]: config, input, trace and later outcome of one factory run; base for scoring, benchmarks, retros.
+- [[Sampled Review]]: Humans review a risk-based sample of merged agent work; the vault owner's risk score and starting tests
+- [[Semantic Dependent Typing]]: TypeSafe AI proposal of AI-checked semantic types, built on reliable AI as a fourth logic gate
+- [[Skill Evals]]: structural, routing and behavioural tests for agent skills (Osmani's three tiers, pstack's blinded evals).
+- [[Software Factory]]: agents carry work from ticket to merged code; hub comparing Warp, Pocock, poteto, StrongDM and the vault owner.
+- [[Spec-Driven Development]]: Approved specs with checkable criteria drive agent work; Osmani, Pocock, Warp and the vault owner vs pstack's dissent
+- [[Test-Driven Development]]: Failing test first as the agent's feedback loop; how each pack does it and its limits as an oracle
+- [[Tracer Bullets]]: Vertical slices through every layer, demoable alone and sized for one context window
+- [[Ubiquitous Language]]: Shared project glossary (GLOSSARY.md) that cuts agent verbosity and keeps names consistent
 
 ## Syntheses
-_None yet._
+- [[Skill Libraries Compared]]: Pocock vs pstack vs Osmani skill packs (plus Superpowers): intent, proof, process; what the vault owner borrows and rejects.

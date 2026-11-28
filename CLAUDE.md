@@ -6,7 +6,8 @@ This folder is a personal knowledge base that follows Andrej Karpathy's "LLM Wik
 
 ```
 raw/                 Source material. Immutable. Read only.
-raw/assets/          Images and attachments (Obsidian saves attachments here).
+raw/<line>/          One subfolder per line of investigation (for example raw/software-factories/).
+raw/assets/          Images and attachments (Obsidian saves attachments here), in raw/assets/<line>/<source>/.
 wiki/                Pages Claude writes and maintains.
 wiki/sources/        One page per ingested source.
 wiki/entities/       People, companies, organizations, products, tools.
@@ -22,7 +23,8 @@ outputs/             Answers and reports the user asks for that are not wiki pag
 
 - The user adds sources to `raw/` and asks questions.
 - Claude writes and maintains everything in `wiki/` and writes requested reports to `outputs/`.
-- Claude never creates, edits, renames, moves or deletes anything in `raw/`. If a raw file looks wrong (bad encoding, truncated), tell the user.
+- Claude never edits, renames, moves or deletes anything in `raw/`. If a raw file looks wrong (bad encoding, truncated), tell the user.
+- Exception: when the user points to files outside the vault (local folders, repositories, downloads), Claude copies them into `raw/<line>/` as a dated snapshot, then treats the copy as read only. For a repository or project, copy only the text that matters (markdown, docs, config; never secrets such as `.env`) and add a `SNAPSHOT.md` with the origin, commit and date. A newer snapshot goes in a new folder and supersedes the old one.
 
 ## Page format
 
@@ -50,7 +52,7 @@ Field rules:
 - `confidence`: `high` when a primary source or several agreeing sources support the page; `medium` when one secondary source supports it; `low` when it is inferred, speculative or unverified.
 - `sources` lists the raw files behind the page as quoted wikilinks with the `raw/` path, for example `"[[raw/llm-wiki-pattern-notes]]"`. Markdown files have no extension in the link. Other files keep their extension: `"[[raw/paper.pdf]]"`.
 - `related`, `supersedes`, `superseded_by` hold quoted wikilinks to wiki pages, for example `"[[Obsidian]]"` or `"[[LLM Wiki#Operations]]"`.
-- `tags`: lowercase-hyphenated, no `#`, for example `[knowledge-management, llm]`. Tags go in frontmatter only, never inline in the body.
+- `tags`: lowercase-hyphenated, no `#`, for example `[knowledge-management, llm]`. Tags go in frontmatter only, never inline in the body. Every page carries the tag of each line of investigation it belongs to (the `raw/<line>/` folder name, for example `software-factories`).
 - Optional: `aliases: []` with synonyms and abbreviations (for example `[RAG]`). Obsidian uses aliases in link suggestions and search.
 - Empty lists stay as `[]`. Never drop a field.
 
@@ -60,7 +62,8 @@ Body:
 2. A short summary first: one to three sentences.
 3. Then the body in `##` sections.
 4. Every factual claim cites its source with a wikilink at the end of the sentence or bullet, for example `([[2026-11-28 LLM Wiki Pattern]])`. Entity, concept and synthesis pages cite the source page in `wiki/sources/`. Source pages cite the raw file, for example `([[raw/llm-wiki-pattern-notes]])`. Use `[[Page#Heading]]` to cite a specific section.
-5. Claude's own inferences that no source states are marked as such ("Inference:") and do not raise `confidence`.
+5. A sub-bullet may use the citation of the bullet above it. It needs its own citation only if it comes from a different source.
+6. Claude's own inferences that no source states are marked as such ("Inference:") and do not raise `confidence`.
 
 Suggested sections:
 
@@ -81,6 +84,16 @@ Drop sections that would be empty, except Open Questions when a contradiction ex
 - Typed relations go in frontmatter (`related`, `supersedes`, `superseded_by`, `sources`) as quoted wikilinks, so Obsidian counts them in backlinks and the graph.
 - Links go both ways: when page A links to page B as a related page, add A to B's `related` list too. A source page links to every entity and concept it touches, and each of those pages cites the source page.
 - `log.md` uses plain text page names, not wikilinks, so the log does not add backlinks.
+
+## The vault owner's own projects are proofs of concept
+
+The vault owner's projects (Kitchen Project, Factory Project, ai-code-review) are proofs of concept (POCs). None of the owner's decisions in them are final.
+
+- Write a project decision as a POC choice with its date, for example "The factory POC uses a fixed worker pool (as of 2026-11-18)". Never write it as a settled design or a recommendation.
+- A lesson from a POC is evidence from one experiment, not a general rule. Say what was measured and on what.
+- Entity pages for these projects say in their summary that the project is a POC.
+- When a later POC choice replaces an earlier one, apply the supersession rules below. Both choices stay visible as history.
+- Tag these pages `poc`.
 
 ## Outdated or conflicting information
 
@@ -106,7 +119,7 @@ When new information contradicts an existing claim, do not delete the old claim.
 
 - Append-only. Never edit or delete earlier lines. Add new lines at the end.
 - One line per action: `YYYY-MM-DD | ingest/query/lint | what changed`.
-- Ingest lines always name the raw file path, so `/ingest` can find unprocessed files:
+- Ingest lines always name the raw file or folder path, so `/ingest` can find unprocessed files. A logged folder covers every file under it:
   `2026-11-28 | ingest | raw/llm-wiki-pattern-notes.md: created 2026-11-28 LLM Wiki Pattern, LLM Wiki; updated Obsidian`
 - Query lines name the question and any page saved. Lint lines give counts of issues found and fixed.
 
@@ -148,7 +161,7 @@ Check for:
 3. Pages missing from `index.md`, and index entries with no file.
 4. Near-duplicate page names: same name ignoring case, plural forms, abbreviations, synonyms, aliases.
 5. Pages missing frontmatter fields or with invalid values (wrong `type` for the folder, bad dates, tags not lowercase-hyphenated, unquoted wikilinks in frontmatter).
-6. Factual claims without a source citation.
+6. Factual claims without a source citation (a sub-bullet under a cited bullet counts as cited).
 7. Outdated claims: claims that newer sources contradict but are not marked superseded; `supersedes`/`superseded_by` that do not link both ways.
 8. Unresolved contradictions: open questions that a later source may answer.
 9. Markdown links `[text](file.md)` to vault files, inline `#tags`, file names that break the naming rules.

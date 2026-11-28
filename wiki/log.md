@@ -1,2 +1,27 @@
 # Log
 
+2026-11-28 | ingest | raw/llm-wiki-pattern-notes.md: created 2026-11-28 LLM Wiki Pattern, Andrej Karpathy, Obsidian, qmd, LLM Wiki, Retrieval-Augmented Generation, Memex; updated index
+2026-11-28 | lint | 7 pages; 1 issue fixed (added Memex to Andrej Karpathy related); 3 open items for user (no gist date, thin RAG and Memex sources, no Vannevar Bush page)
+2026-11-28 | ingest | raw/software-factories/stage-3-factory-design.md: created 2026-11-14 Stage 3 Factory Design
+2026-11-28 | ingest | raw/software-factories/factory-repo/: created 2026-11-22 Factory Project Docs Snapshot
+2026-11-28 | ingest | raw/software-factories/AI Engineering Disciplines.pptx: created 2026-10-08 AI Engineering Disciplines
+2026-11-28 | ingest | raw/software-factories/Software Factory.pptx: created 2026-11-25 Software Factory Deck
+2026-11-28 | ingest | raw/software-factories/dashboard_design.html: created 2026-11-28 Factory Dashboard Design
+2026-11-28 | ingest | raw/software-factories/jev/: created 2026-11-28 TypeSafe AI Jev Talk
+2026-11-28 | ingest | raw/software-factories/warp/: created 2026-11-28 Warp Cloud Software Factories Talk
+2026-11-28 | ingest | raw/software-factories/poteto/: created 2026-11-28 Poteto Slop Into Gold Talk
+2026-11-28 | ingest | raw/software-factories/pocock vs pstack vs osmani/: created 2026-11-28 Pocock vs pstack vs Osmani Skill Packs
+2026-11-28 | ingest | raw/software-factories/addy-osmani/: created 2026-11-18 Addy Osmani Agent Skills Philosophies and Tips
+2026-11-28 | ingest | raw/software-factories/poteto-x-matt-pocock/: created 2026-10-13 Michelin Kitchen Not Software Factory, 2026-10-13 Modern AI Engineering Workbook, 2026-10-16 AI Kitchen Operating Model
+2026-11-28 | ingest | raw/software-factories/repos/mattpocock-skills/: created 2026-11-27 Matt Pocock Skills Repo
+2026-11-28 | ingest | raw/software-factories/repos/pstack/: created 2026-11-26 pstack Repo
+2026-11-28 | ingest | raw/software-factories/repos/addyosmani-agent-skills/: created 2026-11-23 Addy Osmani Agent Skills Repo
+2026-11-28 | ingest | software-factories batch: created 24 entity and 41 concept pages (Software Factory is the hub); updated Andrej Karpathy, LLM Wiki, Retrieval-Augmented Generation, index
+2026-11-28 | lint | 88 pages; fixed 102 alias or missing-page links, 347 one-way related links, deduped frontmatter lists, collapsed repo source lists to README; for user: 85 uncited sub-bullets on 28 pages, 167 open questions on 64 pages, confidential deck, Loomis and Insight pages
+2026-11-28 | query | Open question resolved by the vault owner: build-spec.md chat skills are correct; interfaces.md chat section marked superseded on Factory Project Docs Snapshot, Factory Project, Pathfinder, Grilling
+2026-11-28 | query | Open question resolved by the vault owner: poteto now works on Grok Bot at SpaceX; Cursor claims marked superseded on poteto, pstack, Cursor, Software Factory, 2026-11-26 pstack Repo, 2026-11-25 Software Factory Deck, 2026-11-28 Pocock vs pstack vs Osmani Skill Packs
+2026-11-28 | query | Compare the three skill libraries: created Skill Libraries Compared
+2026-11-28 | query | Open questions resolved by the vault owner: poteto she/her; PR counts as timeline; poteto vs Osmani as differences; Osmani counts 26/5 supersede video 25/4; pstack planning nuance (21 pages changed)
+2026-11-28 | lint | Reframed the vault owner's projects as POCs on 61 pages; tagged poc
+2026-11-28 | ingest | Confirmed past session conclusions: created 2026-11-28 Confirmed Past Session Conclusions (15 items); updated 19 pages
+2026-11-28 | ingest | Supersessions from confirmed POC choices: Stage 3 one pod per run superseded by fixed worker pool (runner question stays open); Open WebUI chat superseded by own React chat; Stage 3 bug intake superseded by 11-22 bug intake flow

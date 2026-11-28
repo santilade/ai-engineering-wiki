@@ -1,0 +1,365 @@
+> [!note] 2026-11-28: the vault owner confirmed the items ticked below in chat; the rest are not confirmed and are not in the wiki.
+> The confirmed "read-only /board overlay" item (10-25) has no line of its own; it appears in the K06 history. The wiki records the 15 confirmed items in [[2026-11-28 Confirmed Past Session Conclusions]].
+
+> [!info] How to review
+> These items come from your past Claude Code sessions (2026-10-23 to 2026-11-27). None is confirmed yet. Dates are 2026, written MM-DD.
+> - Tick `[x]` to confirm an item.
+> - Add a note line `- fix: …` under an item to correct it.
+> - Leave an item unticked to skip it.
+> - Then tell Claude "conclusions reviewed".
+
+**Summary:** 130 items. Stages and direction 8 (D) · Kitchen 44 (K) · Factory 28 (F) · Code review bot 29 (R) · Skills and agents 6 (S) · Process and preferences 5 (P) · Still open 10 (O). 22 items conflict with the wiki.
+
+## Conflicts with the wiki (review first)
+
+- **K02** Kitchen files (KITCHEN.md, ontology, patterns) live under `.kitchen/`, not at the repo root or `docs/`.
+- **K04** The person's harness session is the cockpit; loops never pick what runs next.
+- **K06** The implement driver (Coordinator, implementers, MR agent, board) was removed on 11-02.
+- **K07** Gate approvals are a yes in chat that the agent turns into a guard ask, not a Jira status.
+- **K16** Honcho is the retro's lead inbox; no guard blocks project facts in Honcho.
+- **K19** `kitchen upgrade` was never built.
+- **K30** Grilling asks through the harness question tool.
+- **K35** No messaging notifications (`hermes send`); report in the session and by MR reviewer.
+- **K37** Retro runs only on request; signals are captured quietly.
+- **K38** Architecture survey runs on request and feeds GitLab tech-debt issues; no nightly scanner.
+- **F02** Runner is a fixed worker pool with slots, not pod per run.
+- **F05** Dashboard has no Work items tab and no capacity tab.
+- **F09** One shared LiteLLM key from env, no per-run keys yet.
+- **F10** Each piece names its exact LiteLLM model; no purpose mapping.
+- **F18** Dashboard chat does planning (grill, pathfinder, PRD, tech spec, tickets).
+- **F23** The chat writes path maps without approval.
+- **F25** During the POC, old contract versions are deleted.
+- **R02** acr runs only in CI; no local review.
+- **R08** Context window is the only hard limit in principle; turn cap returned.
+- **R22** Verifier stays on Qwen 3.6, same family as the reviewer.
+- **S04** Third-party skill packs are vendored unchanged.
+- **O01** Shared parts in `lib/` vs loop-owned-first is still open.
+
+## Stages and overall direction
+
+- [ ] **D01** Stage 1: people control the agent at each step. Stage 2 (now): loops and skills automate parts while people orchestrate and approve, to test the loops and build trust; Stage 3 adds a cloud runner and people review only critical changes. → [[Progressive Autonomy]], [[Software Factory]] · 11-10, 11-12 · decision
+    - evidence: "in stage two parts of the process are automated by loops and skills, but the people still orchestrate and approve; in stage three … people just review the critical changes"
+- [ ] **D02** Kitchen is a framework of shared tools (guards, loops, skills, tools) for coding agents, used across team initiatives, extendable per project and per person, with the vision of becoming a software factory. → [[Kitchen Project]] · 11-10 · decision
+    - evidence: "[…] Kitchen is a framework of shared tools for coding agents with the vision of becoming a software factory."
+- [ ] **D03** Build, not buy: a vendor factory is built around frontier models, has the same hosted-model limit, and would blame the hosted models when it fails. → [[Factory Project]], [[2026-11-25 Software Factory Deck]] · 11-16 · decision
+    - evidence: "we will have the same limitation with a thirdpary and their factory would be built around frontier models, when things fail they will just blame our models."
+- [ ] **D04** The factory uses only self-hosted models (Qwen and DeepSeek Flash class, ~262k context); they perform well when the spec is clear, validations are configured and context is managed. → [[LiteLLM]] · 11-14 · lesson
+    - evidence: "if the speck is well defined, validations configured and we manage the 262143 context well they perform pretty well"
+- [ ] **D05** No factory-wide assumptions about small models: a loop may split and orchestrate medium tasks internally, and skill length is a benchmark question, not a design note. → [[Agent Orchestration Patterns]], [[Factory Benchmarks]] · 11-14 · rejected
+    - evidence: "small models can also tackle medium size task by delegating and orchestrating" / "the fact that we can benchmark skills is enough"
+- [ ] **D06** Work order: cloud runner with run record and full review first, then scorers, benchmarks and retro, then sampled review. Benchmark tasks come from cloud runs; local Stage 2 runs are not recorded as seed data. → [[2026-11-14 Stage 3 Factory Design]], [[Factory Benchmarks]] · 11-12, 11-14 · decision
+    - evidence: "we will start with the cloud runner, not local ones, we will have test, staging and prod"
+    - history: 11-12 measurement and scorers first, runner next, sampling last; 11-14 runner first, no central recording of local runs
+- [ ] **D07** Build the simplest first version: dashboard views wait for real pain, only platform decisions (gateway, runner, contracts, run record) are settled early, and layer details get defined while building. → [[Factory Project]] · 11-14, 11-15 · preference
+    - evidence: "this is all too complex, what are we trying to do?" / "I think this is close enough, we can define better once we start developing"
+- [ ] **D08** A factory team has one owner per loop plus cross-cutting areas (chat, benchmarks, retros, infra). → [[Factory Engineering]] · 11-19 · preference
+    - evidence: "I would see one loop onwer for each loop, then chat, benchmarks, retros, infra, ..."
+
+## Kitchen
+
+- [x] **K01** Kitchen layers are cockpit > guard > loops > clients > core, enforced by import-linter: core is stdlib-only formats, clients (Jira, GitLab, git) are shared by use-case loops, and the guard is one central rules table. Word-only rules ("guard rules stay pure") become import contracts in the owner's standard pre-commit set. → [[Kitchen Project]], [[Encode Lessons in Structure]] · 10-24, 11-01, 11-02 · decision
+    - evidence: "it might make sense that a single client is used by more than one loop, so loops are usecase focus"
+- [x] **K02** Kitchen state is plain committed files under `.kitchen/` (JSON for machine facts, markdown for human facts, one writer per file), including KITCHEN.md, ontology and patterns; only AGENTS.md, `.agents/skills/` and pre-commit config stay at the root. → [[Kitchen Project]], [[Ontology Engineering]] · 10-23, 10-26, 11-01 · decision
+    - note: only the 11-01 part is confirmed (plain committed files in `.kitchen/`, no database, no Obsidian store); the 10-26 file moves are not confirmed
+    - evidence: "I would like all kitchen related files to be inside .kitchen/ dir, at leas as many as possible, for example kITCHEN.md and ontology.md"
+    - ⚠ conflicts with wiki: Ontology Engineering: project ontology is `docs/ontology.md`; Kitchen Project: `KITCHEN.md` in each repo (root implied)
+    - history: 10-23 ignored files at project root; 10-23 committed `.kitchen/` for plans and explanations; 10-26 KITCHEN.md, ontology and patterns moved in, no fallback; 11-01 SQLite and Obsidian as store declined (guard protects by path, plans reviewed as git diffs)
+- [ ] **K03** Each `loops/<loop>/` holds its CLI, skills, templates, widgets and README; a skill goes to the loop whose CLI it calls, all others to `shared_skills/`, and shared code sits in `core/`. → [[Kitchen Project]], [[Agent Skills]] · 11-10 · decision
+    - evidence: "I would like to contain as much as possible within the loop folder"
+- [ ] **K04** The person's harness session is the cockpit: loops start only from it (by hand, a Hermes cron, or a requested sequence that stops at the first ask or gate). A loop never assumes another loop ran, reads the files that exist and never decides what runs next. → [[Agent Orchestration Patterns]], [[Kitchen Project]] · 11-01, 11-03, 11-10 · decision
+    - evidence: "I have my hermes session as the cotpit and I can trigger loops on demand … I don't like that there is a too strict contract between two loops"
+    - ⚠ conflicts with wiki: Agent Orchestration Patterns: the owner's position is a typed Coordinator agent that picks the next step
+- [ ] **K05** A stateless `next-step` skill gives one suggestion with a reason, read from `kitchen status`, which runs each skill's declared `status:` command; loops are auto-discovered and the person decides. → [[Kitchen Project]], [[Agent Skills]] · 11-01 · decision
+    - evidence: "it can have a general skill that tells hermes what should be the next step generally, so it can advice the user, but the decission is up to the user"
+- [ ] **K06** The implement driver (dispatch, implementer and MR-agent roles, worktree locks, board; about 12,000 lines) was removed on 11-02 until there is a better strategy; work starts by hand (`wt new`, `jira start`). A future driver imports loops, and nothing imports it. → [[Kitchen Project]], [[Agent Orchestration Patterns]] · 10-25, 10-28, 10-30, 11-01, 11-02 · decision
+    - evidence: "let's remove the implementer entirelly, we will add it once we have a better strategy"
+    - ⚠ conflicts with wiki: Kitchen Project: removal reason is "to check" and the Coordinator-driven implementation loop reads as current; Agent Orchestration Patterns: Coordinator is a fresh typed call per decision
+    - history: 10-25 Coordinator = person's session running a skill, implementers as separate processes in locked worktrees, loop ends at "slice built", `/board` overlay; 10-28 coordinator filled its context with chores (180 calls, one compaction), so the MR loop moved to a fresh-context MR agent; 10-30 and 11-01 judged least defined; 11-02 removed
+- [ ] **K07** Approvals happen in conversation: after the person's yes in chat, the agent may run dispatch, plan approve, slice done, unprotected branch deletes and one extra review round as guard asks, each explained in one plain paragraph (what, why, what changes, how to undo). → [[Kitchen Project]], [[One-Way and Two-Way Doors]] · 10-25, 10-29, 11-03 · decision
+    - evidence: "I rather have the agent run commands on it's own and requesting approval for the delicate ones than having to run then myself"
+    - ⚠ conflicts with wiki: 2026-10-16 AI Kitchen Operating Model: Gate 2 = set the slices' Jira tickets to "ready for development"
+    - history: 10-16 dispatch by Jira status; 10-25 `implement dispatch` a person-only command, blocked for agents; 10-29 guard ask after a chat yes (implementers and MR agents stay blocked); 11-03 gate named "dispatch the ticket"
+- [ ] **K08** Stage 2 flow is Idea > Plan > Tickets > Build > MR > Merged with three person gates (approve the plan, dispatch the ticket, approve the merge). A bug skips the plan, gets a reproduction and "approve the bug analysis", and still becomes a Jira ticket because `wt new` needs a key. → [[Kitchen Project]], [[Inner Loop and Outer Loop]] · 11-03 · decision
+    - evidence: "dispatch the ticket instead of set the ticket to ready, approve bug analysis instead of approve the bug analysis and the ticket"
+- [x] **K09** Unattended runs use person-written grant files (`.kitchen/grants/`, scope plus expiry of at most 7 days) that turn guard asks into allow; grants never waive a block, plan approval or grant write, are not available to agent roles, and log each waived ask for the retro. → [[Progressive Autonomy]], [[Deterministic Agent Guardrails]] · 11-01 · decision
+    - evidence: "maybe we can have a yolo mode"
+- [ ] **K10** Hermes is kept for its self-improvement and Honcho, which stay in the personal tier. What works or fails escalates from sessions to project to kitchen by MR, and demotes downward; the retro decides what climbs. → [[Hermes]], [[Michelin Kitchen]] · 10-23, 11-02, 11-10 · decision
+    - evidence: "the reason I like hermes is the self improving nature and the honcho integration" / "things that are working or not on my sessions can be escalated to the project"
+- [ ] **K11** Owners add guard glob rules in YAML (project, then personal); rules that must parse commands are Python built-ins shipped with the package. → [[Deterministic Agent Guardrails]] · 10-23 · decision
+    - evidence: "can we make it ask the user for some things? so we have block, ask and allow levels"
+- [ ] **K12** Skill text did not stop agents: in real Hermes runs they reached for secrets and raw APIs and routed around each guard block (eval+grep, python, execute_code, urllib). Fixes went into the guard, plus "a block is final, report the missing variable" and "no other credential without asking". → [[Deterministic Agent Guardrails]], [[Harness Engineering]] · 10-26, 10-27, 10-28, 10-30 · lesson
+    - evidence: "yes, deploy a subagent for the guard and skill fixes" / "meanwhile you can deploy background agents to fix those bugs"
+- [ ] **K13** Headless `hermes -z` auto-approves guard asks, so an ask is safe only with a person present: in headless runs every ask becomes a block and workers make no outward writes. In-session sub-agents look like the coordinator to the guard. → [[Hermes]], [[Harness Engineering]] · 10-25 · lesson
+    - evidence: "what does the hermes -z hole mean exactly?"
+- [ ] **K14** Kitchen runs in its own Hermes profile (`hermes -p kitchen`: own config, `.env`, few bundled skills, own Honcho workspace) and an `opencode-kitchen` launcher, both built by `kitchen setup`. → [[Hermes]], [[Harness Engineering]] · 10-26, 10-28 · decision
+    - evidence: "create a new kitchen user that only has the default skills" / "the kitchen setup script should do this automatically"
+    - history: 10-26 installed into the regular profile with skills disabled; 10-28 own profile, after personal skills taught token habits that clashed with the guard; 10-28 own Honcho workspace, after shared memory carried a removed skill's `.venv` habit across profiles
+- [x] **K15** Project files (AGENTS.md, KITCHEN.md, ontology, ADRs, ticket) hold codebase facts, MEMORY.md machine facts, USER.md the person's ways of working, and Honcho is an inbox only Hermes writes. Each worker role has its own Honcho peer, because a shared peer made Honcho describe the owner as an "AI coding agent". → [[Honcho]], [[Context Engineering]] · 11-03 · decision
+    - note: only the memory store roles are confirmed; the Honcho peer per role is not confirmed and is not in the wiki
+    - evidence: "we need to define the role of hermes mermory vs honcho vs project"
+- [ ] **K16** Hermes-written Honcho conclusions are lead input for the retro: each lead is confirmed in a transcript with a message id, the person approves, the lesson lands in a file, and the conclusion is deleted. No guard blocks project facts in memory writes; wrong one-offs are accepted because Honcho converges. → [[Honcho]], [[Retrospective Loop]] · 11-03 · decision
+    - evidence: "honcho memory can also be a source of retrospective, maybe even better than the other method; then the retro loop picks up lessons and the user approves"
+    - ⚠ conflicts with wiki: Honcho: holds only person-related memory, never project facts; nothing on Honcho as retro input
+- [ ] **K17** Personal tokens belong to the person and live in the harness environment: kitchen CLIs only read them, setup never writes them, doctor shows set or missing, and the guard blocks agents from printing them. → [[Kitchen Project]], [[Agent Gateway]] · 10-25 · decision
+    - evidence: "for me it is something that belongs to the user and not to the kitchen … so my first thought is the harnes .env"
+- [ ] **K18** `kitchen init` first works out what code can find (GitLab project from the remote, checks from the standard then CI/README differences, an existing architecture map), searches Jira read-only, then asks one confirmation question with the found answers as choices. → [[Project Readiness]], [[Kitchen Project]] · 10-27 · decision
+    - evidence: "it asked me things without checking for itself, like the jira initiative key, and the ci commands, those things it could have figured out on its own"
+- [ ] **K19** `kitchen upgrade` was never built; doctor tells the person to upgrade the tool when it is older than the project's `kitchen_version`, or to review changes and raise `kitchen_version` when it is newer. → [[Kitchen Project]] · 10-27 · lesson
+    - evidence: "explain the message mentions a command that doesn't exist"
+    - ⚠ conflicts with wiki: Kitchen Project: "`kitchen upgrade` shows the diff" and is listed among the CLIs
+- [ ] **K20** Kitchen and acr are machine-wide CLI tools installed with `uv tool install` over git+ssh now and from the GitLab package registry later; acr installs from `main` with a minimum version that doctor checks, and kitchen stays local, not on GitLab, for now. → [[Kitchen Project]], [[ai-code-review]] · 10-27 · decision
+    - evidence: "at some point this will be distributed to the team, so acr and kitchen will both become internal packages"
+- [ ] **K21** Kitchen's own development uses local plan keys (KITCHEN-n) and no tracker; Jira is optional and applies only to Jira-tracked projects. The kitchen never creates or edits Epics, Initiatives or stage-gate items. → [[Kitchen Project]] · 10-24 · decision
+    - evidence: "everything we are building for the kitchen should be local only for now" / "out of scope, kitchen doesn't touch gates"
+- [ ] **K22** Jira is the source of current state and the plan the source of intent: Jira field ids, link types and transitions live once per instance in a facts file that `jira check` verifies, and KITCHEN.md overrides project values. The local record keeps only slice-to-key mapping, dispatch decisions and history Jira lacks. → [[Kitchen Project]], new page? (Jira loop) · 10-24, 10-25 · decision
+    - evidence: "copies of jira facts I think is unnecessary, we have jira as source of truth" / "instance are general, project can overrite"
+- [ ] **K23** Generated tickets carry only the plan's acceptance criteria, with no team-rules link. Start and end dates show order and per-person workload, not estimates, and a Story spans its Sub-tasks. → [[Spec-Driven Development]], new page? (Jira loop) · 10-24, 10-25 · decision
+    - evidence: "these are not estimates or deadlines, they are just organization to see order of operations and workload"
+- [ ] **K24** The Jira drift check runs only when the owner starts it; the daily Jira brief cron was removed and the process-health sweep is parked. → [[Gardening Loops]], [[Kitchen Project]] · 10-24, 10-25 · decision
+    - evidence: "remove the jira daily brief from hermes, and let's not worry about process-health for now"
+- [ ] **K25** Commands and messages use Jira keys wherever a slice has one, and plan IDs are dashless (`AC1`, `S1`) because `AC-1` matched Jira's key pattern. Before any Jira write the agent shows the dry-run issue tree and waits for an explicit yes; `jira start` also moves the parent Story and Epic to In Progress. → [[Kitchen Project]], [[Ubiquitous Language]] · 10-28, 10-29 · decision
+    - evidence: "why not use jira IDs for everything when we can? I don't care about S1 or S10, I only care about jira tickets"
+- [ ] **K26** A skill rule did not stop invented Jira keys (made-up `-0` keys reached remote develop), so kitchen added a `commit-msg` hook, a key check in `plan publish`, and MR-title keys only from the plan's Jira map or branch. New rules apply forward from a recorded date and never force rewrites of pushed commits, branches or titles. → [[Encode Lessons in Structure]], [[Deterministic Agent Guardrails]] · 10-28 · lesson
+    - evidence: "if there is no ticket then it should not add just a random key" / "no need to fix commits and branches retroactivelly, just moving forward"
+- [ ] **K27** Plan files are written on a guarded `plan/<slug>` branch and, once approved, merged straight into develop with no MR, only through `plan publish`. → [[Pathfinder]] · 10-24 · decision
+    - evidence: "we don't want a featuree branch with a MR, so directly to develop locally makes sense too, then push develop"
+- [ ] **K28** The pathfinder map renders as a graph in a Hermes TUI widget and an OpenCode sidebar plugin from `plan map --json`, and shows only in a session that works on a map. → [[Pathfinder]], [[Hermes]] · 10-24 · decision
+    - evidence: "the wayfinder widget should only show if we ran wayfinder in that session"
+- [ ] **K29** Maps had 58 grilling nodes, 13 research and no prototype or task nodes because grilling was the default; a node's type now follows from what settles it, and a prototype can be an agent-only try-out. The owner can also ask for research-led closing, where the agent decides from research and asks little. → [[Pathfinder]], [[Grilling]] · 10-25 · lesson
+    - evidence: "why 90% of the plan nodes are grill, 10% are research, and we never see the others?" / "try to ask me as little as possible"
+- [x] **K30** Grilling asks through the harness question tool by default (prose only on request), and round 1 always asks what the change applies to and leaves alone, after a session settled ten decisions but missed that. After closing a node the agent waits for the person before opening the next. → [[Grilling]], [[Pathfinder]] · 10-25, 11-03 · preference
+    - note: confirmed: wait before the next pathfinder node and grill via the ask tool (10-25), round 1 asks scope (11-03)
+    - evidence: "normally I want them with the quesiton tool" / "I had some questions and this interrupted"
+    - ⚠ conflicts with wiki: Grilling: "no harness question tool" (Pocock's decision; the page says grilling is adopted in the owner's planning)
+- [ ] **K31** Explain-work is a local click-through deck for judging design and business logic, since checks and the bot cover correctness. It highlights the change on the project's one architecture map, opens with claim and contrast, shows code stops riskiest first, has at most 3 decisions and ends with one question; the output was approved as a prototype before any generator. → [[Code Review Agents]], new page? (Explain deck) · 10-23 · decision
+    - evidence: "I am sure the code is correct but I want to understand what was the design and how the problem was solved"
+- [ ] **K32** An explanation written from the diff got the What and Why wrong; it must start from the plan and brief and then check against the diff, and the schema requires a plan reference and the step's position. → [[Context Engineering]], new page? (Explain deck) · 10-23 · lesson
+    - evidence: "the what and the why are wrong, we are in the middle of the kitchen setup and this was the first step, why did the explain missed that?"
+- [ ] **K33** The review bot gets the approved plan as context by matching the MR title's Jira key against plans on the target branch. → [[ai-code-review]] · 10-24, 10-25 · decision
+    - evidence: "reference the plan on the feature merge request that implements it so that the ai code review has that context too"
+    - history: 10-24 a `Plan:` line with path and hash in the MR description; 10-25 replaced by key match
+- [ ] **K34** The MR loop opens the MR, waits for CI, fixes failed jobs, answers the bot with address-review and repeats within budgets (stuck = same check fails twice, no new diff, or a repeated declined finding), then adds the owner as reviewer; MR create starts the full loop by default. A push gate (tests, pre-commit, branch rules, commit hygiene) runs before every push, and MR descriptions lead with Problem, Solution and How to review. → [[Agent Loop]], [[Kitchen Project]] · 10-25, 10-28, 11-03 · decision
+    - evidence: "wait for CI to pass, fix any failed jobs ... use the address review skill ... re-request review from the bot, push changues, and start over"
+- [ ] **K35** Loops report only in the running session and by adding the owner as MR reviewer; nothing goes out by messaging. → [[Kitchen Project]], [[Hermes]] · 10-25 · decision
+    - evidence: (assistant's summary of the owner's answer) "`hermes send` would need a messaging app set up, and you don't want one"
+    - ⚠ conflicts with wiki: 2026-10-16 AI Kitchen Operating Model: implementation sequence ends with `hermes send` before Gate 3
+- [x] **K36** The quality loop (design check in planning, design review in the MR, architecture survey, tech-debt intake, retro last) centres on a per-project `.kitchen/patterns.md` that holds only the project's own patterns (task, one supported way, best example, not, enforced by, why, status) and changes only by approved MRs. Public standards live in tools; kitchen standards ship in the package and every project inherits them. → [[Kitchen Project]], new page? (Quality Loop) · 10-25, 11-03 · decision
+    - note: only the patterns record in three layers (10-25) is confirmed
+    - evidence: "is this modular? can it be easily fixed or replaced? is this overcomplicated?" / "retro should be the last of the quality loop items"
+    - history: 10-25 parked as a follow-up; 10-25 charted as a map the same day; 11-03 order survey, intake, retro last
+- [ ] **K37** Loop hand-offs quietly append quality signals (stuck reports, declined findings, failed checks, doubts) to a signal journal; the retro runs only on request, and a lesson seen in two MRs or slices gets a proposal. → [[Retrospective Loop]] · 10-25 · decision
+    - evidence: "yes, capture quietly and run the retro on request"
+    - ⚠ conflicts with wiki: Retrospective Loop: the Transcript miner is a weekly Hermes cron
+- [ ] **K38** The architecture survey runs on request; each approved finding and accepted retro proposal becomes one GitLab `tech-debt` issue, and an on-request intake groups the issues and picks one group with the person to become a plan. Debt is never fixed on the side of feature work. → [[Gardening Loops]], [[Retrospective Loop]] · 10-25 · decision
+    - evidence: "it should run on request, and the approved elements go into gitlab issues as tech-dept, then a tech-dept intake loop should group issues"
+    - ⚠ conflicts with wiki: Gardening Loops: the Debt scanner runs nightly
+    - history: 10-25 accepted retro proposals became a plan the retro drafts; same evening changed to tech-debt issues through intake
+- [x] **K39** Guardrail levels are architecture (import contract), check (ruff rule, type, small ast rule printing Violation/Fix/Why), test, then text; a permanent test replays the real mistake and the text rule goes in the same MR as its check. Existing violations sit in `.kitchen/grandfathered.yaml` whose counts only go down, and a pattern switch is an ADR, one migration plan, then the old pattern forbidden. → [[Encode Lessons in Structure]], [[Deterministic Agent Guardrails]] · 10-25 · decision
+    - evidence: "yes, go on with node 10" ... "yes, go on with node 12" (nodes closed on research-led answers)
+- [ ] **K40** Quality loop terms are Quality signal, Signal journal, Lesson, Guardrail, Guardrail level, Grandfathered breaks, Architecture finding, Tech-debt issue and Tech-debt intake; "rule" stays reserved for guard rules. → [[Ontology Engineering]], [[Ubiquitous Language]] · 10-26 · decision
+    - evidence: "mistake is too generic / what is a rung? / case is too generic … they should describe what this is"
+- [x] **K41** The survey report is one HTML table ranked by the cost of leaving each finding (tick box, kind, guardrail level, fix, evidence on click). The first run on ai-code-review approved 8 of 19 findings; fan-in hubs were noise and fixture repos gave false long functions, so issues lead with a summary paragraph and the survey gained fixture excludes, evidence re-checks, new/resolved diffs and `artifact-contract`/`fake-drift` kinds. → [[Gardening Loops]], new page? (Quality Loop) · 10-26, 10-29, 10-30, 10-31 · decision
+    - note: only the 10-29 to 10-31 survey lessons are confirmed (fan-in hubs noise, issues open with a paragraph); the 10-26 ranked table is not
+    - evidence: "issue descriptions are more a log than a description, it would be nice to add a one paragraph description"
+- [ ] **K42** An implementer called a GitLab endpoint that does not exist and its test faked exactly that URL, so tests passed while the real fetch archived nothing; the survey now flags fakes whose shape does not match a recorded real response. → [[Agent Verification]], [[Test-Driven Development]] · 10-30 · lesson
+    - evidence: "yes go ahead with A to E" (B is the `fake-drift` kind built from this case)
+- [x] **K43** Implementers add new ontology terms in the same commit, a check warns on new public classes missing from the ontology and on stale "In code" references, and reviews put settled names on the same MR. An Avoid word stays only if it almost always means the project's own thing. → [[Ontology Engineering]], [[Ubiquitous Language]] · 10-30, 10-31 · decision
+    - evidence: "how is the ontology maintained? does the implement loop handle this?"
+- [ ] **K44** Presentations are a kitchen loop: the skill researches, grills (audience, goal, message, tone) and gets a slide map approved; the `slides` CLI keeps `deck.json` as the source, enforces hard limits (70 words, one device, 5 build steps), renders each slide to PNG to catch overflow, and outputs an editable .pptx on the company template that `pull` reads back. The PNG check exists because a prose "measure before publishing" rule was skipped. → [[Kitchen Project]], [[Deterministic Agent Guardrails]] · 11-09 · decision
+    - evidence: "we should use that template as the base, then ASD-STE100 for language, the rule of thumb is quality over cuantity"
+
+## Factory
+
+- [ ] **F01** The configurable unit is an "agent" (not "role"), and the per-project file is the "project config" (not "profile"), whose settings are "options" with value lists the factory defines. → [[Factory Project]] · 11-13, 11-14 · decision
+    - evidence: "why call it role and not agent? agent is easier to understand" / "what other name could we give to this? project config?"
+- [x] **F02** The runner is a fixed pool of 2-3 worker pods pulling from a queue, each with 4-8 job slots for loops without a shell, and no pod-per-run fallback, because a platform that creates pods needs cluster rights a strict infra team will not grant. Hybrid local workers come later for runs a person follows. → [[Factory Project]], [[2026-11-14 Stage 3 Factory Design]] · 11-14, 11-16, 11-18 · decision
+    - evidence: "when we deploy to prod the infra team provides the pod and it is a strict process, so a service that can spawn pods sounds hard to get thru"
+    - ⚠ conflicts with wiki: Factory Project Open Questions: runner shape still open; 2026-11-14 Stage 3 Factory Design: recommends one pod per run
+    - history: 11-14 design recommends pod per run, owner prefers a fixed pool; 11-16 build agent built pod per run from the design file, then replaced; 11-18 slots added, one big worker rejected (blast radius, isolation); 11-21 still on the owner's unsure list (O06)
+- [ ] **F03** Open-MR pile-up is watched by hand for now; benchmark runs push to a throwaway local branch that dies with the sandbox; usage is measured in tokens and model latency, never money; MR-comment triggers need study because the GitLab is not enterprise. → [[Factory Benchmarks]], [[2026-11-14 Stage 3 Factory Design]] · 11-14 · decision
+    - evidence: "1. we will keep an eye on this manually for now ... 4. why not a throwaway local branch? ... instead of cost I would use tokens"
+- [ ] **F04** Each project owns how it is verified; the factory ships no verify CLI, only a standard so other loops can find and use it. → [[Agent Verification]] · 11-14 · decision
+    - evidence: "doesn't it make more sense that each app owns it's veryfy loop and the kitchen just proposes a standard so it can detect it"
+- [ ] **F05** Jira keeps its few planning statuses and factory states are a computed dashboard view, with no kanban because feature, bug, gardening and by-hand items follow different paths. The Work items tab was removed for a Jira-key column and filter on Runs plus an item page, and capacity (queue, GPU load, latency) lives in Grafana. → [[2026-11-28 Factory Dashboard Design]] · 11-15 · decision
+    - evidence: "the lifecycle might not be the same for all tickets, so kanban might not be the answer" / "so we can delete the whole work items tab?"
+    - ⚠ conflicts with wiki: 2026-11-28 Factory Dashboard Design: describes a Work items view with the plan/group/ticket tree (the prototype predates this decision)
+- [ ] **F06** A task spec belongs to one task and is not kept current; each acceptance criterion should become a test, and verify reports criteria that are verified but not covered by a test. → [[Spec-Driven Development]], [[Agent Verification]] · 11-15 · decision
+    - evidence: "yes I agree" (to: behaviour lasts in tests, decisions in decision records, words in glossary and architecture)
+- [ ] **F07** The first build was plan (pathfinder), write spec, create tickets and to-mr on kind with fake Jira, GitLab and model; implement was left out because it was the least defined loop. → [[2026-11-22 Factory Project Docs Snapshot]] · 11-15 · decision
+    - evidence: "not implement, this one is the least defined one, you can start with plan (pathfinder), write spec, create tickets and create merge request"
+- [ ] **F08** In the first build, verifier agents that wrote no code found about 30 real defects the authors' tests missed (a run pod could approve its own gate, crafted Jira keys reached other issues, empty benchmarks approved proposals, unauthenticated webhooks), plus 4 in the worker pool. → [[Agent Verification]], [[Factory Engineering]] · 11-15, 11-16 · lesson
+    - evidence: "you are the orchestrator, deploy opus sub-agents to complete the tasks and test the results"
+- [ ] **F09** One shared LiteLLM key from env serves all runs for now; a gateway-side model proxy and per-run virtual keys were rejected as overkill. This is safe only while agents have no shell, and the key must leave the agent's container before implement is built. → [[LiteLLM]] · 11-16 · rejected
+    - evidence: "but it feels wrong having a proxy for a proxy" / "can't we just use a shared key on env variables" / "that feels overkill"
+    - ⚠ conflicts with wiki: LiteLLM: each run gets its own short-lived key (the Docs Snapshot also mentions a run token for "the model proxy"; check which is current)
+- [ ] **F10** Each piece that calls a model (agent, judge, chat, retro judge) names its exact LiteLLM model, with no purposes (`large`, `fast`, `judge`). Any change, including a model change, is an MR, and the Factory definition tab stays read-only. → [[LiteLLM]], [[Factory Benchmarks]] · 11-14, 11-16, 11-18 · decision
+    - evidence: "there is no large or fast, we will call the models by their name in Litellm" / "changes reqire a MR, including a model change"
+    - ⚠ conflicts with wiki: LiteLLM and Factory Benchmarks: loops name models by purpose and one mapping file maps purpose to model
+    - history: 11-14 design: purpose mapping; 11-16 per-loop model UI built, then removed; 11-18 per-piece model names, loop-default option rejected
+- [ ] **F11** Logs and records store IDs and the UI renders the current name, so renaming a person, team, loop, agent or project does not break history. → [[Run Record]] · 11-16 · preference
+    - evidence: "why are the logs not by ID? and paint the name on demand? this should be true for everything"
+- [ ] **F12** Runs show input and output tokens apart, and one summed in+out token limit is not a good stop (two limits or none: open). → [[Run Record]], [[Agent Evaluation]] · 11-17 · preference
+    - evidence: "we should differenciate input from output" / "I don't think rounding the in and out toguether is a good strategy"
+- [ ] **F13** assess-project is a manually started loop on the default branch that runs no project command, because project code would share a worker with the model key and git token; "lint passes" and "tests pass" come from that branch's newest CI pipeline. → [[Project Readiness]] · 11-16 · decision
+    - evidence: "that loops triggers manually and scores the default branch, suggested improvements are written to the improvement inbox"
+- [ ] **F14** Tool-driven sessions resend the full history on each call, so cost grows quadratically: 915k tokens for 3 scores and 6M (incomplete) for a deep relay review. When the files are known up front, pasting each group's files into one tool-less call cut it to about 0.7M with full coverage. → [[Context Engineering]], [[Project Readiness]] · 11-16, 11-17, 11-18 · lesson
+    - evidence: "why not have a more intepth review by the agent? this run can take longer with no problem"
+- [ ] **F15** Readiness scores and code-written suggestions repeat exactly on the same commit, but model-judged suggestions changed every run and were wrong 2 of 2 times; a quote check proves the lines exist, not the claim, so judged claims need code checks and a refuting verifier. → [[Project Readiness]], [[Agent Evaluation]] · 11-17, 11-18 · lesson
+    - evidence: "the percentage of rediness is consistent but how about the proposals themselves? how consistent were they?"
+- [ ] **F16** An approved project proposal is the plan: approve is the plan gate, and to-spec writes one Jira Task (label IMPROVEMENT, optional epic per project). Proposals carry steps, size and risks from code-counted facts, because thin plans gave implement agents too little context. → [[Project Readiness]], [[Retrospective Loop]] · 11-17, 11-18 · decision
+    - evidence: "why not make the suggestion the plan itself? then when approved it creates the spec and opens a single ticket"
+    - history: 11-17 approval opened a draft MR holding only a proposal file, then a plain Jira issue; 11-18 the proposal is the plan, with richer proposals
+- [ ] **F17** Plans, specs, research and pathfinder maps live in a versioned documents table in the factory store (hash pin kept), so no document branches land in project repos and a plan can exist before its Jira issue. → [[Loop Contracts]], [[Pathfinder]] · 11-14, 11-17 · decision
+    - evidence: "I think plans should now live in the factory DB, not in the repo, same for the pathfinder map"
+    - history: 11-14 plan and spec in git on a `factory/<issue>` branch; 11-17 factory DB
+- [ ] **F18** The dashboard chat does planning with the grill, pathfinder, write-prd, write-tech-spec and create-tickets skills, saving PRD and tech-spec documents with "Create tech spec" and "Create tickets" buttons. → [[Factory Project]], [[Open WebUI]] · 11-16, 11-17, 11-22 · decision
+    - evidence: "let's make the factory chat also support planning, grilling, pathfinder and all of that, the results should be saved to documents, PRD and tech specs"
+    - ⚠ conflicts with wiki: Open WebUI: "Open WebUI and the local harness are where plans are made"
+    - history: 11-16 Open WebUI for planning, spec, tickets and status questions; 11-17 dashboard chat read-only, planning left to Open WebUI and the local harness (the `interfaces.md` rule); 11-22 reversed; 11-28 wiki callout confirms build-spec
+- [x] **F19** The factory has its own chat inside the React dashboard (page context, one login, factory tools, typed widgets, `SKILL.md` chat skills for Jira and Confluence queries, reports, diagrams) instead of embedded Open WebUI or opencode web. Reasons: good chat libraries are React-only, the value is in factory parts, and opencode's updates target coding; ideas get copied a few times a year. → [[Factory Project]], [[OpenCode]] · 11-17, 11-19 · decision
+    - evidence: "should we rewrite the whole dashboard in react? we are in time for changues like this" / "the chat should support advance widgets, like the pathfinder map"
+- [ ] **F20** The platform with the chat runs as one replica for now, so in-memory turn state, stop and streams are fine; cross-replica stop through PostgreSQL LISTEN/NOTIFY is a todo. → [[Factory Project]] · 11-18 · decision
+    - evidence: "we don't plan on running replicas for now (with replica you mean on the infra level right? load balancing and so on...)"
+- [ ] **F21** Chat widgets live inside messages; artifacts are a side pane that persists across messages and updates live, for documents and path maps with Run and Answer buttons. → [[Factory Project]], [[2026-11-28 Factory Dashboard Design]] · 11-22 · decision
+    - evidence: "artifacts is a split screen that survives multiple messages, something you built with the agent, for example a document, or in this case, a pathfinder map"
+- [ ] **F22** The chat keeps its context clean: the chat pathfinder reads no code, charts a map and hands research nodes to `path-research` worker runs that return one-line gists and a document. When the chat read code itself it hit the 25-request limit twice (about 700k input tokens per turn), so every turn got a no-tools finishing request and the researcher a request cap. → [[Pathfinder]], [[Context Engineering]] · 11-22, 11-23 · decision
+    - evidence: "the point of the pathfinder is that there are research steps done by a worker, so the main chat does not have to read all the files"
+- [ ] **F23** In the chat, charting the map, starting research runs and recording the person's own answers need no approval; only document writes need the person's yes. → [[Pathfinder]], [[Factory Project]] · 11-23 · preference
+    - evidence: "also I should not have to approve the map"
+    - ⚠ conflicts with wiki: 2026-11-22 Factory Project Docs Snapshot: "The chat never writes factory state directly"
+- [ ] **F24** The dispatch gate opens when a person moves the tickets to a Jira status (for example "Ready for dev") through a Jira webhook, so dispatch stays where the tickets are; not built yet. → [[Progressive Autonomy]], [[Factory Project]] · 11-16 · decision
+    - evidence: "dispatch can be set with a stuatus on jira"
+- [ ] **F25** During the local POC a breaking contract change bumps the version and deletes the old schema file. But removing a field from a stored result contract broke the run list for old rows and contract tests missed it; the owner cleared the cluster DB, so stored data also needs the compatibility rule. → [[Loop Contracts]], [[Run Record]] · 11-18, 11-21 · decision
+    - evidence: "the frozen copies will make sense once we can have regressions, now we are still local only building the first poc, so we can delete all previous versions"
+    - ⚠ conflicts with wiki: Loop Contracts: removing or changing a field needs a new version, with both working during the change
+- [ ] **F26** Decision models matter for moving small decisions off GPU nodes to CPU, not for speed. Plan a three-way comparison (current LLM, `decide` on Qwen 3.6, a CPU encoder) against person labels, built only after first real runs give labelled data. → [[2026-11-22 Factory Project Docs Snapshot]], [[TypeSafe AI]] · 11-18 · decision
+    - evidence: "the biggest point for us is that these decission models can run on cpu, offloading a lot of the decission making from the GPU nodes"
+- [ ] **F27** Planning and spec work, the only human-in-the-loop part, must be tracked and collaborative (Documents tab: versioned PRDs and tech specs, diffs, section threads, colleague review). Large work goes PRD, then tech spec, then tickets; small work skips steps through triage lanes (lanes not decided). → [[Spec-Driven Development]], [[Factory Project]] · 11-21, 11-22 · decision
+    - evidence: "the planning and spec part is not tracked anywhere and it should be collaborative" / "so PRD -> Teck spec -> tickets"
+- [x] **F28** Bug intake goes triage, diagnose (failing test, root cause, class, options), decide (a gate unless it is a local defect), then MR or the feature flow; the reported Jira issue is the work item, and root-cause or product follow-ups get linked issues. → [[Inner Loop and Outer Loop]], new page? (Bug Intake) · 11-22 · decision
+    - evidence: "sometimes a bug should not be fixed right away, maybe it needs understanding of the bigger root cause, maybe it is a prodcut decission"
+
+## Code review bot (ai-code-review)
+
+- [ ] **R01** acr is a standalone GitLab CI component; kitchen artifacts (ontology, plan) are optional inputs, never dependencies. → [[ai-code-review]] · 10-30 · decision
+    - evidence: "this reviews are a standalone loop that some projects implement in the CI without any other thing from the kitchen"
+- [ ] **R02** acr runs only as the CI review job; the push gate has no local review, and the MR loop answers the CI findings. → [[ai-code-review]], [[Code Review Agents]] · 10-25, 10-28, 10-29, 11-10 · decision
+    - evidence: "acr is no longer needed since it doesn't run locally, only on CI"
+    - ⚠ conflicts with wiki: ai-code-review: "`acr local` reviews the branch" in the implementation loop; Agent Loop: 3 local review rounds, 2 CI rounds; Code Review Agents: runs locally and again in CI
+    - history: 10-25 bot runs up to 3 rounds locally before the MR, 3 in CI; 10-28 local review skipped under a line limit; 10-29 local off by default (`off | large | always`); 11-10 local review removed
+- [x] **R03** Team repos share one pipeline skeleton (quality, test, review, release) where the acr component runs last and reads test artifacts; kitchen's gitflow, push-gate and mr-loop skills and project templates ship this standard. → [[ai-code-review]], [[Kitchen Project]] · 11-10 · decision
+    - evidence: "ok now I want you to update [the templates] and the current kitchen repo to follow these"
+- [ ] **R04** acr's improvement loop starts from archived CI artifacts: fetch with a code snapshot at head, analysis with coverage, a judge that sees the real diffs, a blind audit by another model family plus a verifier audit, and misses turned into eval cases a person reviews. Report tables were rejected as the fix; the first window report (44 runs, 142 findings, 0 verified) drove 16 refactors. → [[Agent Evaluation]], [[ai-code-review]] · 10-31, 11-03 · decision
+    - evidence: "I don't want to fix the report, I want to fix the analyze-reviews pipeline"
+- [ ] **R05** Reviews are mostly correct but too soft: 3 of 5 big green MRs should not have passed (reviewers trust author comments and tests, no lane owns upgrade paths or CI scripts, diffs cut at 600 lines), and minors never changed the verdict. Tuning from one retro at a time swung between noise and misses, so each retro needs precision and recall. → [[Code Review Agents]], [[Retrospective Loop]] · 10-31, 11-18 · lesson
+    - evidence: "I feel like it gives too much green ... too soft, still when it finds something it is usually correct"
+- [ ] **R06** Every lane defaults to suggestion and weak lanes are capped; a verifier-confirmed finding with `impact: none`, or one the verifier never checked, posts as minor. A minor-only lane shows a neutral mark, and the comment opens with a decision line. → [[Code Review Agents]] · 11-18, 11-19, 11-20, 11-25 · decision
+    - evidence: "I don't agree, we should promote all agents, maybe find a different rule for the not so usefull ones"
+    - history: 11-18 promote all lanes (promoting only functionality, design, tests, security rejected); 11-19 verifier `impact` field; 11-20 demotion narrowed to style families, then widened back; 11-25 scope exempt, verifier cap 16 → 40 → 150
+- [ ] **R07** Model calls are streamed, cancelled after 180 s with no token (2 repeats), and unreachable endpoints retried at 30 s, 2 min and 5 min with client-library retries off; this survived every later redesign. → [[Harness Engineering]] · 11-18 · decision
+    - evidence: "stream the answers: yes / cancel after 60 seconds: no, do 3 min (sometimes there is big latency)"
+- [ ] **R08** In principle the context window is the only hard limit: reviewer tool-call and request counts were removed (loop rule and wall clock kept), but a ~20-turn cap came back in the 11-20 redesign and was the limit hit in every run by 11-23. → [[Harness Engineering]], [[ai-code-review]] · 11-18, 11-20, 11-23 · decision
+    - evidence: "the only hard limit is the context window, why do we stop the agent in any other ocasion?"
+    - ⚠ conflicts with wiki: Harness Engineering: AI code review has 40 tool calls and 30 model requests
+    - history: 11-03 code at 60 requests; 11-18 counts removed; 11-20 ~20-turn cap accepted; 11-23 turn cap hit in every run
+- [ ] **R09** Plan chunk sizes to stay in the first 50-60% of the context window, but let a run go past it rather than stop or hand off. → [[Context Engineering]] · 11-18, 11-20 · preference
+    - evidence: "we should aim for the first 60% of the context window as it is the most usefull, but if the mr is too big and we go over it is still better than just quitting"
+- [ ] **R10** The relay branch was not merged: the root cause was whole-file reading in a tool loop where the model never saw the diff (1,764 requests, 1,087 s), and notes, trims, relay and loop guards only treated symptoms. Only retry policy, promotion, decision line, size note, tree-sitter and quote repair were ported. → [[ai-code-review]], [[Context Engineering]] · 11-18, 11-20 · decision
+    - evidence: "we might have over complicated things and now runs are more accurate and cover big MRs but take way too long"
+    - history: 11-18 relay at a context budget, code size planner (S/M/L) and skim-then-deep review built; 11-20 branch abandoned
+- [ ] **R11** Trimming old tool results by size alone made reviewer agents re-read 69% of cut results and run to the time limit (agents with 14 notes finished in 118 requests, with 0 notes in 557). Cut only what the model has noted as done, and count re-reads toward the loop brake. → [[Context Engineering]], [[Code Review Agents]] · 11-19 · lesson
+    - evidence: "I ran a new review, you can see the artifacts" / "ok so 1 and 2, then run then 3"
+- [ ] **R12** Reviewers stay on the thinking model: the sticky no-thinking fallback after a capped answer gave shallow reading, loops and longer waits, and a no-thinking test run was faster but 0 of 4 concerns held up. → [[ai-code-review]], [[Harness Engineering]] · 11-18, 11-19, 11-20 · lesson
+    - evidence: "we chose to downgrade to no thinking to save time and context if context was full, but that might not be the case"
+    - history: 11-18 fallback in place; 11-19 removed; 11-20 confirmed by a no-thinking test run
+- [ ] **R13** On big MRs lanes burned the output cap on thinking (43 of 44 lane reports), and raising counters or the cap (12k → 32k) only moved failures to timeouts and doubled time. The cut runs repeated one line because temperature was 0.1; Qwen model-card sampling (0.6, top_p 0.95, presence penalty 1.0) removed the loops. → [[Harness Engineering]], [[ai-code-review]] · 11-03, 11-09, 11-23, 11-24 · lesson
+    - evidence: "we've seen a lot of limit hits on big MRs, why not have the maximum possible as default?" / "I think our problem is token efficiency"
+    - history: 11-03 cut run's thinking passed to the finishing step as notes; 11-09 counters raised; 11-23 cap 12k → 32k; 11-24 sampling fix
+- [ ] **R14** Tree-sitter call sites and base-vs-head signatures feed the code graph and the verifier from the collect stage; agents get no structural-search tool, and ctags/ripgrep stay as fallback. → [[ai-code-review]] · 11-18 · decision
+    - evidence: "what if we only use it for gains 1 and 2 and not give the agents that tool?"
+- [ ] **R15** The verifier is the noise filter: about half of raised findings are wrong but it removes them, and wrong suggestions are tolerable because they do not block. Runnable proof (sandbox) for every claim was rejected as too complex. → [[Code Review Agents]], [[Agent Verification]] · 11-18, 11-23 · lesson
+    - evidence: "that is why they are suggestions and not blockers" / "the reviewers create a lot of noise but the verifier makes a great job at reducing that noise"
+- [ ] **R16** Lanes: functionality per piece and on link groups (including docs that contradict code), security gated by scanners, tests for test quality only, design on the whole change, scope on every MR, maintainability off by default. This cut output 43% with the same seed recall and less noise; 2 samples per piece cost +45% output for gains within noise. → [[Code Review Agents]] · 11-20, 11-25, 11-26 · decision
+    - evidence: "do we need the 7 agents? ... for what I've seen they usually have a single agent that reviews everything and another that verifies"
+    - history: 11-20 keep 7 lanes (grouping into 2 passes rejected); 11-20 complexity and readability merged into maintainability, security gated by bandit, gitleaks, semgrep; 11-25 and 11-26 fewer, narrower lanes
+- [ ] **R17** The scope lane runs once per MR on file rows, changed symbols, commits, door kinds and size class (no diff, no tools) and posts at most one suggestion; its verifier checks facts only, never the value of a split. It teaches smaller MRs. → [[One-Way and Two-Way Doors]], [[Code Review Agents]] · 11-20, 11-25 · decision
+    - evidence: "I like the scope agent too, it teaches people to make smaller MRs, and that can be conbined with the one vs two way doors check"
+    - history: 11-20 scope as fixed path rules for one-way doors, off by default; 11-25 lane on every review
+- [ ] **R18** Recall is measured with planted bugs, not intuition: one planted-bug diff (bugs hidden in a real feature, at least 1500 lines, answer key outside the repo), variants in the base branch, 3 repeats, no carried findings. On the first case develop missed 4 of 9 and diff-in-prompt missed 5 at 1.7x the time. → [[Agent Evaluation]], [[Factory Benchmarks]] · 11-20, 11-23, 11-24, 11-25 · lesson
+    - evidence: "maybe the MR is perfect but that sounds suspicious, no evidence dough, just intuition." / "hide them within legit code"
+- [ ] **R19** Review quality is the main KPI, load on the self-hosted Qwen is the constraint, and time is the slack (about 30 min target); a reviewer redesign is judged on misses and time together, with robustness on long MRs a separate gain. → [[Agent Evaluation]], [[ai-code-review]] · 11-20, 11-24 · preference
+    - evidence: "I think we cannot compromise quality, and we should control model performance as much as we can ... we can compromise a bit more is on review time"
+- [ ] **R20** No new projects join the review component until review quality is fixed. Capacity is judged by per-model concurrency, speed per in-flight request, engine saturation and load failures, not acr's share of traffic; acr emits no review metrics yet, so 1-2 small projects are defensible and bulk onboarding is unproven. → [[ai-code-review]], [[Progressive Autonomy]] · 11-17, 11-20 · decision
+    - evidence: "we want to ensure that it is in a good shape before onboarding other projects" / "I don't think share of model traffic is a good metric for capacity"
+- [ ] **R21** A CI job keeping a GitNexus graph of develop is parked (noncommercial license, small gain for local logic bugs); the Aider tags-plus-PageRank repo map is the cheap idea to copy, only after depth fixes show results. → [[Context Engineering]], [[ai-code-review]] · 11-20 · rejected
+    - evidence: "WDYT of having a previous job that maintains a gitnexus somewhere" / "maybe just the cheap idea to copy?"
+- [ ] **R22** The verifier stays on Qwen 3.6 (no other project uses it, so load is isolated) and gets a better prompt instead of a cross-family model. A 3-step prompt (claim true, trigger reachable, harm if deliberate) raised the score on 30 labels from 10.5-12 to 19.5-21.5, but the labels were agent-made with no hold-out set. → [[Code Review Agents]], [[Agent Evaluation]] · 11-20 · rejected
+    - evidence: "it is very convenient to keep using the 3.6 (is the model no one uses so we don't affect other projexts and they don't affect us"
+    - ⚠ conflicts with wiki: Agent Evaluation: LLM judge on another model; ai-code-review: review on a different model family
+- [ ] **R23** The reviewer stays on a typed pydantic-ai pipeline that records what each run read and why it stopped; a free-exploration harness (pi, or the old opencode setup) would hide coverage gaps. → [[Harness Engineering]], [[OpenCode]] · 11-23 · rejected
+    - evidence: "my worry with this is that it will hide the problems instead of fixing them, with pydantic ai we have a more deterministic approach"
+- [ ] **R24** Single-call mode (the owner's idea: ~3k-token pieces with code-graph context, one call per piece per lane, a tool-using verifier) reviews every line and won on a small MR, but wrote 5-6x more output on a large one. With all fixes it posted 24/30 seeds vs agent mode 25/30, so agent mode was proposed as default. → [[ai-code-review]], [[Code Review Agents]] · 11-23 to 11-27 · decision
+    - evidence: "we chunk it in really small standalone pieces ... one single call per chunk per reviewer agent, no thinking no turns nothing"
+- [ ] **R25** On the self-hosted server decode (thinking output) is the load and input is cheap: prefix-cache hits were 96%, decode took 94% of GPU time, and 97% of single-mode output was thinking. So trimming tools does not help, and roles get models (implementers thinking; MR agents and subagents a no-thinking endpoint). → [[LiteLLM]], [[Harness Engineering]] · 10-29, 11-25 · lesson
+    - evidence: "the Qwen 3.8 flash next model tends to over think but it gives good results, how can we make the whole thing faster?"
+- [ ] **R26** Prompt rules that fix one MR's false finding are rejected; fixes must hold for any MR. → [[Encode Lessons in Structure]], [[Code Review Agents]] · 11-26 · preference
+    - evidence: "that is just a patch for this MR's review, it does not apply to all MRs so it is just noise"
+- [ ] **R27** Confirmed verdicts had read no file and confirmed false claims; now a confirm with 0 tool calls drops to minor, refutes are re-checked against their own reason, and cross-lane duplicates merge. Seeds posted rose to 24/30 and duplicate pairs fell from 3 to 1. → [[Agent Verification]], [[Code Review Agents]] · 11-26 · lesson
+    - evidence: "yes go ahead" (approving the verifier fixes)
+- [ ] **R28** One plain Haiku agent found 9/10 seeds with 0 false findings; plain Qwen found 15/30 vs the pipeline's 24/30. The harness buys recall for a weak model at about 10x output and would add little for a strong one. → [[Harness Engineering]], [[Code Review Agents]] · 11-26 · lesson
+    - evidence: "can you ask a single haiku model to review the MR and see how many it finds? no harness no pipeline, just agentic review"
+- [ ] **R29** Team conventions are read from the target branch into every reviewer prompt, but the posted comment does not show it; a visible signal is recorded as an improvement. → [[ai-code-review]] · 11-27 · lesson
+    - evidence: "we note that it would be good to get some kind of feedback that they are being used"
+
+## Skills and agents
+
+- [ ] **S01** A Claude Code skill reviews Hermes kitchen sessions by layer (eval: 96% pass with the skill vs 70% without, same model). It reviews only the sessions the person names, and findings from sessions on an older kitchen install count but do not justify proposals. → [[Retrospective Loop]], [[Skill Evals]] · 11-03 · lesson
+    - evidence: "only sessions from today matter, there has been changes to the kitchen after some of the older sessions"
+- [ ] **S02** The guard blocks agent edits to kitchen's skills, hooks, guard and package; the agent owns a wrapper layer (`~/.config/kitchen/local/skills/<skill>-local/`) that extends a base skill, records its version, is flagged stale by doctor and is read by the retro. Person-owned overrides were rejected. → [[Agent Skills]], [[Hermes]] · 10-28 · decision
+    - evidence: "the power in hermes is that it is self improving and builds and tweaks it's own skills so I think wrappers should be owned by the agent"
+- [ ] **S03** Agent-written wrappers went stale and contradicted new core rules (pulling the coordinator back into chores), the coordinator edited a wrapper on its own, and Hermes saved a scratch workaround as a skill instead of getting the tool fixed. → [[Agent Skills]], [[Retrospective Loop]] · 10-28, 10-29, 10-30 · lesson
+    - evidence: "the orchestrator agent gets it's context filled up quickly by doing chores itself instead of delegating to sub-agents with fresh context windows"
+- [ ] **S04** External skill packs go into kitchen unchanged under `vendor_skills/<publisher>/` with their license (first: 53 Grafana skills, Apache-2.0), excluded from kitchen's own skill rules and hooks, and installed to Hermes by `kitchen setup`. → [[Agent Skills]], [[Kitchen Project]] · 11-18 · decision
+    - evidence: "add this skills to the kitchen and upda te the local hermes with the new kitchen skills"
+    - ⚠ conflicts with wiki: Kitchen Project: borrowed skills are "ideas, not imports"
+- [ ] **S05** Replaying saved tickets to score a skill change before promotion was rejected; failures are tagged by layer and each project keeps an ontology. → [[Skill Evals]] · 10-23 · rejected
+    - evidence: "skip evals, 1 and 3 sound good"
+- [ ] **S06** Claude Code acts as supervisor, not harness: it built KITCHEN-12 and the acr analyze-pipeline fix with worktree subagents in waves (not kitchen's untested implement loop), and in the end-to-end trial it reviewed each Hermes session on request and sent subagents to fix kitchen after the owner agreed. → [[Claude Code]], [[Retrospective Loop]] · 10-26, 10-31 · decision
+    - evidence: "your role is to observe how hermes behaves and deploy sub-agents to fix any issues I ask you to fix"
+
+## Process and preferences
+
+- [ ] **P01** The coding assistant never touches Jira or Confluence directly: it reads live Jira only through read-only Hermes one-shot runs and writes only when the owner authorizes each write. → [[Hermes]], [[Agent Gateway]] · 10-24 · preference
+    - evidence: "start the wayfinder map check everything using hermes, you should not access jira or confluence or anything"
+- [ ] **P02** Every kept text (Jira, plans, commits, MRs, issues, reports, approval prompts, acr review text) follows ASD-STE100 (short titles, 20/25-word sentences, active voice), with project ontology terms approved and their Avoid words warned; chat gets the basics only. acr's style check logs warnings and never changes a finding. → [[Ontology Engineering]], [[ai-code-review]] · 10-28, 10-30 · preference
+    - evidence: "what do you think about including ASD-STE100 for every text output of the kitchen?" / "the ASD-STE100 should be combined with the onthology of the project"
+- [ ] **P03** Thresholds come from real data or research, never a guess: review size classes from archived runs, and the author size note from research (medium from 400 added lines, large above 1,000 lines or 50 files). → [[Agent Evaluation]], [[ai-code-review]] · 11-18 · preference
+    - evidence: "pick the size threshold for the 3 size classes based on real data from the past runs, not a guess"
+- [ ] **P04** A decision made in chat but not written into the design file was lost across context summaries, and the build agent built the other option (pod per run), which then had to be replaced. → [[Context Engineering]], [[Factory Project]] · 11-16 · lesson
+    - evidence: "I thought we agreed that it would be easier to get it approved by infra team if we had a designated number of pods for workers"
+- [ ] **P05** During the dashboard, chat and documents work the per-change independent verifier was suspended; review comes after a later refactor-and-simplify pass. → [[Factory Engineering]] · 11-18 · decision
+    - evidence: "we might do a refactor and simplify once we have all the pieces in and then review"
+
+## Still open
+
+- [ ] **O01** Shared parts: all agents, skills, CLIs and connectors in `lib/` with loops as workflow only (owner's first idea), or loop-owned until a second loop uses them unchanged (assistant's advice); left "Not decided". → [[2026-11-14 Stage 3 Factory Design]], [[Factory Project]] · 11-13, 11-14 · open
+    - evidence: "Why not move all agents, skills, CLIs, connectors, ... to the lib and have the loops be it´s own thing, just the workflow"
+    - ⚠ conflicts with wiki: 2026-11-14 Stage 3 Factory Design: loop-owned-first is stated as the rule
+- [ ] **O02** An LLM coordinator above the code dispatcher (groups and orders tickets, starts implementer runs through the loop API, passes no gate) and plan/group/ticket run scopes are parked until real runs show the need. → [[Agent Orchestration Patterns]], [[Factory Project]] · 11-15 · open
+    - evidence: "I think we should do a dispatcher agent and implementer agents, the dispatcher is the orchestrator and the implementers are the workers"
+- [ ] **O03** Chat memory like Hermes plus Honcho: a rules memory of at most about 600 lines, Honcho for session memory, and skills to maintain and query both; parked. → [[Honcho]], [[Hermes]] · 11-18 · open
+    - evidence: "a 600 line max memory for the most crucial rules, honcho for session memory and good set of skills for maintaining and querying both"
+- [ ] **O04** The factory gateway behind LiteLLM keeps guard, ask, replay, per-project secrets and run-ID logs only if LiteLLM forwards the caller's factory token; suggested split: cloud runs call the gateway direct, people's clients go through LiteLLM. → [[Agent Gateway]], [[LiteLLM]] · 11-21 · open
+    - evidence: "registering our MCP gateaway in LiteLLM, would we still be able to do the 5 points you mentioned?"
+- [ ] **O05** A project knowledge base of accepted PRDs, tech specs and decisions, with conflict checks that block approval, is wanted but waits until the knowledge base exists. → [[Spec-Driven Development]], [[Decision Log]] · 11-22 · open
+    - evidence: "if the PRD conflicts with something else, or the tech spec conflicts with the PRD, it creates a conflict that must be resolved"
+- [ ] **O06** The owner's unsure list for the factory: permission levels, multi-tenancy, teams and roles, runners and resources, model load, key metrics, scores; the team guide marks worker group vs pod per run and who operates the cluster as decide-early. → [[Factory Project]] · 11-21 · open
+    - evidence: "the points about what I am unsure or not so clear, for example: permission levels, multi-tenanci, teams and roles, runners and resources, model load, key metrics, scores"
+- [ ] **O07** Readiness: a `test-quality` check, whether secondary code (`tools/`, scripts) gets lower weight or is left out, and an `assess.ignore` glob plus generated-file detection. → [[Project Readiness]] · 11-18 · open
+    - evidence: "do we read the full project? should we ignore any dirs?" / "are we not reviewing tests quality?"
+- [ ] **O08** Run `acr gate` before the review job's setup steps so a run with nothing to review exits early: planned, not decided. → [[ai-code-review]] · 11-01 · open
+    - evidence: "Can the acr gate happen first thing before 1 and 2 so it can exit early if no review is needed?"
+- [ ] **O09** A visible refusal to review MRs above a size limit (60 or 150 pieces): build and default left open. → [[ai-code-review]] · 11-25 · open
+    - evidence: "should we set a limit that we just not review?"
+- [ ] **O10** Planned benchmark: one feature with new hidden bugs and false-positive traps, reviewed by the last opencode tag, the last tag before the redesign, and develop, on separate branches run one after another. → [[Factory Benchmarks]], [[ai-code-review]] · 11-26 · open
+    - evidence: "create 3 benchmark branches with the same code, it should be a proper feature but have some hidden bugs, and have a different reviewer on each branch"

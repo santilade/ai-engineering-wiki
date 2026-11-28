@@ -1,0 +1,3 @@
+pocock: https://github.com/mattpocock/skills
+pstack: https://github.com/cursor/plugins/tree/main/pstack
+osmani: https://github.com/addyosmani/agent-skills

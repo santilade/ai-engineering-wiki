@@ -1,0 +1,24 @@
+# The project config. `factory init` writes this file to .factory/project.yaml.
+# Each command runs from the repo root. A project can add checks, never remove a level.
+name: my-project            # lower case with hyphens
+team: default
+type: library               # web-app, api, cli or library
+repo:
+  gitlab_path: group/my-project
+  default_branch: main
+jira:
+  project_key: PROJ
+  # improvement_epic: PROJ-1  # the epic of the Jira issues of approved proposals
+verification:
+  setup: []                 # install the build setup, for example `uv sync --locked`
+  build: []
+  lint:
+    - make lint
+  typecheck: []
+  test:
+    - make test
+  # start: make run         # start the app, for verification level 4
+  # url: https://preview.example.com
+options:
+  plan_questions: allowed   # allowed or never
+  mr_draft: always          # always or never
