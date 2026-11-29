@@ -5,7 +5,7 @@ updated: 2026-11-29
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/repos/humanlayer-12-factor-agents/README]]"]
-related: ["[[2025-09-21 12-Factor Agents Repo]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[Agent Loop]]", "[[Context Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Inner Loop and Outer Loop]]", "[[Progressive Autonomy]]", "[[One-Way and Two-Way Doors]]", "[[Harness Engineering]]", "[[Agent Orchestration Patterns]]", "[[Run Record]]", "[[Assistance vs Automation]]", "[[Software Factory]]"]
+related: ["[[2025-09-21 12-Factor Agents Repo]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[Agent Loop]]", "[[Context Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Inner Loop and Outer Loop]]", "[[Progressive Autonomy]]", "[[One-Way and Two-Way Doors]]", "[[Harness Engineering]]", "[[Agent Orchestration Patterns]]", "[[Run Record]]", "[[Assistance vs Automation]]", "[[Software Factory]]", "[[Pydantic AI]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agents, context-engineering, human-in-the-loop]

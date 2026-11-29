@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: medium
 status: current
 sources: []
-related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[ai-code-review]]", "[[Factory Project]]", "[[Kitchen Project]]", "[[Code Review Agents]]", "[[Agent Evaluation]]", "[[Agent Verification]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[Factory Benchmarks]]", "[[Progressive Autonomy]]", "[[Retrospective Loop]]", "[[One-Way and Two-Way Doors]]", "[[Encode Lessons in Structure]]", "[[LiteLLM]]", "[[Skill Evals]]", "[[Claude Code]]", "[[Hermes]]", "[[Agent Gateway]]"]
+related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[ai-code-review]]", "[[Factory Project]]", "[[Kitchen Project]]", "[[Code Review Agents]]", "[[Agent Evaluation]]", "[[Agent Verification]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[Factory Benchmarks]]", "[[Progressive Autonomy]]", "[[Retrospective Loop]]", "[[One-Way and Two-Way Doors]]", "[[Encode Lessons in Structure]]", "[[LiteLLM]]", "[[Skill Evals]]", "[[Claude Code]]", "[[Hermes]]", "[[Agent Gateway]]", "[[Qwen]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, poc]
@@ -47,7 +47,7 @@ Conclusions from the vault owner's past Claude Code sessions (2026-10-29 to 2026
 ### Output Cap and Sampling Fix for Cut Runs
 
 - Dates: 2026-11-23 and 2026-11-24, one MR.
-- Claim: POC lesson: raising the ai-code-review output cap from 12k to 32k tokens halved the cut runs but doubled the review time, because the cut runs were loops caused by temperature 0.1. The Qwen model-card sampling (temperature 0.6, top_p 0.95, presence penalty 1.0) removed the token-limit cuts on the next small-diff runs.
+- Claim: POC lesson: raising the ai-code-review output cap from 12k to 32k tokens halved the cut runs but doubled the review time, because the cut runs were loops caused by temperature 0.1. The [[Qwen]] model-card sampling (temperature 0.6, top_p 0.95, presence penalty 1.0) removed the token-limit cuts on the next small-diff runs.
 - Evidence: ai-code-review session of 2026-11-23 and 2026-11-24; commits e909694 (cap 32000) and 8ba0d68 (sampling).
 
 ### Verifier as the Noise Filter

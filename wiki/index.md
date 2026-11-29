@@ -48,7 +48,9 @@ Catalog of every wiki page, grouped by folder.
 - [[OpenCode]]: Terminal coding agent; generic pre-factory tool, second kitchen harness, planned first factory coding harness.
 - [[poteto]]: Lauren Tan, author of pstack; trust-first agent engineering with deterministic guardrails and verification.
 - [[pstack]]: poteto's Cursor plugin of 59 skills centred on verification, multi-model review and overnight runs; no up-front planning
+- [[Pydantic AI]]: Python typed-agent framework; base of ai-code-review, kitchen typed-agent runtime, only built factory harness adapter (POC choices).
 - [[qmd]]: local hybrid search engine for markdown, for wikis that outgrow the index.
+- [[Qwen]]: Self-hosted open-weight models in the owner's POCs: Qwen 3.6 for review and verifier, Qwen 3.8 Flash for agents (POC choices).
 - [[Superpowers]]: obra's skill pack for long autonomous runs (brainstorm, plan, subagent execution), known only via competitors' comparisons
 - [[TypeSafe AI]]: AI company behind "Jev", pitched as reliable machine-native intelligence for automation, not assistance.
 - [[Warp]]: Agentic dev company (Warp Terminal, Warp Factories) whose talk gives the factory's seven layers and improvement loop.

@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/dashboard_design.html]]"]
-related: ["[[Factory Project]]", "[[Software Factory]]", "[[Run Record]]", "[[Agent Evaluation]]", "[[Factory Benchmarks]]", "[[Retrospective Loop]]", "[[Project Readiness]]", "[[Agent Loop]]", "[[Loop Contracts]]", "[[Gardening Loops]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[Factory Engineering]]", "[[Harness Engineering]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[2026-11-25 Software Factory Deck]]"]
+related: ["[[Factory Project]]", "[[Software Factory]]", "[[Run Record]]", "[[Agent Evaluation]]", "[[Factory Benchmarks]]", "[[Retrospective Loop]]", "[[Project Readiness]]", "[[Agent Loop]]", "[[Loop Contracts]]", "[[Gardening Loops]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[Factory Engineering]]", "[[Harness Engineering]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[2026-11-25 Software Factory Deck]]", "[[Qwen]]"]
 supersedes: []
 superseded_by: ["[[2026-11-22 Factory Project Docs Snapshot#Dashboard and chat]]"]
 tags: [software-factories, poc, factory-dashboard, agent-observability, agent-evaluation, ui-design]
@@ -32,7 +32,7 @@ Each view below shows a factory POC design idea as of 2026-11-28, not a final de
 - Automation panel: work items done by an agent (sample 95%, 19 of 20), human interactions per merge request (4.0; agent 3.8, by hand 7.0), MRs opened and merged in 7 days (20 and 13, 1 reverted), a chart of opened vs merged and the share done by an agent ([[raw/software-factories/dashboard_design.html]]).
 - Cycle time panel: medians for start to MR, MR to first review, review to merge, and start to merge (sample 53m, 3h 19m, 1h 58m, 7h 01m) ([[raw/software-factories/dashboard_design.html]]).
 - "What is open now": open runs and open gates by time in current state on a log scale, split by who must act: Agent is working, Waiting for a machine, Waiting for a person, Failed or stuck; gates are drawn as outlines, "a gate, not a run" ([[raw/software-factories/dashboard_design.html]]).
-- Usage panel: "The models are self-hosted, so usage is capacity, not cost." Tokens per MR (1.93M), median model latency per call (1.36 s), and the share of tokens spent on scoring and benchmarks rather than real work (64% in the sample), with latency per model (Qwen2.5-Coder-32B, DeepSeek-V3, Llama-3.3-70B) ([[raw/software-factories/dashboard_design.html]]).
+- Usage panel: "The models are self-hosted, so usage is capacity, not cost." Tokens per MR (1.93M), median model latency per call (1.36 s), and the share of tokens spent on scoring and benchmarks rather than real work (64% in the sample), with latency per model ([[Qwen|Qwen2.5-Coder-32B]], DeepSeek-V3, Llama-3.3-70B) ([[raw/software-factories/dashboard_design.html]]).
 - Review queue: agent MRs waiting for a first human review, oldest first, flagged over or under 4 h ([[raw/software-factories/dashboard_design.html]]).
 - Health: failed runs (with timeouts), rejected inputs ("Input did not pass the loop checks"), runs waiting at an approval gate, running and queued counts, and a compare table by team, project or loop (runs, success rate, median duration, tokens, steps done by agent) ([[raw/software-factories/dashboard_design.html]]).
 

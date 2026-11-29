@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: high
 status: current
 sources: ["[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/factory-repo/README]]"]
-related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Software Factory]]", "[[Factory Project]]", "[[Kitchen Project]]", "[[Warp]]", "[[Open WebUI]]", "[[LiteLLM]]", "[[Honcho]]", "[[Agent Loop]]", "[[Loop Contracts]]", "[[Run Record]]", "[[Retrospective Loop]]", "[[Factory Benchmarks]]", "[[Agent Verification]]", "[[Project Readiness]]", "[[Sampled Review]]", "[[Pathfinder]]", "[[Gardening Loops]]", "[[Code Review Agents]]", "[[Spec-Driven Development]]", "[[Agent Evaluation]]", "[[Agent Gateway]]", "[[Factory Engineering]]", "[[Harness Engineering]]", "[[Hermes]]", "[[Inner Loop and Outer Loop]]", "[[OpenCode]]", "[[Progressive Autonomy]]", "[[ai-code-review]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[Skill Libraries Compared]]", "[[One-Way and Two-Way Doors]]", "[[Constraint-Driven Development]]", "[[Grilling]]", "[[Context Engineering]]", "[[Agent Orchestration Patterns]]", "[[Skill Evals]]", "[[Deterministic Agent Guardrails]]", "[[Ubiquitous Language]]", "[[Encode Lessons in Structure]]", "[[Warp Factories]]", "[[Matt Pocock Skills]]"]
+related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Software Factory]]", "[[Factory Project]]", "[[Kitchen Project]]", "[[Warp]]", "[[Open WebUI]]", "[[LiteLLM]]", "[[Honcho]]", "[[Agent Loop]]", "[[Loop Contracts]]", "[[Run Record]]", "[[Retrospective Loop]]", "[[Factory Benchmarks]]", "[[Agent Verification]]", "[[Project Readiness]]", "[[Sampled Review]]", "[[Pathfinder]]", "[[Gardening Loops]]", "[[Code Review Agents]]", "[[Spec-Driven Development]]", "[[Agent Evaluation]]", "[[Agent Gateway]]", "[[Factory Engineering]]", "[[Harness Engineering]]", "[[Hermes]]", "[[Inner Loop and Outer Loop]]", "[[OpenCode]]", "[[Progressive Autonomy]]", "[[ai-code-review]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[Skill Libraries Compared]]", "[[One-Way and Two-Way Doors]]", "[[Constraint-Driven Development]]", "[[Grilling]]", "[[Context Engineering]]", "[[Agent Orchestration Patterns]]", "[[Skill Evals]]", "[[Deterministic Agent Guardrails]]", "[[Ubiquitous Language]]", "[[Encode Lessons in Structure]]", "[[Warp Factories]]", "[[Matt Pocock Skills]]", "[[Pydantic AI]]"]
 supersedes: []
 superseded_by: ["[[2026-11-28 Confirmed Past Session Conclusions#Fixed Worker Pool With Job Slots]]", "[[2026-11-28 Confirmed Past Session Conclusions#Own React Chat Not Open WebUI]]", "[[2026-11-28 Confirmed Past Session Conclusions#Bug Intake Flow]]", "[[2026-11-22 Factory Project Docs Snapshot#Architecture]]", "[[2026-11-22 Factory Project Docs Snapshot#Harness, models and context]]"]
 tags: [software-factories, poc, factory-architecture, agent-orchestration, agent-verification, self-improvement]
@@ -81,7 +81,7 @@ Each point below is a factory POC proposal as of 2026-11-14. None is final.
 - All calls go through LiteLLM to self-hosted models. Loop configs name models by purpose (`large`, `fast`); one file maps purpose to model, and each loop's benchmark decides the mapping ([[raw/software-factories/stage-3-factory-design#8. Inference (layer 03)]]).
 - The run record keeps full model name, version and quantization, and notes fallbacks; fallback is off for benchmark runs. Each run gets its own short-lived key carrying the team ([[raw/software-factories/stage-3-factory-design#8. Inference (layer 03)]]).
 - A scorer uses a different model than the author; a person labels a sample to check the judge. Verification can use about 70% of tokens (as reported by teams that work this way), which GPU planning must include ([[raw/software-factories/stage-3-factory-design#8. Inference (layer 03)]]).
-- Each loop sets its harness behind a common adapter. First two: OpenCode (coding harness) and Pydantic AI (agent framework; its adapter supplies the skills) ([[raw/software-factories/stage-3-factory-design#Harness]]).
+- Each loop sets its harness behind a common adapter. First two: OpenCode (coding harness) and [[Pydantic AI]] (agent framework; its adapter supplies the skills) ([[raw/software-factories/stage-3-factory-design#Harness]]).
 
 ### Orchestration (layer 05)
 

@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: high
 status: current
 sources: ["[[raw/software-factories/ai-code-review-repo/SNAPSHOT]]", "[[raw/software-factories/ai-code-review-repo/README]]", "[[raw/software-factories/ai-code-review-repo/ARCHITECTURE]]", "[[raw/software-factories/ai-code-review-repo/MAINTAINERS]]", "[[raw/software-factories/ai-code-review-repo/src/acr/agents/definitions/_shared]]", "[[raw/software-factories/ai-code-review-repo/src/acr/agents/definitions/scope]]", "[[raw/software-factories/ai-code-review-repo/src/acr/agents/definitions/design]]", "[[raw/software-factories/ai-code-review-repo/src/acr/agents/definitions/functionality]]", "[[raw/software-factories/ai-code-review-repo/src/acr/agents/definitions/complexity]]", "[[raw/software-factories/ai-code-review-repo/src/acr/agents/definitions/readability]]", "[[raw/software-factories/ai-code-review-repo/src/acr/agents/definitions/tests]]", "[[raw/software-factories/ai-code-review-repo/src/acr/agents/definitions/security]]", "[[raw/software-factories/ai-code-review-repo/eval/cases/covered-coverage-gap/README]]", "[[raw/software-factories/ai-code-review-repo/eval/cases/cross-agent-duplicate/README]]", "[[raw/software-factories/ai-code-review-repo/eval/cases/fabricated-fix/README]]", "[[raw/software-factories/ai-code-review-repo/eval/cases/mr69-location-audit/README]]", "[[raw/software-factories/ai-code-review-repo/eval/cases/out-of-scope-followup/README]]", "[[raw/software-factories/ai-code-review-repo/eval/cases/pre-existing-line/README]]", "[[raw/software-factories/ai-code-review-repo/eval/cases/predicted-test-outcome/README]]", "[[raw/software-factories/ai-code-review-repo/eval/cases/reraised-after-change/README]]", "[[raw/software-factories/ai-code-review-repo/eval/cases/reraised-dismissed/README]]", "[[raw/software-factories/ai-code-review-repo/eval/cases/reraised-moved-line/README]]"]
-related: ["[[ai-code-review]]", "[[Code Review Agents]]", "[[Kitchen Project]]", "[[Agent Evaluation]]", "[[Agent Verification]]", "[[Deterministic Agent Guardrails]]", "[[Sampled Review]]", "[[LiteLLM]]", "[[Context Engineering]]", "[[Ubiquitous Language]]", "[[Factory Project]]", "[[Ontology Engineering]]", "[[Harness Engineering]]", "[[OpenCode]]"]
+related: ["[[ai-code-review]]", "[[Code Review Agents]]", "[[Kitchen Project]]", "[[Agent Evaluation]]", "[[Agent Verification]]", "[[Deterministic Agent Guardrails]]", "[[Sampled Review]]", "[[LiteLLM]]", "[[Context Engineering]]", "[[Ubiquitous Language]]", "[[Factory Project]]", "[[Ontology Engineering]]", "[[Harness Engineering]]", "[[OpenCode]]", "[[Qwen]]", "[[Pydantic AI]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, poc, code-review, agent-evaluation]
@@ -14,7 +14,7 @@ Docs snapshot of the vault owner's [[ai-code-review]] repository (`acr`) at comm
 
 ## Summary
 
-The snapshot copies every tracked markdown file (README, ARCHITECTURE, MAINTAINERS, the reviewer definitions and the eval case READMEs); code is not copied ([[raw/software-factories/ai-code-review-repo/SNAPSHOT]]). The README is the consumer onboarding guide, ARCHITECTURE describes one review end to end, and MAINTAINERS covers instance setup and shipping ([[raw/software-factories/ai-code-review-repo/ARCHITECTURE]], [[raw/software-factories/ai-code-review-repo/MAINTAINERS]]). The POC is a typed pydantic-ai pipeline of nine stages, seven reviewer lanes, a ledger stored inside the review comment, an eval harness of ten replayable cases and an archive loop that audits past reviews to draft new cases ([[raw/software-factories/ai-code-review-repo/ARCHITECTURE]]).
+The snapshot copies every tracked markdown file (README, ARCHITECTURE, MAINTAINERS, the reviewer definitions and the eval case READMEs); code is not copied ([[raw/software-factories/ai-code-review-repo/SNAPSHOT]]). The README is the consumer onboarding guide, ARCHITECTURE describes one review end to end, and MAINTAINERS covers instance setup and shipping ([[raw/software-factories/ai-code-review-repo/ARCHITECTURE]], [[raw/software-factories/ai-code-review-repo/MAINTAINERS]]). The POC is a typed [[Pydantic AI|pydantic-ai]] pipeline of nine stages, seven reviewer lanes, a ledger stored inside the review comment, an eval harness of ten replayable cases and an archive loop that audits past reviews to draft new cases ([[raw/software-factories/ai-code-review-repo/ARCHITECTURE]]).
 
 ## Key Points
 
@@ -231,6 +231,6 @@ Table sources: ([[raw/software-factories/ai-code-review-repo/README#Customising]
 
 ## Open Questions
 
-- The docs do not name the default models; the [[ai-code-review]] entity page says Qwen 3.6 for review (kitchen plan, 2026-10-16). This snapshot neither confirms nor contradicts it.
+- The docs do not name the default models; the [[ai-code-review]] entity page says [[Qwen]] 3.6 for review (kitchen plan, 2026-10-16). This snapshot neither confirms nor contradicts it.
 - The docs give no measured precision, recall or consistency numbers; the harness prints them but no results are in the snapshot.
 - Small doc drift: MAINTAINERS says the README has three onboarding steps (it has four) and links an ARCHITECTURE "file map" section that is named "Package layout"; README step 3 refers to `source_image` "above" before it is defined ([[raw/software-factories/ai-code-review-repo/MAINTAINERS]], [[raw/software-factories/ai-code-review-repo/README#Onboarding your project]]).
