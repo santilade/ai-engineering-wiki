@@ -37,6 +37,7 @@ Factory engineering is the work of improving the software factory itself (its lo
 
 - Warp's self-improvement inbox proposes PRs to the factory definition, for example telling the implementation step to read repository skills whose descriptions match the code ([[2026-11-28 Warp Cloud Software Factories Talk#Self-Improvement Loop]]). See [[Retrospective Loop]].
 - The Stage 3 design (2026-11-14) proposes that the factory POC's retrospective requires a benchmark result before a factory change merges ([[2026-11-14 Stage 3 Factory Design#Improvement (layer 04)]]). See [[Factory Benchmarks]].
+- Loop owners (Stage 3 design, 2026-11-14): each loop has one owner, a factory engineer who approves MRs to that loop; another factory engineer can change it, but the owner approves ([[2026-11-14 Stage 3 Factory Design#People and access (layer 06)]]). The vault owner's team idea of 2026-11-19 (session only) adds cross-cutting areas such as chat, benchmarks, retros and infra.
 
 ## Related Ideas
 

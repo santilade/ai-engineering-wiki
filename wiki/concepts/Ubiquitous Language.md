@@ -5,7 +5,7 @@ updated: 2026-11-28
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills/README]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
-related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Grilling]]", "[[Deep Modules]]", "[[Spec-Driven Development]]", "[[Context Engineering]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[One-Way and Two-Way Doors]]", "[[2026-11-27 Matt Pocock Skills Repo]]", "[[Ontology Engineering]]"]
+related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Grilling]]", "[[Deep Modules]]", "[[Spec-Driven Development]]", "[[Context Engineering]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[One-Way and Two-Way Doors]]", "[[2026-11-27 Matt Pocock Skills Repo]]", "[[Ontology Engineering]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-20 AI Code Review Repo Docs Snapshot]]", "[[2026-11-14 Stage 3 Factory Design]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, domain-driven-design, agent-skills]
@@ -29,6 +29,8 @@ A project glossary, from domain-driven design, that agents and humans share so t
 - The workbook's day 1 plan for a skills repo pairs a ~100-line navigation-only AGENTS.md with a `GLOSSARY.md` ([[2026-10-13 Modern AI Engineering Workbook#Building your own]]).
 - The vault owner's Stage 3 design (2026-11-14) proposes keeping the glossary in the project repo for the factory POC, with `KITCHEN.md`, architecture and decisions ([[2026-11-14 Stage 3 Factory Design#Data and context (layer 01)]]).
 - Words are compressed intent: poteto and Pocock name words that change agent behaviour (TDD, tautological, grill, verification, gardening) ([[2026-10-13 Michelin Kitchen Not Software Factory#Intent and language]]).
+- Kitchen POC Jira keys (as of 2026-11-28): slices are named by their Jira key once they have one; plan ids are dashless (`AC1`, `S1`) because Jira links `AC-1` as an issue key; every Jira write shows the dry-run issue tree and waits for an explicit yes ([[2026-11-28 Kitchen Repo Docs Snapshot#Loops and Skills]]).
+- Kitchen POC quality words (decided 2026-10-26): the ontology names the quality loop's parts Quality signal, Signal journal, Lesson, Guardrail, Guardrail level, Grandfathered breaks, Architecture finding, Tech-debt issue and Tech-debt intake, and keeps "Rule" for the owner-written guard rule ([[2026-11-28 Kitchen Repo Docs Snapshot#Ontology Terms]]; [[2026-11-28 Kitchen Repo Docs Snapshot#KITCHEN-12 Quality Loop]]). See [[Ontology Engineering]].
 
 ## Related Ideas
 

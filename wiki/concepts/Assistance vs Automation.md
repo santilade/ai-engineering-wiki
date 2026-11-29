@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: high
 status: current
-sources: ["[[raw/assets/software-factories/jev/Screenshot 2026-11-15 at 23.53.28.png]]", "[[raw/software-factories/jev/transcript.txt]]", "[[raw/assets/software-factories/jev/Screenshot 2026-11-15 at 23.54.45.png]]", "[[raw/assets/software-factories/jev/Screenshot 2026-11-15 at 23.55.49.png]]", "[[raw/assets/software-factories/jev/Screenshot 2026-11-15 at 23.56.23.png]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/Software Factory.pptx]]"]
-related: ["[[Semantic Dependent Typing]]", "[[Software Factory]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Context Engineering]]", "[[TypeSafe AI]]", "[[Claude Code]]", "[[2026-11-28 TypeSafe AI Jev Talk]]", "[[Diego Almeida]]"]
+sources: ["[[raw/assets/software-factories/jev/Screenshot 2026-11-15 at 23.53.28.png]]", "[[raw/software-factories/jev/transcript.txt]]", "[[raw/assets/software-factories/jev/Screenshot 2026-11-15 at 23.54.45.png]]", "[[raw/assets/software-factories/jev/Screenshot 2026-11-15 at 23.55.49.png]]", "[[raw/assets/software-factories/jev/Screenshot 2026-11-15 at 23.56.23.png]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/Software Factory.pptx]]", "[[raw/software-factories/repos/humanlayer-12-factor-agents/content/brief-history-of-software]]"]
+related: ["[[Semantic Dependent Typing]]", "[[Software Factory]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Context Engineering]]", "[[TypeSafe AI]]", "[[Claude Code]]", "[[2026-11-28 TypeSafe AI Jev Talk]]", "[[Diego Almeida]]", "[[2026-11-25 Software Factory Deck]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2025-09-21 12-Factor Agents Repo]]", "[[12-Factor Agents]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, llm-reliability, automation]
@@ -40,6 +40,7 @@ The thesis of Diego Almeida of [[TypeSafe AI]]: today's LLMs are excellent at as
 - [[Semantic Dependent Typing]]: reliable AI as a new logic gate inside code.
 - [[Deterministic Agent Guardrails]]: Inference: the factory sources reach a similar split from the other side. The vault owner's kitchen POC (as of 2026-10-16) picks the most deterministic runtime that can do a job ("Crons watch, models act") ([[2026-10-16 AI Kitchen Operating Model#Four runtimes (the determinism gradient applied)]]), and the CTO deck says code does the deterministic steps while the LLM only reasons ([[2026-11-25 Software Factory Deck#Build vs buy: Insight vs custom (slide 6)]]).
 - [[Context Engineering]]: his KV-cache critique of agent memory.
+- [[12-Factor Agents]]: a similar diagnosis from practice: 90% right is far from good enough for customer-facing features, so production agents are mostly deterministic code with small LLM steps and humans approving high-stakes calls ([[2025-09-21 12-Factor Agents Repo#Agents as loops, and why the loop fails]], [[2025-09-21 12-Factor Agents Repo#The 12 factors]]).
 
 ## Open Questions
 

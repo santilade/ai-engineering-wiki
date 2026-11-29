@@ -5,7 +5,7 @@ updated: 2026-11-28
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/AI Engineering Disciplines.pptx]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/repos/mattpocock-skills/README]]"]
-related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[AI Engineering Disciplines]]", "[[Ubiquitous Language]]", "[[Code Review Agents]]", "[[Kitchen Project]]", "[[2026-10-08 AI Engineering Disciplines]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-27 Matt Pocock Skills Repo]]"]
+related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[AI Engineering Disciplines]]", "[[Ubiquitous Language]]", "[[Code Review Agents]]", "[[Kitchen Project]]", "[[2026-10-08 AI Engineering Disciplines]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-27 Matt Pocock Skills Repo]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-20 AI Code Review Repo Docs Snapshot]]", "[[ai-code-review]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, domain-modeling]
@@ -26,6 +26,8 @@ Ontology engineering defines entities, properties and relations once, so every t
 - Kitchen POC choice (as of 2026-10-16): a chain ontology for how the team works and a project ontology (`docs/ontology.md`) for the domain, with Term, Meaning, Avoid and In code columns. No company-wide domain ontology; a markdown file, not a database, because a vector store returns the closest match, not the definition; a graph store only past about 150 terms ([[2026-10-16 AI Kitchen Operating Model#Foundations and vocabulary]]).
 - The kitchen POC's planning branch (as of 2026-10-16) lets agents write only to `.kitchen/`, the ontology and ADRs ([[2026-10-16 AI Kitchen Operating Model#Intake loops and plans]]).
 - Kitchen POC upkeep (as of 2026-10-30 to 2026-10-31): implementers report new terms and add the ontology row in the same commit; `implement check` warns on new public classes missing from the ontology; checks list stale "In code" references; reviews put settled names on the same MR. An Avoid word stays only if it almost always means the project's own thing ([[2026-11-28 Confirmed Past Session Conclusions#Ontology Upkeep in the Loops]]).
+- Kitchen POC quality words (decided 2026-10-26): Quality signal, Signal journal, Lesson, Guardrail, Guardrail level, Grandfathered breaks, Architecture finding, Tech-debt issue and Tech-debt intake; "Rule" stays the owner-written guard rule, and a lint or `ast` check is a Guardrail at the check level ([[2026-11-28 Kitchen Repo Docs Snapshot#Ontology Terms]]; [[2026-11-28 Kitchen Repo Docs Snapshot#KITCHEN-12 Quality Loop]]).
+- Kitchen POC writing (as of 2026-11-28): every kept text (Jira, plans, commits, MRs, issues, reports) follows ASD-STE100 rules (procedural sentences at most 20 words, descriptive at most 25) with the project's ontology terms; chat gets only the basics ([[2026-11-28 Kitchen Repo Docs Snapshot#Loops and Skills]]). In ai-code-review (as of 2026-11-20) the style check logs warnings and never changes a finding, and a project without a kitchen ontology gets no project-terms section ([[2026-11-20 AI Code Review Repo Docs Snapshot#Pipeline Stages]]; [[2026-11-20 AI Code Review Repo Docs Snapshot#Collect Stage]]).
 
 
 ## Related Ideas

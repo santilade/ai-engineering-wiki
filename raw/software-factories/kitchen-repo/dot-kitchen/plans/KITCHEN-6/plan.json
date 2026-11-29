@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "ticket": "KITCHEN-6",
+  "title": "Run the Jira loop on Jira-tracked projects",
+  "problem": "On a project tracked in Jira, turning an approved plan or a page of notes into tickets, giving them dates, and keeping Jira in step with the work are done by hand or by Hermes skills that disagree on how the instance works, with no review step and no record of what was written.",
+  "solution": "A jira CLI turns an approved plan's breakdown into a Story with Sub-tasks, or a batch from notes into several Stories, with a dry run first and one approval for the writes. It schedules tickets inside a window the person gives, records every write next to the plan, checks the instance facts against Jira and the team's rules page, and on demand compares git history and Hermes sessions with Jira and proposes updates.",
+  "acceptance_criteria": [
+    {
+      "id": "AC-1",
+      "behaviour": "A plan can carry a Jira breakdown: the Epic, and tickets each with a title, what to build, the plan's AC ids, blocked by, a size S, M or L and an optional assignee. plan validate fails when a plan AC is in no ticket, a ticket names an AC the plan does not have, or blocked by names an unknown ticket or makes a cycle",
+      "seam": "plan CLI on a temporary repo"
+    },
+    {
+      "id": "AC-2",
+      "behaviour": "plan validate warns, and still passes, when a ticket carries more than 3 plan ACs",
+      "seam": "plan CLI on a temporary repo"
+    },
+    {
+      "id": "AC-3",
+      "behaviour": "A plan of kind batch validates without test seams, touched modules or risk, holds several Stories each with tickets and optional assignees, and renders and approves like a plan",
+      "seam": "plan CLI on a temporary repo"
+    },
+    {
+      "id": "AC-4",
+      "behaviour": "plan.html shows the breakdown as a numbered list with blocked by, size and assignee, and, when tickets have dates, a working-day Gantt with one bar per ticket, Blocks arrows and a load row per person per day",
+      "seam": "plan CLI on a temporary repo"
+    },
+    {
+      "id": "AC-5",
+      "behaviour": "Changing the breakdown, the Epic or any date after plan approve shows the approval as stale",
+      "seam": "plan CLI on a temporary repo"
+    },
+    {
+      "id": "AC-6",
+      "behaviour": "jira schedule on a plan with a window and the person's constraints (days someone is off, a ticket not before a date) gives every ticket a start and end: no ticket starts before its blockers end, dates fall Monday to Friday, a ticket's length follows its size, and each person's summed size per day stays within their capacity, counted separately per assignee. It prints the table and writes the dates into plan.json",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-7",
+      "behaviour": "jira schedule on an existing Jira Story or Epic reads its tickets, blocks and Target dates, proposes the split for a window and constraints, keeps the dates of tickets already In Progress or Done, and never changes the Epic's own dates; with --apply it writes Target start and end and logs old and new dates",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-8",
+      "behaviour": "jira create on an approved plan prints every issue, field, link and date it would write and sends no write request",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-9",
+      "behaviour": "jira create refuses a plan that is unapproved or stale, and a plan whose Epic does not exist in Jira, naming the Epic",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-10",
+      "behaviour": "jira create --apply makes one Story carrying the plan (title, problem, solution, every AC, plan link) under the Epic through Epic Link, and one Sub-task per ticket in the ticket shape: Context with the plan link, What to build, AC checkboxes with plan ids and a link to the shared rules, Out of scope when not empty, provenance footer, as Jira wiki markup. Every issue carries the initiative label and starts in `Backlog`; a one-ticket plan is a Story alone",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-11",
+      "behaviour": "Blockers are created before the tickets they block, Blocks links are added in a second pass, Target dates are written when the plan has them, and jira.json records each ticket's key, the links and every date written with its old value",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-12",
+      "behaviour": "When a write fails, jira create stops, keeps what it made in jira.json and prints what is left; running it again creates only what is missing and never deletes",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-13",
+      "behaviour": "jira create on a batch makes several Stories with their Sub-tasks and assignees; a batch kept where the repository has no remote carries a summary of the notes in Context and no plan link",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-14",
+      "behaviour": "jira sync on a re-approved plan prints the difference with jira.json, then with --apply creates new tickets, updates changed descriptions, links and dates, and lists removed tickets for the person to close by hand",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-15",
+      "behaviour": "jira dispatch records the person's dispatch of a whole plan or named Sub-tasks in the plan folder, and refuses unless the plan is approved, not stale and its tickets are in jira.json",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-16",
+      "behaviour": "jira start on a dispatched Sub-task moves it to In Progress and comments the MR link; no jira command sets Done, Blocked or ON HOLD",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-17",
+      "behaviour": "jira check compares the instance facts, with the project's KITCHEN.md facts overriding them, against live Jira (field ids, issue types, link type, transitions, Epic Link, the Target date property) and the team's Confluence rules page (status names, stage and label rules), prints one line per difference and sends no write request",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-18",
+      "behaviour": "Every jira command stops with one clear line when the instance facts, the Jira URL or the token are missing",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-19",
+      "behaviour": "jira drift reads every initiative's repositories from the config map with KITCHEN.md overrides, git history since the last run (else 14 days, or --days), the person's Hermes sessions through hermes sessions export, and plan records, and prints findings: work without a ticket, a ticket with work but no update, stale In Progress, thin descriptions, a merged ticket not Done, jira.json out of step with Jira. It skips the ignore list, names active repositories missing from the map and sends no write request",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-20",
+      "behaviour": "jira apply on a proposals file prints the standard changes (create, transition, comment); with --apply it makes them and records the run as the drift check's last run; anything else is listed for the person",
+      "seam": "jira CLI against a fake Jira"
+    },
+    {
+      "id": "AC-21",
+      "behaviour": "The guard asks once for any jira command with --apply, lets reads and dry runs through, and blocks an agent from running jira dispatch",
+      "seam": "guard evaluate"
+    }
+  ],
+  "test_seams": [
+    {
+      "name": "plan CLI on a temporary repo",
+      "where": "plan validate, plan render and plan approve run on a temporary git repository holding a plan folder",
+      "new": false,
+      "why": "Breakdown, batch, coverage, the Gantt and staleness are all visible in what these commands print and render"
+    },
+    {
+      "name": "jira CLI against a fake Jira",
+      "where": "the jira CLI run against a local HTTP server that records every request and answers like the AIH instance (fields, Epic Link, Blocks links, transitions, the jpo-issue-properties property, the Confluence rules page), with a stub hermes on PATH for sessions export and temporary git repositories for history",
+      "new": true,
+      "why": "Every Jira behaviour is a request sent or not sent; recording them proves dry runs, writes, order, resume and dates without touching a real Jira"
+    },
+    {
+      "name": "guard evaluate",
+      "where": "the guard's evaluate function called with a shell tool call",
+      "new": false,
+      "why": "The existing guard tests already prove ask and block decisions this way"
+    }
+  ],
+  "implementation_decisions": [
+    "A new jira program next to plan and explain, with subcommands create, sync, schedule, dispatch, start, check, drift and apply. Every subcommand that writes to Jira is a dry run unless --apply; schedule on a plan writes only plan.json",
+    "plan.json gains an optional kind (plan or batch), a jira block naming the Epic, and a tickets list: id (T-1, T-2...), title, what to build, plan AC ids, blocked by, size, optional assignee, optional start and end. A batch holds stories, each with its own tickets, and needs no test seams, touched modules or risk. The plan validator checks coverage, unknown or cyclic blockers and warns above 3 ACs per ticket",
+    "A Jira client module over the REST API v2 with the standard library only, authenticated by the person's JIRA_PERSONAL_TOKEN with JIRA_URL, read from the environment or kitchen's env file. No model sits between plan.json and the requests",
+    "Instance facts live in one YAML file per Jira instance in kitchen's config home: field ids (Epic Link, Epic Name, Target start and end), issue type ids, the Blocks link type, transition ids, the initiative-to-repository map, the drift ignore list and what the API cannot set. Project facts (project key, Initiative, label, current stage Epic) live in KITCHEN.md front matter and override them",
+    "Target start and end are written through the issue property jpo-issue-properties as baseline_start and baseline_end in milliseconds at UTC midnight; clearing writes an empty object. Jira keeps no history of these writes, so kitchen logs each one with its old value",
+    "jira.json sits next to plan.json: ticket id to Jira key, links made, dispatch records, date writes with old values. Schedules of tickets that came from no plan are logged in kitchen's config home. Nothing in kitchen deletes a Jira issue",
+    "The scheduler is a pure function: tickets with sizes, blockers and assignees, a window, and constraints (days off per person, not-before dates, pushed tickets) in; dates out. Capacity per person is their total size divided by the working days in the window; the agent turns the person's words into constraints",
+    "Ticket bodies are rendered from data into Jira wiki markup by one renderer shared by plans and batches",
+    "The drift check gathers evidence and computes findings as data; the session drafts proposals (such as titles for unticketed work) into a proposals file; jira apply makes only the standard changes and records the last run",
+    "Skills: a ticket writer that runs after `to-spec`, walks the person through the numbered breakdown, proposes sizes and the Epic, and writes the tickets into plan.json; a batch-from-notes skill using the same walkthrough; a schedule skill that turns the person's context into constraints; a drift skill that runs jira drift, drafts proposals and asks for one approval",
+    "Guard rules: any jira command with --apply asks the person once; jira dispatch is blocked for agents like plan approve; the existing Atlassian MCP rule stays for ad hoc requests"
+  ],
+  "testing_decisions": {
+    "good_test": "Run the real commands; for Jira, assert on the requests the fake server recorded (method, path, body, order) and on what the command printed and wrote to jira.json; for plans, assert on validate output and the rendered page. Never on internal helpers",
+    "modules": [
+      "plan CLI",
+      "Plan validator",
+      "Plan page",
+      "jira CLI",
+      "Policy rules"
+    ],
+    "prior_art": [
+      "test_cli_validate_render_approve_and_stale",
+      "test_atlassian_reads_pass_and_writes_ask",
+      "test_guard_keeps_approval_for_people"
+    ]
+  },
+  "touched_modules": [
+    "plan CLI",
+    "Plan validator",
+    "Plan page",
+    "Approval record",
+    "Policy rules",
+    "KITCHEN.md loader"
+  ],
+  "risk": {
+    "reversibility": {
+      "score": 2,
+      "why": "Jira writes are visible to the team at once and kitchen never deletes; a wrong batch is closed by hand, and Target date writes leave no Jira history beyond kitchen's own log"
+    },
+    "entanglement": {
+      "score": 3,
+      "why": "Depends on the AIH instance's fields and workflow, an undocumented Advanced Roadmaps property, Hermes's session export and the plan schema the map views read"
+    },
+    "impact": {
+      "score": 2,
+      "why": "Tickets and dates land in the team's shared Jira and Plan board under the person's name; kitchen's own local work is unaffected"
+    }
+  },
+  "out_of_scope": [
+    "Initiative reporting and the intake of external requests",
+    "Creating or editing Epics and Initiatives, Parent Link, and stage gate checklists",
+    "A drift check on a schedule; it runs only when the person asks",
+    "A holiday calendar; days off come from what the person says",
+    "A bot account for Jira writes",
+    "Kitchen's own KITCHEN-n work, which stays local",
+    "Retiring jira-planning and the jira-daily-brief cron, and fixing jira-initiative-reporting, in the Hermes home; done by hand once this ships",
+    "Renaming decision tickets to decisions, its own follow-up plan"
+  ],
+  "open_questions": [],
+  "adrs": [],
+  "notes": "Decisions 03 to 11 and 13 of the KITCHEN-6 map; research in the map's research folder. Verified on AIH on 2026-10-24: Target start and end cannot be set through the issue edit API but can through jpo-issue-properties, with no Jira history. New components, not yet on the canonical map: the jira CLI, the Jira facts file and the new chain skills; the map gains their nodes when the code lands. This plan is local kitchen work; the Coordinator slices it for the Loop runner."
+}

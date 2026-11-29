@@ -5,7 +5,7 @@ updated: 2026-11-28
 confidence: high
 status: current
 sources: ["[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/factory-repo/docs/design]]", "[[raw/software-factories/factory-repo/docs/interfaces]]", "[[raw/software-factories/factory-repo/docs/build-spec]]", "[[raw/software-factories/factory-repo/docs/dashboard-and-chat]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/warp/transcript.txt]]", "[[raw/assets/software-factories/warp/Screenshot 2026-11-12 at 23.30.07.png]]"]
-related: ["[[Software Factory]]", "[[Factory Benchmarks]]", "[[Run Record]]", "[[Agent Loop]]", "[[Harness Engineering]]", "[[Factory Project]]", "[[Kitchen Project]]", "[[LiteLLM]]", "[[Warp Factories]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-28 Warp Cloud Software Factories Talk]]"]
+related: ["[[Software Factory]]", "[[Factory Benchmarks]]", "[[Run Record]]", "[[Agent Loop]]", "[[Harness Engineering]]", "[[Factory Project]]", "[[Kitchen Project]]", "[[LiteLLM]]", "[[Warp Factories]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-28 Warp Cloud Software Factories Talk]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-28 Past Session Evidence]]", "[[Hermes]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, security, mcp, infrastructure]
@@ -34,6 +34,8 @@ In the vault owner's factory POC (Stage 3 design, 2026-11-14; docs snapshot, 202
 - In the Stage 3 design (2026-11-14), `kitchen login` connects a local agent to the gateway with the same connectors as cloud agents; people call the gateway as themselves, cloud agents as the project bot ([[2026-11-14 Stage 3 Factory Design#People and access (layer 06)]]).
 - In the factory POC (as of 2026-11-22), the dashboard chat calls the gateway in-process: reads are allowed, writes need a person's confirmation ([[2026-11-22 Factory Project Docs Snapshot#Dashboard and chat]]).
 - Stage 2 precursor: in the kitchen POC (operating model, 2026-10-16), guards are pure functions in `kitchen.guards` with verdicts allow, ask or block, served by one `kitchen-guard` executable to every harness on the person's machine ([[2026-10-16 AI Kitchen Operating Model#Chain, restaurant, chef]]).
+- Kitchen POC tokens (as of 2026-11-28): personal tokens belong to the person and live in the harness environment. Kitchen CLIs only read them from the process environment, setup never writes them, doctor shows set or missing, and the guard blocks revealing their values ([[2026-11-28 Kitchen Repo Docs Snapshot#Harnesses]]; [[2026-11-28 Kitchen Repo Docs Snapshot#Guard]]).
+- In the vault owner's POC work (2026-10-24 to 2026-11-27), Claude Code does not call Jira or Confluence itself; it asks [[Hermes]] (kitchen profile, headless one-shot run) to read them and writes only when the vault owner authorizes each write (from past sessions, not reviewed one by one) ([[2026-11-28 Past Session Evidence#Claude Code Reads Jira Through Hermes]]).
 
 ## Related Ideas
 

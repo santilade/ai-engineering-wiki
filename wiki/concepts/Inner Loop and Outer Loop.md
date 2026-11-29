@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/Software Factory.pptx]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/jev/transcript.txt]]"]
-related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Agent Loop]]", "[[Software Factory]]", "[[Progressive Autonomy]]", "[[Retrospective Loop]]", "[[Gardening Loops]]", "[[Agent Orchestration Patterns]]", "[[Michelin Kitchen]]", "[[Project Readiness]]", "[[poteto]]", "[[Cursor]]", "[[Benny]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-25 Software Factory Deck]]", "[[2026-11-28 Poteto Slop Into Gold Talk]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-28 TypeSafe AI Jev Talk]]", "[[Factory Project]]", "[[Kitchen Project]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/Software Factory.pptx]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/jev/transcript.txt]]", "[[raw/software-factories/repos/humanlayer-12-factor-agents/content/factor-07-contact-humans-with-tools]]", "[[raw/software-factories/repos/humanlayer-12-factor-agents/content/factor-11-trigger-from-anywhere]]"]
+related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Agent Loop]]", "[[Software Factory]]", "[[Progressive Autonomy]]", "[[Retrospective Loop]]", "[[Gardening Loops]]", "[[Agent Orchestration Patterns]]", "[[Michelin Kitchen]]", "[[Project Readiness]]", "[[poteto]]", "[[Cursor]]", "[[Benny]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-25 Software Factory Deck]]", "[[2026-11-28 Poteto Slop Into Gold Talk]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-28 TypeSafe AI Jev Talk]]", "[[Factory Project]]", "[[Kitchen Project]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2025-09-21 12-Factor Agents Repo]]", "[[12-Factor Agents]]", "[[Dex Horthy]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, loops, agents]
@@ -34,6 +34,7 @@ poteto's split of agent work in two. The inner loop is agents building toward a 
 - The Stage 3 design (2026-11-14) plans a bug intake loop for the factory POC that starts from a bug report or a Grafana alert, closing the loop from monitoring back to work ([[2026-11-14 Stage 3 Factory Design#Orchestration (layer 05)]]).
 - Factory POC bug intake (as of 2026-11-22): triage, diagnose (failing test, root cause, class, options), decide (a gate unless it is a local defect), then an MR or the feature flow. The reported Jira issue is the work item, and a root-cause or product follow-up gets its own linked issue ([[2026-11-28 Confirmed Past Session Conclusions#Bug Intake Flow]]).
 - A coordinator agent sits at the joint: a Cursor Project receives outer-loop work and directs inner-loop subagents; see [[Agent Orchestration Patterns]] ([[2026-10-13 Michelin Kitchen Not Software Factory#Inner loop, outer loop, chief of staff]]).
+- Kitchen POC Stage 2 flow: three person gates (plan approval, dispatch, merge approval) ([[2026-10-16 AI Kitchen Operating Model#Stages and gates]]; [[2026-11-14 Stage 3 Factory Design#Policy]]). A bug skips the plan: the person approves its reproduction and draft Jira ticket, and it still becomes a Jira ticket, because `wt` runs only with a ticket key ([[2026-11-28 Kitchen Repo Docs Snapshot#Loops and Skills]]).
 
 ## Related Ideas
 
@@ -43,3 +44,4 @@ poteto's split of agent work in two. The inner loop is agents building toward a 
 ## Open Questions
 
 - The TypeSafe AI talk uses "inner loop" in another sense: intelligence inside a program's own control flow, not agents writing code ([[2026-11-28 TypeSafe AI Jev Talk#Smart Software vs Just-in-Time Software]]). Pages should not mix the two senses.
+- [[Dex Horthy]] ([[12-Factor Agents]]) uses "outer loop agents" for agents started by events or crons rather than by a person, which contact a person (`Agent->Human`) at critical points; "inner loop" there means the usual chat-style `Human->Agent` flow ([[2025-09-21 12-Factor Agents Repo#The 12 factors]]). Inference: close to poteto's outer loop (connectors feeding new context) but centred on who starts the run, not on coding agents.

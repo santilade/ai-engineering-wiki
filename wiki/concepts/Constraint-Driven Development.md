@@ -5,7 +5,7 @@ updated: 2026-11-28
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/addyosmani-agent-skills/README]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/stage-3-factory-design]]"]
-related: ["[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Agent Loop]]", "[[Code Review Agents]]", "[[Software Factory]]", "[[Addy Osmani Agent Skills]]", "[[Addy Osmani]]", "[[2026-11-18 Addy Osmani Agent Skills Philosophies and Tips]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]"]
+related: ["[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Agent Loop]]", "[[Code Review Agents]]", "[[Software Factory]]", "[[Addy Osmani Agent Skills]]", "[[Addy Osmani]]", "[[2026-11-18 Addy Osmani Agent Skills Philosophies and Tips]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-14 Stage 3 Factory Design]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, guardrails, quality, agent-skills]

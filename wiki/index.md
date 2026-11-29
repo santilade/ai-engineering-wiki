@@ -1,6 +1,8 @@
 Catalog of every wiki page, grouped by folder.
 
 ## Sources
+- [[2026-11-28 Past Session Evidence]]: 20 past-session conclusions of the vault owner, backed by later sessions or commits, not reviewed one by one; all POC choices.
+- [[2026-11-28 Kitchen Repo Docs Snapshot]]: Docs and plans of the vault owner's kitchen repo: layers, loops, skills, guard, memory and install.
 - [[2026-11-28 Warp Cloud Software Factories Talk]]: Zach Lloyd (Warp) on cloud software factories: sandboxed agent loops defined in code, scored and self-improving.
 - [[2026-11-28 TypeSafe AI Jev Talk]]: Diego Almeida (TypeSafe AI) on assistance vs automation and reliable machine-native models.
 - [[2026-11-28 Poteto Slop Into Gold Talk]]: poteto's talk on trustworthy agent output: encode corrections as deterministic checks first.
@@ -13,12 +15,14 @@ Catalog of every wiki page, grouped by folder.
 - [[2026-11-25 Software Factory Deck]]: The vault owner's 6-slide internal proposal for a Kubernetes-based software factory.
 - [[2026-11-23 Addy Osmani Agent Skills Repo]]: Snapshot of addyosmani/agent-skills: 26 lifecycle skills, commands, personas, hooks, evals.
 - [[2026-11-22 Factory Project Docs Snapshot]]: Docs of the vault owner's factory repo: queue-fed agent loops, run records, scoring, dashboard.
+- [[2026-11-20 AI Code Review Repo Docs Snapshot]]: Docs of the vault owner's ai-code-review repo on develop: lanes, verifier, posting, CI job and improvement loop.
 - [[2026-11-18 Addy Osmani Agent Skills Philosophies and Tips]]: Digest of the philosophies and per-skill techniques in Addy Osmani's agent-skills pack.
 - [[2026-11-14 Stage 3 Factory Design]]: The vault owner's Stage 3 design: loops move to the cloud, runs recorded, scored and improved.
 - [[2026-10-16 AI Kitchen Operating Model]]: The vault owner's operating model for AI Kitchen: agents code, a tech lead keeps three gates.
 - [[2026-10-13 Modern AI Engineering Workbook]]: The vault owner's research workbook on the software-factory and Michelin Kitchen model.
 - [[2026-10-13 Michelin Kitchen Not Software Factory]]: The vault owner's report on the Pocock and poteto talk; origin of the kitchen metaphor.
 - [[2026-10-08 AI Engineering Disciplines]]: Teaching deck splitting agent-workflow engineering into eleven disciplines.
+- [[2025-09-21 12-Factor Agents Repo]]: Snapshot of humanlayer/12-factor-agents: Dex Horthy's 12 (+1) principles for production LLM agents.
 
 ## Entities
 - [[Addy Osmani]]: Long-time Google engineer, reportedly now at Anthropic; author of the agent-skills pack and the lint ratchet idea.
@@ -28,11 +32,13 @@ Catalog of every wiki page, grouped by folder.
 - [[Benny]]: Dormant Cursor-only pstack automation pack that triages Slack bug reports and reproduces them before a draft fix PR.
 - [[Claude Code]]: Anthropic's coding CLI; main host for Pocock and Osmani packs, second pstack harness, Warp's example of interactive prompting.
 - [[Cursor]]: AI code editor whose Projects, Automations, cloud agents and Bugbot power pstack and poteto's outer loop.
+- [[Dex Horthy]]: Author of 12-Factor Agents and HumanLayer's founder (inferred); source of Pocock's `show-me` visual menu.
 - [[Diego Almeida]]: TypeSafe AI speaker (name as transcribed) who claims RLHF co-creation and calls it part of the problem.
 - [[Dune Framework]]: poteto's closed-source "Next.js for Electron apps" that encodes constraints so bad code is hard to write.
 - [[Factory Project]]: the vault owner's cloud software factory POC repo (Stage 3), its design history from kitchen to factory, first build and dashboard
 - [[Hermes]]: Agent harness the AI Kitchen runs on today (sessions, headless runs, kanban, cron, Honcho memory); kept replaceable.
 - [[Honcho]]: Personal memory store in the owner's designs; person-only, never read by unattended factory loops.
+- [[HumanLayer]]: Dex Horthy's company for agent-to-human contact; deploybot, A2H draft protocol, 12-Factor Agents guide.
 - [[Kitchen Project]]: the vault owner's local `kitchen` POC repo and AI Kitchen operating model (Stage 2); name kept for the factory CLI and KITCHEN.md
 - [[LiteLLM]]: Model proxy in front of the factory's self-hosted models; purpose-based model mapping and per-run keys.
 - [[Matt Pocock]]: TypeScript educator and author of Matt Pocock Skills; grilling, door/blast-radius PRs, retro to checks.
@@ -50,6 +56,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Zach Lloyd]]: Founder and CEO of Warp, ex-Google; frames the software factory as code-defined, measured infrastructure.
 
 ## Concepts
+- [[12-Factor Agents]]: Horthy's principles: small agents in deterministic code; own prompts, context, control flow, state; humans via tool calls.
 - [[Agent Evaluation]]: scoring agent runs offline and online (code checks, LLM judge on another model, human sample) to tell if a change helped.
 - [[Agent Gateway]]: one MCP server hosting all connectors, with identity, secrets, guard and call log; record and replay modes.
 - [[Agent Loop]]: act-observe-adjust cycle with an exit predicate, verifier and budgets; also the factory's unit of work.

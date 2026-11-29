@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "ticket": "KITCHEN-12",
+  "title": "Run the quality loop: patterns, design checks, retro and tech debt",
+  "problem": "Kitchen plans, builds and reviews work but has no memory of how a project builds things or of the mistakes it repeats: plans are not checked for design, the same review finding and stuck slice come back in later work, and debt in the codebase is found by chance and never paid down on purpose.",
+  "solution": "Each project keeps a patterns record, on top of kitchen standards every project inherits, that planning, briefs and review read; writing a plan checks its design against it, with alternatives considered for anything new; kitchen quietly journals quality signals, and on request a retro turns a lesson seen twice into a retro proposal, an architecture survey turns the codebase into architecture findings shown as a ranked table, and the approved ones become GitLab tech-debt issues that a tech-debt intake picks with the person into plans, while grandfathered breaks let a new guardrail land without breaking the build and only ever shrink.",
+  "acceptance_criteria": [
+    {
+      "id": "AC-1",
+      "behaviour": "The patterns record at the path KITCHEN.md names in patterns: (docs/patterns.md by default) is checked by quality patterns: every entry has name, task, way, example, not, enforced by, why and status; status is current or being replaced by an existing entry; the example's path exists; it prints every problem and exits non-zero, and kitchen doctor runs the same check",
+      "seam": "quality CLI on a temporary repository"
+    },
+    {
+      "id": "AC-2",
+      "behaviour": "Kitchen standards, the patterns record shipped in the kitchen package, are read before the project's record wherever entries are read; a project switches a kitchen entry off only through KITCHEN.md patterns_off with a reason, and quality patterns fails an entry switched off without one or one that does not exist",
+      "seam": "quality CLI on a temporary repository"
+    },
+    {
+      "id": "AC-3",
+      "behaviour": "plan validate on a plan of version 2 fails when an implementation decision names no pattern, names one that is in neither the kitchen standards nor the project's record, or is a new pattern without alternatives considered (at least two designs and why one won); a version 1 plan validates as before",
+      "seam": "plan CLI on a temporary repository"
+    },
+    {
+      "id": "AC-4",
+      "behaviour": "plan.html shows each implementation decision with its pattern, the alternatives considered, and the design red flags recorded while writing the plan as advice",
+      "seam": "plan CLI on a temporary repository"
+    },
+    {
+      "id": "AC-5",
+      "behaviour": "implement brief puts the full text of every patterns entry named by the plan decisions the Coordinator lists for a slice into that slice's brief, kitchen standards first",
+      "seam": "implement CLI with a stub harness"
+    },
+    {
+      "id": "AC-6",
+      "behaviour": "Quality signals are appended to the signal journal in the git common dir without asking: implement records a stuck slice, a failed check, an accepted doubt and a question; mr push records a failed push gate check; each signal carries its kind, plan, slice or MR, branch, time and text",
+      "seam": "implement CLI with a stub harness"
+    },
+    {
+      "id": "AC-7",
+      "behaviour": "quality signals lists the journal's signals and the review bot's findings read from the ledgers of the project's MRs (category, dismissed or fixed, the patterns entry cited); quality lesson tags a signal with a lesson key; quality retro writes a retro proposals file listing every lesson seen in two different MRs or slices with its signals as evidence and the guardrail level proposed, and never proposes a lesson the person rejected before",
+      "seam": "quality CLI on a temporary repository"
+    },
+    {
+      "id": "AC-8",
+      "behaviour": "quality retro apply reads the person's accept, later or reject marks: an accepted proposal opens one GitLab issue labelled tech-debt, a proposal marked for every project opens it in kitchen's GitLab project or, while kitchen has none, is kept for later and says why; a rejected lesson is remembered; the guard asks once for the batch",
+      "seam": "quality CLI on a temporary repository"
+    },
+    {
+      "id": "AC-9",
+      "behaviour": "quality survey measures the codebase (long functions, pass-through functions, import fan-in and cycles, files changed most, grandfathered breaks counts and their trend, journal signals per file), takes the agent's architecture findings, and renders a page with one ranked table: approve checkbox, rank, finding, kind, guardrail level, proposal, with its evidence shown on row click, and a command line to copy built from the ticked rows",
+      "seam": "quality CLI on a temporary repository"
+    },
+    {
+      "id": "AC-10",
+      "behaviour": "quality survey approve <ids>, run by the person, opens one tech-debt issue per approved architecture finding with a hidden key in its description, and on a later survey updates the issue with the same key instead of opening another; the guard asks agents once for the batch",
+      "seam": "quality CLI on a temporary repository"
+    },
+    {
+      "id": "AC-11",
+      "behaviour": "quality intake lists the open tech-debt issues grouped by module, patterns entry and lesson, ranked by fan-in, journal signals in its files and grandfathered breaks counts, for the agent to pick candidates with the person; a slice of the resulting plan may name the issues it closes, and mr create writes Closes #n for each into the MR description",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-12",
+      "behaviour": "quality grandfathered write fills .kitchen/grandfathered.yaml with counts per tool, rule and file from ruff, mypy and the kitchen checks; quality grandfathered check, run as a pre-commit hook, fails when a count rises above the file and when one drops without the file being lowered, naming the tool, rule, file and both counts",
+      "seam": "quality CLI on a temporary repository"
+    },
+    {
+      "id": "AC-13",
+      "behaviour": "quality checks runs the kitchen standards' ast checks and the project's in .kitchen/checks/, each printing Violation, Fix and Why with file and line; violations counted in the grandfathered breaks pass; kitchen init adds the quality checks and grandfathered check hooks to a new project's pre-commit config, and kitchen doctor names new kitchen check violations not yet grandfathered and the command that grandfathers them",
+      "seam": "quality CLI on a temporary repository"
+    },
+    {
+      "id": "AC-14",
+      "behaviour": "kitchen setup ships the design check in the plan-writing skill (patterns per decision, eight red flags, deep-module tests, design it twice for a new module, public interface or pattern) and the retro, architecture-survey and tech-debt-intake skills, which say when each runs (only on request), how a pattern switch is planned (an ADR, a migration plan, a last slice that adds the guardrail and removes the old entry) and that debt is fixed only in slices picked at intake",
+      "seam": "Skills package"
+    }
+  ],
+  "test_seams": [
+    {
+      "name": "quality CLI on a temporary repository",
+      "where": "the quality CLI on a temporary repository with develop, a KITCHEN.md, a patterns record, a signal journal and the fake GitLab with MRs carrying bot ledgers and issues",
+      "new": true,
+      "why": "Every quality command is observable as printed lines, exit codes, files written and the requests the fake GitLab recorded"
+    },
+    {
+      "name": "plan CLI on a temporary repository",
+      "where": "plan validate and render on a temporary repository",
+      "new": false,
+      "why": "The design check is schema and page output"
+    },
+    {
+      "name": "implement CLI with a stub harness",
+      "where": "the implement tests with stub harness commands",
+      "new": false,
+      "why": "Briefs and the journal lines from stuck, failed and doubting attempts are files the tests already read"
+    },
+    {
+      "name": "mr CLI against a fake GitLab",
+      "where": "the mr CLI with the fake GitLab and a bare remote",
+      "new": false,
+      "why": "The MR description and the push gate's failed check show as requests and files"
+    },
+    {
+      "name": "Guard rules",
+      "where": "the guard's evaluate on tool calls with a role and a working directory",
+      "new": false,
+      "why": "The ask for tech-debt issue writes is policy, tested without a shell"
+    },
+    {
+      "name": "Skills package",
+      "where": "the packaged skills and kitchen setup on a temporary home",
+      "new": false,
+      "why": "Skill text is package data whose shape and shipping are already checked"
+    }
+  ],
+  "implementation_decisions": [
+    "A new quality CLI holds the loop's mechanical steps: patterns, checks, grandfathered (write, check), signals, lesson, retro (and retro apply), survey (and survey render, survey approve) and intake. The agent's work (naming lessons, judging architecture findings, picking with the person) is in skills; the CLI counts, renders, refuses and writes.",
+    "Patterns record: one Markdown file with a fixed entry shape, an H2 per entry with the bullet fields Task, Way, Example, Not, Enforced by, Why, Status; parsed and checked like the ontology. KITCHEN.md gains patterns: (path) and patterns_off: [{entry, reason}]. Kitchen standards ship as package data in the same shape, seeded with what kitchen already enforces (commit hygiene, comments describe current code, the ontology's words, test first), marked by their enforcer. The record changes only through MRs.",
+    "plan.json version 2: implementation_decisions become {decision, pattern, alternatives?}, pattern being an entry name or \"new\", alternatives being {designs: [two or more], why}; a top-level red_flags list holds the plan writer's advice. plan validate accepts version 1 unchanged, so approved plans keep validating. The bot's plan collector reads the same fields.",
+    "Briefs: the Coordinator lists the decisions a slice follows; implement brief resolves their pattern names to full entries from kitchen standards then the project's record and appends them to the slice's part. GitNexus finds each example's context as the Coordinator already does.",
+    "Signal journal: a JSON-lines file under the git common dir's kitchen quality directory, append-only lines {id, at, kind, plan, slice, mr, branch, text, lesson}, written by implement (stuck, check-failed, doubt, question) and mr push (check-failed) through one small writer module that imports only the standard library. Lesson tags and rejected lessons sit next to it in lessons.json. Nothing in it is committed.",
+    "Review bot findings come from the ledger notes the MR loop already parses (the ai-code-review-ledger block); quality signals reads them for the project's merged and open MRs through the GitLab client, read-only, and treats a dismissed finding as a signal.",
+    "Retro proposals file: a Markdown file in the same quality directory, one section per lesson seen twice with its signals, the guardrail level proposed (architecture, check, test, text) and the change, plus a marker line the person sets to accept, keep for later or reject, and a for every project flag; same shape and flow as jira drift's proposals file. A lesson counts as seen twice when its signals span two different MRs or slices.",
+    "Guardrail levels: architecture is an import-linter contract with broken_contract_guidance or a refactor; check is a ruff rule, a type, or a kitchen ast check; test; text is a patterns entry marked review only, a skill line or a KITCHEN.md line. The proposal names the level; building it is a tech-debt slice. A new check comes with a test that puts the real past mistake back and asserts the check's fix message.",
+    "Kitchen ast checks: a check is a standard-library module exposing a name, a why, a fix and a function from a parsed file to violations; kitchen's live in the package, a project's in .kitchen/checks/. quality checks runs both and reports through grandfathered breaks.",
+    "Grandfathered breaks: one committed YAML file in the project's .kitchen directory with counts per tool, rule and file, filled from ruff and mypy JSON output and quality checks; import-linter keeps its own ignore_imports. The check is a ratchet both ways (no rise, no unrecorded drop). Two pre-commit hooks, quality checks and quality grandfathered check, join the project templates.",
+    "GitLab issues: the GitLab client gains create, update, list by label and get; tech-debt issues carry the label tech-debt and a hidden key comment <!-- kitchen-key: <kind>:<module>:<rule> --> so surveys and retros update rather than duplicate. The guard asks agents once per quality command that writes issues, as for mr create. Kitchen's own GitLab project is a value in kitchen's package config, empty until the person creates it.",
+    "Architecture survey: quality survey computes the measurable facts with ast and git log (no new dependency), reads grandfathered breaks history from git and journal counts per file; the architecture-survey skill adds GitNexus coupling and blast radius, pattern drift against the record and proposals, written as findings JSON; quality survey render turns it into a static page with one ranked table and the copyable approve command. Its first run in a project drafts the project's patterns record for the person to review in an MR.",
+    "Tech-debt intake: quality intake reads open tech-debt issues and prints groups and ranks; the tech-debt-intake skill picks with the person and hands off to the plan-writing skill. A slice may carry closes: [issue numbers]; mr create adds Closes #n per number.",
+    "Pattern switch has no new command: it is an ADR, then a plan whose decisions name the new entry, while the old entry's status is being replaced by the new; the last slice adds the guardrail and removes the old entry."
+  ],
+  "testing_decisions": {
+    "good_test": "Run the real commands on a temporary repository: assert on printed lines, exit codes, files written (journal, retro.md, grandfathered.yaml, plan.html, survey page) and the requests the fake GitLab recorded. A new check is tested by putting the real past mistake back. Never on internal helpers.",
+    "modules": [
+      "quality CLI",
+      "plan CLI",
+      "Plan validator",
+      "Plan page",
+      "implement CLI",
+      "mr CLI",
+      "Policy rules",
+      "KITCHEN.md loader",
+      "kitchen init",
+      "kitchen doctor",
+      "Skills"
+    ],
+    "prior_art": [
+      "tests/test_jira_drift.py for the proposals file flow",
+      "tests/test_mr_cli.py and tests/fake_gitlab.py",
+      "tests/test_implement_finish.py for stuck and failed attempts",
+      "tests/test_plan.py and tests/test_plan_slice_kind.py",
+      "tests/test_guards.py for asks",
+      "tests/test_skills.py and tests/test_setup_doctor_env.py"
+    ]
+  },
+  "touched_modules": [
+    "plan CLI",
+    "Plan validator",
+    "Plan page",
+    "Policy rules",
+    "KITCHEN.md loader",
+    "mr CLI",
+    "GitLab facts",
+    "kitchen init",
+    "kitchen setup",
+    "kitchen doctor"
+  ],
+  "risk": {
+    "reversibility": {
+      "score": 2,
+      "why": "Local files and package data revert with the code, but tech-debt issues opened in GitLab are seen by the team and stay"
+    },
+    "entanglement": {
+      "score": 3,
+      "why": "Touches the plan schema, implement, mr, the guard, init, doctor, pre-commit templates and the review bot's plan collector at once"
+    },
+    "impact": {
+      "score": 2,
+      "why": "Every new plan gains the design check and every project the grandfathered hook; the retro, survey and intake run only on request"
+    }
+  },
+  "out_of_scope": [
+    "The review bot change (plan block carrying decisions with patterns and alternatives, design and complexity declaring plan, the conventions pointer to docs/patterns.md): ai-code-review repository, its own MR",
+    "Creating kitchen's GitLab project; for every project proposals are kept for later until it exists",
+    "Running the retro, the survey or the intake on a schedule or from a hand-off; they run only on request",
+    "Fixing debt on the side in feature slices",
+    "A board for quality signals or tech-debt issues",
+    "Migrating approved version 1 plans to version 2",
+    "Baselines for tools other than ruff, mypy and the kitchen checks"
+  ],
+  "open_questions": [],
+  "adrs": [],
+  "notes": "Decided on the pathfinder map next to this plan (map.md and nodes/); the survey report's shape is variant B on branch prototype/KITCHEN-12-survey-report. The quality CLI is a new component, to be added to the canonical map when built, like the implement CLI. Terms are in docs/ontology.md on this branch: Quality loop, Patterns record, Pattern, Kitchen standards, Alternatives considered, Quality signal, Signal journal, Lesson, Retro, Retro proposal, Guardrail, Guardrail level, Grandfathered breaks, Architecture survey, Architecture finding, Tech-debt issue, Tech-debt intake, Pattern switch."
+}

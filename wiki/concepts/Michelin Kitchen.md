@@ -5,7 +5,7 @@ updated: 2026-11-28
 confidence: high
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/poteto/transcript.txt]]"]
-related: ["[[Software Factory]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Agent Orchestration Patterns]]", "[[Sampled Review]]", "[[Encode Lessons in Structure]]", "[[Inner Loop and Outer Loop]]", "[[Agent Skills]]", "[[poteto]]", "[[Matt Pocock]]", "[[Kitchen Project]]", "[[Hermes]]", "[[OpenCode]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-28 Poteto Slop Into Gold Talk]]"]
+related: ["[[Software Factory]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Agent Orchestration Patterns]]", "[[Sampled Review]]", "[[Encode Lessons in Structure]]", "[[Inner Loop and Outer Loop]]", "[[Agent Skills]]", "[[poteto]]", "[[Matt Pocock]]", "[[Kitchen Project]]", "[[Hermes]]", "[[OpenCode]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-28 Poteto Slop Into Gold Talk]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, metaphors, operating-model]
@@ -56,6 +56,8 @@ Planned rules across tiers in the POC ([[2026-10-16 AI Kitchen Operating Model#C
 - Procedures are copied by `kitchen init`, not linked; code is pinned; `KITCHEN.md` is the handover document.
 - Self-improvement runs at two speeds: the chef tier learns freely; shared rules change only by promotion through an MR.
 - The plan uses onboarding a person in five steps in under an hour as the test of whether the tiers leak.
+
+In the 2026-11-28 snapshot the kitchen POC draws the tiers as three levels (KITCHEN, PROJECT, LOCAL AGENT) and keeps the tier names in its ontology. Each level extends the one above, and a lesson that is good for all climbs a level; the retro sends a lesson about a kitchen skill, CLI or guard to the kitchen repository by MR, and the person decides ([[2026-11-28 Kitchen Repo Docs Snapshot#Purpose and Stages]]; [[2026-11-28 Kitchen Repo Docs Snapshot#Memory Stores]]).
 
 ## Related Ideas
 

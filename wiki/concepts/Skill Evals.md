@@ -5,7 +5,7 @@ updated: 2026-11-28
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/addyosmani-agent-skills/README]]", "[[raw/software-factories/repos/pstack/README]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
-related: ["[[Agent Skills]]", "[[Agent Evaluation]]", "[[Factory Benchmarks]]", "[[Anti-Rationalization Tables]]", "[[Code Review Agents]]", "[[Addy Osmani Agent Skills]]", "[[Superpowers]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[2026-11-18 Addy Osmani Agent Skills Philosophies and Tips]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-26 pstack Repo]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]"]
+related: ["[[Agent Skills]]", "[[Agent Evaluation]]", "[[Factory Benchmarks]]", "[[Anti-Rationalization Tables]]", "[[Code Review Agents]]", "[[Addy Osmani Agent Skills]]", "[[Superpowers]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[2026-11-18 Addy Osmani Agent Skills Philosophies and Tips]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-26 pstack Repo]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-28 Past Session Evidence]]", "[[Hermes]]", "[[Retrospective Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, evaluation, testing]
@@ -44,6 +44,8 @@ Skill evals test agent skills the way code is tested: that a skill is well-forme
 - pstack: do not edit a skill mid-task; fix it in its own PR and eval the change ([[2026-11-26 pstack Repo#Self-improvement]]).
 - [[Matt Pocock Skills]] has no in-repo evals, per Osmani's comparison doc ([[2026-11-23 Addy Osmani Agent Skills Repo#Comparison with other skill packs]]).
 - Before evals, poteto spent hours writing skills that could not be measured ([[2026-10-13 Michelin Kitchen Not Software Factory#The trust ladder (poteto's 2026 timeline)]]).
+- Factory POC design (2026-11-14): a factory change, including a skill change, needs a benchmark result before the merge, and a benchmark task is one frozen past run ([[2026-11-14 Stage 3 Factory Design#Improvement (layer 04)]]). The kitchen POC's retro skill has no replay scoring ([[2026-11-28 Kitchen Repo Docs Snapshot#Memory Stores]]).
+- The vault owner's [[Claude Code]] skill that reviews [[Hermes]] kitchen sessions passed 96% of checks against 70% without the skill (3 cases, 1 run each, 2026-11-03) (from past sessions, not reviewed one by one) ([[2026-11-28 Past Session Evidence#Claude Code Skill Reviews Hermes Sessions]]).
 
 ## Related Ideas
 

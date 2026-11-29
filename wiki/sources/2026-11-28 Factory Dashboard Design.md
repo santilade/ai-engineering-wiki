@@ -5,9 +5,9 @@ updated: 2026-11-28
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/dashboard_design.html]]"]
-related: ["[[Factory Project]]", "[[Software Factory]]", "[[Run Record]]", "[[Agent Evaluation]]", "[[Factory Benchmarks]]", "[[Retrospective Loop]]", "[[Project Readiness]]", "[[Agent Loop]]", "[[Loop Contracts]]", "[[Gardening Loops]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[Factory Engineering]]", "[[Harness Engineering]]"]
+related: ["[[Factory Project]]", "[[Software Factory]]", "[[Run Record]]", "[[Agent Evaluation]]", "[[Factory Benchmarks]]", "[[Retrospective Loop]]", "[[Project Readiness]]", "[[Agent Loop]]", "[[Loop Contracts]]", "[[Gardening Loops]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[Factory Engineering]]", "[[Harness Engineering]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[2026-11-25 Software Factory Deck]]"]
 supersedes: []
-superseded_by: []
+superseded_by: ["[[2026-11-22 Factory Project Docs Snapshot#Dashboard and chat]]"]
 tags: [software-factories, poc, factory-dashboard, agent-observability, agent-evaluation, ui-design]
 ---
 A clickable HTML prototype of the web dashboard for the [[Factory Project]] proof of concept (POC): eight views to observe runs, improve loops and read the factory configuration, filled with invented sample data ([[raw/software-factories/dashboard_design.html]]). It is the design reference for the dashboard that the [[2026-11-25 Software Factory Deck]] describes, and it is identical to the factory repository's `docs/reference/dashboard_design.html` ([[raw/software-factories/dashboard_design.html]]).
@@ -46,6 +46,8 @@ Each view below shows a factory POC design idea as of 2026-11-28, not a final de
 - A run waiting for a person says the answer or approval happens on the Jira ticket, not in the dashboard ([[raw/software-factories/dashboard_design.html]]).
 
 ### Work items
+
+> [!warning] Superseded (2026-11-22): see [[2026-11-22 Factory Project Docs Snapshot#Dashboard and chat]]. The built factory POC dashboard has no Work items tab and no capacity tab; the Runs list has a Jira key column, filters and group by Jira key, and a click on a Jira key shows all runs of that key in order. The prototype below predates that choice.
 
 - Work items form a tree: plan (the full piece of work, a Jira epic; loops plan, write spec, create tickets, verify the whole), group (tickets the factory works on together, factory-only, not in Jira) and ticket (one Jira ticket that owns one MR). Every run belongs to exactly one item ([[raw/software-factories/dashboard_design.html]]).
 - Paths differ by kind of work: feature, bug and gardening use different loops ([[raw/software-factories/dashboard_design.html]]).

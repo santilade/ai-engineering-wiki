@@ -5,7 +5,7 @@ updated: 2026-11-28
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills/README]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/addyosmani-agent-skills/README]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/factory-repo/docs/build-spec]]", "[[raw/software-factories/factory-repo/docs/interfaces]]"]
-related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Spec-Driven Development]]", "[[Ubiquitous Language]]", "[[Pathfinder]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[Addy Osmani Agent Skills]]", "[[Kitchen Project]]", "[[Factory Project]]", "[[2026-11-27 Matt Pocock Skills Repo]]"]
+related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Spec-Driven Development]]", "[[Ubiquitous Language]]", "[[Pathfinder]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[Addy Osmani Agent Skills]]", "[[Kitchen Project]]", "[[Factory Project]]", "[[2026-11-27 Matt Pocock Skills Repo]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-10-16 AI Kitchen Operating Model]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, planning, agent-skills]
@@ -33,6 +33,7 @@ The agent interviews the user relentlessly, round by round over a design tree, u
 - In the Stage 3 design's [[Pathfinder]] (2026-11-14), grilling nodes are answered only by the person in a live session, while research and prototype nodes run as factory runs ([[2026-11-14 Stage 3 Factory Design#Orchestration (layer 05)]]).
 - Kitchen POC choice (as of 2026-10-25, restated 2026-11-03): grilling asks through the harness question tool by default, prose only on request, and in [[Pathfinder]] sessions the agent waits for the person before the next node ([[2026-11-28 Confirmed Past Session Conclusions#One Pathfinder Node at a Time]]; [[2026-11-28 Confirmed Past Session Conclusions#Grilling Round 1 Asks Scope]]). This differs from Pocock's pack, which has no harness question tool by decision ([[2026-11-27 Matt Pocock Skills Repo#Scope and what is out of scope]]).
 - Kitchen POC choice (as of 2026-11-03): round 1 always asks what the change applies to and what it leaves alone. Evidence from one planning session: grilling settled ten decisions but missed what the change must not touch ([[2026-11-28 Confirmed Past Session Conclusions#Grilling Round 1 Asks Scope]]).
+- POC lesson (kitchen, 2026-10-25): with grilling as the default node type, the kitchen maps were mostly grilling nodes. [[Pathfinder]] now types a node by what settles it, so only a choice that the person alone can make becomes a grilling node, and the vault owner can ask for research-led closing, where each grilling node comes with a recommendation ([[2026-11-28 Kitchen Repo Docs Snapshot#Loops and Skills]]; [[2026-11-28 Kitchen Repo Docs Snapshot#KITCHEN-12 Quality Loop]]).
 
 
 ## Related Ideas

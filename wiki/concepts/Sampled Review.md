@@ -5,7 +5,7 @@ updated: 2026-11-28
 confidence: high
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/stage-3-factory-design]]"]
-related: ["[[One-Way and Two-Way Doors]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Progressive Autonomy]]", "[[Project Readiness]]", "[[Gardening Loops]]", "[[Deterministic Agent Guardrails]]", "[[Dark Factory]]", "[[Kitchen Project]]", "[[poteto]]", "[[pstack]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[Agent Evaluation]]", "[[Factory Project]]", "[[Matt Pocock]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[ai-code-review]]"]
+related: ["[[One-Way and Two-Way Doors]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Progressive Autonomy]]", "[[Project Readiness]]", "[[Gardening Loops]]", "[[Deterministic Agent Guardrails]]", "[[Dark Factory]]", "[[Kitchen Project]]", "[[poteto]]", "[[pstack]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[Agent Evaluation]]", "[[Factory Project]]", "[[Matt Pocock]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[ai-code-review]]", "[[2026-11-20 AI Code Review Repo Docs Snapshot]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-review, risk, autonomy]

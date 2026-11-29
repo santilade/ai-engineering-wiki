@@ -5,7 +5,7 @@ updated: 2026-11-28
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills/README]]", "[[raw/software-factories/repos/addyosmani-agent-skills/README]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]"]
-related: ["[[Spec-Driven Development]]", "[[Test-Driven Development]]", "[[Context Engineering]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[2026-11-27 Matt Pocock Skills Repo]]"]
+related: ["[[Spec-Driven Development]]", "[[Test-Driven Development]]", "[[Context Engineering]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[2026-11-27 Matt Pocock Skills Repo]]", "[[2026-10-16 AI Kitchen Operating Model]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, planning, agent-skills]

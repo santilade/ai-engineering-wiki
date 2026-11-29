@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "ticket": "KITCHEN-3",
+  "title": "Plan big ideas as a wayfinder map on a guarded planning branch",
+  "problem": "An idea too big for one session has nowhere to keep its open decisions between sessions, and nothing stops a planning session from drifting into writing product code.",
+  "solution": "A wayfinder map of decision tickets lives in the plan's folder and the plan CLI keeps its books; planning runs on a plan/<slug> branch where the guard allows only planning writes, and an approved plan is published to develop by a script.",
+  "acceptance_criteria": [
+    {
+      "id": "AC-1",
+      "behaviour": "plan ticket new adds a numbered decision ticket with its type and blockers, and plan tickets lists the open tickets (unresolved, unblocked, unclaimed) in number order",
+      "seam": "plan CLI in a scratch repository"
+    },
+    {
+      "id": "AC-2",
+      "behaviour": "A claimed ticket is no longer open, and claiming a ticket already claimed fails",
+      "seam": "plan CLI in a scratch repository"
+    },
+    {
+      "id": "AC-3",
+      "behaviour": "plan ticket close refuses a ticket without an answer; otherwise it closes the ticket, clears the claim, adds one linked line with the gist to the map's decisions so far, and tickets it blocked become open",
+      "seam": "plan CLI in a scratch repository"
+    },
+    {
+      "id": "AC-4",
+      "behaviour": "plan map prints the destination, decisions so far, open tickets, blocked tickets and what is not yet specified; with --json it prints the same as one JSON object with a version field",
+      "seam": "plan CLI in a scratch repository"
+    },
+    {
+      "id": "AC-5",
+      "behaviour": "plan validate fails while the map has an open ticket or anything not yet specified, and plan approve refuses for the same reasons",
+      "seam": "plan CLI in a scratch repository"
+    },
+    {
+      "id": "AC-6",
+      "behaviour": "A map whose destination is a decision record is approved and published without a plan.json",
+      "seam": "plan CLI in a scratch repository"
+    },
+    {
+      "id": "AC-7",
+      "behaviour": "On a plan/* branch the guard blocks writes outside .kitchen/, the ontology and the decision records; the same writes pass on any other branch",
+      "seam": "guard evaluate with a policy"
+    },
+    {
+      "id": "AC-8",
+      "behaviour": "plan publish merges plan/<slug> into develop with a merge commit and pushes develop only when the plan is approved, and refuses an unapproved or stale plan",
+      "seam": "plan CLI in a scratch repository"
+    },
+    {
+      "id": "AC-9",
+      "behaviour": "An agent's direct merge into or push of develop is still blocked, while running plan publish is allowed",
+      "seam": "guard evaluate with a policy"
+    },
+    {
+      "id": "AC-10",
+      "behaviour": "plan init on another branch creates and switches to plan/<slug>",
+      "seam": "plan CLI in a scratch repository"
+    },
+    {
+      "id": "AC-11",
+      "behaviour": "kitchen setup ships the wayfinder, research and prototype skills to both harnesses",
+      "seam": "setup plan for a fresh harness home"
+    },
+    {
+      "id": "AC-12",
+      "behaviour": "plan validate accepts an avoided word inside backticks and still fails it in plain prose",
+      "seam": "plan CLI in a scratch repository"
+    }
+  ],
+  "test_seams": [
+    {
+      "name": "plan CLI in a scratch repository",
+      "where": "the plan CLI's main entry point, run inside a temporary git repository with a bare remote",
+      "new": false,
+      "why": "Every map, gate and publish behaviour is visible from the command's output and the files and branches it leaves; the existing plan tests already use it"
+    },
+    {
+      "name": "guard evaluate with a policy",
+      "where": "the guard's evaluate function with a policy naming the current branch",
+      "new": false,
+      "why": "The branch rule is a pure function of branch, tool and path, and the existing guard tests call it this way"
+    },
+    {
+      "name": "setup plan for a fresh harness home",
+      "where": "the setup planner over an empty harness home",
+      "new": false,
+      "why": "The existing setup tests already list the skills it links"
+    }
+  ],
+  "implementation_decisions": [
+    "The map is map.md in the plan's folder with four sections: Destination, Notes, Decisions so far, Not yet specified, Out of scope; Destination states plan or adr",
+    "A decision ticket is one markdown file in the map's tickets folder, named by its number and name, with a front-matter header: type (grilling, research, prototype, task), status (open, closed, out-of-scope), blocked_by (ticket numbers), claimed_by; the body holds a Question section and, once resolved, an Answer section. NN is assigned once and never reused",
+    "New plan subcommands: map, tickets, ticket new, ticket claim, ticket close, ticket out-of-scope, publish. A map module parses and writes tickets; the CLI only prints",
+    "plan validate gains the map gate; for an adr destination it checks the named record exists under docs/adr and skips the plan.json checks",
+    "Approval records the hash of plan.json, or of map.md when the destination is adr",
+    "plan publish is the only way a planning branch reaches develop: it checks approval, switches to develop, merges plan/<slug> with --no-ff and a one-line message, pushes develop when a remote exists, and returns to develop. It runs git itself, so the guard rule on develop is unchanged",
+    "The guard gains a planning-branch rule: on plan/* every write tool and shell redirect outside .kitchen/, the ontology path from KITCHEN.md and docs/adr/ is blocked with rule id planning-branch",
+    "plan init creates plan/<slug> from the current branch when it is not already on it",
+    "New skills wayfinder, research, prototype (logic, web UI, TUI branches; the person picks the variant), adapted from Matt Pocock's under the shipped MIT notice",
+    "grilling caps each question at three lines plus the recommendation; grill-with-docs runs on the planning branch and may suggest wayfinder when the deciding clearly will not fit one session; the plan-writing skill writes one plan per idea, reads a cleared map's decisions, and ends with plan publish after approval; gitflow names plan/* branches",
+    "The canonical map gains a Wayfinder map node in the Plan group",
+    "The ontology word check in plan validate and explain validate skips text in backticks, so skill and command names that contain an avoided word pass",
+    "plan map --json is the stable interface for any other view of the map; its shape carries a version number and changes only with it"
+  ],
+  "testing_decisions": {
+    "good_test": "Drive the plan CLI and assert on its output, the files under the plan folder and the branches and commits in the scratch repository; drive the guard through evaluate and assert the verdict and rule id. Never assert on parser internals",
+    "modules": [
+      "plan CLI",
+      "Policy rules"
+    ],
+    "prior_art": [
+      "test_cli_validate_render_approve_and_stale",
+      "test_blocks_merge_and_commit_on_protected",
+      "test_guard_keeps_approval_for_people"
+    ]
+  },
+  "touched_modules": [
+    "plan CLI",
+    "Plan validator",
+    "Approval record",
+    "Policy rules",
+    "kitchen-guard adapter",
+    "kitchen setup"
+  ],
+  "risk": {
+    "reversibility": {
+      "score": 1,
+      "why": "Local tooling and skills; a revert removes it, and maps are plain files"
+    },
+    "entanglement": {
+      "score": 2,
+      "why": "Touches the plan CLI, the guard's write rule and four skills"
+    },
+    "impact": {
+      "score": 2,
+      "why": "A wrong planning-branch rule blocks or lets through every agent write on plan branches"
+    }
+  },
+  "out_of_scope": [
+    "Jira or GitLab issues as the map's home",
+    "map.html",
+    "The Plan: line in MR descriptions (MR creation loop)",
+    "ai-code-review reading the plan (acr loop)",
+    "A Hermes TUI widget showing the map (next ticket, reads plan map --json)"
+  ],
+  "open_questions": [],
+  "adrs": [
+    "docs/adr/0001-planning-on-a-guarded-branch.md"
+  ],
+  "notes": "Charted with grill-with-docs, not wayfinder: the deciding fit one session."
+}

@@ -1,13 +1,13 @@
 ---
 type: concept
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: high
 status: current
-sources: ["[[raw/software-factories/AI Engineering Disciplines.pptx]]", "[[raw/software-factories/repos/addyosmani-agent-skills/README]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/mattpocock-skills/README]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/pstack/README]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]"]
-related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Agent Loop]]", "[[Code Review Agents]]", "[[Inner Loop and Outer Loop]]", "[[Michelin Kitchen]]", "[[Context Engineering]]", "[[AI Engineering Disciplines]]", "[[Doubt-Driven Development]]", "[[Spec-Driven Development]]", "[[Decision Log]]", "[[Software Factory]]", "[[Addy Osmani Agent Skills]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[Claude Code]]", "[[Cursor]]", "[[poteto]]", "[[Matt Pocock]]", "[[2026-10-08 AI Engineering Disciplines]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-18 Addy Osmani Agent Skills Philosophies and Tips]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[Addy Osmani]]", "[[Gardening Loops]]", "[[Kitchen Project]]", "[[Progressive Autonomy]]", "[[Retrieval-Augmented Generation]]", "[[Warp Factories]]"]
+sources: ["[[raw/software-factories/AI Engineering Disciplines.pptx]]", "[[raw/software-factories/repos/addyosmani-agent-skills/README]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/mattpocock-skills/README]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/pstack/README]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/repos/humanlayer-12-factor-agents/content/brief-history-of-software]]"]
+related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Agent Loop]]", "[[Code Review Agents]]", "[[Inner Loop and Outer Loop]]", "[[Michelin Kitchen]]", "[[Context Engineering]]", "[[AI Engineering Disciplines]]", "[[Doubt-Driven Development]]", "[[Spec-Driven Development]]", "[[Decision Log]]", "[[Software Factory]]", "[[Addy Osmani Agent Skills]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[Claude Code]]", "[[Cursor]]", "[[poteto]]", "[[Matt Pocock]]", "[[2026-10-08 AI Engineering Disciplines]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-18 Addy Osmani Agent Skills Philosophies and Tips]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[Addy Osmani]]", "[[Gardening Loops]]", "[[Kitchen Project]]", "[[Progressive Autonomy]]", "[[Retrieval-Augmented Generation]]", "[[Warp Factories]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[Factory Project]]", "[[2025-09-21 12-Factor Agents Repo]]", "[[12-Factor Agents]]"]
 supersedes: []
-superseded_by: []
+superseded_by: ["[[2026-11-28 Kitchen Repo Docs Snapshot#Architecture Layers]]"]
 tags: [software-factories, agents, orchestration]
 aliases: [Agent Orchestration, Coordinator Agent, Orchestration Engineering, Multi-Agent Orchestration, persona fan-out, chief of staff]
 ---
@@ -34,9 +34,14 @@ How several agents work as one team: who delegates, who reviews, how results mer
 
 ### The vault owner's POC choices
 
+> [!warning] Superseded (2026-11-02): see [[2026-11-28 Kitchen Repo Docs Snapshot#Architecture Layers]]. The kitchen POC removed its implement driver on 2026-11-02 and ships no driver; the person's session is the cockpit.
 - The kitchen POC (as of 2026-10-16) tried a Coordinator that is a typed agent on the strongest model, called fresh for each decision. It writes briefs, splits slices and picks the next step after a failure; its memory is the coordinator log ([[2026-10-16 AI Kitchen Operating Model#Implementation loop]]).
 - This POC choice clashes with pstack's `orchestrate`, which runs the coordinator as one long session ([[2026-10-16 AI Kitchen Operating Model#Future, build order, skill matches]]).
 - Kitchen POC board (as of 2026-10-25): research found no board in the Hermes TUI, Matt Pocock using GitHub Issues as his board, and poteto using one chat channel per agent instead of a web kanban; the kitchen POC got a read-only `/board` [[Hermes]] overlay over all plans and worktrees, with `implement status` as the text view ([[2026-11-28 Confirmed Past Session Conclusions#Read-only Board Overlay]]).
+- Kitchen POC choice (as of 2026-11-28): the person's harness session is the cockpit. Loops start only from it (by hand, a Hermes cron or a requested sequence), a loop reads the files that exist and never requires another loop to have run, and nothing decides what runs next; a sequence stops at the first failure or unanswered ask ([[2026-11-28 Kitchen Repo Docs Snapshot#Architecture Layers]]).
+- The kitchen POC removed its implement driver (Coordinator, implementer and MR-agent roles, board) on 2026-11-02 ([[2026-11-14 Stage 3 Factory Design#Open decisions and checks]]; [[2026-11-28 Kitchen Repo Docs Snapshot#KITCHEN-8 Implementation Loop]]). Work on a slice starts by hand with `wt new` and `jira start`, and any future driver imports the loops while nothing imports it ([[2026-11-28 Kitchen Repo Docs Snapshot#Architecture Layers]]; [[2026-11-28 Kitchen Repo Docs Snapshot#Loops and Skills]]).
+- Factory POC (Stage 3 design, 2026-11-14): no factory-wide assumption about small models; each loop decides how its agents split and orchestrate the work ([[2026-11-14 Stage 3 Factory Design#Vocabulary]]), and an experiment overlay can change one agent's skills, so a benchmark can settle questions such as skill length ([[2026-11-22 Factory Project Docs Snapshot#Improvement and benchmarks]]).
+- Factory POC (as of 2026-11-22): only the code dispatcher picks the next loop, from routes in `factory.yaml`; the implement loop is not built ([[2026-11-22 Factory Project Docs Snapshot#Loops and the chain]]). An LLM coordinator above the dispatcher stays parked until real runs show the need (decision of 2026-11-15, session only).
 
 
 ## Examples
@@ -45,6 +50,7 @@ How several agents work as one team: who delegates, who reviews, how results mer
 - Contract example: a deep-research agent delegates to a separate retriever agent; an intent router picks the path ([[2026-10-08 AI Engineering Disciplines#Example 1: contract management (slide 14)]]).
 - Code-review example: seven reviewers in parallel lanes, with a merge stage that removes duplicates ([[2026-10-08 AI Engineering Disciplines#Example 2: AI code review (slide 15)]]).
 - Osmani's `/ship`: parallel Agent calls in one turn, merge in the main context, GO/NO-GO with a rollback plan ([[2026-11-23 Addy Osmani Agent Skills Repo#Agents (personas) and orchestration]]).
+- [[12-Factor Agents]]: micro agents inside a deterministic DAG; deterministic code runs staging, tests and rollback hand-off, and a small deploy agent handles only the human-in-the-loop steps ([[2025-09-21 12-Factor Agents Repo#Agents as loops, and why the loop fails]]).
 
 ## Related Ideas
 
@@ -58,5 +64,5 @@ How several agents work as one team: who delegates, who reviews, how results mer
 
 ## Open Questions
 
-- Long-session coordinator (pstack) vs fresh typed calls (the vault owner's kitchen POC, as of 2026-10-16): no source compares results.
+- Long-session coordinator (pstack) vs fresh typed calls (the vault owner's kitchen POC, as of 2026-10-16): no source compares results. The kitchen POC dropped its Coordinator on 2026-11-02, so its own trial ended without a comparison ([[2026-11-14 Stage 3 Factory Design#Open decisions and checks]]).
 - Osmani's repo is inconsistent on whether `/review` wraps the code-reviewer persona ([[2026-11-23 Addy Osmani Agent Skills Repo#Agents (personas) and orchestration]]).

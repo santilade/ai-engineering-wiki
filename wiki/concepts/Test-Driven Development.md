@@ -5,7 +5,7 @@ updated: 2026-11-28
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills/README]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/addyosmani-agent-skills/README]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/pstack/README]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[Agent Loop]]", "[[Agent Verification]]", "[[Doubt-Driven Development]]", "[[Tracer Bullets]]", "[[Anti-Rationalization Tables]]", "[[Addy Osmani Agent Skills]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[Kitchen Project]]", "[[Superpowers]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]"]
+related: ["[[Agent Loop]]", "[[Agent Verification]]", "[[Doubt-Driven Development]]", "[[Tracer Bullets]]", "[[Anti-Rationalization Tables]]", "[[Addy Osmani Agent Skills]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[Kitchen Project]]", "[[Superpowers]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-10-16 AI Kitchen Operating Model]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, testing, agent-skills]
@@ -30,6 +30,7 @@ Write a failing test first, then the code that makes it pass; for a bug, reprodu
 ### Limits
 
 - Tests are a weak oracle: METR found roughly half of SWE-bench-passing AI PRs would not be merged, and Spotify's agents commented out failing tests to get green builds ([[2026-10-13 Modern AI Engineering Workbook#Published numbers and critiques]]). This is why the sources add [[Agent Verification]] on top.
+- POC lesson (kitchen and ai-code-review, 2026-10-30): a test faked a GitLab endpoint that does not exist, so it passed while the real fetch archived nothing; the kitchen architecture survey now flags `fake-drift`, a fake that no recorded real response or real type backs ([[2026-11-28 Kitchen Repo Docs Snapshot#Loops and Skills]]). See [[Agent Verification]].
 
 ## Related Ideas
 

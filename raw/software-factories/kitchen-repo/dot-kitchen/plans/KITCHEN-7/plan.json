@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "ticket": "KITCHEN-7",
+  "title": "Run the MR loop from push to the person's review",
+  "problem": "Getting a change from a finished branch to the person's review is manual: push, open the MR, watch CI, fix failed jobs and run rounds with the review bot by hand, with Hermes-only recipes that break kitchen's rules.",
+  "solution": "When asked, the agent runs a push gate and then an MR loop: it pushes only what passes the local checks, opens the MR from data, waits for CI, fixes what it may, runs up to 3 rounds with the review bot and hands over to the person for review, in Hermes or OpenCode.",
+  "acceptance_criteria": [
+    {
+      "id": "AC-1",
+      "behaviour": "When asked, mr create opens one MR from the current branch into develop on GitLab: the title leads with the Jira key (taken from the branch name when the given title lacks it), the token's owner is assignee, squash and remove-source-branch are set, the review bot is reviewer, and the MR opens ready unless --draft is given. It prints the MR's URL; --dry-run prints the title and description and writes nothing",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-2",
+      "behaviour": "mr create renders the description from data: 2 to 4 bullets of what changed, then one line each for Door, Blast radius, Risk score, Acceptance criteria (ids with their tests) and Evidence (the push gate's results). A part with no source, such as Risk score when no plan matches the title key, is left out; there is no Plan line",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-3",
+      "behaviour": "mr status prints the pipeline and its jobs, the bot's verdict on the head commit, the open bot threads, comments from people, and the review and CI-fix rounds used out of their budget (3 and 2), all read from GitLab",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-4",
+      "behaviour": "mr wait --timeout N returns when the pipeline, or the job named, finishes and prints its status, or after N seconds (100 by default) prints still running, with distinct exit codes for passed, failed and still running",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-5",
+      "behaviour": "mr logs <job> prints the failed part of the job's log, from the first failing line to the end, not the whole trace",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-6",
+      "behaviour": "mr reply <thread> posts a reply into a thread; mr resolve <thread> resolves a bot thread and refuses one a person started or replied in",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-7",
+      "behaviour": "mr rerequest re-requests the review bot while keeping every other reviewer on the MR; past 3 review rounds it refuses, prints the stuck reason and writes nothing",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-8",
+      "behaviour": "mr retry <job> retries one job; mr ready adds the person as reviewer and keeps the bot",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-9",
+      "behaviour": "mr push runs the push gate in order (the project's checks, branch rules, commit hygiene, then acr local against the target branch while no MR is open for the branch) and pushes only when they pass, printing one line per check; once an MR is open it skips acr local and says so, since the bot reviews in CI; on a failing check it prints the failing output and does not push",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-10",
+      "behaviour": "The gate refuses a protected branch, a branch not named by gitflow, a branch behind origin/develop (telling the agent to merge it in), a commit message that is not one line or credits an AI, and a diff with a line that looks like a secret",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-11",
+      "behaviour": "mr push refuses past the budgets: 3 runs of one failing check, 3 local review rounds before the MR exists, and once the MR exists, 2 CI-fix rounds counted from GitLab; it prints the stuck reason. When the local review rounds run out with every other check green, it pushes and says so",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-12",
+      "behaviour": "mr check reads the GitLab instance and project facts and verifies them against GitLab read-only (URL, token owner, project, bot user, review job name), printing one line per fact; a missing fact or token names where to set it",
+      "seam": "mr CLI against a fake GitLab"
+    },
+    {
+      "id": "AC-13",
+      "behaviour": "The guard asks the person once on mr create, and lets the other mr commands pass; merging, force-pushing, pushing to or from a protected branch and deleting branches stay blocked",
+      "seam": "Guard rules"
+    },
+    {
+      "id": "AC-14",
+      "behaviour": "The guard blocks an agent revealing a token's value (printenv, env, echo of a token variable, cat, grep or head on a .env file) and lets commands use a token variable, such as curl with a header that reads it",
+      "seam": "Guard rules"
+    },
+    {
+      "id": "AC-15",
+      "behaviour": "jira and mr read tokens from the process environment only; a token present only in kitchen's env file is not used, and the error says to set it in the harness's environment",
+      "seam": "jira CLI against the fake Jira"
+    },
+    {
+      "id": "AC-16",
+      "behaviour": "kitchen setup ships the push gate, MR loop and address-review skills to every harness found, and prints how to keep tokens in the harness's own environment when the variables a skill needs are not set; it never writes a token",
+      "seam": "kitchen setup and doctor on temporary homes"
+    },
+    {
+      "id": "AC-17",
+      "behaviour": "kitchen doctor reports each token variable the kitchen needs as set or missing, never its value, and warns when the Hermes home holds gitlab-mr-creation, gitlab-mr-inspection or its own address-review, naming them to remove; it removes nothing",
+      "seam": "kitchen setup and doctor on temporary homes"
+    },
+    {
+      "id": "AC-18",
+      "behaviour": "Every shipped skill that calls jira or mr names the environment variables it needs",
+      "seam": "Skills package"
+    },
+    {
+      "id": "AC-19",
+      "behaviour": "In the review bot, an MR whose title leads with a Jira key that matches a plan on the target branch (a Sub-task or Story in a plan's jira.json, or a plan's ticket) adds that plan's problem, acceptance criteria and out of scope to the review context; no match adds nothing",
+      "seam": "acr collectors"
+    }
+  ],
+  "test_seams": [
+    {
+      "name": "mr CLI against a fake GitLab",
+      "where": "tests, a fake GitLab server like the fake Jira, a temporary repo whose remote is a local bare repo, stub check and acr commands on PATH",
+      "new": true,
+      "why": "Every mr command and the gate are observable as GitLab requests, pushes to the bare remote and printed lines"
+    },
+    {
+      "name": "Guard rules",
+      "where": "the guard's evaluate on tool calls",
+      "new": false,
+      "why": "Policy is pure functions already tested without a shell"
+    },
+    {
+      "name": "kitchen setup and doctor on temporary homes",
+      "where": "kitchen setup and doctor with a temporary home",
+      "new": false,
+      "why": "Shipped skills, warnings and printed hints are what the person sees"
+    },
+    {
+      "name": "Skills package",
+      "where": "the packaged skills",
+      "new": false,
+      "why": "Skill text is package data; its shape is already checked there"
+    },
+    {
+      "name": "jira CLI against the fake Jira",
+      "where": "the jira CLI with the fake Jira",
+      "new": false,
+      "why": "Where tokens are read from shows as which requests are made or which error is printed"
+    },
+    {
+      "name": "acr collectors",
+      "where": "the ai-code-review repository's collector tests",
+      "new": false,
+      "why": "The review context a collector adds is its observable output"
+    }
+  ],
+  "implementation_decisions": [
+    "A new mr program (console script mr) in its own package beside jira, standard library only: a GitLab client over API v4 with the token in the PRIVATE-TOKEN header, numeric project ids resolved once, and an empty or wrong token reported as such even though GitLab answers 404.",
+    "Commands: push, create, status, wait, logs, reply, rerequest, retry, resolve, ready, check. Each prints one line per change and exits non-zero on the first failure. The CLI does the mechanical steps and enforces the limits; the skills do triage, fixes, decline wording, step order (re-request before push) and the stop decision.",
+    "GitLab facts follow the Jira shape: an instance file under kitchen's config folder (URL, bot user, review job name, the bot's note markers) and a gitlab block in KITCHEN.md for the project (instance, project path, target branch, the push gate's check commands). A packaged example template documents the keys.",
+    "The push gate's checks are commands listed in KITCHEN.md (for kitchen: the tests and pre-commit); branch rules, commit hygiene and acr local are built in. Local counts (runs per failing check, local review rounds) live in an untracked file inside the repository's git folder, keyed by branch and head commit; they are not GitLab facts. Rounds on the MR are counted from GitLab: review rounds are bot reviews per head commit, CI-fix rounds are pipelines pushed after a failed one.",
+    "Order: the push gate runs first, then the MR loop. Every push runs the project's checks, branch rules and commit hygiene, before the MR and between every round of the MR loop, and CI runs the tests and pre-commit again. The review bot runs at most 3 times locally (acr local) before the MR is created and at most 3 times in CI once it exists; mr push skips acr local when GitLab has an open MR for the branch.",
+    "Branch behind origin/develop: the gate refuses and the skill merges origin/develop in, never rebases. Push is a plain git push from the CLI; no force.",
+    "mr create renders the description from: the commits since develop (what changed, written by the skill and passed in), the plan matched by the title key (Door, Risk score, ACs with their tests), GitNexus impact on the changed symbols (Blast radius) and the last gate run (Evidence). The template lives in the mr package.",
+    "The bot's verdict and review rounds are read from its MR note (markers <!-- ai-code-review --> and <!-- opencode-review -->) and its job; exactly where the pass verdict lives is confirmed against GitLab while building.",
+    "Re-request is the reviewer_ids PUT pair (without the bot, then with it) carrying every other current reviewer; the skill calls it before pushing.",
+    "Guard: a new rule for mr asks on mr create and allows the rest; existing merge, force-push, protected and branch-delete rules apply unchanged. A new rule blocks revealing token values: env and printenv, echo or printf of a variable whose name ends in TOKEN, PAT, SECRET or PASSWORD or is in KITCHEN.md requires_env, and reading any .env file with cat, less, head, tail, grep or source.",
+    "Tokens: jira and mr read JIRA_PERSONAL_TOKEN, CONFLUENCE_PERSONAL_TOKEN and GITLAB_TOKEN from the process environment only; kitchen's env file keeps non-secret settings (URLs, instance names). Setup and doctor name the variables and where each harness keeps them; how OpenCode passes its environment to tools is confirmed while building.",
+    "Skills: push-gate (runs mr push, fixes failures, re-runs within the limits, reports), mr-loop (push gate, create, wait, fix failed jobs as decided, review rounds with address-review, re-request, resolve bot threads, ready, one session line per step, hand-off report in the session), and address-review moved in from the Hermes home with its triage rules, using mr reply and mr resolve and keeping the stage-only default and copy-paste fallback for a review the person pastes.",
+    "Waiting: mr wait is bounded (100 s by default) so it fits OpenCode's default bash timeout; the skill repeats it, and in Hermes may run it in a background terminal with notify for long waits.",
+    "The MR loop changes nothing in Jira.",
+    "ai-code-review: a new collector reads the Jira key leading the MR title, looks for a matching plan under .kitchen/plans on the target branch and adds a context block with the plan's problem, acceptance criteria and out of scope. It is built on a feature branch of that repository and merged separately from the kitchen work."
+  ],
+  "testing_decisions": {
+    "good_test": "Run the real commands. For mr, assert on the requests the fake GitLab recorded (method, path, body, order), the refs in the bare remote and the printed lines; for the guard, on the verdict for a tool call; for setup and doctor, on printed lines and files in the temporary home. Never on internal helpers",
+    "modules": [
+      "mr CLI",
+      "Policy rules",
+      "kitchen setup",
+      "kitchen doctor",
+      "jira CLI",
+      "Skills",
+      "acr collectors"
+    ],
+    "prior_art": [
+      "the fake Jira and tests/test_jira_cli.py",
+      "test_atlassian_reads_pass_and_writes_ask",
+      "test_guard_keeps_approval_for_people",
+      "tests/test_setup_plans.py",
+      "tests/test_skills.py"
+    ]
+  },
+  "touched_modules": [
+    "Policy rules",
+    "KITCHEN.md loader",
+    "kitchen setup",
+    "kitchen doctor",
+    "Hermes config",
+    "OpenCode plugin"
+  ],
+  "risk": {
+    "reversibility": {
+      "score": 2,
+      "why": "Pushes, MRs, thread replies and reviewer changes are visible to the team at once under the person's name; nothing is merged or force-pushed, and a wrong MR is closed by hand"
+    },
+    "entanglement": {
+      "score": 3,
+      "why": "Depends on the GitLab instance, the review bot's notes, gate and artifacts, acr local outside CI, two harnesses' ways of waiting and passing the environment, and a second repository"
+    },
+    "impact": {
+      "score": 2,
+      "why": "Touches every MR the person asks the agent to open; local work is unaffected and the person still reviews and merges"
+    }
+  },
+  "out_of_scope": [
+    "Merging the MR, or any merge, force-push or branch deletion",
+    "Moving the Jira Sub-task at work start or any Jira change from the MR loop: it belongs to the dispatch loop",
+    "Notifications outside the session, such as hermes send",
+    "Release and deploy jobs, and changing CI configuration",
+    "Answering or acting on people's comments on the MR",
+    "The explain deck and the plan's approval state as push gate checks",
+    "Retiring ai-code-review-tooling and aihub-cicd-standard from the Hermes home",
+    "Waits that outlive the session (cron or an outside scheduler)",
+    "Deleting the person's Hermes skills: doctor names them, the person removes them"
+  ],
+  "open_questions": [],
+  "adrs": [],
+  "notes": "Decisions are the 13 closed nodes of the KITCHEN-7 map; research is in the map's research folder. New components, not yet on the canonical map: the mr CLI, the GitLab facts file and the push-gate, mr-loop and address-review skills; the jira CLI is not on it either. The map gains their nodes when the code lands. To confirm while building: where the bot's pass verdict lives, acr local packaging outside CI, and how OpenCode passes its environment to tools. The ai-code-review collector is built and merged in that repository on its own branch. This plan is local kitchen work; the Coordinator slices it."
+}

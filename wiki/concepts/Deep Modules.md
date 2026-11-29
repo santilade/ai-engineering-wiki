@@ -5,7 +5,7 @@ updated: 2026-11-28
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills/README]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]"]
-related: ["[[Ubiquitous Language]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[2026-11-27 Matt Pocock Skills Repo]]"]
+related: ["[[Ubiquitous Language]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[2026-11-27 Matt Pocock Skills Repo]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, software-design, agent-skills]

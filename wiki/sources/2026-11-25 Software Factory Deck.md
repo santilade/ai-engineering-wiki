@@ -5,7 +5,7 @@ updated: 2026-11-28
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/Software Factory.pptx]]"]
-related: ["[[Software Factory]]", "[[Factory Project]]", "[[poteto]]", "[[Addy Osmani]]", "[[Matt Pocock]]", "[[Warp]]", "[[pstack]]", "[[Open WebUI]]", "[[Agent Loop]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Retrospective Loop]]", "[[Run Record]]", "[[Factory Benchmarks]]", "[[Agent Evaluation]]", "[[Progressive Autonomy]]", "[[Spec-Driven Development]]", "[[Cursor]]", "[[Factory Engineering]]", "[[Harness Engineering]]", "[[Inner Loop and Outer Loop]]", "[[OpenCode]]", "[[Project Readiness]]", "[[Zach Lloyd]]"]
+related: ["[[Software Factory]]", "[[Factory Project]]", "[[poteto]]", "[[Addy Osmani]]", "[[Matt Pocock]]", "[[Warp]]", "[[pstack]]", "[[Open WebUI]]", "[[Agent Loop]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Retrospective Loop]]", "[[Run Record]]", "[[Factory Benchmarks]]", "[[Agent Evaluation]]", "[[Progressive Autonomy]]", "[[Spec-Driven Development]]", "[[Cursor]]", "[[Factory Engineering]]", "[[Harness Engineering]]", "[[Inner Loop and Outer Loop]]", "[[OpenCode]]", "[[Project Readiness]]", "[[Zach Lloyd]]", "[[LiteLLM]]", "[[Skill Libraries Compared]]", "[[2026-11-28 Factory Dashboard Design]]", "[[One-Way and Two-Way Doors]]", "[[Context Engineering]]", "[[Assistance vs Automation]]", "[[Matt Pocock Skills]]", "[[TypeSafe AI]]", "[[Addy Osmani Agent Skills]]", "[[Kitchen Project]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, poc, factory-architecture, agent-loops, agent-evaluation, build-vs-buy]

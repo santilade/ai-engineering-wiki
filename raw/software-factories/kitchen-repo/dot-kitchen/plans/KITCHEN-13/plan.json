@@ -1,0 +1,265 @@
+{
+  "version": 2,
+  "ticket": "KITCHEN-13",
+  "title": "Build presentations as editable PowerPoint decks",
+  "problem": "Presentations are hand-coded HTML slides. The person cannot edit them in PowerPoint, and they do not use the company template. Slides carry too much text, and they come back with overflowing text and invented facts that the person finds only by reading each slide.",
+  "solution": "A presentation skill researches the topic and grills the person on audience, purpose and main message. The person approves a slide map before the agent writes any slide. A slides command keeps the presentation as one record and checks it against hard limits and the writing rules. It renders an editable PowerPoint file on the person's slide template, with native or image diagrams, build steps and speaker notes. The person edits text in PowerPoint, and pull reads those edits back before the next render.",
+  "acceptance_criteria": [
+    {
+      "id": "AC-1",
+      "behaviour": "The Loomis slide template ships with kitchen, and slides uses it when no other template is set. slides template records a .potx or .pptx file as the person's slide template, which wins over the one that ships. slides layouts prints each layout name with its placeholders. For a .thmx file, slides template stops and tells the person to save it once as .potx in PowerPoint",
+      "seam": "slides CLI on a temporary directory"
+    },
+    {
+      "id": "AC-2",
+      "behaviour": "slides init <slug> writes .kitchen/slides/<slug>/deck.json, the diagrams folder and a .gitignore for rendered files, and prints one line per file written",
+      "seam": "slides CLI on a temporary directory"
+    },
+    {
+      "id": "AC-3",
+      "behaviour": "slides map prints the slide map grouped by section with slide ranges (Introduction: slides 1-2). For each slide it prints the message, layout, device and build steps. It fails when a slide has no message, no layout, or a layout the template does not have",
+      "seam": "slides CLI on a temporary directory"
+    },
+    {
+      "id": "AC-4",
+      "behaviour": "slides validate fails on each hard limit and names the slide and the limit. The limits: at most 70 visible words and one device on a slide, at most 5 build steps, each build step names an element, each section has a divider slide, and no font size under 12 pt",
+      "seam": "slides CLI on a temporary directory"
+    },
+    {
+      "id": "AC-5",
+      "behaviour": "slides validate prints the writing advice on titles, body text and speaker notes as warn lines that never fail. The advice covers one grammar for titles, sentence length, passive voice, plain words, the ontology's words, and notes outside 30 to 120 words",
+      "seam": "slides CLI on a temporary directory"
+    },
+    {
+      "id": "AC-6",
+      "behaviour": "slides render writes a .pptx from deck.json. Each slide uses its named layout from the slide template, and text fills the layout's placeholders. Speaker notes go in the notes pane, slide numbers come from the master's number field, and each section starts with its divider slide",
+      "seam": "slides CLI on a temporary directory"
+    },
+    {
+      "id": "AC-7",
+      "behaviour": "A native diagram renders as named PowerPoint shapes and connectors with arrowheads, a legend, and only the slide template's theme colours",
+      "seam": "slides CLI on a temporary directory"
+    },
+    {
+      "id": "AC-8",
+      "behaviour": "An image diagram renders from its SVG source as an SVG picture with a PNG fallback, sized to its placeholder. Each element marked with a build step becomes its own layer at the same position",
+      "seam": "slides CLI on a temporary directory"
+    },
+    {
+      "id": "AC-9",
+      "behaviour": "A slide with build steps gets one on-click Appear or Fade entrance per step, in the order of the slide map. Its speaker notes carry one Click line per step",
+      "seam": "slides CLI on a temporary directory"
+    },
+    {
+      "id": "AC-10",
+      "behaviour": "slides render refuses when the person changed the .pptx after the last render and no pull followed, and prints the slides pull command to run",
+      "seam": "slides CLI on a temporary directory"
+    },
+    {
+      "id": "AC-11",
+      "behaviour": "slides pull reads the person's edits to text, speaker notes, slide order and slide deletions from the .pptx back into deck.json, and prints one line per change. For a shape it did not render, or a moved shape, it prints a warn line that it does not keep the change",
+      "seam": "slides CLI on a temporary directory"
+    },
+    {
+      "id": "AC-12",
+      "behaviour": "slides check renders each slide to a PNG with LibreOffice for the agent to look at. It fails on text that likely overflows its box, on colours outside the theme, and on diagram text under 12 pt at the size the slide shows it",
+      "seam": "slides CLI on a temporary directory"
+    },
+    {
+      "id": "AC-13",
+      "behaviour": "kitchen doctor reports the slide template, the slides extra (python-pptx), LibreOffice and a headless Chromium as present or missing, and changes nothing",
+      "seam": "kitchen doctor"
+    },
+    {
+      "id": "AC-14",
+      "behaviour": "The presentation skill ships in the package in the agentskills shape and kitchen setup installs it with the other chain skills",
+      "seam": "Skills package"
+    }
+  ],
+  "test_seams": [
+    {
+      "name": "slides CLI on a temporary directory",
+      "where": "the slides command run on a temporary directory with a small slide template built in the test, reading the written .pptx back with python-pptx",
+      "new": true,
+      "why": "Every slides command is observable as printed lines, exit codes and the files it writes, and the .pptx is plain XML a test can read"
+    },
+    {
+      "name": "kitchen doctor",
+      "where": "kitchen doctor on a temporary home with tools present or missing on PATH",
+      "new": false,
+      "why": "Doctor lines are already tested this way"
+    },
+    {
+      "name": "Skills package",
+      "where": "the packaged skills and kitchen setup on a temporary home",
+      "new": false,
+      "why": "Skill text is package data whose shape and shipping are already checked"
+    }
+  ],
+  "implementation_decisions": [
+    {
+      "decision": "A new sibling program, slides, holds the mechanical steps: template, layouts, init, map, validate, render, pull and check. It follows the explain shape: schema, validate, render. The skill holds the judgment; the program counts, renders and refuses.",
+      "pattern": "new",
+      "alternatives": {
+        "designs": [
+          "A new sibling program, slides",
+          "A subcommand of explain, next to explain deck"
+        ],
+        "why": "An explanation is tied to a Jira ticket and a git diff; a presentation has neither, and its own program keeps its optional dependency out of explain"
+      }
+    },
+    {
+      "decision": "deck.json is the source of truth. render always writes the .pptx again from it and records the hash of the file it wrote. pull reads the person's text edits back and updates that hash.",
+      "pattern": "new",
+      "alternatives": {
+        "designs": [
+          "deck.json as the source, the .pptx regenerated, with pull",
+          "The .pptx as the source after the first render, edited in place by the agent"
+        ],
+        "why": "A record can be validated and diffed before render; pull keeps the person's text edits. Chosen by the person"
+      }
+    },
+    {
+      "decision": "The record: {version, title, template, sections[{id, title}], slides[{id, section, layout, title, message, text{placeholder: text or list}, device, diagram?, builds[{step, targets, effect}], notes}]}. render makes the divider slides from sections. The limits are constants in the schema module and nowhere else: 70 words, one device, 5 build steps, 12 pt, notes of 30 to 120 words.",
+      "pattern": "new",
+      "alternatives": {
+        "designs": [
+          "One JSON record per presentation",
+          "One file per slide with a JSON index, as in the Slides artifact"
+        ],
+        "why": "One record matches plan.json and explain.json and makes slide order a list, which pull rewrites in one place"
+      }
+    },
+    {
+      "decision": "python-pptx is an optional extra, kitchen[slides], imported only by the slides program. The core keeps the standard library and PyYAML; slides says which extra to install when it is missing.",
+      "pattern": "new",
+      "alternatives": {
+        "designs": [
+          "python-pptx as an optional extra",
+          "Writing the OOXML package with zipfile and xml.etree"
+        ],
+        "why": "Cloning layouts, filling placeholders and managing part relations by hand is a large amount of code for no gain; the extra keeps every other command free of it"
+      }
+    },
+    {
+      "decision": "The Loomis template ships as package data of the slides module and is the default. slides template accepts a .potx or .pptx and records its path in the chef config. That path wins over the default. For a .thmx it stops and tells the person to open it in PowerPoint and save it as .potx once.",
+      "pattern": "new",
+      "alternatives": {
+        "designs": [
+          "The person saves the .thmx as .potx once",
+          "A script repackages the .thmx into a .potx",
+          "Each person downloads and records the template"
+        ],
+        "why": "The company .thmx has 5 masters, 139 layouts and embedded think-cell objects; repackaging is fragile. Shipping the template saves each person a download and a command; a new template version is a kitchen release"
+      }
+    },
+    {
+      "decision": "A native diagram is a short description of nodes, edges and legend in the slide record. render draws it as shapes and connectors named k:<slide-id>:<node-id>. Colours come from roles (gate, model, code, future) mapped to the theme colours of the slide template.",
+      "pattern": "new",
+      "alternatives": {
+        "designs": [
+          "Native shapes for simple diagrams and SVG for complex ones",
+          "SVG pictures for every diagram"
+        ],
+        "why": "Native shapes stay editable in PowerPoint; SVG covers graphs that need free layout"
+      }
+    },
+    {
+      "decision": "An image diagram is an SVG source in diagrams/ that links one shared stylesheet with the theme colours and Lato. Headless Chromium renders the PNG fallback at three times the placeholder size; the mermaid wrapper already has the lookup that finds it. Mermaid sources go through mermaid-cli first. render splits elements with a data-step attribute into one layer per step.",
+      "pattern": "new",
+      "alternatives": {
+        "designs": [
+          "SVG source rendered by the existing Chromium lookup",
+          "HTML pages screenshotted with playwright-cli"
+        ],
+        "why": "The Chromium lookup is already in the package; an SVG stays sharp and PowerPoint converts it to shapes on request"
+      }
+    },
+    {
+      "decision": "render writes build steps into the slide's p:timing XML. Each step is one on-click group, Appear or Fade only, that targets the named shapes or layers.",
+      "pattern": "new",
+      "alternatives": {
+        "designs": [
+          "Native entrance animations on one slide",
+          "One duplicated slide per step with the Morph transition"
+        ],
+        "why": "One slide keeps slide numbers right and the steps editable in PowerPoint's Animation pane"
+      }
+    },
+    {
+      "decision": "pull matches shapes by their k: names: it reads text, speaker notes, slide order and deleted slides. Positions and shapes the person added are not read back; pull warns about each.",
+      "pattern": "new",
+      "alternatives": {
+        "designs": [
+          "Pull of text, notes and order by shape name",
+          "A full diff of shape geometry back into the record"
+        ],
+        "why": "Text and order map one to one to the record; geometry has no place in it, so the rule is text in PowerPoint, layout through the agent"
+      }
+    },
+    {
+      "decision": "check converts the .pptx to PDF with LibreOffice headless, then to one PNG per slide for the agent to look at. It estimates overflow from a table of Lato character widths in the package. It reads colours and font sizes from the slide XML.",
+      "pattern": "new",
+      "alternatives": {
+        "designs": [
+          "LibreOffice render plus measured estimates",
+          "Only the agent looking at the PNGs"
+        ],
+        "why": "Overflow was the most frequent correction in past sessions; a measured check catches it before the person sees it"
+      }
+    },
+    {
+      "decision": "The presentation skill runs the loop. It researches with the research skill and grills the person with grilling on audience, purpose, main message, focus, tone, metaphor and time slot. It writes the slide map and gets it approved. It writes deck.json and the diagrams, then runs validate, render and check, and looks at each PNG. When a slide stalls it offers several versions on separate slides. It pulls before each change.",
+      "pattern": "Plans use the ontology's words"
+    }
+  ],
+  "testing_decisions": {
+    "good_test": "Run the real slides commands on a temporary directory with a slide template the test builds with python-pptx (named layouts and placeholders). Assert on printed lines, exit codes and the written .pptx read back with python-pptx: layouts used, placeholder text, notes, shape names, the p:timing XML and the SVG picture parts. For pull, edit the .pptx in the test and run pull. Tests that need LibreOffice or Chromium skip when the tool is missing, like the mermaid tests. Never on internal helpers.",
+    "modules": [
+      "slides CLI",
+      "kitchen doctor",
+      "Skills"
+    ],
+    "prior_art": [
+      "tests/test_explain.py",
+      "tests/test_writing.py",
+      "tests/test_skills.py",
+      "tests/test_setup_doctor_env.py"
+    ]
+  },
+  "touched_modules": [
+    "kitchen doctor",
+    "kitchen setup",
+    "mermaid-cli"
+  ],
+  "risk": {
+    "reversibility": {
+      "score": 1,
+      "why": "A new program and local files; nothing is sent anywhere, and a revert removes it"
+    },
+    "entanglement": {
+      "score": 1,
+      "why": "Touches only doctor, the sibling list, the package data and an optional extra; it reuses the Chromium lookup and the writing checks without changing them"
+    },
+    "impact": {
+      "score": 1,
+      "why": "Runs only when the person asks for a presentation; nothing else calls it"
+    }
+  },
+  "out_of_scope": [
+    "claude.ai Slides artifacts and HTML decks",
+    "Duplicated build slides with Morph, motion paths and flying text",
+    "Pulling shape positions, new shapes or new slides the person adds in PowerPoint",
+    "Converting .thmx to .potx by script",
+    "Charts from data and think-cell objects",
+    "Google Slides and PDF handouts",
+    "Changing explain deck"
+  ],
+  "open_questions": [],
+  "adrs": [],
+  "notes": "Decided in chat after a review of 11 past sessions and 4 Slides-artifact decks (65 slides). The lessons behind the limits: median 64 to 130 visible words per slide and up to 216 on the worst; the person reported overflow at least 6 times because the agent never rendered the slides; invented or missing facts; redesigns that dropped information; accepted designs overwritten by full rewrites; hand-typed slide numbers. The person's template is C:\\Users\\santiago.parlade\\Downloads\\261007_Loomis_Template_Theme.thmx: Lato, red CC3333, teal 4D7B80, 16:9, black and grey separator layouts. ASD-STE100 is the agent's writing rule, never slide content. The slides program is a new component, added to the canonical map when built. Terms are in .kitchen/ontology.md on this branch: Presentation, Slide map, Slide message, Device, Native diagram, Image diagram, Build step, Slide template, Pull. The skill runs in Hermes, which has no artifacts.",
+  "red_flags": [
+    "Two ways to change text: in deck.json and in PowerPoint through pull. The render refusal keeps them from diverging silently.",
+    "Hand-synced list: theme colours appear in the native diagram roles and in the SVG stylesheet. render makes both from the theme of the slide template, so nobody types them twice."
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "ticket": "KITCHEN-4",
+  "title": "Show the wayfinder map in the Hermes TUI",
+  "problem": "Seeing where a wayfinder map stands means running plan map in another terminal, and reading a ticket means opening its file.",
+  "solution": "A Hermes TUI widget draws the map as a small graph in a pane on the right of the session, with a details card for the clicked ticket, and a /map overlay with the same graph for the keyboard.",
+  "acceptance_criteria": [
+    {
+      "id": "AC-1",
+      "behaviour": "plan map --json reports version 2 and each ticket's question and answer text",
+      "seam": "plan CLI in a scratch repository"
+    },
+    {
+      "id": "AC-2",
+      "behaviour": "The pane draws every ticket as a numbered node in columns by blocker depth, with lines from each blocker to the tickets it blocks and a symbol per state",
+      "seam": "widget run by node with a fake SDK"
+    },
+    {
+      "id": "AC-3",
+      "behaviour": "Selecting a node shows a card with its title, type, state, blockers, question and answer",
+      "seam": "widget run by node with a fake SDK"
+    },
+    {
+      "id": "AC-4",
+      "behaviour": "The pane header shows the slug, the destination kind and the count of open, claimed and blocked tickets",
+      "seam": "widget run by node with a fake SDK"
+    },
+    {
+      "id": "AC-5",
+      "behaviour": "A map deeper than the pane can draw shows the header and a pointer to /map instead of a broken graph",
+      "seam": "widget run by node with a fake SDK"
+    },
+    {
+      "id": "AC-6",
+      "behaviour": "The /map overlay draws the same graph, moves the selection with the arrow keys, opens the card with enter, switches to the grouped list with tab and closes with q or escape",
+      "seam": "widget run by node with a fake SDK"
+    },
+    {
+      "id": "AC-7",
+      "behaviour": "With no map, or several and no slug, the widget says so and names the maps it found instead of failing",
+      "seam": "widget run by node with a fake SDK"
+    },
+    {
+      "id": "AC-8",
+      "behaviour": "kitchen setup links the widget into the Hermes home and kitchen doctor reports whether it is linked",
+      "seam": "setup plan for a fresh harness home"
+    }
+  ],
+  "test_seams": [
+    {
+      "name": "plan CLI in a scratch repository",
+      "where": "the plan CLI's main entry point in a temporary git repository",
+      "new": false,
+      "why": "The JSON is the widget's only input, and the existing map tests already produce it"
+    },
+    {
+      "name": "widget run by node with a fake SDK",
+      "where": "the widget file's register function, called by node with a stand-in for the Hermes widget SDK and recorded plan map output",
+      "new": true,
+      "why": "The graph, card and keys are pure functions of the JSON and the input; Hermes itself is not needed to check them"
+    },
+    {
+      "name": "setup plan for a fresh harness home",
+      "where": "the setup planner over an empty harness home",
+      "new": false,
+      "why": "The existing setup tests list what it links"
+    }
+  ],
+  "implementation_decisions": [
+    "One widget file registers two apps: map-pane, ambient in the top-right side rail about 40 columns wide, and map, a modal overlay",
+    "The widget gets data only by running plan map --json from the TUI's working directory; it never parses map.md. It re-runs when files under the plan folder change, with a slow fallback poll",
+    "Which map follows the CLI's rules: the plan branch's map, else the only one, else the slug passed to /map or /map-pane",
+    "Layout: column 0 holds tickets with no open blockers, each later column holds tickets whose blockers are all in earlier columns; nodes are the two-digit number with a state symbol and colour; box-drawing lines join a blocker to what it blocks",
+    "The pane selects a node on a mouse click; a first spike confirms clicks reach a side-rail widget. If they do not, /map-pane NN selects the node",
+    "The widget is read-only: claims, closes and new tickets stay with the agent and the plan CLI",
+    "plan map --json version 2 adds question and answer per ticket",
+    "The widget ships in the package next to the skills; kitchen setup links it into the Hermes widgets folder for Hermes only, and doctor checks the link"
+  ],
+  "testing_decisions": {
+    "good_test": "Feed recorded plan map JSON into the widget's apps through the fake SDK and assert on the rendered text, the card and the state after keys; never on internal layout helpers",
+    "modules": [
+      "plan CLI",
+      "kitchen setup"
+    ],
+    "prior_art": [
+      "test_map_text_and_json",
+      "test_setup_ships_the_wayfinder_skills"
+    ]
+  },
+  "touched_modules": [
+    "plan CLI",
+    "kitchen setup",
+    "kitchen doctor",
+    "Hermes config"
+  ],
+  "risk": {
+    "reversibility": {
+      "score": 1,
+      "why": "Deleting the link removes the widget; the JSON change only adds fields"
+    },
+    "entanglement": {
+      "score": 2,
+      "why": "Depends on the Hermes widget SDK, which is not a published API and can change with a Hermes update"
+    },
+    "impact": {
+      "score": 1,
+      "why": "Read-only view; a broken widget is skipped by Hermes and never takes the TUI down"
+    }
+  },
+  "out_of_scope": [
+    "Acting on tickets from the widget",
+    "An OpenCode view",
+    "Loop runner status, waiting questions and plans to approve in the same pane",
+    "Very wide maps in the pane"
+  ],
+  "open_questions": [],
+  "adrs": [],
+  "notes": "The widget is a new component in the Harness homes group of the canonical map; the map gains it when the code lands, since the planning branch only writes planning files."
+}
