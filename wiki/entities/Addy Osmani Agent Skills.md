@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: high
 status: current
 sources: ["[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/addyosmani-agent-skills/README]]", "[[raw/software-factories/Software Factory.pptx]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]"]
 related: ["[[Addy Osmani]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[Superpowers]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[Spec-Driven Development]]", "[[Constraint-Driven Development]]", "[[Doubt-Driven Development]]", "[[Test-Driven Development]]", "[[Anti-Rationalization Tables]]", "[[Agent Orchestration Patterns]]", "[[Code Review Agents]]", "[[Context Engineering]]", "[[Agent Verification]]", "[[Agent Loop]]", "[[Deterministic Agent Guardrails]]", "[[Claude Code]]", "[[Cursor]]", "[[OpenCode]]", "[[2026-11-18 Addy Osmani Agent Skills Philosophies and Tips]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-28 Pocock vs pstack vs Osmani Skill Packs]]", "[[Grilling]]", "[[One-Way and Two-Way Doors]]", "[[Progressive Autonomy]]", "[[Tracer Bullets]]", "[[Skill Libraries Compared]]", "[[2026-11-25 Software Factory Deck]]"]
 supersedes: []
 superseded_by: []
-aliases: [agent-skills, addyosmani/agent-skills, Addy's Agent Skills]
+aliases: [addyosmani/agent-skills, Addy's Agent Skills]
 tags: [software-factories, agent-skills, spec-driven-development, skill-evals]
 ---
 [[Addy Osmani]]'s MIT-licensed pack of lifecycle engineering skills for AI coding agents: 26 skills, 10 slash commands, 5 reviewer personas, 7 checklists, hooks and a three-tier eval framework in CI ([[2026-11-23 Addy Osmani Agent Skills Repo]]). Its starting claim is that agents take the shortest path and skip spec, tests and security review ([[2026-11-18 Addy Osmani Agent Skills Philosophies and Tips#Summary]]).

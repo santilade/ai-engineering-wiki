@@ -1,7 +1,7 @@
 ---
 type: concept
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: high
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/poteto/transcript.txt]]"]
@@ -9,7 +9,7 @@ related: ["[[Software Factory]]", "[[Dark Factory]]", "[[Progressive Autonomy]]"
 supersedes: []
 superseded_by: []
 tags: [software-factories, metaphors, operating-model]
-aliases: [AI Kitchen, Kitchen Metaphor, Chain Restaurant Chef Tiers, Chain Restaurant Chef]
+aliases: [Kitchen Metaphor, Chain Restaurant Chef Tiers, Chain Restaurant Chef]
 ---
 poteto's metaphor for agent engineering that scales output but keeps craft, taste and the chef's name on the plate, offered as a counter to "software factory". The vault owner's AI Kitchen operating model, the plan of the [[Kitchen Project]] proof of concept (POC), takes the name and splits an agent setup into three tiers: chain, restaurant, chef ([[2026-10-13 Michelin Kitchen Not Software Factory#The Michelin Kitchen metaphor]], [[2026-10-16 AI Kitchen Operating Model#Chain, restaurant, chef]]).
 

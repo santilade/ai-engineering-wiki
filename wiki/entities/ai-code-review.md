@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/factory-repo/docs/design]]", "[[raw/software-factories/ai-code-review-repo/README]]", "[[raw/software-factories/ai-code-review-repo/ARCHITECTURE]]"]
-related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Kitchen Project]]", "[[Code Review Agents]]", "[[Sampled Review]]", "[[Factory Project]]", "[[Deterministic Agent Guardrails]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[Agent Evaluation]]", "[[LiteLLM]]", "[[2026-11-20 AI Code Review Repo Docs Snapshot]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-28 Past Session Evidence]]", "[[Context Engineering]]", "[[Harness Engineering]]", "[[Progressive Autonomy]]", "[[Ontology Engineering]]"]
+related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Kitchen Project]]", "[[Code Review Agents]]", "[[Sampled Review]]", "[[Factory Project]]", "[[Deterministic Agent Guardrails]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[Agent Evaluation]]", "[[LiteLLM]]", "[[2026-11-20 AI Code Review Repo Docs Snapshot]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-28 Past Session Evidence]]", "[[Context Engineering]]", "[[Harness Engineering]]", "[[Progressive Autonomy]]", "[[Ontology Engineering]]", "[[Agent Verification]]", "[[Factory Benchmarks]]", "[[Retrospective Loop]]", "[[OpenCode]]"]
 supersedes: []
 superseded_by: ["[[2026-11-28 Kitchen Repo Docs Snapshot#Loops and Skills]]"]
 tags: [software-factories, poc, tool, code-review]

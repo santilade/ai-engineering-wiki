@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: high
 status: current
 sources: ["[[raw/software-factories/dashboard_design.html]]", "[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/factory-repo/docs/design]]", "[[raw/software-factories/factory-repo/docs/build-spec]]", "[[raw/software-factories/factory-repo/docs/demo]]", "[[raw/software-factories/factory-repo/docs/todo]]", "[[raw/software-factories/Software Factory.pptx]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]"]
-related: ["[[Agent Verification]]", "[[Gardening Loops]]", "[[Sampled Review]]", "[[Progressive Autonomy]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Software Factory]]", "[[Inner Loop and Outer Loop]]", "[[Factory Project]]", "[[Kitchen Project]]", "[[poteto]]", "[[2026-11-28 Factory Dashboard Design]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[2026-11-25 Software Factory Deck]]", "[[2026-11-28 Poteto Slop Into Gold Talk]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-18 Addy Osmani Agent Skills Philosophies and Tips]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[Retrospective Loop]]"]
+related: ["[[Agent Verification]]", "[[Gardening Loops]]", "[[Sampled Review]]", "[[Progressive Autonomy]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Software Factory]]", "[[Inner Loop and Outer Loop]]", "[[Factory Project]]", "[[Kitchen Project]]", "[[poteto]]", "[[2026-11-28 Factory Dashboard Design]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[2026-11-25 Software Factory Deck]]", "[[2026-11-28 Poteto Slop Into Gold Talk]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-18 Addy Osmani Agent Skills Philosophies and Tips]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[Retrospective Loop]]", "[[Agent Evaluation]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, onboarding, codebase-quality]

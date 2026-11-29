@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills/README]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
-related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Grilling]]", "[[Deep Modules]]", "[[Spec-Driven Development]]", "[[Context Engineering]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[One-Way and Two-Way Doors]]", "[[2026-11-27 Matt Pocock Skills Repo]]", "[[Ontology Engineering]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-20 AI Code Review Repo Docs Snapshot]]", "[[2026-11-14 Stage 3 Factory Design]]"]
+related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Grilling]]", "[[Deep Modules]]", "[[Spec-Driven Development]]", "[[Context Engineering]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[One-Way and Two-Way Doors]]", "[[2026-11-27 Matt Pocock Skills Repo]]", "[[Ontology Engineering]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-20 AI Code Review Repo Docs Snapshot]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[Kitchen Project]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, domain-driven-design, agent-skills]

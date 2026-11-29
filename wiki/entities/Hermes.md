@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/kitchen-repo/docs/harnesses]]", "[[raw/software-factories/kitchen-repo/README]]"]
-related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Kitchen Project]]", "[[OpenCode]]", "[[Honcho]]", "[[Claude Code]]", "[[Michelin Kitchen]]", "[[Deterministic Agent Guardrails]]", "[[Retrospective Loop]]", "[[Factory Project]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[Harness Engineering]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-28 Past Session Evidence]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[Pathfinder]]", "[[Agent Gateway]]", "[[Agent Skills]]"]
+related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Kitchen Project]]", "[[OpenCode]]", "[[Honcho]]", "[[Claude Code]]", "[[Michelin Kitchen]]", "[[Deterministic Agent Guardrails]]", "[[Retrospective Loop]]", "[[Factory Project]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[Harness Engineering]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-28 Past Session Evidence]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[Pathfinder]]", "[[Agent Gateway]]", "[[Agent Skills]]", "[[Skill Evals]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, tool, agent-harness]

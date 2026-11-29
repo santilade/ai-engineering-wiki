@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: high
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/factory-repo/docs/design]]", "[[raw/software-factories/factory-repo/docs/todo]]", "[[raw/software-factories/factory-repo/docs/build-spec]]", "[[raw/software-factories/Software Factory.pptx]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/addyosmani-agent-skills/README]]"]
-related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Hermes]]", "[[Kitchen Project]]", "[[Factory Project]]", "[[Claude Code]]", "[[Cursor]]", "[[Addy Osmani Agent Skills]]", "[[Anti-Rationalization Tables]]", "[[Agent Skills]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[2026-11-25 Software Factory Deck]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[Harness Engineering]]", "[[Michelin Kitchen]]", "[[2026-11-20 AI Code Review Repo Docs Snapshot]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[ai-code-review]]"]
+related: ["[[2026-11-28 Confirmed Past Session Conclusions]]", "[[Hermes]]", "[[Kitchen Project]]", "[[Factory Project]]", "[[Claude Code]]", "[[Cursor]]", "[[Addy Osmani Agent Skills]]", "[[Anti-Rationalization Tables]]", "[[Agent Skills]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[2026-11-25 Software Factory Deck]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[Harness Engineering]]", "[[Michelin Kitchen]]", "[[2026-11-20 AI Code Review Repo Docs Snapshot]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[ai-code-review]]", "[[Pathfinder]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, tool, agent-harness, coding-agent]

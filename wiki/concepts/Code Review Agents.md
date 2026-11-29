@@ -1,7 +1,7 @@
 ---
 type: concept
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills/README]]", "[[raw/software-factories/repos/pstack/README]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/addyosmani-agent-skills/README]]", "[[raw/software-factories/AI Engineering Disciplines.pptx]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/factory-repo/docs/design]]", "[[raw/assets/software-factories/warp/Screenshot 2026-11-12 at 23.19.00.png]]", "[[raw/assets/software-factories/warp/Screenshot 2026-11-12 at 23.19.33.png]]", "[[raw/assets/software-factories/warp/Screenshot 2026-11-12 at 23.25.19.png]]", "[[raw/assets/software-factories/warp/Screenshot 2026-11-12 at 23.25.55.png]]", "[[raw/software-factories/poteto/transcript.txt]]"]
@@ -9,7 +9,7 @@ related: ["[[Agent Verification]]", "[[Agent Evaluation]]", "[[Sampled Review]]"
 supersedes: []
 superseded_by: ["[[2026-11-28 Kitchen Repo Docs Snapshot#Loops and Skills]]"]
 tags: [software-factories, code-review, agents]
-aliases: [Multi-Model Review, AI Code Review, Review Bot, reviewer personas, cross-model review]
+aliases: [Multi-Model Review, Review Bot, reviewer personas, cross-model review]
 ---
 Agents that review merge requests or diffs, usually in a fresh context and on a different model from the author. The sources agree that the reviewer must be independent of the author; they differ on how much review is still needed once verification and guardrails are strong.
 

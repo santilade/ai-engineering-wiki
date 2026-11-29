@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: high
 status: current
 sources: ["[[raw/software-factories/stage-3-factory-design]]", "[[raw/software-factories/factory-repo/docs/design]]", "[[raw/software-factories/factory-repo/docs/interfaces]]", "[[raw/software-factories/factory-repo/docs/build-spec]]", "[[raw/software-factories/factory-repo/docs/dashboard-and-chat]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-kitchen-operating-model]]", "[[raw/software-factories/warp/transcript.txt]]", "[[raw/assets/software-factories/warp/Screenshot 2026-11-12 at 23.30.07.png]]"]
-related: ["[[Software Factory]]", "[[Factory Benchmarks]]", "[[Run Record]]", "[[Agent Loop]]", "[[Harness Engineering]]", "[[Factory Project]]", "[[Kitchen Project]]", "[[LiteLLM]]", "[[Warp Factories]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-28 Warp Cloud Software Factories Talk]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-28 Past Session Evidence]]", "[[Hermes]]"]
+related: ["[[Software Factory]]", "[[Factory Benchmarks]]", "[[Run Record]]", "[[Agent Loop]]", "[[Harness Engineering]]", "[[Factory Project]]", "[[Kitchen Project]]", "[[LiteLLM]]", "[[Warp Factories]]", "[[2026-11-14 Stage 3 Factory Design]]", "[[2026-11-22 Factory Project Docs Snapshot]]", "[[2026-10-16 AI Kitchen Operating Model]]", "[[2026-11-28 Warp Cloud Software Factories Talk]]", "[[2026-11-28 Kitchen Repo Docs Snapshot]]", "[[2026-11-28 Past Session Evidence]]", "[[Hermes]]", "[[Claude Code]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, security, mcp, infrastructure]
