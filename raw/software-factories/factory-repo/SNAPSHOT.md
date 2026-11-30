@@ -1,1 +1,0 @@
-Documentation files copied on 2026-11-28 from the local factory repository (/home/santilade/projects/factory) at commit fb24c34 (2026-11-22), with uncommitted dashboard changes in the working tree. Code, contracts and .env are not copied.

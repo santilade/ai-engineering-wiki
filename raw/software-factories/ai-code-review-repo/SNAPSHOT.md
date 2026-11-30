@@ -1,1 +1,0 @@
-Documentation copied on 2026-11-28 from the local ai-code-review repository (/home/santilade/projects/ai-code-review), commit 3cd6770 (2026-11-20), clean working tree. Copied: every tracked markdown file (README, ARCHITECTURE, MAINTAINERS, agent definitions, eval case READMEs). Code is not copied. ai-code-review is a proof of concept.
