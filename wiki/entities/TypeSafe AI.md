@@ -1,0 +1,33 @@
+---
+type: entity
+created: 2026-11-30
+updated: 2026-11-30
+confidence: low
+status: current
+sources: ["[[raw/software-factories/jev]]"]
+related: ["[[Diego Almeida]]", "[[Assistance vs Automation]]", "[[Doing the Right Task]]", "[[Smart Software]]", "[[Semantic Dependent Typing]]", "[[AI Slop]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, reliability, automation]
+aliases: [Jev]
+---
+
+TypeSafe AI is the AI company whose logo is on the slides of the talk "I Love You So Jev Much" by [[Diego Almeida]]. It ships a model or product the transcript calls "Jev", optimized for reliable, machine-native intelligence for automation rather than for human-in-the-loop assistance ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
+
+## Details
+
+- The slides carry the "TypeSafe AI" logo; the product name "Jev" (also "Jevolution", "jeving") comes from an auto-generated transcript ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
+- "Jev" is optimized for "reliable intelligence": instead of "Einstein 95% of the time, but Mr. Bean 5% of the time", it aims for extreme narrow reliability so the smarts are there every time. The speaker says this does not show up on benchmarks ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
+- The speaker calls it "a foundation for smart software" and says its adoption was a surprise "ChatGPT moment for developers" ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]). See [[Smart Software]].
+- The team says it rethinks AI from first principles for "machine native AI" instead of RLHF-trained assistance ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]). See [[Assistance vs Automation]].
+- The company has raised money and wants to fund "software research" ideas, such as [[Semantic Dependent Typing]], where a "Jev-like" model could run inside a lint checker; it lacks operations help ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
+- A "stop Gen AI" baseball bat prop appears; stopping slop is a theme of the talk ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]). See [[AI Slop]].
+
+## Relationships
+
+- Speaker: [[Diego Almeida]]. Ideas: [[Assistance vs Automation]], [[Doing the Right Task]], [[Smart Software]], [[Semantic Dependent Typing]].
+
+## Open Questions
+
+- "Jev" may be a transcription error for the real product name ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
+- The talk gives no numbers or method for the reliability claim ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).

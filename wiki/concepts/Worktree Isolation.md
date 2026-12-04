@@ -1,0 +1,44 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]"]
+related: ["[[Orca]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Agent Sandboxing]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Superpowers]]", "[[OpenAI]]", "[[Claude Code]]", "[[Agent Verification]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2025-06-12 Don't Build Multi-Agents]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, llm-agents, git, multi-agent]
+aliases: [Git Worktrees for Agents, Parallel Worktrees, Git Worktree, Worktrees]
+---
+
+Worktree isolation runs each agent task in its own git worktree: a separate on-disk checkout on its own branch, so parallel agents do not touch each other's files ([[2026-11-30 Orca Repo]]). It is the common way coding-agent setups make parallel work safe, but it is not a security sandbox ([[2026-11-30 Orca Repo]]).
+
+## Explanation
+
+- [[Orca]]: "every task gets its own on-disk copy of the repo via git worktree. This is what makes parallel agents safe: they never step on each other's files" ([[2026-11-30 Orca Repo]]).
+- Orca's model: a repo base ref (usually `origin/main`), a per-worktree start-from ref, its own branch and agent terminals; deleting a worktree removes the directory and the branch ([[2026-11-30 Orca Repo]]).
+- New worktrees lack gitignored state. Orca restores it through shared paths: `worktree.sharedDirectories` in `orca.yaml` (linked) and `.worktreeinclude` (copied, for example `.env`) ([[2026-11-30 Orca Repo]]).
+- Limit: "A worktree is an isolated checkout, not a security sandbox: the agent can still access files and network resources available to its process." For stronger isolation Orca offers a disposable VM, sandbox or container per worktree ([[2026-11-30 Orca Repo]]).
+- Orca's orchestration rule: workers that edit the same files at once need separate workspaces ([[2026-11-30 Orca Repo]]).
+- [[pstack]] principle "Separate Before Serializing Shared State": give each agent its own worktree, file or key, because "Instructions are not concurrency control" ([[2026-11-26 pstack Repository Snapshot]]). "Parallel agents in one worktree" is one of its 14 named pitfalls ([[2026-11-26 pstack Repository Snapshot]]).
+
+## Examples
+
+- Racing: Orca sends one prompt to three agents in three worktrees and the user picks the winner ([[2026-11-30 Orca Repo]]); pstack's `/arena` runs candidates on the same brief in separate worktrees ([[2026-11-26 pstack Repository Snapshot]]).
+- pstack's overnight contract includes a fresh worktree, and its PR playbook starts from a worktree off trunk ([[2026-11-26 pstack Repository Snapshot]]). Its Claude Code adapter maps Cursor's cloud environment to `isolation: "worktree"` ([[2026-11-26 pstack Repository Snapshot]]).
+- [[Matt Pocock Skills]]: `implement-spec` runs a fresh implementer subagent per ticket in its own worktree and merges each into an integration branch ([[2026-11-27 Matt Pocock Skills Repository]]). Its docs warn that worktrees can silently skip tests that need gitignored material ([[2026-11-27 Matt Pocock Skills Repository]]).
+- [[Addy Osmani Agent Skills]]: `git-workflow-and-versioning` covers worktrees for parallel agents ([[2026-11-18 Agent Skills Philosophies and Tips]]); [[Superpowers]] also uses worktrees ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- [[OpenAI]]'s harness-engineering team boots the app per git worktree, with an ephemeral per-worktree observability stack so the agent can reproduce bugs and validate fixes ([[2026-02-11 OpenAI Harness Engineering]]).
+- [[Claude Code]] auto memory is per repository and shared across worktrees ([[2026-11-30 Memory Engineering Research]]).
+- The Modern AI Engineering Workbook puts fresh-context implementation with worktree isolation in week 3 of building a skills repo, before any swarm ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+## Related Ideas
+
+- [[Orchestration Engineering]]: worktrees are how orchestrators give parallel writers separate state ([[2026-11-30 Orca Repo]]).
+- [[Agent Sandboxing]]: the stronger isolation a worktree does not give ([[2026-11-30 Orca Repo]]).
+- [[Multi-Agent Systems]]: Cognition's 2025 warning is that parallel subagents cannot see each other's work and make conflicting choices ([[2025-06-12 Don't Build Multi-Agents]]). Inference: worktrees stop file conflicts, not conflicting design decisions.
+
+## Open Questions
+
+- Gitignored state: Orca copies or links it into each worktree; Pocock's docs warn tests can silently skip without it ([[2026-11-30 Orca Repo]]; [[2026-11-27 Matt Pocock Skills Repository]]). No source gives a general fix.

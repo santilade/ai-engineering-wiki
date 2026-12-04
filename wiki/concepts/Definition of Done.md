@@ -1,0 +1,43 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/fission-ai-openspec]]"]
+related: ["[[Addy Osmani Agent Skills]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Constraint-Driven Development]]", "[[Anti-Rationalization Tables]]", "[[Loop Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Long-Running Agents]]", "[[OpenSpec]]", "[[pstack]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-29 OpenSpec Repo]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, agent-skills, agent-verification]
+aliases: [DoD]
+---
+
+A Definition of Done (DoD) is a fixed, project-wide checklist that every change must clear, separate from the acceptance criteria of one task. In agent loops, the definition of "done" is also one of the rules that decide when the agent may stop ([[2026-11-23 Addy Osmani Agent Skills Repo]], [[2026-11-30 Loop Engineering Research]]).
+
+## Explanation
+
+- Acceptance criteria are per task, vary per item and answer "Did we build this thing?". The DoD applies to every increment, is fixed and reused, and answers "Is it ready?". A task is done only when both are met ([[2026-11-23 Addy Osmani Agent Skills Repo]], [[2026-11-18 Agent Skills Philosophies and Tips]]).
+- Addy Osmani's DoD has five groups: Correctness, Quality, Integration, Documentation, Ship-readiness ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- Application: Correctness and Quality per task, Integration and Documentation per feature, the full list per release ([[2026-11-18 Agent Skills Philosophies and Tips]]).
+- "A Definition of Done that is renegotiated every sprint is not a Definition of Done." ([[2026-11-23 Addy Osmani Agent Skills Repo]])
+- In [[Loop Engineering]], the definition of "done" is one of the rules that end the act-observe-adjust cycle, next to hard caps and per-cycle feedback ([[2026-11-30 Loop Engineering Research]]).
+
+## Examples
+
+- Addy Osmani's items: verified at runtime, "not just compiled or typechecked"; new tests fail without the change and pass with it; docs describe the current state "in timeless language, not the change history"; a human reviewed before merge or deploy ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- Red flags: "It's done, I just haven't run it yet"; a different bar under deadline pressure ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- Claude Code docs: for "When it's done" the deterministic options are "Tests, typecheck, a Stop hook, CI" ([[2026-11-30 Validation Engineering Research]]).
+- Loop stop signals: a completion token the model must emit (Ralph's `--completion-promise "DONE"`); LangChain's `PreCompletionChecklistMiddleware` forces a verification pass against the task spec before exit ([[2026-11-30 Loop Engineering Research]]).
+- pstack's overnight contract needs a finish condition: "a duration is not a finish condition"; a vague finish condition and reporting success off a green build are named pitfalls ([[2026-11-26 pstack Repository Snapshot]]).
+- OpenSpec reviewers check the delta specs to ask whether "done" is defined correctly, before reading the code diff ([[2026-11-29 OpenSpec Repo]]).
+
+## Related Ideas
+
+- [[Agent Verification]]: the DoD item "verified at runtime" is what verification provides ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- [[Constraint-Driven Development]]: writes the numeric part of "ready to ship" as checks; the DoD is the broader checklist ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- [[Spec-Driven Development]] supplies the acceptance criteria that sit next to the DoD ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- [[Deterministic Agent Guardrails]]: a Stop hook turns part of the DoD into a check the agent cannot skip ([[2026-11-30 Validation Engineering Research]]).
+
+## Open Questions
+
+- Who decides "done", code or a model? Anthropic ranks LLM-as-judge as the least robust check; Cursor uses a judge agent to decide whether to continue ([[2026-11-30 Loop Engineering Research]]).

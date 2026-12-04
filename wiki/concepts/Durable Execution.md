@@ -1,0 +1,40 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]"]
+related: ["[[Graph Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Claude Code]]", "[[Loop Engineering]]", "[[Long-Running Agents]]", "[[Memory Engineering]]", "[[Human-in-the-Loop]]", "[[Model Context Protocol]]", "[[LangChain]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, graph-engineering, agent-runtime]
+aliases: [Checkpointing, Durable Agents]
+---
+
+Durable execution saves an agent run's state at each node or step, so a crash resumes the run instead of restarting it from zero. In 2025-2026 it became a main selling point of agent graph runtimes ([[2026-11-30 Graph Engineering Research]]).
+
+## Explanation
+
+- Save state at each node or superstep so a crash resumes, not restarts ([[2026-11-30 Graph Engineering Research]]).
+- On Temporal, only workflow code must be deterministic; LLM calls and tool calls run as "Activities"; after a crash the event history replays, so the agent does not ask the LLM again for decisions already made ([[2026-11-30 Graph Engineering Research]]).
+- Temporal writes the agent loop as a `while` loop in the workflow: each turn calls an LLM activity to choose the next action, then a tool activity. "The loop structure stays fixed while the LLM's choices vary." Multi-step plans can run each step as a child workflow ([[2026-11-30 Graph Engineering Research]]).
+- The case for it: a plain loop's state is a message blob with no typed snapshot, and without checkpoints a crash restarts from zero ([[2026-11-30 Graph Engineering Research]]).
+- Checkpoints and event histories are durable run state, which links this idea to [[Memory Engineering]] ([[2026-11-30 Graph Engineering Research]]).
+
+## Examples
+
+- [[LangGraph]] 1.0 (2025-10-22) focuses on the runtime: durable state, built-in persistence and a human-in-the-loop pause ([[2026-11-30 Graph Engineering Research]]).
+- [[Microsoft Agent Framework]] 1.0 (2026-04-03) runs workflows in "supersteps" with a sync barrier and checkpoints at superstep boundaries ([[2026-11-30 Graph Engineering Research]]).
+- [[Claude Code]] dynamic workflows save progress, so a stopped job resumes ([[2026-11-30 Graph Engineering Research]]).
+- The [[Model Context Protocol]] Tasks feature (experimental in the 2025-11-25 spec, later an extension) supports long-running "call now, fetch later" tool calls ([[2026-11-30 Tool Engineering Research]]) ([[2026-11-30 Orchestration Engineering Research]]).
+
+## Related Ideas
+
+- [[Graph Engineering]]: durable execution is a runtime property of graphs; a [[Human-in-the-Loop]] pause needs saved state to resume ([[2026-11-30 Graph Engineering Research]]).
+- [[Long-Running Agents]]: Inference: progress files, feature lists and git commits are an agent-written form of checkpointing, used when the runtime does not provide one.
+- [[Loop Engineering]]: Temporal keeps the loop structure fixed in code while the model chooses each step ([[2026-11-30 Graph Engineering Research]]).
+
+## Open Questions
+
+- Determinism dispute: [[LangChain]] argues Temporal's determinism forces workarounds (worker versioning, patching) for non-deterministic LLM behaviour; Temporal answers that only orchestration code must be deterministic. Both are vendors; no neutral comparison is cited ([[2026-11-30 Graph Engineering Research]]).

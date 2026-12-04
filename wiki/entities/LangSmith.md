@@ -1,0 +1,32 @@
+---
+type: entity
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/web/langgraph-workflows-and-agents]]"]
+related: ["[[LangChain]]", "[[LangGraph]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[LangChain Deep Agents]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, evaluation, observability, tools]
+aliases: []
+---
+
+LangSmith is [[LangChain]]'s tracing, observability and evaluation platform ([[2026-11-30 LangGraph Workflows and Agents]]) ([[2026-11-30 Evaluation Engineering Research]]). In the sources it appears as the default tracer for LangGraph agents and as a reference for the offline vs online eval split ([[2026-11-30 Evaluation Engineering Research]]).
+
+## Details
+
+- Recommended for tracing [[LangGraph]] workflow and agent patterns ([[2026-11-30 LangGraph Workflows and Agents]]).
+- LangChain recommends tracing token usage first (with LangSmith) and having evaluation to test whether a context engineering change helps ([[2025-07-02 LangChain Context Engineering for Agents]]).
+- A LangSmith Dataset can store episodic memory (examples) ([[2026-11-30 LangChain Memory Overview]]).
+- Splits offline evals (curated datasets with reference outputs, before deploy) from online evals (live production traces, no references); online evals find issues, which become offline test cases ([[2026-11-30 Evaluation Engineering Research]]).
+- Online evaluators can be filtered and sampled (for example 10% of traces) with a weekly cost cap ([[2026-11-30 Evaluation Engineering Research]]).
+- Supports few-shot [[LLM-as-Judge]] calibration from human corrections ([[2026-11-30 Evaluation Engineering Research]]).
+- A 2026 governance paper (secondary) lists LangSmith with online evals, next to Datadog ([[2026-11-30 Evaluation Engineering Research]]).
+- Anthropic's eval guide lists it among eval frameworks with Harbor, Braintrust, Langfuse and Arize Phoenix/AX, noting that frameworks are only as good as the tasks run through them ([[2026-01-09 Demystifying Evals for AI Agents]]).
+- Matt Pocock's software-factory skill lists it as one LLM-tracing option for factory observability, with Langfuse, Phoenix and Braintrust ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+## Relationships
+
+- Product of [[LangChain]]; traces [[LangGraph]] agents.
+- Tool for [[Evaluation Engineering]] (offline and online evals) and [[LLM-as-Judge]] calibration.

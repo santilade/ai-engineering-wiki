@@ -1,0 +1,34 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]"]
+related: ["[[Simon Willison]]", "[[Agents Rule of Two]]", "[[Prompt Injection]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Model Context Protocol]]", "[[Tool Poisoning]]", "[[Context Engineering]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[Context Failure Modes]]", "[[Tool Engineering]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, agent-security, harness-engineering]
+aliases: []
+---
+
+The lethal trifecta is [[Simon Willison]]'s rule (2025-06-16) that an agent with private data, untrusted content and a way to communicate externally can be made to send that data to an attacker. The only reliable defense is to remove one of the three legs, not to write a better prompt ([[2026-11-30 Prompt Engineering Research]], [[2026-11-30 Harness Engineering Research]]).
+
+## Explanation
+
+- The three legs: access to private data, exposure to untrusted content, and the ability to communicate externally ([[2026-11-30 Prompt Engineering Research]]).
+- [[Prompt Injection]] mixes trusted and untrusted text in one context, so the prompt is not a security boundary; the defense is architectural ([[2026-11-30 Prompt Engineering Research]]).
+- The easiest leg to remove is usually the exfiltration path ([[2026-11-30 Harness Engineering Research]]).
+- Willison on filter products: catching "95% of attacks" is "very much a failing grade" in security terms ([[2026-11-30 Harness Engineering Research]]).
+
+## Examples
+
+- [[Model Context Protocol]] "encourages users to mix and match tools from different sources" (Willison), which can put all three legs in one agent ([[2026-11-30 Tool Engineering Research]]).
+- [[Context Engineering]] decides exposure: untrusted content placed in the same context window as private data is one of the context failure modes ([[2026-11-30 Context Engineering Research]]).
+- Meta's browsing-assistant configuration removes the private-data leg with a sandbox that holds no session data (see [[Agents Rule of Two]]) ([[2026-11-30 Harness Engineering Research]]).
+
+## Related Ideas
+
+- [[Agents Rule of Two]]: Meta's generalization (2025-10-31). The trifecta names three data-flow legs for exfiltration; the Rule of Two widens the third leg to "change state or communicate externally" and turns the rule into allowed session configurations ([[2026-11-30 Harness Engineering Research]]).
+- [[Agent Sandboxing]] and egress proxies are the usual way to cut the exfiltration leg ([[2026-11-30 Harness Engineering Research]]).
+- [[Tool Poisoning]] is one route for untrusted content to enter through tool descriptions and outputs ([[2026-11-30 Tool Engineering Research]]).

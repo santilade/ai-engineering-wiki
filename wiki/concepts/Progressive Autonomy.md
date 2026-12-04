@@ -1,0 +1,50 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]"]
+related: ["[[Trust Ladder]]", "[[Software Factory]]", "[[Dark Factory]]", "[[Michelin Kitchen]]", "[[Sampled Review]]", "[[One-Way and Two-Way Doors]]", "[[Agent Verification]]", "[[Human-in-the-Loop]]", "[[Inner Loop and Outer Loop]]", "[[Long-Running Agents]]", "[[Decision Log]]", "[[poteto]]", "[[Matt Pocock]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Grok Bot]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Helios vs Warp Factories]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, coding-agents, autonomy]
+aliases: [Start Slow, Throttled Autonomy, Earn the Trust Before the Loop]
+---
+
+Granting agents more unattended autonomy step by step, each step earned by safeguards that let the agent work without a human checking. Sources describe it as a personal climb ([[poteto]]), as throttled triggers in a factory ([[Matt Pocock]]), and as preconditions before a loop runs alone ([[pstack]]).
+
+## Explanation
+
+### poteto's climb
+
+- Six rungs: 1 to 2 sharpen the knives (skills and lint from repeated interventions and transcripts); 3 give the agent hands and eyes (verification, hill climbing); 4 constrain the environment; 5 connect the outer and inner loops; 6 step away (autopilot, morning sampling) ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Rungs one and two still route every result through the human; rung three, verification, is where the agent first sees its own work, and everything above compounds on it ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Each rung is earned by removing the human as "meat proxy" between the agent and reality (DevTools, Slack, the running app) ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Timeline in 2026: Jan to Feb side project after burnout at Meta; March joins Cursor; April verification skill; spring to summer Dune and strict lint; summer outer and inner loops connected; then full autopilot; early October the 2,500-PR talk ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- The unlock question: "how do I get to the point where my agent can merge its own code?" ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- poteto took six months to reach shipping thousands of PRs, many while asleep; [[Grok Bot]] now auto-merges its fuzzing fix PRs ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+
+### Pocock's throttle
+
+- Software factory "start slow": add one automated trigger at a time, throttled (one bug report in ten, a clock once a day), with human review on every PR; open the throttle as the brakes earn trust; cap every loop at a few tries before a human ([[2026-11-27 Matt Pocock Skills Repository]]).
+- The rework task labels a PR for a human after a set number of fails; fix runs never chain and always get human review ([[2026-11-27 Matt Pocock Skills Repository]]).
+- In the skill-pack talk, Pocock calls Addy Osmani's `/build auto` (approve the plan once, then autonomous tasks that still use TDD, commit separately and stop on failure) "the right way to do autonomy", and describes Osmani's adoption guide as a gradual, verification-first rollout on an existing codebase ([[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]).
+
+### pstack's preconditions
+
+- "Earn the trust before the loop": you did the task once by hand; the agent has your tools and signals; every stage proves its work and can stop the line; repeated failures became tools or checks. "Until then, run it while you watch" ([[2026-11-26 pstack Repository Snapshot]]).
+- Overnight contract: goal, finish condition, permissions, fresh worktree, `/loop until done`, escape hatch; "a duration is not a finish condition" ([[2026-11-26 pstack Repository Snapshot]]).
+- Autonomous run playbook: never relax the predicate; a plateau means pivot, not stop ([[2026-11-26 pstack Repository Snapshot]]).
+
+## Related Ideas
+
+- [[Trust Ladder]] is about where to fix mistakes (architecture over prose); Progressive Autonomy is about when to give the agent more freedom. The Michelin report calls poteto's six-rung climb "the trust ladder", so the same phrase names both ideas in different sources ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- [[Human-in-the-Loop]] covers the review points that are removed one by one; [[Sampled Review]] is the top rung for code review.
+- [[One-Way and Two-Way Doors]] limit how far autonomy goes: irreversible actions still pause.
+- [[Dark Factory]] is the end point; [[Michelin Kitchen]] maps the climb to a cook's career.
+- [[Long-Running Agents]] and the overnight contract cover the mechanics of the last rung.
+
+## Open Questions
+
+- poteto's rung order puts verification at rung 3 before constraining the environment at rung 4; the Trust Ladder puts architecture and deterministic checks before verification. The two orders answer different questions, but the sources do not reconcile them ([[2026-10-13 Michelin Kitchen Not Software Factory]]; [[2026-11-30 poteto Talk Turning Slop Into Gold]]).

@@ -1,0 +1,58 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
+related: ["[[Self-Improvement Loop]]", "[[Encode Lessons in Structure]]", "[[Trust Ladder]]", "[[Deterministic Agent Guardrails]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[Agent Instruction Files]]", "[[Code Review Agents]]", "[[Error Analysis]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[Gardening Loops]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Superpowers]]", "[[Shopify River]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Matt Pocock]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, agent-skills, harness-engineering]
+aliases: [Retro, Retrospective, Mining Transcripts, Session Retro]
+---
+
+Reading past agent sessions for moments of correction, classifying each lesson, and routing it to a durable home (lint or hook, skill, instruction file, gotcha) so the next run is better. Tools in [[Matt Pocock Skills]] and [[pstack]] propose changes and wait for a human to approve them.
+
+## Explanation
+
+- Routing: lint or hook for mechanical rules, skill for procedures, CLAUDE.md or a rule for facts, a gotchas section for one-offs; skills should shrink as models improve (Tan) ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Mine your transcripts (Pocock's tip, endorsed by poteto): find where you corrected the agent and ask an agent to propose lint rules or skills ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Observed-failure bar: Pocock's `SCOPE.md` allows no skill edits for hypothetical failures and keeps `.out-of-scope/` records; Pocock cautions against auto-updating memory loops ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[Superpowers]]' RED-first rule: "If the control doesn't exhibit the failure, there is nothing to fix" ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Jesse Vincent mined 2,249 memory files and found "Only one or two needed real improvements" ([[2026-10-13 Modern AI Engineering Workbook]]).
+- No tool turns transcripts into skills end to end; Claude Code `/run-skill-generator` is scoped to run recipes ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+## Examples
+
+### Pocock
+
+- `retro` suggests environment changes, not code changes, in categories: navigation, automated checks, coding standards, global AGENTS.md, tool economy, no-ops, information access; presented most severe first ([[2026-11-27 Matt Pocock Skills Repository]]).
+- It loads `writing-for-agents` on every run for that skill's definitions (no-op, good skill); it runs in the session it looks back on, before clearing; after a bug fix it asks what would have prevented the bug ([[2026-11-27 Matt Pocock Skills Repository]]).
+- It only proposes; nothing changes until the user picks a candidate ([[2026-11-27 Matt Pocock Skills Repository]]).
+- `chief-of-staff` runs retro on about one in five subagent sessions, failures first, and acts on the findings itself ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Software-factory retro task: triggered by a merged PR (throttled to one in ten), it reads the PR, ticket, reviews and run logs and proposes changes to the factory's own instructions as a PR ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+### pstack and poteto
+
+- `/reflect` reads the transcript, keeps lessons that will hold in six months and change a future agent's work, sorts proposals into Accepted, Rejected and Backlog, and waits for approval; "One weird session is an anecdote, not a rule" ([[2026-11-26 pstack Repository Snapshot]]).
+- `/correct` changes the repo so a mistake class cannot return; `/reflect` improves skills from one session ([[2026-11-26 pstack Repository Snapshot]]).
+- `/automate-me` mines 2 to 4 weeks of transcripts in parallel slices; patterns seen in 2+ slices are high-confidence ([[2026-11-26 pstack Repository Snapshot]]).
+- Bugbot triage reference accumulates learned dismissal patterns with confidence levels candidate, recurring and strong ([[2026-11-26 pstack Repository Snapshot]]).
+- poteto's earlier brainmaxxing set: `ruminate` (extracts conversations from `~/.claude/projects/`), `reflect` (three reviewers, a synthesizer, a Backlog for structural fixes), `correct`, `automate-me`, `recall` ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+### Others
+
+- [[Shopify River]]: patterns from 59,918 public sessions feed back into skills, prompts and AGENTS.md ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+## Related Ideas
+
+- [[Self-Improvement Loop]] (Warp) automates the same idea at factory scale: agents cluster scorer failures across all runs and open PRs against the factory definition. The Retrospective Loop starts from human corrections in one session or a batch of transcripts and keeps a human choosing.
+- [[Encode Lessons in Structure]] says the lesson should land in structure, not prose; [[Trust Ladder]] ranks the homes (architecture, then checks, then prose). A retro is how lessons are found; those pages say where they go.
+- [[Error Analysis]] is the eval-side counterpart: read traces, cluster failures, then fix.
+- [[Gardening Loops]] mine the codebase; retros mine the transcripts.
+- [[Memory Engineering]]: Pocock's warning against auto-updating memory loops is the line between a retro and self-editing memory.
+
+## Open Questions
+
+- Who applies the lesson: Pocock's `retro` and pstack's `/reflect` only propose, while `chief-of-staff` acts on findings itself ([[2026-11-27 Matt Pocock Skills Repository]]; [[2026-11-26 pstack Repository Snapshot]]).

@@ -1,0 +1,72 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/web/hamel-ai-evals-faq]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/web/anthropic-multi-agent-research-system]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]"]
+related: ["[[Harness Engineering]]", "[[Encode Lessons in Structure]]", "[[Build the Lever]]", "[[Constraint-Driven Development]]", "[[Guides and Sensors]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Loop Engineering]]", "[[Tool Engineering]]", "[[Retrospective Loop]]", "[[Trust Ladder]]", "[[Organic Architecture]]", "[[AI Slop]]", "[[Dune Framework]]", "[[Grok Bot]]", "[[Software Factory]]", "[[Claude Code]]", "[[Spotify Honk]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2024-12-19 Building Effective Agents]]", "[[poteto]]", "[[Agent Instruction Files]]", "[[Anti-Rationalization Tables]]", "[[Reward Hacking]]", "[[Definition of Done]]", "[[Source-Driven Development]]", "[[Deep Modules]]", "[[Evaluation Engineering]]", "[[Ratchet]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, harness-engineering, agent-verification]
+aliases: [Guardrails, Harness Hooks, Stop Hooks, Custom Linters, Structural Tests, Lint Rules for Agents, Automated Checks]
+---
+
+Deterministic agent guardrails are code-enforced checks and limits around an agent (lint rules, types, dependency rules, hooks, deny rules, CI gates, proxies) that hold whatever the model decides. Sources from vendor docs to practitioner skill packs agree: if a rule must hold every time, enforce it in the harness, not in a prompt or instruction file ([[2026-11-30 Validation Engineering Research]], [[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+
+## Explanation
+
+- Claude Code docs split controls into "probabilistic" (prompt, CLAUDE.md) and "deterministic" (hooks, deny rules): "If something has to happen every time, make it a hook, a deny rule, or a managed setting. CLAUDE.md is for guidelines." ([[2026-11-30 Validation Engineering Research]])
+- Only some hooks are deterministic: `prompt` and `agent` hooks ask another model; "For real enforcement, use a `command`, `http`, or `mcp_tool` hook" ([[2026-11-30 Validation Engineering Research]]).
+- A `PreToolUse` hook can deny a tool call; "The hook can deny the call, but staying silent doesn't approve it." ([[2026-11-30 Harness Engineering Research]])
+- Instructions alone fail: Replit's agent was told about a code freeze and still deleted production data; the real fix was automatic dev/prod database separation. Two major Anthropic incidents leaked data through permitted paths that the model layer could not detect ([[2026-11-30 Harness Engineering Research]]).
+- "A mistake the agent keeps making is cheaper to forbid than to explain." Matt Pocock adds: what the agent reliably gets wrong should be made impossible in the environment, which keeps the instruction set small ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- poteto: deterministic checks beat AGENTS.md lines because they are "far more reproducible" and can be trusted more ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- OpenAI: "enforce invariants, not implementations"; custom lint messages carry remediation instructions into the agent's context ([[2026-02-11 OpenAI Harness Engineering]]).
+- Inference: the deck's harness guardrails (token budget, timeouts, full action log) are the infrastructure-level counterpart of the code-level checks on this page ([[2026-11-03 AI Engineering Disciplines Deck]]).
+
+### Two meanings of "guardrail"
+
+- In production LLM apps, guardrails are inline, fast, deterministic checks in the request path (regex, block-lists, schema validators, light classifiers) for clear-cut failures such as PII or malformed JSON; they can redact, refuse or regenerate. Evaluators run afterwards and do not block ([[2026-09-18 AI Evals FAQ]]).
+- In coding-agent sources, guardrails are lint rules, types, hooks and CI gates on the code the agent writes ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-11-26 pstack Repository Snapshot]]).
+- Anthropic's parallelization pattern uses a separate model instance to screen for guardrails ([[2024-12-19 Building Effective Agents]]); production multi-agent research pairs model adaptability with deterministic safeguards such as retry logic and checkpoints ([[2025-06-13 How We Built Our Multi-Agent Research System]]).
+
+## Examples
+
+### Hooks
+
+- Stop hook: exit code 2 sends Claude back to work with stderr as the reason (for example `pnpm tsc --noEmit 1>&2 || exit 2`); after eight blocked stops in a row the harness overrides ([[2026-11-30 Validation Engineering Research]]). The cap is `CLAUDE_CODE_STOP_HOOK_BLOCK_CAP`; hooks should check `stop_hook_active` ([[2026-11-30 Loop Engineering Research]]).
+- Agent-team hooks `TaskCompleted` and `TeammateIdle` can reject completion and send feedback ([[2026-11-30 Orchestration Engineering Research]]).
+- [[Spotify Honk]] runs verifiers through Claude Code's Stop hook before a PR opens, and later separated the agent runtime from the verification runtime (a service that wraps CI), which it calls a critical decision ([[2026-11-30 Validation Engineering Research]]).
+- Matt Pocock's `git-guardrails-claude-code`: a `PreToolUse` hook that blocks `git push`, `reset --hard`, `clean -f`, `branch -D`, `checkout .` and `restore .`. Known issues: bypass via `git -C <dir> push`, and it fails open when `jq` is missing ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Addy Osmani's `simplify-ignore` hook replaces protected blocks with `BLOCK_<hash>` placeholders on `Read`, so the model never sees them, and restores them after `Edit`/`Write` and on `Stop` ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+
+### Lint, types and structure
+
+- [[Grok Bot]] on the [[Dune Framework]] bans React `useEffect` in product code, because "anything that requires nuance to use well often leads to slop"; the problem is "categorically eliminated" from review ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- Directory structure as context: top-level Electron renderer and main directories, with cross-imports banned by a dependency-graph analyzer and lint rules ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- Grok Bot bans about 99% of code comments: they go stale, humans skip them, they give agents an escape hatch, and they cannot be enforced. pstack's `/no-comments` offers to encode a claimed constraint ("do not remove") as a type, test or lint ([[2026-11-30 poteto Talk Turning Slop Into Gold]], [[2026-11-26 pstack Repository Snapshot]]).
+- OpenAI enforces a fixed layer order (Types, Config, Repo, Service, Runtime, UI; Providers for cross-cutting concerns) with custom linters and structural tests ([[2026-02-11 OpenAI Harness Engineering]]).
+- pstack `/correct`: design the repo assuming every contributor is an agent that "sees only the files it opened, copies the nearest example, and takes the shortest path that compiles"; if a pattern is already common, fail only when a change adds more; prove each new check fails on a real past mistake; exceptions go on the line with a reason, an expiry and human approval ([[2026-11-26 pstack Repository Snapshot]]).
+- Start with a lint rule that stops new occurrences of an anti-pattern, then clean up the old ones ([[2026-11-30 poteto Talk Turning Slop Into Gold]]). Pocock's [[Ratchet|ratchet]] task does the same: a stricter rule applies to passing files with an exception list, and a daily run removes one file from the list ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Pocock's `setup-ts-deep-modules` folds dependency-cruiser boundary rules into the umbrella check command, proven by pass/fail/pass ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+### CI and scripted gates
+
+- Addy Osmani's agent-skills runs constraint checks as package scripts (`check:fast`, `check:task`, `check:full`) wired to post-edit hooks and CI, so they run without an agent; a floor-guard script checks the diff for suppressions, stubs, skipped tests and weakening of `CONSTRAINTS.md`, exiting 0, 1 or 2 ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- "CI/CD is the enforcement mechanism for every other skill": gates run lint, types, unit, build, integration, e2e, security audit, bundle size; "No gate can be skipped" ([[2026-11-18 Agent Skills Philosophies and Tips]]).
+- Pocock's `retro`: a repo with no pre-commit hook and no CI job running lint, typecheck and tests is itself a finding: "an un-linted repo is a standing missed opportunity" ([[2026-11-27 Matt Pocock Skills Repository]]).
+- In Pocock's software-factory description, the brakes include "deterministic gates (types, lint, tests) that every run must pass"; the repo says the harness, not skills, should stop infinite subagent loops ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+## Related Ideas
+
+- [[Encode Lessons in Structure]] is the habit (turn each repeated mistake into structure); guardrails are the structures it produces ([[2026-10-13 Michelin Kitchen Not Software Factory]], [[2026-11-26 pstack Repository Snapshot]]).
+- [[Build the Lever]] scripts the mechanical part of a workflow as a tool the agent uses; guardrails block or reject output. Both come from poteto's split between determinism and judgement ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- [[Constraint-Driven Development]] writes the quality bar as numbers and the commands that check them ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- [[Guides and Sensors]]: guardrails are computational controls in Böckeler's terms ([[2026-11-30 Harness Engineering Research]]).
+- [[Agent Permissions]] and [[Agent Sandboxing]] are the safety-side guardrails; this page is mostly about steering-side guardrails ([[2026-11-30 Harness Engineering Research]]).
+- [[Validation Engineering]] and [[Agent Verification]]: guardrails are the run-time checks; verification adds evidence that the change does what was asked ([[2026-11-30 Validation Engineering Research]]).
+
+## Open Questions
+
+- Guardrail scripts can be wrong too: Pocock's git hook has known bypasses and fails open ([[2026-11-27 Matt Pocock Skills Repository]]); custom proxy and allowlist code had the flaws in Anthropic's sandboxes ([[2026-11-30 Harness Engineering Research]]).

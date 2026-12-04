@@ -1,0 +1,63 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]"]
+related: ["[[Andrej Karpathy]]", "[[Retrieval-Augmented Generation]]", "[[Obsidian]]", "[[qmd]]", "[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[Agent Instruction Files]]", "[[Context Engineering]]", "[[Progressive Disclosure]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Memory Engineering Research]]"]
+supersedes: []
+superseded_by: []
+tags: [llm-wiki, knowledge-management, llm, software-factories]
+aliases: [LLM Wiki Pattern, Karpathy LLM Wiki, Agent Wiki]
+---
+
+A pattern from [[Andrej Karpathy]] in which an LLM agent builds and maintains a persistent, linked markdown wiki between the user and the raw sources, so knowledge is compiled once and kept current instead of re-derived at every query ([[2026-11-28 LLM Wiki Pattern]]). [[Matt Pocock]]'s chief-of-staff skill uses the same pattern as agent memory ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+## Explanation
+
+- Origin: Karpathy's "idea file", a GitHub gist meant to be pasted into an LLM agent (Claude Code, Codex) so it builds a concrete setup with the user. It stays abstract on purpose ([[2026-11-28 LLM Wiki Pattern]]).
+- An alternative to [[Retrieval-Augmented Generation]]: RAG retrieves raw chunks and re-derives the answer at every query; the LLM Wiki compiles knowledge once into linked pages ([[2026-11-28 LLM Wiki Pattern]]).
+- Roles: the user curates sources and asks questions; the LLM summarizes, cross-references, files and keeps the books. The user rarely writes the wiki ([[2026-11-28 LLM Wiki Pattern]]).
+- Analogy: [[Obsidian]] is the IDE, the LLM is the programmer, the wiki is the codebase ([[2026-11-28 LLM Wiki Pattern]]).
+- Why it works: people abandon wikis because maintenance grows faster than value, and an LLM makes maintenance nearly free ([[2026-11-28 LLM Wiki Pattern]]).
+- Karpathy links it to Vannevar Bush's Memex (1945), a personal store of documents with associative trails ([[2026-11-28 LLM Wiki Pattern]]).
+
+### Three layers
+
+1. Raw sources: immutable; the LLM reads them and never edits them. ([[2026-11-28 LLM Wiki Pattern]])
+2. The wiki: LLM-owned markdown pages (summaries, entities, concepts, syntheses). ([[2026-11-28 LLM Wiki Pattern]])
+3. The schema: an instruction file such as CLAUDE.md or AGENTS.md (see [[Agent Instruction Files]]) that defines structure, conventions and workflows; the user and the LLM evolve it together. ([[2026-11-28 LLM Wiki Pattern]])
+
+([[2026-11-28 LLM Wiki Pattern]])
+
+### Three operations
+
+- Ingest: write a summary page, update every related entity and concept page, update the index and append to the log. One source can touch 10 to 15 pages ([[2026-11-28 LLM Wiki Pattern]]).
+- Query: read the index, open the relevant pages, answer with citations, and file good answers back so exploration compounds ([[2026-11-28 LLM Wiki Pattern]]).
+- Lint: a periodic check for contradictions, stale claims, orphan pages, missing pages and missing cross-references ([[2026-11-28 LLM Wiki Pattern]]).
+
+### Index, log and tools
+
+- `index.md` lists every page with a one-line summary and works without embedding RAG up to about 100 sources and hundreds of pages. `log.md` is an append-only record with a greppable line prefix ([[2026-11-28 LLM Wiki Pattern]]).
+- The wiki is a git repository of markdown, so history and branching come free ([[2026-11-28 LLM Wiki Pattern]]).
+- [[qmd]] is recommended once the wiki outgrows its index ([[2026-11-28 LLM Wiki Pattern]]).
+
+## Examples
+
+- Pocock's chief-of-staff skill keeps its memory in a wiki: an `index.md` with one line per page, one page per thing (decision, recurring problem, subsystem, user preference), sources cited and never copied or edited. It uses the same three operations, and it looks for a shared wiki that the user or other agents already keep before creating its own ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Pocock adds "write history, not the present": date every claim, cite the commit a code claim was true at, never write a bare "currently", and supersede rather than overwrite ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Anthropic's memory research counts linked wikis as "memory representations". On a ~350,000-file corpus, wiki plus search reached 61% of graded criteria vs 53% for search alone, saving ~20,000 tokens per question; on legal multi-document questions the wiki scored 87% vs 73% for search, with no clear gain on single-document tasks ([[2026-11-30 Memory Engineering Research]]).
+- Failure modes from the same research: several agents writing to one page lose facts (one writer per page fixed this), and one wiki grew to 1.77x its source corpus with unlinked pages ([[2026-11-30 Memory Engineering Research]]).
+- Inference: this vault follows the pattern (a CLAUDE.md schema, `raw/`, `wiki/`, `index.md`, `log.md`).
+
+## Related Ideas
+
+- [[Memory Engineering]]: an LLM Wiki is long-term memory with curated representations on top of the raw sources ([[2026-11-30 Memory Engineering Research]]).
+- [[Offline Memory Consolidation]]: over 128 "dreaming" sessions, Anthropic's wiki-only accuracy rose from 13% to 48% ([[2026-11-30 Memory Engineering Research]]). Inference: lint is the human-triggered version of this maintenance pass.
+- [[Context Engineering]]: the index acts as a short entry point the agent reads before opening pages, a form of [[Progressive Disclosure]]. Inference.
+
+## Open Questions
+
+- The vault's notes are a secondary summary of the gist; its publication date and exact wording are not in the vault ([[2026-11-28 LLM Wiki Pattern]]).
+- At what size does the index stop working? Karpathy's notes say about 100 sources ([[2026-11-28 LLM Wiki Pattern]]); Anthropic's results suggest wiki plus search beats search at much larger scale ([[2026-11-30 Memory Engineering Research]]).

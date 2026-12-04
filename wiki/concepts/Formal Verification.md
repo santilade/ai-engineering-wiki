@@ -1,0 +1,40 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]"]
+related: ["[[TLA+]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Trust Ladder]]", "[[pstack]]", "[[poteto]]", "[[Grok Bot]]", "[[Cindy Sridharan]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[One-Way and Two-Way Doors]]", "[[Semantic Dependent Typing]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, verification]
+aliases: [Model Checking, Automated Reasoning]
+---
+
+Formal verification checks that a property holds in every case within a stated scope (every step order in a model, every input up to a bound), unlike tests that check chosen cases ([[2026-11-26 pstack Repository Snapshot]]). In agent work it appears in two places: as a layer that coding agents write to find races and state bugs tests rarely reach ([[2026-11-30 poteto Talk Turning Slop Into Gold]]), and as a run-time rule check on model answers ([[2026-11-30 Validation Engineering Research]]).
+
+## Explanation
+
+- poteto's inverse [[Trust Ladder|trust pyramid]] puts runtime and formal verification in the layer after the widest one (code, lint rules, types, tests) and before prose: they find bugs, check properties and invariants, and check whether the agent understood the goals and intent ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- poteto: none of these techniques are new; they were too expensive before, and agents cut the cost ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- Cindy Sridharan's chart of testing techniques lists formal verification next to fuzz, property-based and mutation testing in pre-production ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- pstack `/create-formal-verification-skill`: choose the strongest target (a promise whose break harms users and that tests rarely reach); let the question pick the tool (model checker, proof assistant, SMT verifier; [[TLA+]] by default for ordering questions; generated-input testing if no verifier exists for the language); show each property failing on a broken variant ("a check you've never seen fail proves nothing"); never weaken a property to pass; record covered code and a sync commit ([[2026-11-26 pstack Repository Snapshot]]).
+- pstack `/maintain-formal-verification-skill`: after merges and refactors, classify each check as in sync, updated, bug or blocked; a stale pass "looks like a proof" and is the dangerous case ([[2026-11-26 pstack Repository Snapshot]]).
+- pstack `/statechart` turns a TLA+ model into a Mermaid chart in the reader's words for PMs and designers, marks rule-breaking states and gives the shortest path to each; each bug path is replayed against real code before hand-off ([[2026-11-26 pstack Repository Snapshot]]).
+
+## Examples
+
+- Grok Bot uses TLA+ to model-check major user flows (notifications across devices and platforms) and Lean to prove algorithms, for example that a custom virtualization library has no flicker or jitter; it found "quite a few bugs" but is "not a silver bullet", "another layer" ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- Formal models also help reason about how the product should work and whether agents understood intent ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- Property-based UI testing with the Bombadil library caught a few UI bugs ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- Grok Bot code review has shrunk to looking at verification artifacts, formal verification among them ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- Run-time rule checks: AWS Automated Reasoning checks in Bedrock Guardrails (GA August 2025) translate natural-language rules into a formal policy, check each answer, and use an invalid result to rewrite it; AWS claims "up to 99%" verification accuracy (vendor figure) ([[2026-11-30 Validation Engineering Research]]).
+- The poteto and Matt Pocock conversation predicts agent-oriented languages that merge code and proofs, citing Bend, where proofs used to need a separate language such as Lean or TLA+ ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+
+## Related Ideas
+
+- [[Agent Verification]]: runtime verification proves one change on the running app; formal verification proves a property across all cases in a model. pstack ships both as skills that must be kept in sync.
+- [[Validation Engineering]]: formal rule checks are pattern 8 of the run-time check stack.
+- [[TLA+]]: the default tool in pstack for ordering questions.
+- [[Trust Ladder]]: poteto's pyramid places formal verification in the layer after deterministic checks and before prose.

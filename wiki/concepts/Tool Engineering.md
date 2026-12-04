@@ -1,0 +1,85 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/web/anthropic-writing-effective-tools]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]", "[[raw/software-factories/web/anthropic-effective-context-engineering]]", "[[raw/software-factories/web/anthropic-multi-agent-research-system]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
+related: ["[[AI Engineering Disciplines]]", "[[Prompt Engineering]]", "[[Context Engineering]]", "[[Harness Engineering]]", "[[Memory Engineering]]", "[[Evaluation Engineering]]", "[[Model Context Protocol]]", "[[Agent Skills]]", "[[Tool Search]]", "[[Code Mode]]", "[[Tool Poisoning]]", "[[Progressive Disclosure]]", "[[Lethal Trifecta]]", "[[Agent Sandboxing]]", "[[Retrieval-Augmented Generation]]", "[[Deterministic Agent Guardrails]]", "[[Build the Lever]]", "[[Manus]]", "[[Philipp Schmid]]", "[[Claude Code]]", "[[Anthropic]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2025-09-11 Writing Effective Tools for Agents]]", "[[2024-12-19 Building Effective Agents]]", "[[2025-09-29 Effective Context Engineering for AI Agents]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-30 Memory Engineering Research]]", "[[Domain-Driven Design]]", "[[Ontology Engineering]]", "[[Prototyping]]", "[[Agent Benchmarks]]", "[[Structured Outputs]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, tool-engineering, ai-engineering-disciplines, mcp]
+aliases: [Tools Engineering, Agent Tool Design, Tool Design, Agent-Computer Interface, ACI, Poka-yoke Tools]
+---
+
+Tool engineering is the design of the functions an agent can call: their names, descriptions, input schemas, outputs and error messages. It is the third of the [[AI Engineering Disciplines]] ([[2026-11-03 AI Engineering Disciplines Deck]]). Since 2025 the field also covers how many tools the model sees, when it sees them, and whether it calls them with JSON or with code ([[2026-11-30 Tool Engineering Research]]).
+
+## Explanation
+
+### Deck definition
+
+- The deck defines tool engineering as the design of the functions the model can use: names, descriptions, inputs and error messages. Each tool description is a small prompt the model reads before it uses the tool ([[2026-11-03 AI Engineering Disciplines Deck]]).
+- Question: "Which tools can the model use?" Analogy: labels on the drawers of a workshop, so a new apprentice finds the correct tool at the first attempt ([[2026-11-03 AI Engineering Disciplines Deck]]).
+- The tool description is in the context window, so tool engineering is [[Prompt Engineering]] for one decision: use this tool or not ([[2026-11-03 AI Engineering Disciplines Deck]]).
+- The deck says "A skill is a set of tools with instructions" ([[2026-11-03 AI Engineering Disciplines Deck]]).
+
+### Current state (2025-2026)
+
+- Definition in the research notes: design of callable functions (names, descriptions, input schemas, outputs, errors); vendors also include how many tools the model sees, when, and how it calls them ([[2026-11-30 Tool Engineering Research]]).
+- Tool definitions are part of the prompt: they count toward the context limit and are billed as input tokens ([[2026-11-30 Tool Engineering Research]]).
+- Three layers of scope: (1) the single tool contract, (2) the tool set and how it loads ([[Tool Search]], deferral, [[Agent Skills]]), (3) the transport standard ([[Model Context Protocol]]) and its security. The notes' author infers that the deck covers layer 1 well and that most 2025-2026 change happened in layers 2 and 3 ([[2026-11-30 Tool Engineering Research]]).
+- OpenAI's "intern test": could a person use the function correctly with only what the model sees? If not, add the missing facts to the description ([[2026-11-30 Tool Engineering Research]]).
+
+### Layer 1: the single tool contract
+
+- Use clear names; describe each parameter's format and what the output means; say when to use and when not to use each function ([[2026-11-30 Tool Engineering Research]]).
+- Use enums and object structure to make invalid states impossible; a bad example is `toggle_light(on: bool, off: bool)` ([[2026-11-30 Tool Engineering Research]]).
+- Do not ask the model for values code already knows; merge functions that are always called in sequence ([[2026-11-30 Tool Engineering Research]]).
+- Strict mode: OpenAI recommends always enabling it (`additionalProperties: false`, all fields required, optional fields as nullable); a forum report says it only "reduces the likelihood" of invalid output ([[2026-11-30 Tool Engineering Research]]).
+- Anthropic's Tool Use Examples (`input_examples`, 1-5 per tool) raised complex-parameter accuracy from 72% to 90% in an internal test; OpenAI warns that examples "may hurt performance on reasoning models" ([[2026-11-30 Tool Engineering Research]]).
+- OpenAI custom tools accept free text constrained by a Lark or regex grammar ([[2026-11-30 Tool Engineering Research]]).
+- Anthropic's earlier guidance: tools are a contract between deterministic systems and non-deterministic agents, so design them for agents, not like APIs for developers ([[2025-09-11 Writing Effective Tools for Agents]]).
+- Prefer targeted tools that consolidate work (`search_contacts` over `list_contacts`, `schedule_event`) over thin API wrappers; give each tool a distinct purpose; namespace by service and resource (`asana_search`) ([[2025-09-11 Writing Effective Tools for Agents]]).
+- Return high-signal context (names over UUIDs); offer a `response_format` enum (concise used about a third of the tokens in Anthropic's Slack example); paginate, filter and truncate; Claude Code caps tool responses at 25,000 tokens by default; error messages give actionable guidance, not opaque codes ([[2025-09-11 Writing Effective Tools for Agents]]).
+- Write descriptions as for a new hire; small description refinements gave Claude Sonnet 3.5 state-of-the-art on SWE-bench Verified ([[2025-09-11 Writing Effective Tools for Agents]]).
+- The agent-computer interface (ACI) deserves as much effort as human-computer interfaces: docstrings for a junior developer, many test inputs, "poka-yoke" design; requiring absolute file paths removed a class of SWE-bench mistakes ([[2024-12-19 Building Effective Agents]]).
+
+### Layer 2: the tool set
+
+- Keep the starting set small: OpenAI says "Aim for fewer than 20 functions available at the start of a turn." ([[2026-11-30 Tool Engineering Research]]).
+- Defer the rest with [[Tool Search]] above about 10K tokens of definitions, 10+ tools or several MCP servers; use namespaces for similar tools from different systems; retrieve tools per query; remove tools (Vercel removed 80% of its agent's tools; [[Manus]] refactored its harness five times in six months, both reported by [[Philipp Schmid]]) ([[2026-11-30 Tool Engineering Research]]).
+- Token cost: a five-server MCP setup (58 tools) used about 55K tokens before the conversation started; Jira alone about 17K ([[2026-11-30 Tool Engineering Research]]).
+- Bloated tool sets with ambiguous decision points are a common failure; good tools are token-efficient, self-contained, robust to error and have minimal overlap ([[2025-09-29 Effective Context Engineering for AI Agents]]).
+- RAG over tool descriptions fetches only relevant tools; papers report a 3-fold gain in tool selection accuracy ([[2025-07-02 LangChain Context Engineering for Agents]]).
+- [[Code Mode]] lets the model write code that calls tools, so data is filtered in a sandbox before it reaches the model ([[2026-11-30 Tool Engineering Research]]).
+
+### Layer 3: transport and security
+
+- [[Model Context Protocol]] is the transport standard; its security risks include [[Tool Poisoning]], malicious skills and mixing tools from many sources into a [[Lethal Trifecta]] ([[2026-11-30 Tool Engineering Research]]).
+- The harness decides which tools exist, what they can touch and whether a call needs approval; tool poisoning is stopped at the harness, not in the description ([[2026-11-30 Harness Engineering Research]]).
+
+### Process: evaluate and improve tools
+
+- Prototype, then evaluate with realistic tasks that may need dozens of tool calls; track runtime, number of calls, tokens and tool errors; read transcripts; paste them into Claude Code to refactor tools; keep held-out test sets ([[2025-09-11 Writing Effective Tools for Agents]]).
+- A tool-testing agent that rewrote a flawed MCP tool description cut later agents' task time by 40% ([[2025-06-13 How We Built Our Multi-Agent Research System]]).
+- Benchmarks: the Berkeley Function Calling Leaderboard (BFCL) V4 weights agentic tasks 40% and multi-turn 30%; Epoch AI rates BFCL v4 "Flawed". Almost all token-saving numbers are vendors measuring their own features ([[2026-11-30 Tool Engineering Research]]).
+
+## Examples
+
+- Deck before/after: `get_data(query: string)` "Gets data." leaves the model unsure of the query format, so it gets nothing and stops; `get_order_status(order_id: "ORD-1234")` "Gives the status, ETA and carrier of one order. Use this tool when the customer asks about the location of an order." is selected and used correctly ([[2026-11-03 AI Engineering Disciplines Deck]]).
+- poteto wraps mechanical steps in a CLI (glue around Playwright and the Chrome DevTools Protocol), so the skill stays a thin wrapper that every agent reuses ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Claude needlessly appended "2025" to web search queries until the tool description was improved ([[2025-09-11 Writing Effective Tools for Agents]]).
+
+## Related Ideas
+
+- [[Prompt Engineering]] and [[Context Engineering]]: a tool or skill description is a small prompt; tool definitions and outputs are often the biggest context cost ([[2026-11-30 Tool Engineering Research]]).
+- [[Agent Skills]]: a skill description decides whether the model loads the skill, the same job a tool description does ([[2026-11-30 Tool Engineering Research]]).
+- [[Harness Engineering]] and [[Agent Sandboxing]]: code mode needs a secure sandbox, resource limits and monitoring ([[2026-11-30 Tool Engineering Research]]).
+- Inference: [[Build the Lever]] and [[Deterministic Agent Guardrails]] cover the choice to script a mechanical step as a tool instead of leaving it to the model.
+
+## Open Questions
+
+- Deck vs notes: the deck says "A skill is a set of tools with instructions." The Agent Skills specification describes a folder with a `SKILL.md` instruction file plus optional scripts and resources; a skill need not contain tools ([[2026-11-30 Tool Engineering Research]]).
+- Deck vs notes: the deck covers only the single tool contract; tool-set size and loading, code mode and MCP security are absent ([[2026-11-30 Tool Engineering Research]]).
+- Examples in tool definitions: Anthropic reports a gain (72% to 90%); OpenAI warns examples can hurt reasoning models. Unresolved; test per model ([[2026-11-30 Tool Engineering Research]]).
+- MCP vs CLI vs skills: critics say MCP wastes context and models already know CLIs; defenders say MCP still wins for remote access, enterprise auth and audit. See [[Model Context Protocol]] ([[2026-11-30 Tool Engineering Research]]).

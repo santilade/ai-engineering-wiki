@@ -1,0 +1,34 @@
+---
+type: entity
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]"]
+related: ["[[Codex]]", "[[OpenAI Agents SDK]]", "[[Harness Engineering]]", "[[Orchestration Engineering]]", "[[Graph Engineering]]", "[[Validation Engineering]]", "[[Evaluation Engineering]]", "[[Human-in-the-Loop]]", "[[Agent Benchmarks]]", "[[Multi-Agent Systems]]", "[[Anthropic]]", "[[Cognition]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Agentic AI Foundation]]", "[[Agent Instruction Files]]", "[[Automatic Prompt Optimization]]", "[[Worktree Isolation]]", "[[Sampled Review]]", "[[Progressive Disclosure]]", "[[Prompt Caching]]", "[[Context Engineering]]", "[[Factory Metrics]]", "[[Context Rot]]", "[[Structured Outputs]]", "[[Gardening Loops]]", "[[Encode Lessons in Structure]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, ai-labs, llm-agents]
+aliases: []
+---
+
+OpenAI is the AI company that makes [[Codex]] and the [[OpenAI Agents SDK]]. Its 2026-02 post on harness engineering reports building an internal product with Codex writing all the code ([[2026-02-11 OpenAI Harness Engineering]]).
+
+## Details
+
+- Ran a five-month internal experiment that built an internal beta product with 0 lines of manually written code; Codex wrote it ([[2026-02-11 OpenAI Harness Engineering]]). The post is by Ryan Lopopolo, Member of the Technical Staff ([[2026-02-11 OpenAI Harness Engineering]]).
+- Orchestration guidance: "Start with one agent whenever you can"; the core choice is "who owns the reply" (handoffs vs agents-as-tools); "Splitting too early creates more prompts, more traces, and more approval surfaces" ([[2026-11-30 Orchestration Engineering Research]]).
+- Guardrails and human review guide: for high-risk workflows, a separate reviewer, approval pauses, and "fail closed when review is unavailable" ([[2026-11-30 Validation Engineering Research]]).
+- Agent Builder (2025-10-06) was a visual node canvas (Agent, Guardrails, MCP, If/else, While, Human approval and other nodes); OpenAI deprecated it and scheduled shutdown for 2026-11-30, with no replacement named ([[2026-11-30 Graph Engineering Research]]).
+- Evals ([[2026-11-30 Evaluation Engineering Research]]):
+  - stopped reporting SWE-bench Verified on 2026-02-23;
+  - published GDPval and "Why language models hallucinate" (September 2025);
+  - agreed to acquire Promptfoo (2026-03-09);
+  - its hosted Evals product shuts down on 2026-11-30.
+- OpenAI Swarm is named by [[Cognition]] as a library pushing multi-agent architectures ([[2025-06-12 Don't Build Multi-Agents]]) and by LangChain as an example of context isolation through multiple agents ([[2025-07-02 LangChain Context Engineering for Agents]]).
+
+## Relationships
+
+- Makes [[Codex]] and the [[OpenAI Agents SDK]] ([[2026-11-30 Orchestration Engineering Research]]).
+- Its harness-engineering post is a primary source for [[Harness Engineering]] ([[2026-02-11 OpenAI Harness Engineering]]).
+- Agent Builder's shutdown is evidence for the research notes' inference that agent graphs moved from canvases into code ([[2026-11-30 Graph Engineering Research]]). See [[Graph Engineering]].

@@ -1,0 +1,43 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]"]
+related: ["[[Tool Engineering]]", "[[Model Context Protocol]]", "[[Tool Search]]", "[[Agent Skills]]", "[[Agent Sandboxing]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Anthropic]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[Progressive Disclosure]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, tool-engineering, context-engineering, mcp]
+aliases: [Programmatic Tool Calling, Code Execution with MCP]
+---
+
+Code mode lets the model write code that calls tools, instead of emitting one JSON tool call per step. Intermediate data stays in a sandbox, so only filtered results reach the model ([[2026-11-30 Tool Engineering Research]]).
+
+## Explanation
+
+- Cloudflare (September 2025) converted MCP tools into a TypeScript API and had the model write code against it, because "LLMs have seen a lot of code. They have not seen a lot of 'tool calls'." Its `codeMcpServer()` wraps an MCP server as one code-execution tool; generated JavaScript runs in an isolated Worker ([[2026-11-30 Tool Engineering Research]]).
+- Anthropic (2025-11-04, "Code execution with MCP") presented MCP servers as code files on a filesystem; the agent loads only the tools it needs and filters data before it reaches the model ([[2026-11-30 Context Engineering Research]]).
+- Anthropic then shipped Programmatic Tool Calling (2025-11-24, `allowed_callers`) ([[2026-11-30 Tool Engineering Research]]).
+- When to use it: big data sets where only aggregates matter, 3+ dependent calls, parallel work over many items. When not: one quick lookup, or when the model must reason over every intermediate result ([[2026-11-30 Tool Engineering Research]]).
+- Side benefits: an MCP client can tokenize PII so the model never sees raw values; saved working code plus a `SKILL.md` becomes a reusable skill; agents can write intermediate results to files and resume later ([[2026-11-30 Tool Engineering Research]]).
+- Cost: agent-written code needs a secure sandbox, resource limits and monitoring ([[2026-11-30 Tool Engineering Research]]).
+
+## Examples
+
+- A Google Drive to Salesforce workflow fell from about 150,000 to about 2,000 tokens (98.7%) with code execution over MCP ([[2026-11-30 Context Engineering Research]]).
+- Programmatic Tool Calling: average tokens on complex research tasks fell from 43,588 to 27,297 (37% less); GIA benchmark accuracy rose from 46.5% to 51.2% (vendor test) ([[2026-11-30 Tool Engineering Research]]).
+- An independent AIMultiple test found 78.5% fewer input tokens with GPT-4.1 and the same success rate ([[2026-11-30 Tool Engineering Research]]).
+- Routing a 2-hour meeting transcript through the model twice can add about 50,000 tokens; code mode avoids passing raw data through the model ([[2026-11-30 Tool Engineering Research]]).
+
+## Related Ideas
+
+- [[Tool Search]] hides tool definitions until needed; code mode hides tool data. Both answer the context cost of large tool sets ([[2026-11-30 Tool Engineering Research]]).
+- [[Agent Sandboxing]]: code mode without a sandbox is listed as a failure mode ([[2026-11-30 Tool Engineering Research]]).
+- [[Memory Engineering]]: code mode lets agents keep intermediate results in files ([[2026-11-30 Tool Engineering Research]]).
+- [[Agent Skills]]: working code saved with a `SKILL.md` becomes a skill ([[2026-11-30 Tool Engineering Research]]).
+
+## Open Questions
+
+- Direct JSON calls vs code: Cloudflare and Anthropic say code is better for many tools; Anthropic still prefers direct calls for single quick lookups ([[2026-11-30 Tool Engineering Research]]).
+- Most savings numbers are vendor self-measurements; only the AIMultiple test is independent ([[2026-11-30 Tool Engineering Research]]).

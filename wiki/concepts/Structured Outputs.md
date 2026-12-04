@@ -1,0 +1,40 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/web/anthropic-writing-effective-tools]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]"]
+related: ["[[Validation Engineering]]", "[[Tool Engineering]]", "[[Agent Verification]]", "[[Anthropic]]", "[[OpenAI]]", "[[LangGraph]]", "[[2025-09-11 Writing Effective Tools for Agents]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[Smart Software]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, validation, tools]
+aliases: [Constrained Decoding, JSON Mode, Strict Tool Use, Strict Mode]
+---
+
+Structured outputs are provider-side constrained decoding that makes a model's response or tool call match a JSON schema ([[2026-11-30 Validation Engineering Research]]). They guarantee structure and types, not correct values, so business rules still have to check the content ([[2026-11-30 Validation Engineering Research]]).
+
+## Explanation
+
+- Anthropic launched structured outputs in public beta on 2025-11-14 (Claude Sonnet 4.5, Opus 4.1); the docs claim constrained decoding guarantees schema-compliant responses, with "No retries needed for schema violations" ([[2026-11-30 Validation Engineering Research]]).
+- Claude's JSON outputs (`output_config.format`) and strict tool use (`strict: true`) share one grammar pipeline: one controls what Claude says, the other how it calls functions; the feature is also on Amazon Bedrock and Google Vertex AI ([[2026-11-30 Validation Engineering Research]]).
+- OpenAI "recommend[s] always enabling strict mode"; it needs `additionalProperties: false` and every field in `required`, with optional fields as nullable ([[2026-11-30 Tool Engineering Research]]).
+- OpenAI custom tools accept free text constrained by a Lark or regex grammar; grammars should stay small ([[2026-11-30 Tool Engineering Research]]).
+- Limits (Claude): numeric and string constraints (`minimum`, `maxLength`) and recursive schemas are not supported; unsupported features return a 400 error; SDK helpers may move them into descriptions and check them locally ([[2026-11-30 Validation Engineering Research]]).
+- Anthropic's tool guide also says to enforce tool inputs and outputs with strict data models ([[2025-09-11 Writing Effective Tools for Agents]]).
+- LangGraph's workflow patterns build on LLMs plus tool calling, structured outputs and short-term memory ([[2026-11-30 LangGraph Workflows and Agents]]).
+
+## Examples
+
+- The deck's invoice `{ "vendor": "Acme", "total": 1250, "due": "2026-13-40" }` passes the schema check; a rule check must catch the invalid date ([[2026-11-03 AI Engineering Disciplines Deck]]). Under constrained decoding the same value still passes, because date validity is not a schema constraint ([[2026-11-30 Validation Engineering Research]]).
+
+## Related Ideas
+
+- [[Validation Engineering]]: structured outputs replace much of the first layer, the schema check. Inference (research notes): retry loops for malformed JSON matter less than in 2024 ([[2026-11-30 Validation Engineering Research]]).
+- [[Tool Engineering]]: strict tool use validates tool arguments ([[2026-11-30 Validation Engineering Research]]).
+
+## Open Questions
+
+- Guarantee or likelihood? Anthropic's docs claim a guarantee ([[2026-11-30 Validation Engineering Research]]); a forum report on OpenAI strict mode says it only "reduces the likelihood" of invalid output ([[2026-11-30 Tool Engineering Research]]).
+- Does strict format hurt reasoning? "Let Me Speak Freely?" (2024) found JSON mode reduced reasoning accuracy most among format methods; a 2026 "format tax" preprint finds that free reasoning first recovers most of the loss, near zero on recent closed models ([[2026-11-30 Validation Engineering Research]]).
+- The deck treats the schema check as a layer the team builds ([[2026-11-03 AI Engineering Disciplines Deck]]); provider decoding now does most of it ([[2026-11-30 Validation Engineering Research]]).

@@ -1,0 +1,59 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/web/anthropic-multi-agent-research-system]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/web/anthropic-effective-context-engineering]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/repos/stablyai-orca]]"]
+related: ["[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Graph Engineering]]", "[[Long-Running Agents]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Worktree Isolation]]", "[[Anthropic]]", "[[Cognition]]", "[[LangChain]]", "[[LangChain Deep Agents]]", "[[Google ADK]]", "[[OpenAI]]", "[[Claude Code]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2025-09-29 Effective Context Engineering for AI Agents]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[2026-11-30 Orca Repo]]", "[[Orca]]", "[[Superpowers]]", "[[A2A Protocol]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, llm-agents, multi-agent, context-engineering]
+aliases: [Multi-Agent Architecture, Multi-Agent, Subagents, Sub-Agents]
+---
+
+A multi-agent system is an architecture where a lead agent spawns subagents, each with its own context window, and combines their results ([[2025-06-13 How We Built Our Multi-Agent Research System]]). Sources agree it works for wide, parallel, read-mostly work such as research, and is a poor fit for tightly coupled work such as most coding; they disagree on how far that line has moved since 2025 ([[2025-06-12 Don't Build Multi-Agents]]; [[2026-11-30 Orchestration Engineering Research]]).
+
+## Explanation
+
+### The 2025 debate
+
+- [[Anthropic]]'s Research feature: a Claude Opus 4 lead with Claude Sonnet 4 subagents beat single-agent Opus 4 by 90.2% on an internal research eval, mainly on breadth-first queries ([[2025-06-13 How We Built Our Multi-Agent Research System]]).
+  - "Search is compression": subagents explore in their own windows and condense the most important tokens for the lead ([[2025-06-13 How We Built Our Multi-Agent Research System]]).
+  - On BrowseComp, token usage alone explained 80% of performance variance; "Multi-agent systems work mainly because they help spend enough tokens to solve the problem" ([[2025-06-13 How We Built Our Multi-Agent Research System]]).
+  - Cost: agents use about 4x the tokens of chat, multi-agent systems about 15x ([[2025-06-13 How We Built Our Multi-Agent Research System]]).
+  - Poor fit: domains where agents must share the same context or have many dependencies, including most coding tasks ([[2025-06-13 How We Built Our Multi-Agent Research System]]).
+  - Delegation: each subagent needs an objective, an output format, guidance on tools and sources, and clear task boundaries; scale from 1 agent for simple fact-finding to more than 10 subagents for complex research ([[2025-06-13 How We Built Our Multi-Agent Research System]]).
+- [[Cognition]] (Walden Yan, one day earlier): "Don't Build Multi-Agents". Two principles: share full agent traces, not only messages; actions carry implicit decisions, and conflicting decisions carry bad results ([[2025-06-12 Don't Build Multi-Agents]]).
+  - Flappy Bird example: one subagent builds a Super Mario style background, another a bird that does not match ([[2025-06-12 Don't Build Multi-Agents]]).
+  - Default: a single-threaded linear agent with continuous context; for long tasks, a model that compresses history into key details, events and decisions ([[2025-06-12 Don't Build Multi-Agents]]).
+  - "In 2025, running multiple agents in collaboration only results in fragile systems" ([[2025-06-12 Don't Build Multi-Agents]]).
+- [[LangChain]] lists multi-agent as the "isolate" strategy of context engineering: separation of concerns, each agent with its own window ([[2025-07-02 LangChain Context Engineering for Agents]]).
+- Anthropic's context-engineering post: sub-agents work in clean windows and return condensed summaries of 1,000-2,000 tokens ([[2025-09-29 Effective Context Engineering for AI Agents]]).
+
+### The 2026 position
+
+- Anthropic (2026-01-23): multi-agent designs "typically use 3-10x more tokens"; they win only for context protection, parallelization and specialization ([[2026-11-30 Orchestration Engineering Research]]).
+- Cognition (2026-04-22) changed its position in part: multi-agent works when "writes stay single-threaded"; a clean-context verifier helps a generator-verifier loop ([[2026-11-30 Orchestration Engineering Research]]).
+- Google's scaling study: multi-agent helped on parallel tasks (+80.9%) and hurt on sequential ones (-39% to -70%) ([[2026-11-30 Orchestration Engineering Research]]).
+- Inference (research notes): the consensus is "one agent by default, many agents for wide, parallel, verifiable work", not "never" ([[2026-11-30 Orchestration Engineering Research]]).
+
+## Examples
+
+- Claude Research: LeadResearcher plus parallel search subagents plus a CitationAgent ([[2025-06-13 How We Built Our Multi-Agent Research System]]).
+- [[Ralph Loop|Ralph]]: the main context acts as a scheduler that spawns subagents; many may search or write, but only one runs build and tests ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- Anthropic's long-running harness leaves open whether specialized agents (testing, QA, cleanup) beat one general coding agent ([[2025-11-26 Effective Harnesses for Long-Running Agents]]).
+- [[Claude Code]] in June 2025 spawned subtasks but never worked in parallel with them; the subagent usually answered a question rather than writing code ([[2025-06-12 Don't Build Multi-Agents]]).
+
+## Related Ideas
+
+- [[Orchestration Engineering]]: the sibling page. This page covers whether to use several agents and the evidence on both sides; Orchestration Engineering covers how to run them (control, visibility, merge, patterns, frameworks). Inference: the 2025 posts and LangChain say "multi-agent"; the deck and the 2026 vendor docs say "orchestration".
+- [[Context Engineering]]: isolation of context is the main reason to split ([[2025-07-02 LangChain Context Engineering for Agents]]; [[2026-11-30 Orchestration Engineering Research]]).
+- [[Context Compaction]]: Cognition's alternative to splitting for long tasks ([[2025-06-12 Don't Build Multi-Agents]]).
+- [[Worktree Isolation]]: how coding setups keep parallel writers apart ([[2026-11-30 Orca Repo]]).
+
+## Open Questions
+
+- Contradiction (2025): Cognition calls multi-agent systems fragile; Anthropic reports a 90.2% gain. Both agree coding is a poor fit ([[2025-06-12 Don't Build Multi-Agents]]; [[2025-06-13 How We Built Our Multi-Agent Research System]]). Inference: the answer depends on task type (parallel read-only research vs coding with shared decisions).
+- Does multi-agent beat one coding agent for long-running work ([[2025-11-26 Effective Harnesses for Long-Running Agents]])?
+- Do smarter models reduce the need? Google says they "accelerate" it; the same paper finds negative returns above about 45% single-agent baseline ([[2026-11-30 Orchestration Engineering Research]]).

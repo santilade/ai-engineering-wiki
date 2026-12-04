@@ -1,0 +1,47 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]"]
+related: ["[[Matt Pocock Skills]]", "[[Test-Driven Development]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Harness Engineering]]", "[[Loop Engineering]]", "[[Deep Modules]]", "[[Ralph Loop]]", "[[Prototyping]]", "[[Mitchell Hashimoto]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2024-12-19 Building Effective Agents]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, coding-agents, debugging, testing]
+aliases: [tight feedback loop, red-capable loop, diagnosis loop]
+---
+
+Fast, deterministic pass/fail signals that a coding agent can run on its own work: static types, automated tests, browser access, scripts ([[2026-11-27 Matt Pocock Skills Repository]]). Several sources treat the speed and quality of these signals as the limit on how well an agent works ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-02-05 My AI Adoption Journey]]).
+
+## Explanation
+
+- [[Matt Pocock Skills]]' fix for "the code doesn't work" is feedback loops (static types, browser access, automated tests), quoting *The Pragmatic Programmer*: "The rate of feedback is your speed limit" ([[2026-11-27 Matt Pocock Skills Repository]]).
+- [[Mitchell Hashimoto]]: agents are more efficient when right the first time, and the surest way is fast, high-quality tools that automatically tell the agent when it is wrong ([[2026-02-05 My AI Adoption Journey]]).
+- OpenAI: the engineer's job moves to designing environments, specifying intent and building feedback loops ([[2026-02-11 OpenAI Harness Engineering]]).
+- Geoffrey Huntley calls the signal "backpressure": type systems, tests, static analysers and security scanners reject invalid output; "the wheel has got to turn fast" ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- Anthropic names feedback loops as one reason coding agents are promising: output can be checked by automated tests ([[2024-12-19 Building Effective Agents]]).
+
+### Pocock's diagnosis loop
+
+- `diagnosing-bugs` has six phases: build a feedback loop, reproduce and minimise, hypothesise (three to five ranked, falsifiable hypotheses), instrument, fix with a regression test, clean up ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Phase 1 is done only when one command has already run that is red-capable (it asserts the user's exact symptom), deterministic, fast (seconds) and agent-runnable: "Build the right feedback loop, and the bug is 90% fixed" ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-10-13 Modern AI Engineering Workbook]]).
+- Ten ways to build a loop, in order of preference: failing test, curl script, CLI snapshot diff, headless browser, replay of a captured trace, throwaway harness, property or fuzz loop, bisection harness, differential loop, and a human-in-the-loop bash script as last resort ([[2026-11-27 Matt Pocock Skills Repository]]).
+- For non-deterministic bugs, aim for a higher reproduction rate: a 50% flake is debuggable, a 1% flake is not ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Tag debug logs with a unique prefix such as `[DEBUG-a4f2]` for grep cleanup; for performance, measure a baseline, then bisect ([[2026-11-27 Matt Pocock Skills Repository]]).
+- "If no correct seam exists, that itself is the finding": the architecture prevents locking the bug down ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Redact secrets as `<REDACTED>` and build loops against environment variables ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+## Examples
+
+- OpenAI wired the Chrome DevTools Protocol and a per-worktree observability stack (logs, metrics, traces) into the agent runtime so Codex can reproduce bugs and validate fixes ([[2026-02-11 OpenAI Harness Engineering]]).
+- Huntley's Ralph setup lets many subagents search and write, but only one runs build and tests, to avoid bad backpressure ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- Pocock's `prototype` skill rule "surface the state after every action" gives a human the same kind of fast signal ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+## Related Ideas
+
+- [[Agent Verification]]: the agent proving its own change works; feedback loops are the tools it uses ([[2026-02-05 My AI Adoption Journey]]).
+- [[Validation Engineering]]: run-time checks on one output before use. Inference: feedback loops are the development-time version of the same signal.
+- [[Test-Driven Development]]: a failing test is Pocock's first choice of loop ([[2026-11-27 Matt Pocock Skills Repository]]).
+- [[Harness Engineering]] and [[Loop Engineering]]: both treat fast feedback as part of the environment around the agent ([[2026-02-11 OpenAI Harness Engineering]]).
+- [[Deep Modules]]: a clean seam is where a red-capable test can attach ([[2026-11-27 Matt Pocock Skills Repository]]).

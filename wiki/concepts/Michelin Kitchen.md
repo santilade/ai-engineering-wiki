@@ -1,0 +1,48 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
+related: ["[[Software Factory]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Trust Ladder]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Gardening Loops]]", "[[poteto]]", "[[Matt Pocock]]", "[[pstack]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, coding-agents]
+aliases: [Michelin Kitchen Metaphor]
+---
+
+[[poteto]]'s (Lauren Tan) metaphor for agent-driven engineering at scale: a kitchen that scales output but keeps quality, taste and the chef's name on the plate, in contrast to a "software factory" that suggests volume without craft. The head chef designs the kitchen before adding cooks.
+
+## Explanation
+
+- poteto prefers "Michelin kitchen" to "software factory" because "factory" suggests volume without craft ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- The chef is the tech lead or CEO of the kitchen: not cooking every dish but deciding ordering, storage, prep and how the room runs. Agents write the code, but the engineer's name stays on it ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- The head chef designs the kitchen, chooses equipment, trains staff, sets staffing ratios and inspects the final dish; if a cook keeps tripping over a station, redesign the station ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Skills, environment and codebase are the new ingredients; adding cooks to a disorganised kitchen only adds stress ([[2026-10-13 Modern AI Engineering Workbook]]). [[Matt Pocock]]: "my kitchen has a capacity of one" ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Tan's talk was posted 21 Sep 2026 ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+### The mapping
+
+- Home cook doing everything = micromanaging one agent; family crowding in = agents without structure ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Sous chefs = sub-agents; executive chef = coordinator agent (Cursor Projects) ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Knives carried between jobs = your own skills; dull knives = not knowing your tools; garlic press = CLIs, scripts and codemods; where things live = conventions, framework and lint ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Orders at the pass = triggers from Slack, X, email and Linear; tasting = reviewing PRs, at scale by sampling; second and third restaurant = running many projects; chef's name = your reputation ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Chain of restaurants (a Gordon Ramsay analogy): once one kitchen runs alone, open more; opening chats by hand is carrying orders to chefs yourself ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- "Bring your own knives": trust is trust in your own sharpened tools, and every set looks different ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Dimmer switch, not fully dark: a restaurateur still drops by to taste ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+
+## Examples
+
+- The pstack README states the same rule as sequencing: go deep first to go fast; fearless parallelism only after one agent can be trusted to write verifiable code ([[2026-10-13 Modern AI Engineering Workbook]]).
+- A third-party "michelin-kitchen" plugin (p10ns11y/plugins) derived from the talk encodes "events over timers" and "deterministic glue in a CLI inside the skill"; its JSON-stdout and no-LLM rules are the plugin author's additions ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+## Related Ideas
+
+- [[Software Factory]] and [[Dark Factory]] are the metaphors it argues against; the workbook says all three answer one question: who is responsible for what leaves the system. Pocock's factory definition is closer to the kitchen than to the dark factory ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[Progressive Autonomy]] is the career path through the kitchen (home cook to restaurant chain); [[Trust Ladder]] orders where to fix the kitchen.
+- [[Sampled Review]] is "tasting"; [[Orchestration Engineering]] covers the sous chef and executive chef roles; [[Inner Loop and Outer Loop]] covers the orders arriving at the pass.
+
+## Open Questions
+
+- The workbook knows Tan's talk only through third-party summaries ([[2026-10-13 Modern AI Engineering Workbook]]).

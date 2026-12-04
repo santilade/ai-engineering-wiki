@@ -1,0 +1,45 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]"]
+related: ["[[Sampled Review]]", "[[Progressive Autonomy]]", "[[Agent Verification]]", "[[Formal Verification]]", "[[Architecture Decision Records]]", "[[Doubt-Driven Development]]", "[[Human-in-the-Loop]]", "[[Agent Permissions]]", "[[Dark Factory]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Matt Pocock]]", "[[TLA+]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Phase Boundaries]]", "[[Software Factory]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, code-review, autonomy]
+aliases: [One-Way Door, Two-Way Door, Door Type, Blast Radius, Merge Danger, Reversible vs Irreversible Decisions]
+---
+
+A two-way door is a change or action that is cheap to walk back; a one-way door cannot be walked back (data loss, force-push, a message sent). Agent workflows use the door type, often with blast radius, to decide when an agent may proceed alone and how much review a change needs.
+
+## Explanation
+
+- [[Matt Pocock Skills|Pocock's]] `pr` skill has a Merge Danger section: "Door: one-way or two-way" plus "Blast Radius" in one word; cheap rollback means lower risk; destructive or hard-to-reverse changes are one-way ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Pocock's ADR gate ("hard to reverse") uses the same idea ([[2026-11-27 Matt Pocock Skills Repository]]).
+- In the skill-pack talk, anything irreversible gets the heaviest ceremony: full review, doubt-driven development, security hardening ([[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]).
+- [[pstack]] "Never Block on the Human": proceed, then present; reversible actions (write code, edit notes, split tasks) proceed; irreversible ones (force-push, delete production data, send external messages) need confirmation; "a wrong decision usually costs less than blocking" ([[2026-11-26 pstack Repository Snapshot]]).
+- poteto-mode always pauses for force-push to shared branches, deploys, data deletion and customer messages ([[2026-11-26 pstack Repository Snapshot]]).
+
+### Verification turns one-way doors into two-way doors
+
+- Pocock raised medical, legal and financial software, where many PRs may be one-way doors ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- [[poteto]]: where work is verifiable you know before merging, so a one-way door behaves like a two-way one; where it is hard to verify, reaching autopilot is very hard and nobody has the answer ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Software engineering is verifiable in many cases but not all; mathematics in parts (proofs) ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Prediction: agent-oriented languages such as Bend that marry programming with proofs (formerly separate languages like Lean or [[TLA+]]); "If the code compiles and the proof shows it is correct", why not merge ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+
+## Examples
+
+- pstack `/figure-it-out`: one-way doors and high blast radius get more rigour; one-way-door design decisions run `/architect` ([[2026-11-26 pstack Repository Snapshot]]).
+- pstack worktree cleanup: removing a clean worktree is recoverable from its branch, uncommitted work is not, so work-in-progress worktrees pause ([[2026-11-26 pstack Repository Snapshot]]).
+- pstack `opening-a-pr` requires `## Blast Radius` and `## Verification` headings and prefers five narrow PRs over one large ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Checklist from the Michelin report: decide per area whether PRs are one-way or two-way and whether verification can convert them ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+
+## Related Ideas
+
+- [[Sampled Review]]: reversibility decides whether review after merge is safe. pstack and Pocock both tie review depth to blast radius and door type because of the objection that sampling misses one catastrophic change ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[Progressive Autonomy]]: autonomy grows on two-way doors first; one-way doors keep a human.
+- [[Human-in-the-Loop]] and [[Agent Permissions]]: where the pause for irreversible actions is enforced.
+- [[Agent Verification]] and [[Formal Verification]] are the tools that convert one-way doors.
+- [[Architecture Decision Records]] record the hard-to-reverse decisions.

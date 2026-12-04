@@ -1,0 +1,55 @@
+---
+type: entity
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/insight-helios]]"]
+related: ["[[Warp]]", "[[Zach Lloyd]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Factory Metrics]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Orchestration Engineering]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[Assistance vs Automation]]", "[[Agent Sandboxing]]", "[[Claude Code]]", "[[Codex]]", "[[Insight Helios]]", "[[Model Context Protocol]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-23 Insight Helios Demo]]", "[[Issue Triage]]", "[[Agent Benchmarks]]", "[[Encode Lessons in Structure]]", "[[Spec Frameworks Compared]]", "[[Helios vs Warp Factories]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, cloud-agents, evals, multi-agent]
+aliases: [Warp Factory, wilson]
+---
+
+Warp Factories is [[Warp]]'s commercial platform for building cloud software factories: sandboxed cloud agents, a foreman agent that dispatches gated steps, scorers (online evals), a self-improvement loop and private benchmarks, all defined in a code repository. Warp runs its own development on it through an internal factory named "wilson" ([[2026-11-30 Warp Factories Talk]]).
+
+## Details
+
+### Product position
+
+- Not open source. Not enterprise-only, but best for teams of about 10 or more engineers; for an individual it is overkill compared to a [[Claude Code]] subscription ([[2026-11-30 Warp Factories Talk]]).
+- The cloud software factory is a loop of Triage, Spec, Implement, Verify, Ship and Monitor, with three human touchpoints: reviewing the spec, the code and the product ([[2026-11-30 Warp Factories Talk]]). See [[Software Factory]].
+- Supports any model and harness (Warp, Claude Code, [[Codex]]), bring-your-own inference (Bedrock, Vertex) and custom model routing ([[2026-11-30 Warp Factories Talk]]).
+- Access through a Factory MCP, Slack or Teams, Jira or Linear, GitHub or GitLab, web and mobile, and an API and SDK ([[2026-11-30 Warp Factories Talk]]). See [[Model Context Protocol]].
+
+### Agents and workflow
+
+- Default workflow agents: Foreman ("Orchestrates the factory workflow and dispatches each gated step"), triage, spec, implementation, code-review, and design (interviews the user, then builds competing Figma mock variants) ([[2026-11-30 Warp Factories Talk]]). See [[Orchestration Engineering]].
+- Each agent definition holds MCPs, secrets, prompt, harness, model, host (Warp-hosted or own) and runner ([[2026-11-30 Warp Factories Talk]]).
+- The foreman's prompt: reach the user's goal at the lowest cost; stages get more expensive (message, issue, spec, implementation); "A pull request that nobody asked for, or one that solves the problem in a shape the user would not have chosen, is the most expensive mistake the factory makes"; ask before moving to a costlier stage; work can enter at any stage ([[2026-11-30 Warp Factories Talk]]).
+- A wilson implementation run reports the checks it passed (Go tests, golangci-lint, go vet, go build, go fmt, git diff --check) and discloses a validation it could not run ([[2026-11-30 Warp Factories Talk]]). See [[Agent Verification]].
+
+### Factory as code
+
+- The factory lives in a repo (`factory-dev/v1/`) with folders for agents, automations, benchmarks, runners, scorers, skills and webhooks plus a `factory.yaml` (`name: wilson`); the UI shows config as read-only and points to the repo; a bot commits changes ([[2026-11-30 Warp Factories Talk]]). See [[Factory as Code]].
+- The factories stack has seven layers, each Warp-hosted or customer-hosted: 00 Factories-as-Code, 01 Data and Context, 02 Compute, 03 Inference, 04 Improvement, 05 Orchestration, 06 Access ([[2026-11-30 Warp Factories Talk]]).
+
+### Measurement and improvement
+
+- Dashboard tabs: Productivity, Spending, Scorers. wilson over 7 days: 16.6 human interactions per PR; median kickoff to merge 13h, kickoff to PR 40m, PR to first human review 2h, first review to merge 22m; 310 PRs opened, 175 merged; 1,857 runs (797 top-level) ([[2026-11-30 Warp Factories Talk]]). See [[Factory Metrics]].
+- Cost per PR $17.63 ($5,466.13 for 310 PRs), split into compute, platform and inference; spend by source across 11 sources (Slack, Scorer, Warp Web, Factory MCP, Scheduled, Linear, GitHub, Self-improvement and others) ([[2026-11-30 Warp Factories Talk]]).
+- Scorers are agents that judge every run with [[LLM-as-Judge]]; the speaker calls them online evals. Examples: Change Requested 97%, Slack MCP Reply 96%, Computer-Use Ask 98%, Redundant Tests 100% ([[2026-11-30 Warp Factories Talk]]). See [[Evaluation Engineering]].
+- Self-improvement: agents aggregate scorer failures, find patterns and propose changes to the factory definition as PRs; 13 of 51 changes were approved (25%). Example: "Read matching repository skills before implementing", backed by 37 failed runs ([[2026-11-30 Warp Factories Talk]]). See [[Self-Improvement Loop]].
+- Private benchmarks: any past run can be added to a suite. WarpBench 0.1 holds 29 tasks distilled from real wilson runs; one run scored gpt-5.6-sol 0.95 correctness and glm 5.3 flash 0.93 at about a third of the cost. Correctness is graded by LLM-as-judge; human grading is not built yet ([[2026-11-30 Warp Factories Talk]]). See [[Factory Benchmarks]].
+
+## Relationships
+
+- Made by [[Warp]], presented by [[Zach Lloyd]].
+- Contrast with [[Insight Helios]]: Helios keeps coding on the laptop and is "not a set of unattended cloud loops" ([[2026-11-23 Insight Helios Demo]]), while Warp Factories moves implementation into sandboxed cloud agents ([[2026-11-30 Warp Factories Talk]]). See [[Assistance vs Automation]].
+
+## Open Questions
+
+- The dashboard numbers come from Warp's own platform in a vendor demo; they are not independent measurements ([[2026-11-30 Warp Factories Talk]]).
+- How people review self-improvement proposals, and whether approved changes are measured afterwards, is not shown ([[2026-11-30 Warp Factories Talk]]).
+- The foreman's configured model ("gpt-6.1-sol (high)") differs from the benchmark's best result; the talk does not explain why ([[2026-11-30 Warp Factories Talk]]).

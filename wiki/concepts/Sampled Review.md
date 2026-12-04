@@ -1,0 +1,48 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]"]
+related: ["[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Encode Lessons in Structure]]", "[[Factory Metrics]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[poteto]]", "[[pstack]]", "[[StrongDM]]", "[[Steve Yegge]]", "[[OpenAI]]", "[[Codex]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Harness Engineering]]", "[[Gardening Loops]]", "[[Helios vs Warp Factories]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, code-review]
+aliases: [Review by Sampling, Sampling Not Blocking, Post-Merge Review, Self-Merge]
+---
+
+Agents merge their own work behind an independent verifier, and a human reviews a sample of PRs after they land, instead of gating every PR on a human read. When the same flaw repeats, the human fixes the environment. Review depth follows blast radius and whether the change can be reverted.
+
+## Explanation
+
+- [[poteto]] does no pre-merge review: poteto reads the commit history each morning and scrutinises a sample of PRs ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- "Did you taste every dish?" With several restaurants you cannot; a quality supervisor samples ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Correction: revert or modify, and add the missing lint rule; fix the kitchen, not the cook. The first night of autopilot was frightening; poteto now "sleeps better" ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- It depends on verifiability: where verification is weak, the human gate stays ([[2026-10-13 Michelin Kitchen Not Software Factory]]). Tan: domains not verifiable programmatically (medical, legal, financial) still need humans ([[2026-10-13 Modern AI Engineering Workbook]]).
+- poteto's talk: code review "has now really shrunk into looking at verification artifacts instead" (videos, screenshots, diagrams, formal verification) ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+
+### Who self-merges
+
+- Pre-merge human review is kept by Stripe, Spotify, Shopify, Microsoft and Faire. Self-merge behind automated verification: OpenAI's internal product, [[StrongDM]], Tan's Cursor setup and [[Steve Yegge]]; all four self-mergers are greenfield-ish or single-team with heavy harness investment ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[OpenAI]] relaxed merge gates and lets [[Codex]] squash-merge its own PRs, noting this would be irresponsible at low throughput ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+## Examples
+
+- [[pstack]] `autopilot-full`: one cloud agent owns each PR; "no owner merges on its own verdict"; a fresh verifier swarm runs at the code-ready head and after every patch-changing push; only a clean verdict on the merging patch (head SHA, base SHA, `git patch-id`) authorises merge ([[2026-10-13 Modern AI Engineering Workbook]]).
+- pstack `shipping`: one verifier per PR, verdict from an agent that did not write the code, land only the contiguous verified run from the bottom; `autopilot-stack` keeps merge authority with the operator; `babysit` never authorises merging ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Graduated policy (Firecrawl): mechanical and reversible changes auto-merge; a scoped fix gets one review; a non-trivial agent PR gets two (Faire's practice); auth, payments and data deletion need a named domain owner ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Cursor Rollouts write a monitoring plan before merge with a revert PR awaiting approval; the Linux kernel uses an `Assisted-by:` trailer ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+## Related Ideas
+
+- [[One-Way and Two-Way Doors]]: reversibility is the variable that decides whether sampling is safe.
+- [[Dark Factory]] removes the human reader entirely; sampled review keeps a human, after the merge.
+- [[Code Review Agents]] and [[Agent Verification]] provide the independent verdict that replaces the pre-merge human.
+- [[Encode Lessons in Structure]]: what the sample finds becomes a lint rule or constraint, not a comment.
+- [[Progressive Autonomy]]: sampling is the last rung ("step away").
+
+## Open Questions
+
+- Critique: sampling fails on one catastrophic change (Hacker News on OpenAI's post); post-merge review works only where a bad merge is cheap to revert ([[2026-10-13 Modern AI Engineering Workbook]]).
+- The workbook says no self-merging team publishes a revert rate, and the best evidence for agent PR safety is Microsoft's revert parity (agent 0.6% vs human 0.8%) under human review. poteto's later talk reports a steady revert rate of about 0.5% for the Grok Bot team, self-reported ([[2026-10-13 Modern AI Engineering Workbook]]; [[2026-11-30 poteto Talk Turning Slop Into Gold]]).

@@ -1,0 +1,29 @@
+---
+type: entity
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/stablyai-orca]]"]
+related: ["[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[Orca]]", "[[Agent Skills]]", "[[Addy Osmani Agent Skills]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-30 Orca Repo]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, coding-agents, agent-harness]
+aliases: []
+---
+
+OpenCode is an open-source coding agent harness. The wiki's sources cover it only as a host for agent skills and as an agent that [[Orca]] can run ([[2026-10-13 Modern AI Engineering Workbook]], [[2026-11-30 Orca Repo]]).
+
+## Details
+
+- Reads skills from `.opencode/skills/`, `.claude/skills` and `.agents/skills`. Extra fields: `metadata.opencode/slash`, `metadata.opencode/autoinvoke`, and `permission.skill`. Skills are listed in an `<available_skills>` block inside a tool ([[2026-10-13 Modern AI Engineering Workbook]]). See [[Agent Skills]].
+- [[Addy Osmani Agent Skills]] has a native install path for OpenCode, and its root `AGENTS.md` carries an OpenCode execution model: "If a task matches a skill, you MUST invoke it", check skills on "even 1% chance", plus an intent-to-skill map ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- [[Orca]] supports OpenCode with auto-setup and status, and tracks OpenCode Go usage; Orca's docs list OpenCode next to Claude and Codex as a subscription users bring ([[2026-11-30 Orca Repo]]).
+
+## Relationships
+
+- Peer of [[Claude Code]], [[Codex]] and [[Cursor]]; reads the shared `.claude/skills` and `.agents/skills` folders, so skill packs written for those tools also load in OpenCode (Inference).
+
+## Open Questions
+
+- Whether OpenCode supports slash commands: the workbook names a `metadata.opencode/slash` skill field ([[2026-10-13 Modern AI Engineering Workbook]]), while the agent-skills `AGENTS.md` says "OpenCode does not support slash commands like `/spec` or `/plan`" and routes OpenCode to skills through an intent map instead ([[2026-11-23 Addy Osmani Agent Skills Repo]]). Inference: the two may describe different versions, or slash invocation of skills rather than commands.

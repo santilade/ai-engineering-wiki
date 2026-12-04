@@ -1,0 +1,40 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]"]
+related: ["[[Ontology Engineering]]", "[[Context Engineering]]", "[[Validation Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Domain-Driven Design]]", "[[2026-11-30 Ontology Engineering Research]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, ontology, data, text-to-sql]
+aliases: [Semantic Model, Metrics Layer, Semantic Layers]
+---
+
+A semantic layer is a modeled layer of datasets, keys, relationships, fields and metrics that an LLM queries instead of writing raw SQL ([[2026-11-30 Ontology Engineering Research]]). It is one of four artifacts that carry an ontology for agents, and 2023-2026 benchmarks show it still beats raw text-to-SQL, though most of that evidence is vendor-run ([[2026-11-30 Ontology Engineering Research]]).
+
+## Explanation
+
+- The LLM picks metrics and dimensions; the semantic engine writes the query. dbt Labs: "With text-to-SQL, failure looks like a plausible but incorrect answer. With the Semantic Layer, failure looks like an error message." ([[2026-11-30 Ontology Engineering Research]]).
+- A small hand-written semantic document also works: 4 KB of semantic-layer text in the prompt raised accuracy by 17-23 points on three frontier models ([[2026-11-30 Ontology Engineering Research]]).
+- Limit: a semantic layer answers only what has been modeled; out-of-scope questions return errors ([[2026-11-30 Ontology Engineering Research]]).
+- Standardization: Snowflake, Salesforce, dbt Labs, RelationalAI and others announced the Open Semantic Interchange on 2025-09-23; dbt Labs open-sourced MetricFlow under Apache 2.0 as a reference implementation; the v0.1 spec went live on 2026-01-27; the project entered the Apache Incubator as "Apache Ossie" on 2026-07-10 ([[2026-11-30 Ontology Engineering Research]]). Tableau says the spec lets engineers "embed synonyms and instructions directly into the code" for AI ([[2026-11-30 Ontology Engineering Research]]).
+
+## Examples
+
+- data.world benchmark (Sequeda et al., November 2023, vendor-run): GPT-4 zero-shot over an insurance SQL schema answered 16.7% of 43 questions; with a knowledge-graph representation, 54.2% ([[2026-11-30 Ontology Engineering Research]]).
+- dbt Labs rerun (April 2026, 11 questions × 20 runs): on the modeled project, text-to-SQL 90.0% (Claude Sonnet 4.6) and 84.1% (GPT-5.3 Codex) vs semantic layer 98.2% and 100.0%. On the original schema, text-to-SQL rose from 32.7% (2023) to 64.5% (2026) and the semantic layer from 60.5% to 72.7%. Questions with too many entity hops scored 0% until three LLM-generated models were added. Vendor-run, small sample ([[2026-11-30 Ontology Engineering Research]]).
+- Independent paired benchmark (Rumiantsau and Fokeev, April 2026): 100 Contoso Retail questions on three models; schema only 45.5-50.5%, schema plus a 4 KB semantic document 67.7-68.7%; gain 17-23 points, p < 0.01 ([[2026-11-30 Ontology Engineering Research]]).
+
+## Related Ideas
+
+- [[Ontology Engineering]]: the semantic layer is the data-level carrier of term meaning ([[2026-11-30 Ontology Engineering Research]]).
+- [[Validation Engineering]]: the semantic layer turns a silent wrong answer into a visible error ([[2026-11-30 Ontology Engineering Research]]).
+- [[Context Engineering]]: a semantic document is high-value context ([[2026-11-30 Ontology Engineering Research]]).
+- [[Retrieval-Augmented Generation]]: knowledge graphs and GraphRAG are a different carrier, aimed at retrieval rather than queries ([[2026-11-30 Ontology Engineering Research]]).
+
+## Open Questions
+
+- Will better models make the semantic layer unnecessary? Raw text-to-SQL roughly doubled from 2023 to 2026, but the semantic layer still led on accuracy-critical questions ([[2026-11-30 Ontology Engineering Research]]).
+- Most evidence is vendor-run (data.world, dbt Labs); only one independent study confirms the gain ([[2026-11-30 Ontology Engineering Research]]).

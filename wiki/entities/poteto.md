@@ -1,0 +1,62 @@
+---
+type: entity
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]"]
+related: ["[[pstack]]", "[[Benny]]", "[[Cursor]]", "[[Grok Bot]]", "[[Dune Framework]]", "[[Cindy Sridharan]]", "[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[Trust Ladder]]", "[[Agent Verification]]", "[[Encode Lessons in Structure]]", "[[Organic Architecture]]", "[[Gardening Loops]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Deterministic Agent Guardrails]]", "[[AI Slop]]", "[[Factory Metrics]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Addy Osmani]]", "[[Andrej Karpathy]]", "[[TLA+]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Spec-Driven Development]]", "[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Decision Log]]", "[[Context Compaction]]", "[[Formal Verification]]", "[[Prototyping]]", "[[Test-Driven Development]]", "[[Progressive Autonomy]]", "[[Retrospective Loop]]", "[[Context Engineering]]", "[[Loop Engineering]]", "[[Feature Map]]", "[[Orchestration Engineering]]", "[[Context Graphs]]", "[[Build the Lever]]", "[[Helios vs Warp Factories]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, coding-agents, agent-trust, verification]
+aliases: [Lauren Tan, Potato, "@poteto"]
+---
+
+poteto (Lauren Tan, @poteto) is a software engineer at [[Cursor]], formerly on Meta's React team and at Netflix, and the author of the [[pstack]] skill plugin. poteto is known for shipping thousands of agent-written PRs a month behind verifier agents, and for the [[Michelin Kitchen]] counter-metaphor to the [[Software Factory]] ([[2026-10-13 Michelin Kitchen Not Software Factory]], [[2026-11-26 pstack Repository Snapshot]]).
+
+## Details
+
+### Background
+
+- Ex-Meta React team and ex-Netflix; joined Cursor in March 2026; works on the agents window and Grokbot ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- The pstack README: "i've worked with millions of lines of code at Meta, Netflix, and Cursor. i'm also on the react core team where i help build and maintain react compiler" ([[2026-11-26 pstack Repository Snapshot]]). The skill-pack comparison talk credits pstack to "Lauren Tan at Cursor" with "years of React and Meta experience" ([[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]).
+- In the November 2026 talk the speaker introduces themself as "Potato, also known as Lauren", working on [[Grok Bot]] (transcript: "Grokbot at SpaceX SI") ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- Burnt out at Meta in January to February 2026, took a month off, and started an AI-coding side project whose skills folder and "brain directory" later became pstack ([[2026-10-13 Michelin Kitchen Not Software Factory]]). Public ancestor repos: `poteto/noodle` and `poteto/brainmaxxing` (February 2026), plus `poteto/how` and `poteto/verification-skill-example` ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Once spoke at TypeScript Conf about constraining types; favourite TypeScript feature is type narrowing. Applies the Netflix principle "context, not control" to agents ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+
+### Throughput claims
+
+- About 2,500 production PRs in a month, the subject of a talk with about 3M views on X ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- About 2,000 to 2,500 PRs a month in August to September 2026, self-reported and mostly maintenance, "quite token intensive", after months of setup ([[2026-10-13 Modern AI Engineering Workbook]]).
+- 3,000 PRs to production in the month before the November talk, after six months of investment in the agent environment; "a lot of them in my sleep" ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- The 2,500 PRs are mostly gardening: bug fixes, performance, removing banned patterns, migrations and a toy rewrite. More than 10 coordinator agents run at once, agents merge their own PRs overnight, and poteto reviews by sampling the commit history each morning ([[2026-10-13 Michelin Kitchen Not Software Factory]]). See [[Gardening Loops]] and [[Sampled Review]].
+
+### Positions
+
+- Verification first: "the single most important skill that should be in your toolkit is verification" ([[2026-10-13 Modern AI Engineering Workbook]]). Most of poteto's tokens go to verification ([[2026-11-30 poteto Talk Turning Slop Into Gold]]). See [[Agent Verification]].
+- Trust before parallelism: pstack is poteto's "answer" to AI slop: "throughput without quality is not a goal i aspire to. if you want to go fast, go deep first." ([[2026-11-26 pstack Repository Snapshot]]). See [[AI Slop]].
+- No planning: "i don't believe in planning. the best spec is code." pstack ships no planning skill ([[2026-11-26 pstack Repository Snapshot]], [[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]).
+- Correction goes to structure: every repeated correction becomes a deterministic check (architecture, lint, types) before prose rules; done enough, "there's nothing left to review" ([[2026-11-30 poteto Talk Turning Slop Into Gold]]). See [[Encode Lessons in Structure]], [[Deterministic Agent Guardrails]] and [[Organic Architecture]].
+- Trust as a ladder or pyramid: the Michelin report tells a six-rung personal journey from micromanaging one agent to autopilot ([[2026-10-13 Michelin Kitchen Not Software Factory]]); the workbook gives an ordering of correction mechanisms, most durable first ([[2026-10-13 Modern AI Engineering Workbook]]); the talk shows an inverse pyramid of environment investment ([[2026-11-30 poteto Talk Turning Slop Into Gold]]). See [[Trust Ladder]].
+- Rejects "software factory" for the [[Michelin Kitchen]]: a head chef stays responsible for every dish ([[2026-10-13 Michelin Kitchen Not Software Factory]], [[2026-10-13 Modern AI Engineering Workbook]]).
+- Outer loop: personal agents with connectors (Grok Bot) feed coordinator agents (Cursor Projects) ([[2026-10-13 Michelin Kitchen Not Software Factory]]). See [[Inner Loop and Outer Loop]].
+- Limit: medical, legal and financial domains that cannot be verified programmatically still need humans ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Cites [[Cindy Sridharan]]'s chart of testing techniques: none are new, agents only made them cheap ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+
+### Public writing
+
+- "The Complete Guide to pstack" Part 1 (31 Aug 2026) and Part 2 (9 Sep 2026), read through mirrors ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+## Relationships
+
+- Author of [[pstack]] (including [[Benny]]); works at [[Cursor]] on [[Grok Bot]]; built the [[Dune Framework]] approach to Grok Bot's codebase ([[2026-10-13 Michelin Kitchen Not Software Factory]], [[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- Podcast guest of [[Matt Pocock]]; pstack and [[Matt Pocock Skills]] are described as complementary ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+
+## Open Questions
+
+- PR counts differ: 2,500 in a month ([[2026-10-13 Michelin Kitchen Not Software Factory]]); about 2,000 in the talk audio against 2,500 in the post title ([[2026-10-13 Modern AI Engineering Workbook]]); 3,000 in a later month ([[2026-11-30 poteto Talk Turning Slop Into Gold]]). All are self-reported, with no revert or incident rate for poteto's own PRs.
+- Date of the 2,500-PR talk: "early October" 2026 ([[2026-10-13 Michelin Kitchen Not Software Factory]]) versus "posted 21 Sep 2026" ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Employer: "at Cursor" ([[2026-11-26 pstack Repository Snapshot]]) versus working "on Grokbot at SpaceX SI" ([[2026-11-30 poteto Talk Turning Slop Into Gold]]); the Michelin report says Cursor's parent is "SpaceX AI" ([[2026-10-13 Michelin Kitchen Not Software Factory]]). Whether these describe one employer is not stated.
+- The README says poteto is "on the react core team" in the present tense, while the Michelin report says poteto left Meta in early 2026 ([[2026-11-26 pstack Repository Snapshot]], [[2026-10-13 Michelin Kitchen Not Software Factory]]). Inference: React core membership may continue outside Meta.
+- "Trust ladder" means different things across sources (personal journey, ordering of correction layers, inverse pyramid); the workbook says poteto's own word is "trust graph" ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Sources use different pronouns for poteto; this wiki uses the name or "they" ([[2026-10-13 Michelin Kitchen Not Software Factory]], [[2026-11-30 poteto Talk Turning Slop Into Gold]]).

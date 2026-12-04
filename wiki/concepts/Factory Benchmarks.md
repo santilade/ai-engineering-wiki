@@ -1,0 +1,44 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/jev]]"]
+related: ["[[Warp]]", "[[Factory Metrics]]", "[[Agent Benchmarks]]", "[[Diego Almeida]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Skill Evals]]", "[[Self-Improvement Loop]]", "[[Factory as Code]]", "[[Software Factory]]", "[[Warp Factories]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, evals, benchmarks]
+aliases: [Private Benchmarks, Custom Benchmarks]
+---
+
+Benchmarks built from a team's own past agent runs or tasks, replayed while one thing changes (model, harness, prompt or skill), to compare cost and quality on the team's own code. They stand against trust in public benchmarks.
+
+## Explanation
+
+- [[Warp]]: public benchmarks (SWE-bench, Terminal-Bench) cannot tell how a model or harness does on your workflows; be "measurement first on your own data" ([[2026-11-30 Warp Factories Talk]]).
+- Any past run can be added to a benchmark suite ("Add to benchmark" in the run menu), for example to build a suite of front-end tasks ([[2026-11-30 Warp Factories Talk]]).
+- Curation: start by hand with a representative set of small, medium and hard tasks, or ask the factory to pick interesting past sessions, since it knows all of them ([[2026-11-30 Warp Factories Talk]]).
+- A benchmark replays real past tasks against model configurations and plots cost against quality ([[2026-11-30 Warp Factories Talk]]).
+- Correctness is graded by LLM-as-judge; any scorer can serve as a benchmark criterion; human grading is a sensible addition Warp has not built ([[2026-11-30 Warp Factories Talk]]).
+- Results feed a model routing strategy per task type and stack ([[2026-11-30 Warp Factories Talk]]).
+- [[Diego Almeida]] of TypeSafe AI also distrusts benchmarks, because reliability does not show up on them ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
+
+## Examples
+
+- Warp's factory "wilson" has per-agent "Default Model Selection" suites (review, spec, triage, foreman) and warp-bench suites ([[2026-11-30 Warp Factories Talk]]).
+- WarpBench 0.1: 29 synthesized, self-contained implementation tasks distilled from real wilson runs (10 easy, 9 medium, 5 hard, 5 extra-hard) ([[2026-11-30 Warp Factories Talk]]).
+- One run (286 of 290 completed, $2,136.39, 3h 46m) scored correctness: gpt-5.6-sol (high) 0.95; glm 5.3 flash 0.93 at $1.99 per trial (cheapest, most efficient); grok 4.6 (high, the default) 0.92; claude opus 5 (high) 0.91; gemini 3.7 flash 0.89. In the talk: the cheap model was 93% correct at about $2, the top model 95% at about three times the cost ([[2026-11-30 Warp Factories Talk]]).
+- `benchmarkRepoSubstitutions` in `factory.yaml` maps a source repo to a benchmark copy, so replays do not touch the real repo ([[2026-11-30 Warp Factories Talk]]).
+
+## Related Ideas
+
+- [[Agent Benchmarks]] are public benchmarks such as SWE-bench; factory benchmarks replace them with the team's own tasks.
+- [[Factory Metrics]] are the live production numbers (throughput, cost per PR, review policy); factory benchmarks are controlled replays that hold the task fixed and change one variable.
+- [[Skill Evals]] apply the same idea to one skill; [[Evaluation Engineering]] is the general discipline.
+- [[Self-Improvement Loop]] proposes changes; a benchmark checks them before they ship.
+
+## Open Questions
+
+- Grading relies on LLM-as-judge without human calibration in Warp's setup ([[2026-11-30 Warp Factories Talk]]).
+- wilson's foreman runs "gpt-6.1-sol (high)" while the benchmark default is grok 4.6; the talk does not explain how benchmark results map to the configured models ([[2026-11-30 Warp Factories Talk]]).

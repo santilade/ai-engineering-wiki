@@ -1,0 +1,54 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-12-04
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]"]
+related: ["[[pstack]]", "[[Software Factory]]", "[[Michelin Kitchen]]", "[[Sampled Review]]", "[[Progressive Autonomy]]", "[[One-Way and Two-Way Doors]]", "[[Agent Verification]]", "[[Factory Metrics]]", "[[StrongDM]]", "[[Simon Willison]]", "[[Grok Bot]]", "[[Benny]]", "[[poteto]]", "[[Matt Pocock]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[Andrej Karpathy]]", "[[Helios vs Warp Factories]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, coding-agents, code-review]
+aliases: [Lights-Out Factory, Dark Software Factory, Dimmer Switch]
+---
+
+A dark factory is a software factory that runs "with the lights off": nobody writes or reads the code, and automated validation replaces human review. Practitioners treat it as an end point and argue for a "dimmer switch" where only parts run dark.
+
+## Explanation
+
+- Coined for software by Dan Shapiro (Glowforge) in Jan 2026 (HN 23 Jan 2026), named after FANUC's lights-out plant; it is Level 5 of a five-level ladder of AI-assisted development ([[2026-10-13 Modern AI Engineering Workbook]]).
+- The term is often misattributed to Dan Shipper (Every), whose column uses "compound engineering"; Shapiro's site could not be opened, so the five levels are known only through relays (Willison, Tessl, AI Pattern Book, Pulumi, El Kaim) ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Lineage: Shapiro, then [[StrongDM]] (no human writes or reviews code), then [[Simon Willison]]; validation replaces review ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Willison called "how agents prove code works without humans reviewing every line" the most consequential question in software development ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[Matt Pocock]] contrasts it with Karpathy's original vibe coding, where code almost stops existing; in a well-run agent setup code and environment are everything, and garbage in gives garbage out ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+
+## Examples
+
+- [[poteto]]'s setup runs "dark" overnight: agents merge their own PRs. Pocock proposes a dimmer switch, some parts dark and some lit; they settle on the kitchen image because a restaurateur still drops by to taste ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- poteto: once enough corrections become deterministic checks, "there's nothing left to review" and agents can merge most of their own PRs ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- [[Grok Bot]] fuzzes every release with a Cursor project, opens fix PRs and auto-merges them, because "most product code that we land no longer really requires deep human review" ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- [[pstack]] modes span the range: Babysit never merges; Autopilot-full merges only after a swarm of fresh verifiers proves the code; [[Benny]] opens draft PRs only ([[2026-11-26 pstack Repository Snapshot]]).
+- Inference: poteto's talk and pstack never use the term "dark factory"; they are evidence for partial dark operation.
+
+### Gates proposed for running dark
+
+- Pulumi's lights-out infrastructure-as-code adaptation gates phases on over 90% scenario pass, under 5% false positives and under 10% human override across twenty PRs, plus a human audit of the first fifty auto-applied changes ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Vinny Carpenter keeps line review for security boundaries, auth flows, data models and API contracts ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Chris Parmer's per-PR gates: file at most 400 lines, function at most 100, cognitive complexity 15, nesting 4, coverage over 95%, CI under 5 min, PR under 1,000 LOC, screenshot diff under 5% ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+### Critiques
+
+- Stanford CodeX names "circular verification", a return-true incident and oversight atrophy; liability is undefined between engineers, model provider and seller ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+## Related Ideas
+
+- [[Software Factory]] is the general term; the dark factory is its no-human-review end. [[Michelin Kitchen]] is poteto's counter-metaphor that keeps a responsible chef tasting dishes.
+- [[Sampled Review]] is the practical middle: agents self-merge and a human samples after landing.
+- [[One-Way and Two-Way Doors]] decide where dark operation is safe; [[Agent Verification]] is what replaces the human reader.
+- [[Progressive Autonomy]] describes the climb toward it.
+
+## Open Questions
+
+- Shapiro's five levels are cited only through relays ([[2026-10-13 Modern AI Engineering Workbook]]).
+- No self-merging team publishes an incident rate, so whether dark operation is as safe as review is unmeasured ([[2026-10-13 Modern AI Engineering Workbook]]). poteto's talk reports a steady revert rate of about 0.5% for the Grok Bot team, which is a partial counter-example ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- [[Stanislav Zmiev]] dates the end of software and dark factories to Claude Opus 5.5 and says factories needlessly constrain frontier models ([[2026-10-26 The Bitter Lesson Ate Your AI Factory]]). The other sources here treat the dark factory as a current goal.

@@ -1,0 +1,43 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/web/anthropic-effective-context-engineering]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/web/karpathy-context-engineering-post]]", "[[raw/software-factories/web/openai-harness-engineering]]"]
+related: ["[[Context Engineering]]", "[[Context Failure Modes]]", "[[Context Compaction]]", "[[Retrieval-Augmented Generation]]", "[[Agent Instruction Files]]", "[[Simon Willison]]", "[[Hamel Husain]]", "[[Geoffrey Huntley]]", "[[Anthropic]]", "[[OpenAI]]", "[[Progressive Disclosure]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Memory Engineering Research]]", "[[2025-09-29 Effective Context Engineering for AI Agents]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2025-06-25 Karpathy Context Engineering Post]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Phase Boundaries]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, ai-engineering, llm-agents]
+aliases: [Attention Budget]
+---
+
+The measured drop in LLM performance as input length grows, even on simple tasks and even when the needed fact is in the context ([[2026-11-30 Context Engineering Research]]). Anthropic describes it as a finite "attention budget" that every token depletes ([[2025-09-29 Effective Context Engineering for AI Agents]]).
+
+## Explanation
+
+- Chroma (Hong, Troynikov, Huber, 2025-07-14) tested 18 models (Claude, GPT, Gemini, Qwen). Performance fell as input grew in every experiment, even on simple tasks: "models do not use their context uniformly" ([[2026-11-30 Context Engineering Research]]).
+- On a LongMemEval subset every model scored notably higher with a focused prompt (~300 tokens) than with the full prompt (~113k tokens) ([[2026-11-30 Context Engineering Research]]).
+- Shuffled haystacks beat coherent ones in all 18 models ("structural coherence consistently hurts model performance"). One distractor lowers accuracy and four lower it more ([[2026-11-30 Context Engineering Research]]).
+- [[Anthropic]]: as tokens increase, recall from the window decreases, in all models. Suggested causes are n² pairwise attention, training data skewed to short sequences and position-encoding interpolation. The result is a gradient, not a cliff ([[2025-09-29 Effective Context Engineering for AI Agents]]).
+- LongMemEval: commercial assistants and long-context LLMs lose 30% accuracy on information spread across sustained interactions ([[2026-11-30 Memory Engineering Research]]).
+- The term came from a Hacker News comment. [[Simon Willison]] placed the decline around 100k tokens for Gemini 2.5, and a Gemini Pokémon agent began repeating past actions past ~100k tokens ([[2026-11-30 Context Engineering Research]]).
+
+## Examples
+
+- Long histories make models perform worse, get distracted by stale content, and run slower and costlier ([[2026-11-30 LangChain Memory Overview]]).
+- [[Geoffrey Huntley]]: only about 170k tokens of context are really available, and the more is used, the worse the outcomes ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- Too much or irrelevant context can raise cost and lower performance ([[2025-06-25 Karpathy Context Engineering Post]]).
+- [[OpenAI]]: one big AGENTS.md crowds out the task context and rots ([[2026-02-11 OpenAI Harness Engineering]]).
+
+## Related Ideas
+
+- [[Context Failure Modes]] names specific ways long contexts go wrong (poisoning, distraction, confusion, clash); context rot is the general length effect underneath them. Inference: the two pages describe the same problem at different grain.
+- [[Context Compaction]] and [[Progressive Disclosure]] keep the window short; [[Context Engineering]] treats long loops as the place where rot appears ([[2026-11-30 Context Engineering Research]]).
+- [[Retrieval-Augmented Generation]]: Chroma's data is used as an argument for retrieval over long context ([[2026-11-30 Context Engineering Research]]).
+
+## Open Questions
+
+- Chroma sells a retrieval database and benefits from the conclusion ([[2026-11-30 Context Engineering Research]]).
+- Why rot happens is not known. Anthropic names attention, training data and position encoding ([[2025-09-29 Effective Context Engineering for AI Agents]]); the research notes say architecture and attention are suspected, citing [[Hamel Husain]] ([[2026-11-30 Context Engineering Research]]).
+- Thresholds differ: about 100k tokens for Gemini 2.5 (Willison) vs about 170k usable tokens (Huntley); the models and tasks differ ([[2026-11-30 Context Engineering Research]]; [[2025-07-14 Ralph Wiggum as a Software Engineer]]).

@@ -1,0 +1,81 @@
+---
+type: entity
+created: 2026-11-30
+updated: 2026-12-04
+confidence: high
+status: current
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]"]
+related: ["[[Matt Pocock]]", "[[Agent Skills]]", "[[Claude Code]]", "[[Codex]]", "[[Grilling]]", "[[Ubiquitous Language]]", "[[Architecture Decision Records]]", "[[Deep Modules]]", "[[Tracer Bullets]]", "[[Test-Driven Development]]", "[[Feedback Loops]]", "[[Prototyping]]", "[[Wayfinding]]", "[[Issue Triage]]", "[[Phase Boundaries]]", "[[Spec-Driven Development]]", "[[Retrospective Loop]]", "[[Code Review Agents]]", "[[Human-in-the-Loop]]", "[[Software Factory]]", "[[pstack]]", "[[Addy Osmani Agent Skills]]", "[[Superpowers]]", "[[OpenSpec]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-11-30 Ontology Engineering Research]]", "[[Addy Osmani]]", "[[Cursor]]", "[[poteto]]", "[[Domain-Driven Design]]", "[[Trust Ladder]]", "[[Ontology Engineering]]", "[[One-Way and Two-Way Doors]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[Agent Verification]]", "[[AI Slop]]", "[[LLM Wiki]]", "[[Progressive Autonomy]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Orchestration Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Build the Lever]]", "[[Encode Lessons in Structure]]", "[[Ratchet]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, agent-skills, coding-agents]
+aliases: [mattpocock/skills, mattpocock-skills, Skills For Real Engineers, Pocock skills]
+---
+
+[[Matt Pocock]]'s open agent-skill set, shipped as a [[Claude Code]] plugin and through skills.sh: small composable skills aimed at four failure modes (misalignment, verbosity, broken code, ball of mud) ([[2026-11-27 Matt Pocock Skills Repository]]). Its centre is the [[Grilling]] interview loop ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+
+## Details
+
+### Snapshots and size
+
+- Snapshot commit bbadaa6 (2026-11-27): 39 skills; 20 engineering (11 user-invoked, 9 model-invoked), 7 productivity (5 user, 2 model), 8 in-progress (beta, not in the plugin) and 4 misc (frozen); the deprecated bucket is empty ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Earlier commit 49dd158 (9 Oct 2026, v1.3.1): 38 SKILL.md files, 27 promoted, promoted skills averaging about 69 lines ([[2026-10-13 Modern AI Engineering Workbook]]).
+- The workbook says Pocock's very short skills (some 7 lines) are the most installed ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+### Four failure modes and their fixes
+
+- Misalignment ("the agent didn't do what I want"): [[Grilling]] (grill-me, grill-with-docs) ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Verbosity: a shared language in `GLOSSARY.md` ([[Ubiquitous Language]]) ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Code that doesn't work: [[Feedback Loops]], `tdd` and `diagnosing-bugs` ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Ball of mud: [[Deep Modules]] and `improve-codebase-architecture` "once every few days" ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+### Skills (snapshot 2026-11-27)
+
+- Engineering, user-invoked: ask-matt, grill-with-docs, triage, improve-codebase-architecture, setup-matt-pocock-skills, to-spec, to-tickets, implement, implement-spec, wayfinder, retro ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Engineering, model-invoked: prototype, diagnosing-bugs, research, tdd, domain-modeling, codebase-design, code-review, pr, wizard ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Productivity: grill-me, handoff, teach, to-questionnaire, wait-what (user-invoked); grilling, writing-for-agents (model-invoked) ([[2026-11-27 Matt Pocock Skills Repository]]).
+- In-progress: loop-me, writing-beats, writing-fragments, writing-shape, claude-handoff, setup-ts-deep-modules, software-factory, chief-of-staff. Misc (frozen): git-guardrails-claude-code, migrate-to-shoehorn, scaffold-exercises, setup-pre-commit ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Renames in history: diagnose to diagnosing-bugs, to-prd to to-spec, review to code-review, writing-great-skills to writing-for-agents, `CONTEXT.md` to `GLOSSARY.md`; removed: resolving-merge-conflicts (1.3.0), caveman and zoom-out (1.0.0) ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+### Main flow
+
+- The `ask-matt` router recommends: grill-with-docs, an optional prototype detour bridged by handoff, to-spec, to-tickets, then implement per ticket (clearing context) or implement-spec, with tdd inside and code-review at close, then pr, then retro ([[2026-11-27 Matt Pocock Skills Repository]]). See [[Spec-Driven Development]], [[Tracer Bullets]], [[Prototyping]], [[Phase Boundaries]], [[Retrospective Loop]].
+- On-ramps: triage (only for issues you didn't create, see [[Issue Triage]]), diagnosing-bugs, and wayfinder for a huge foggy effort (see [[Wayfinding]]) ([[2026-11-27 Matt Pocock Skills Repository]]).
+- `ask-matt` hints but never fires another skill; it must read a skill's SKILL.md before stating its steps ([[2026-10-13 Modern AI Engineering Workbook]]).
+- `pr` requires Door (one-way or two-way), Blast Radius and Evidence lines ([[2026-10-13 Modern AI Engineering Workbook]]).
+- `domain-modeling` writes a glossary plus decision records that other skills read ([[2026-11-30 Ontology Engineering Research]]).
+
+### Design conventions
+
+- Invocation split: user-invoked skills set `disable-model-invocation: true` (and Codex `policy.allow_implicit_invocation: false`); model-invoked skills carry trigger-rich descriptions; a user-invoked skill may call model-invoked ones but never another user-invoked one ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-10-13 Modern AI Engineering Workbook]]).
+- Cross-skill calls are phrased "Call the Skill tool with "grilling"" rather than a bare slash mention, to raise the hit rate and stay harness-neutral ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Every skill that dispatches subagents says to start them with a fresh context window, because [[Codex]] forks the parent conversation by default ([[2026-11-27 Matt Pocock Skills Repository]]).
+- `wait-what` is three lines (re-pitch in ASD-STE100 with GLOSSARY.md vocabulary); the docs argue long anti-verbosity skills fail because "the model copies the length of the skill" ([[2026-11-27 Matt Pocock Skills Repository]]).
+- `teach` is a stateful multi-session teaching workspace whose learning records are "the teaching equivalent of ADRs"; `loop-me` (beta) uses "push right": defer the human checkpoint as late as possible and present a decision-ready brief ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Repo prose bans em-dashes; the workbook adds bans on connector colons and semicolons in skill prose ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-10-13 Modern AI Engineering Workbook]]).
+
+### Distribution and governance
+
+- Claude Code via claude-plugins-official (accepted 2026-08-05); Codex and Copilot via the repo's own marketplace; Gemini CLI copies two buckets; other agents via `npx skills@latest add mattpocock/skills`; plugin and skills.sh are exclusive ("Pick one per agent") ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-10-13 Modern AI Engineering Workbook]]).
+- Per-repo config lives in `docs/agents/*.md`, written by setup-matt-pocock-skills: issue tracker (GitHub, GitLab, local `.scratch/` markdown, or "Other" prose), five triage labels, domain-doc layout ([[2026-11-27 Matt Pocock Skills Repository]]).
+- An issue stays open only with an observed failure in a real session that fits the philosophy (`SCOPE.md`); out of scope: new skills, extra tracker backends (Jira, Linear), native question tools for grilling, caps on grilling questions, renames to dodge harness built-ins, subagent recursion guards ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-10-13 Modern AI Engineering Workbook]]).
+
+### How others describe it
+
+- The talk: it asks "Do we agree on what we're building?"; puts effort up front (grill me, glossary, ADRs, specs, tickets); has its own vocabulary (grilling, wayfinder, fog of war); is deliberately small, composable and hackable; fits a fuzzy problem or a codebase you live with for years; grill me is "still the single best skill I'd install first" ([[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]).
+- [[Addy Osmani Agent Skills]]' comparison: about 30 skills, a toolbox of commands, solo-authored and self-merged, Claude Code first, no in-repo evals, thin lifecycle coverage after Build; its TDD skill keeps refactoring out of the loop; the in-progress wayfinder moves toward multi-session orchestration through issue trackers ([[2026-11-23 Addy Osmani Agent Skills Repo]], [[2026-11-18 Agent Skills Philosophies and Tips]]).
+- [[OpenSpec]] maintainers group it with [[Superpowers]] as a newer entrant with the same purpose as OpenSpec's explore skill: "Some people prefer conversing with a thoughtful design partner, others might prefer being asked questions" ([[2026-11-29 OpenSpec Repo]]).
+- poteto and Pocock describe the library as combinable with [[pstack]]: grill-me with docs, wayfinder with pstack execution skills, wayfinder plus poteto-mode ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+
+## Relationships
+
+- Authored by [[Matt Pocock]] ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Compared with [[Addy Osmani Agent Skills]], [[pstack]] and [[Superpowers]] ([[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]], [[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- Its `software-factory` beta skill and Pocock's factory talk tie it to [[Software Factory]] ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-10-13 Modern AI Engineering Workbook]]).
+- [[Stanislav Zmiev]] recommends `/grill-with-docs` as the better way to get requirements than spec-driven development ([[2026-10-26 The Bitter Lesson Ate Your AI Factory]]).
+
+## Open Questions
+
+- Skill counts differ by source: 39 at commit bbadaa6 ([[2026-11-27 Matt Pocock Skills Repository]]), 38 at commit 49dd158 ([[2026-10-13 Modern AI Engineering Workbook]]), "about 30" in the agent-skills comparison ([[2026-11-23 Addy Osmani Agent Skills Repo]]). Inference: the first two are different commits; the third is an approximation, and it also uses the older command name `/to-prd`.
+- The ontology research cites a `CONTEXT.md` glossary ([[2026-11-30 Ontology Engineering Research]]); the 2026-11-27 snapshot records the rename to `GLOSSARY.md` ([[2026-11-27 Matt Pocock Skills Repository]]).
+- The talk says the pack "still falls in with the traditional SDLC", while the README positions it against process-owning frameworks ([[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]], [[2026-11-27 Matt Pocock Skills Repository]]). Inference: both hold; the flow is SDLC-shaped but the skills are composable.

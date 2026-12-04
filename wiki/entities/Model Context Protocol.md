@@ -1,0 +1,61 @@
+---
+type: entity
+created: 2026-11-30
+updated: 2026-12-04
+confidence: high
+status: current
+sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]", "[[raw/software-factories/web/anthropic-writing-effective-tools]]", "[[raw/software-factories/web/anthropic-multi-agent-research-system]]", "[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]"]
+related: ["[[Agentic AI Foundation]]", "[[A2A Protocol]]", "[[Tool Engineering]]", "[[Tool Search]]", "[[Code Mode]]", "[[Tool Poisoning]]", "[[Agent Skills]]", "[[Agent Instruction Files]]", "[[Lethal Trifecta]]", "[[Prompt Caching]]", "[[Durable Execution]]", "[[Ontology Engineering]]", "[[Anthropic]]", "[[Cursor]]", "[[Simon Willison]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2024-12-19 Building Effective Agents]]", "[[2025-09-11 Writing Effective Tools for Agents]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[Warp Factories]]", "[[qmd]]", "[[Graph Engineering]]", "[[Orchestration Engineering]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, mcp, tool-engineering, agent-standards]
+aliases: [MCP]
+---
+
+The Model Context Protocol (MCP) is an open protocol, started by [[Anthropic]], for serving tools and context to LLM agents. Since December 2025 the [[Agentic AI Foundation]] governs it ([[2026-11-30 Tool Engineering Research]]).
+
+## Details
+
+### Role in agent design
+
+- Anthropic names MCP as one way to give the augmented LLM an easy, well-documented interface to tools ([[2024-12-19 Building Effective Agents]]).
+- MCP can give agents potentially hundreds of tools; MCP tool annotations disclose which tools need open-world access or make destructive changes ([[2025-09-11 Writing Effective Tools for Agents]]).
+- A tool-testing agent that rewrote a flawed MCP tool description cut later agents' task time by 40% ([[2025-06-13 How We Built Our Multi-Agent Research System]]).
+- Anthropic's long-running coding agent used the Puppeteer MCP server for end-to-end browser testing ([[2025-11-26 Effective Harnesses for Long-Running Agents]]).
+
+### Governance and spec history
+
+- MCP became a founding project of the Linux Foundation's [[Agentic AI Foundation]] on 2025-12-09, with [[Agent Instruction Files|AGENTS.md]] and Block's goose ([[2026-11-30 Tool Engineering Research]]).
+- Spec 2025-11-25: experimental Tasks (long-running "call now, fetch later"), URL-mode elicitation, Client ID Metadata Documents for auth, an extensions framework (for example MCP Apps), sampling with tools, and a standard tool name format (SEP-986). The MCP Registry had close to 2,000 entries in November 2025 ([[2026-11-30 Tool Engineering Research]]).
+- SEP-2663 moved Tasks to an extension, `io.modelcontextprotocol/tasks` ([[2026-11-30 Orchestration Engineering Research]]).
+- Spec 2026-07-28 (current): stateless; removed the `initialize` handshake and protocol sessions; added `server/discover`; Tasks moved into an extension; Multi Round-Trip Requests; Roots, Sampling and Logging deprecated; a deprecation policy with a 12-month minimum window. Servers SHOULD return `tools/list` in a deterministic order to improve prompt-cache hit rates (see [[Prompt Caching]]) ([[2026-11-30 Tool Engineering Research]]).
+- The notes' author infers MCP is moving toward simple, cacheable, HTTP-friendly tool serving ([[2026-11-30 Tool Engineering Research]]).
+
+### Context cost and fixes
+
+- A five-server MCP setup (58 tools) used about 55K tokens before the conversation; one Jira server about 17K; a GitHub MCP session reportedly about 55,000 tokens for 93 tools ([[2026-11-30 Tool Engineering Research]]).
+- Fixes: [[Tool Search]] and [[Code Mode]]; [[Cursor]] syncs MCP tool descriptions to a folder so only names load up front ([[2026-11-30 Tool Engineering Research]]) ([[2026-11-30 Context Engineering Research]]).
+
+### The "MCP is dead" debate
+
+- Eric Holmes's post "MCP is dead. Long live the CLI" (2026-02-28) topped Hacker News, arguing models already know CLIs such as git, docker and kubectl ([[2026-11-30 Tool Engineering Research]]).
+- Defenders say naive implementations were the problem and MCP still wins for remote access, enterprise auth and audit. A ScaleKit benchmark (CLI 100% vs MCP 72% success) is reported only second-hand ([[2026-11-30 Tool Engineering Research]]).
+
+### Security
+
+- Risks: [[Tool Poisoning]], tool shadowing and rug pulls (Invariant Labs); injected instructions in every schema field and in tool output (CyberArk) ([[2026-11-30 Tool Engineering Research]]).
+- MCP "encourages users to mix and match tools from different sources" ([[Simon Willison]]), which can create the [[Lethal Trifecta]] ([[2026-11-30 Tool Engineering Research]]).
+
+## Relationships
+
+- Sibling standards under the [[Agentic AI Foundation]]: [[Agent Instruction Files|AGENTS.md]], goose, [[Agent Skills]] and, from 2026-08-17, the [[A2A Protocol]] ([[2026-11-30 Orchestration Engineering Research]]) ([[2026-11-30 Prompt Engineering Research]]).
+- MCP connects agents to tools and A2A connects agents to each other, but neither carries shared meaning of terms; that gap belongs to [[Ontology Engineering]] ([[2026-11-30 Ontology Engineering Research]]) ([[2026-11-30 Orchestration Engineering Research]]).
+- MCP and A2A standardize connections, not step order; no graph-format standard exists (inference by the notes' author) ([[2026-11-30 Graph Engineering Research]]).
+- Microsoft Fabric IQ plans to expose its ontology through public MCP endpoints ("coming soon") ([[2026-11-30 Ontology Engineering Research]]).
+- [[Agent Skills]]: [[Simon Willison]] called skills "maybe a bigger deal than MCP" (2025-10-16) ([[2026-11-30 Tool Engineering Research]]).
+
+## Open Questions
+
+- MCP vs CLI vs skills: no independent benchmark settles which way of exposing tools works best; the one cited comparison is second-hand ([[2026-11-30 Tool Engineering Research]]).
+- Stability: Tasks moved out of core and Sampling and Roots were deprecated between 2025-11-25 and 2026-07-28; the 12-month deprecation policy is meant to reduce churn ([[2026-11-30 Tool Engineering Research]]).
+- Needed for web apps? [[Stanislav Zmiev]] says GPT-5.6 Sol's computer and browser use made MCP servers optional for most websites and apps ([[2026-10-26 The Bitter Lesson Ate Your AI Factory]]).

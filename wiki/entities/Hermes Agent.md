@@ -1,0 +1,30 @@
+---
+type: entity
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/repos/stablyai-orca]]"]
+related: ["[[Orca]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-11-30 Orca Repo]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, coding-agents]
+aliases: [Hermes]
+---
+
+Hermes Agent is an agent with a CLI and a per-profile gateway process. In this wiki it appears only through [[Orca]]'s documentation, which supports it as an agent and as a source for bot imports ([[2026-11-30 Orca Repo]]).
+
+## Details
+
+- Orca runs Hermes in a terminal or in its Chat view through `hermes acp` (Agent Client Protocol), which needs Hermes 0.23.0 or later; Orca never starts Hermes with `--yolo` ([[2026-11-30 Orca Repo]]).
+- Hermes runs conversations and their tools in a per-profile gateway process, which stays up about ten minutes after the last client leaves ([[2026-11-30 Orca Repo]]).
+- Orca can import a Hermes bot: `SOUL.md`, `memories/MEMORY.md`, `memories/USER.md`, skills under `skills/` (except bundled ones) and cron jobs from `cron/jobs.json`; imports are read-only, never read secrets, and create automations paused ([[2026-11-30 Orca Repo]]). Inference: Hermes keeps its memory and persona as plain files, like Orca's own bots. See [[Memory Engineering]].
+- Inference: Orca's docs link to `hermes-agent.nousresearch.com`, so Hermes Agent appears to come from Nous Research ([[2026-11-30 Orca Repo]]).
+
+## Relationships
+
+- Supported agent and bot-import source in [[Orca]].
+
+## Open Questions
+
+- The wiki has no primary source on Hermes Agent itself; all facts come from a third-party integration doc ([[2026-11-30 Orca Repo]]).

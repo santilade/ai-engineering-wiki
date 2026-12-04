@@ -1,0 +1,56 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-12-04
+confidence: high
+status: current
+sources: ["[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]"]
+related: ["[[Geoffrey Huntley]]", "[[Loop Engineering]]", "[[Long-Running Agents]]", "[[Inner Loop and Outer Loop]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Agent Instruction Files]]", "[[Encode Lessons in Structure]]", "[[Multi-Agent Systems]]", "[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[Matt Pocock Skills]]", "[[Doom Loop]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-02-05 My AI Adoption Journey]]", "[[Matt Pocock]]", "[[Context Compaction]]", "[[Prompt Engineering]]", "[[Feedback Loops]]", "[[Spec Frameworks Compared]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, loop-engineering, agent-loop, coding-agents]
+aliases: [Ralph Wiggum Loop, Ralph Wiggum Technique, Ralph Wiggum, Ralph]
+---
+
+The Ralph loop is [[Geoffrey Huntley]]'s technique of running a coding agent again and again on the same prompt, in fresh sessions, until the work is done; state lives in files and git, not in the context window. In its purest form it is a Bash loop ([[2025-07-14 Ralph Wiggum as a Software Engineer]]). By 2026 it was a packaged outer-loop feature with a stop condition ([[2026-11-30 Loop Engineering Research]]).
+
+## Explanation
+
+### Huntley's original (2025)
+
+- Purest form: `while :; do cat PROMPT.md | claude-code ; done`; it works with any tool that does not cap tool calls and usage ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- Monolithic: one repo, one process, one task per loop; the model picks the most important thing to implement ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- The same context every loop: the plan (`fix_plan.md`) and the specs, written one per file after a long conversation with the agent about requirements ([[Spec-Driven Development]]) ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- `AGENT.md` ([[Agent Instruction Files]]) is the heart of the loop: how to build and run the project, updated by Ralph with learnings; commit, push and tag when tests pass ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- A planning-mode loop regenerates `fix_plan.md`, then the loop returns to building mode ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- Backpressure ([[Agent Verification]]): type systems, tests, static analysers and security scanners reject invalid output; "the wheel has got to turn fast"; only one subagent runs build and tests ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- "Deterministically bad in an undeterministic world": defects are fixed by adding "signs" to the prompt, tuned "like a guitar" ([[Encode Lessons in Structure]]) ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- Scope: greenfield only, about 90% completion, senior engineers still needed; Huntley would not use it in an existing codebase ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- Huntley demoed Ralph on 19 Jun 2025 and posted about it in July 2025 ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+### Packaged form (2026)
+
+- The "Ralph Wiggum" technique is an Anthropic-verified [[Claude Code]] plugin with about 196,500 installs ([[2026-11-30 Loop Engineering Research]]).
+- A Stop hook blocks exit and re-feeds the prompt; the loop ends on a completion phrase (`--completion-promise "DONE"`) or `--max-iterations`; commands `/ralph-loop` and `/cancel-ralph` ([[2026-11-30 Loop Engineering Research]]).
+- One code analysis (DeepWiki) reports the default `--max-iterations` as 0 (unlimited) ([[2026-11-30 Loop Engineering Research]]).
+- Fresh-restart loops like Ralph keep state in files and git between iterations, in contrast to one long compacted context (Codex, Claude Agent SDK) ([[2026-11-30 Loop Engineering Research]]).
+
+## Examples
+
+- Huntley used Ralph to build CURSED, a programming language absent from training data ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- OpenAI calls [[Codex]]'s loop of self-review and agent review, iterated until the agent reviewers are satisfied, "effectively a Ralph Wiggum Loop" ([[2026-02-11 OpenAI Harness Engineering]]).
+- Practitioner caps: 5-10 iterations for small tasks, 30-50 for larger, inside a Docker sandbox ([[Matt Pocock Skills]]); cost about $10.42/hour on Sonnet 4.5 ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Addy Osmani's skills allow Ralph loops only at recorded task boundaries: "A process exit is not evidence that a task passed" ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+
+## Related Ideas
+
+- [[Long-Running Agents]] is Anthropic's name for the same problem (work across many context windows). It stresses a structured hand-off (initializer agent, feature list, progress file, start-of-session routine); Ralph stresses a simple, fixed loop kept honest by backpressure and prompt "signs". Inference: both depend on state in files and git, not on the context window.
+- [[Loop Engineering]] and [[Inner Loop and Outer Loop]]: Ralph is the standard example of an outer loop ([[2026-11-30 Loop Engineering Research]]).
+- [[Doom Loop]]: an uncapped Ralph loop can repeat a failure all night; Huntley says to "expect to wake up to a broken codebase" ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+
+## Open Questions
+
+- Scope: Huntley would not use Ralph in an existing codebase; OpenAI describes a Ralph-style review loop inside a large, growing product repo. It is a review loop, not the whole build loop, so the tension is mild ([[2025-07-14 Ralph Wiggum as a Software Engineer]]) ([[2026-02-11 OpenAI Harness Engineering]]).
+- Stop rule: Huntley's original loop runs forever; the plugin adds a completion phrase and an iteration cap, but its default cap is reported as unlimited ([[2025-07-14 Ralph Wiggum as a Software Engineer]]) ([[2026-11-30 Loop Engineering Research]]).
+- Overnight runs: Huntley runs loops overnight, while Mitchell Hashimoto runs one agent and no all-night loops. A difference in practice, not a strict contradiction ([[2025-07-14 Ralph Wiggum as a Software Engineer]]) ([[2026-02-05 My AI Adoption Journey]]).
+- Obsolete? [[Stanislav Zmiev]] says GPT-5.4 kept track of long task lists without a Ralph loop, plan mode or SDD, making all three unnecessary on frontier models ([[2026-10-26 The Bitter Lesson Ate Your AI Factory]]).

@@ -1,0 +1,36 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: high
+status: current
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
+related: ["[[Organic Architecture]]", "[[Encode Lessons in Structure]]", "[[Inner Loop and Outer Loop]]", "[[Sampled Review]]", "[[Harness Engineering]]", "[[AI Slop]]", "[[Retrospective Loop]]", "[[Factory Metrics]]", "[[poteto]]", "[[OpenAI]]", "[[Codex]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Grok Bot]]", "[[Michelin Kitchen]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, harness-engineering, maintenance]
+aliases: [Gardening, Codebase Gardening, Doc Gardening, Garbage Collection Agents]
+---
+
+Recurring background agent tasks that keep a codebase clean: fixing foot-guns, performance regressions, banned patterns, stale docs and migrations through small PRs. Some routines log findings to a buffer first so a human can spot shared root causes.
+
+## Explanation
+
+- Most of [[poteto]]'s ~2,500 monthly PRs are gardening: bug fixes, performance work, banned-pattern removal and migrations ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- The word "gardening" reframes maintenance as continuous upkeep and changes agent behaviour ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- It matters most on large human teams: a tended codebase lets new hires be productive on day one; some work orders come from reading the code, not from users ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Buffer beats instant execution: dispatching a sub-agent per finding hides the big picture, while a queue lets patterns surface; "pure execution misses the big picture" ([[2026-10-13 Michelin Kitchen Not Software Factory]]; [[2026-10-13 Modern AI Engineering Workbook]]).
+
+## Examples
+
+- poteto's ban-pattern routine: an agent scans for banned React patterns, appends each finding to a document instead of fixing it; poteto reads the document every couple of days, spots shared root causes, and fixes at the root, often as a lint rule or convention ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- [[OpenAI]]: a recurring "doc-gardening" agent opens fix-up PRs for stale docs ([[2026-02-11 OpenAI Harness Engineering]]).
+- OpenAI: weekly manual "AI slop" cleanup (every Friday, 20% of the week) did not scale; "golden principles" became mechanical rules, and background [[Codex]] tasks open small refactoring PRs, like garbage collection ([[2026-02-11 OpenAI Harness Engineering]]).
+
+## Related Ideas
+
+- [[Organic Architecture]] is poteto's view of the codebase as a garden that agent code grows around; Gardening Loops are the recurring jobs that tend it. OpenAI uses "garbage collection" for the same jobs.
+- [[Encode Lessons in Structure]]: a buffered routine ends in a lint rule or convention, not in a one-off fix.
+- [[Retrospective Loop]] mines agent transcripts for lessons; a gardening loop mines the codebase.
+- [[Inner Loop and Outer Loop]]: gardening routines are outer-loop triggers that come from the code instead of users.
+- [[Factory Metrics]]: gardening PRs inflate PR counts, so high counts are not features.

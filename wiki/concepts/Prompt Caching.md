@@ -1,0 +1,34 @@
+---
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]"]
+related: ["[[Context Engineering]]", "[[Prompt Engineering]]", "[[Loop Engineering]]", "[[Model Context Protocol]]", "[[Manus]]", "[[Codex]]", "[[Google ADK]]", "[[OpenAI]]", "[[Context Compaction]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, ai-engineering, llm-agents]
+aliases: [KV-Cache, KV Cache Design, Cache-Aware Context]
+---
+
+Laying out prompts and context so that each request reuses the cached prefix of the previous one, which cuts cost and latency. In agent loops, where input tokens far outnumber output tokens, the cache hit rate becomes a key metric ([[2026-11-30 Context Engineering Research]]).
+
+## Explanation
+
+- [[Manus]] made KV-cache hit rate its key metric: its input-to-output token ratio is about 100:1, and on Claude Sonnet cached input costs $0.30/MTok against $3/MTok uncached (10x) ([[2026-11-30 Context Engineering Research]]).
+- Rules from Manus: keep the prefix stable (no second-precision timestamp at the top), keep context append-only, serialize JSON deterministically, and mask tools with logits instead of removing them mid-task ([[2026-11-30 Context Engineering Research]]).
+- Without caching, the JSON sent in an agent loop grows quadratically over the run ([[2026-11-30 Loop Engineering Research]]).
+
+## Examples
+
+- [[Codex]] keeps the prompt append-only so each new prompt is an exact prefix of the last one. Changing tools, model, sandbox or working directory mid-loop breaks the cache, so Codex appends a new message instead ([[2026-11-30 Loop Engineering Research]]).
+- [[Google ADK]] puts stable content first with a "static instruction" primitive ([[2026-11-30 Context Engineering Research]]).
+- [[OpenAI]] moves stable instructions into a `developer` message at the start of the input, partly to support caching ([[2026-11-30 Prompt Engineering Research]]).
+- The [[Model Context Protocol]] spec of 2026-07-28 says servers SHOULD return `tools/list` in deterministic order "to improve LLM prompt cache hit rates" ([[2026-11-30 Tool Engineering Research]]).
+
+## Related Ideas
+
+- [[Prompt Engineering]]: vendor guides put the stable prefix first and dynamic content last ([[2026-11-30 Prompt Engineering Research]]).
+- [[Context Engineering]]: "design for the KV cache" is one of its core techniques; cache busting is one of its failure modes ([[2026-11-30 Context Engineering Research]]).
+- [[Context Compaction]] rewrites the history, so it resets the cached prefix. Inference: no source in the vault measures this cost.
