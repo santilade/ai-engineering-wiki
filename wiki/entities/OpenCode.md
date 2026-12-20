@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/stablyai-orca]]"]
-related: ["[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[Orca]]", "[[Agent Skills]]", "[[Addy Osmani Agent Skills]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-30 Orca Repo]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/dex-horthy]]"]
+related: ["[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[Orca]]", "[[Agent Skills]]", "[[Addy Osmani Agent Skills]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-30 Orca Repo]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[2026-03-25 SlopCodeBench Paper]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, agent-harness]
@@ -23,6 +23,7 @@ OpenCode is an open-source coding agent harness. The wiki's sources cover it onl
 ## Relationships
 
 - Peer of [[Claude Code]], [[Codex]] and [[Cursor]]; reads the shared `.claude/skills` and `.agents/skills` folders, so skill packs written for those tools also load in OpenCode (Inference).
+- [[Dex Horthy]] names OpenCode and pi as minimal harnesses that a team can customize, as the "build" option against bought frontier harnesses ([[2026-12-06 12-Factor Factories and the War on Slop]]).
 
 ## Open Questions
 

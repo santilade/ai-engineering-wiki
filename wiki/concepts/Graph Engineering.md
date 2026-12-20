@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-04
+updated: 2026-12-06
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]", "[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]"]
-related: ["[[AI Engineering Disciplines]]", "[[Loop Engineering]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Durable Execution]]", "[[Human-in-the-Loop]]", "[[LangGraph]]", "[[LangChain]]", "[[Google ADK]]", "[[Microsoft Agent Framework]]", "[[OpenAI]]", "[[OpenAI Agents SDK]]", "[[Claude Code]]", "[[Hamel Husain]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[Validation Engineering]]", "[[Evaluation Engineering]]", "[[Model Context Protocol]]", "[[A2A Protocol]]", "[[Anthropic]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Graph Engineering Research]]", "[[2024-12-19 Building Effective Agents]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[Prompt Injection]]", "[[Smart Software]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Bitter Lesson]]"]
+related: ["[[AI Engineering Disciplines]]", "[[Loop Engineering]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Durable Execution]]", "[[Human-in-the-Loop]]", "[[LangGraph]]", "[[LangChain]]", "[[Google ADK]]", "[[Microsoft Agent Framework]]", "[[OpenAI]]", "[[OpenAI Agents SDK]]", "[[Claude Code]]", "[[Hamel Husain]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[Validation Engineering]]", "[[Evaluation Engineering]]", "[[Model Context Protocol]]", "[[A2A Protocol]]", "[[Anthropic]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Graph Engineering Research]]", "[[2024-12-19 Building Effective Agents]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[Prompt Injection]]", "[[Smart Software]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Bitter Lesson]]", "[[Dex Horthy]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents, agent-workflows]

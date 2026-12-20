@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-04
+updated: 2026-12-06
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]"]
-related: ["[[Graph Engineering]]", "[[AI Engineering Disciplines]]", "[[Loop Engineering]]", "[[Durable Execution]]", "[[Orchestration Engineering]]", "[[Human-in-the-Loop]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Google ADK]]", "[[Claude Code]]", "[[OpenAI]]", "[[Hamel Husain]]", "[[LangChain]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[OpenAI Agents SDK]]", "[[Model Context Protocol]]", "[[A2A Protocol]]", "[[Prompt Injection]]", "[[Code Review Agents]]", "[[Agent Benchmarks]]", "[[Long-Running Agents]]", "[[LLM-as-Judge]]", "[[Bitter Lesson]]"]
+related: ["[[Graph Engineering]]", "[[AI Engineering Disciplines]]", "[[Loop Engineering]]", "[[Durable Execution]]", "[[Orchestration Engineering]]", "[[Human-in-the-Loop]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Google ADK]]", "[[Claude Code]]", "[[OpenAI]]", "[[Hamel Husain]]", "[[LangChain]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[OpenAI Agents SDK]]", "[[Model Context Protocol]]", "[[A2A Protocol]]", "[[Prompt Injection]]", "[[Code Review Agents]]", "[[Agent Benchmarks]]", "[[Long-Running Agents]]", "[[LLM-as-Judge]]", "[[Bitter Lesson]]", "[[Dex Horthy]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering-disciplines, graph-engineering, workflows, research-notes]

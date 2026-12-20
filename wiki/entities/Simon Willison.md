@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[Lethal Trifecta]]", "[[Agents Rule of Two]]", "[[Prompt Injection]]", "[[Agent Sandboxing]]", "[[Loop Engineering]]", "[[Agent Skills]]", "[[Model Context Protocol]]", "[[Context Rot]]", "[[Memory Engineering]]", "[[Agent Verification]]", "[[StrongDM]]", "[[Dark Factory]]", "[[Software Factory]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Harness Engineering]]", "[[Tool Poisoning]]", "[[Evaluation Engineering]]"]
+related: ["[[Lethal Trifecta]]", "[[Agents Rule of Two]]", "[[Prompt Injection]]", "[[Agent Sandboxing]]", "[[Loop Engineering]]", "[[Agent Skills]]", "[[Model Context Protocol]]", "[[Context Rot]]", "[[Memory Engineering]]", "[[Agent Verification]]", "[[StrongDM]]", "[[Dark Factory]]", "[[Software Factory]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Harness Engineering]]", "[[Tool Poisoning]]", "[[Evaluation Engineering]]", "[[2026-12-06 Why Software Factories Fail]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-security, people]

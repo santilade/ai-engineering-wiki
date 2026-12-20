@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-06
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]"]
-related: ["[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Bitter Lesson]]", "[[Software Factory]]"]
+related: ["[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Bitter Lesson]]", "[[Software Factory]]", "[[Dark Factory]]", "[[StrongDM]]", "[[Matt Pocock Skills]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]

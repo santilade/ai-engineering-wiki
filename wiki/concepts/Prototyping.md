@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/web/anthropic-writing-effective-tools]]"]
-related: ["[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Grilling]]", "[[Wayfinding]]", "[[Phase Boundaries]]", "[[Spec-Driven Development]]", "[[Feedback Loops]]", "[[Addy Osmani Agent Skills]]", "[[Tool Engineering]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2025-09-11 Writing Effective Tools for Agents]]", "[[Spec Frameworks Compared]]"]
+related: ["[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Grilling]]", "[[Wayfinding]]", "[[Phase Boundaries]]", "[[Spec-Driven Development]]", "[[Feedback Loops]]", "[[Addy Osmani Agent Skills]]", "[[Tool Engineering]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2025-09-11 Writing Effective Tools for Agents]]", "[[Spec Frameworks Compared]]", "[[12-Factor Factories]]", "[[2026-08-12 show-me Skill Post]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, software-design]

@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]"]
-related: ["[[Geoffrey Huntley]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Agent Instruction Files]]", "[[Multi-Agent Systems]]", "[[Loop Engineering]]", "[[Encode Lessons in Structure]]", "[[Claude Code]]", "[[Reward Hacking]]", "[[Prompt Engineering]]", "[[Context Rot]]", "[[Long-Running Agents]]", "[[Feedback Loops]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[Spec Frameworks Compared]]"]
+related: ["[[Geoffrey Huntley]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Agent Instruction Files]]", "[[Multi-Agent Systems]]", "[[Loop Engineering]]", "[[Encode Lessons in Structure]]", "[[Claude Code]]", "[[Reward Hacking]]", "[[Prompt Engineering]]", "[[Context Rot]]", "[[Long-Running Agents]]", "[[Feedback Loops]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[Spec Frameworks Compared]]", "[[Forward Pressure and Back Pressure]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ralph, agent-loop, backpressure]

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]"]
-related: ["[[Decision Log]]", "[[Ubiquitous Language]]", "[[Grilling]]", "[[One-Way and Two-Way Doors]]", "[[Deep Modules]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[OpenSpec]]", "[[Delta Specs]]", "[[Context Graphs]]", "[[Software Factory]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Ontology Engineering Research]]", "[[pstack]]", "[[2026-11-26 pstack Repository Snapshot]]"]
+related: ["[[Decision Log]]", "[[Ubiquitous Language]]", "[[Grilling]]", "[[One-Way and Two-Way Doors]]", "[[Deep Modules]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[OpenSpec]]", "[[Delta Specs]]", "[[Context Graphs]]", "[[Software Factory]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Ontology Engineering Research]]", "[[pstack]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2025-09-05 Using Linters to Direct Agents]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, documentation, architecture]

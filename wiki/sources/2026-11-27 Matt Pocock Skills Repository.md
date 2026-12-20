@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]"]
-related: ["[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[Agent Skills]]", "[[Grilling]]", "[[Ubiquitous Language]]", "[[Architecture Decision Records]]", "[[Deep Modules]]", "[[Tracer Bullets]]", "[[Test-Driven Development]]", "[[Spec-Driven Development]]", "[[Software Factory]]", "[[Context Engineering]]", "[[Phase Boundaries]]", "[[Retrospective Loop]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Code Review Agents]]", "[[One-Way and Two-Way Doors]]", "[[Wayfinding]]", "[[Feedback Loops]]", "[[Prototyping]]", "[[Issue Triage]]", "[[Orchestration Engineering]]", "[[Progressive Autonomy]]", "[[LLM Wiki]]", "[[Human-in-the-Loop]]", "[[Agent Verification]]", "[[LangSmith]]", "[[Spec Kit]]", "[[Cursor]]", "[[Codex]]", "[[Agent Instruction Files]]", "[[Domain-Driven Design]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[Factory as Code]]", "[[Progressive Disclosure]]", "[[AI Slop]]", "[[Self-Improvement Loop]]", "[[Prompt Engineering]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Ratchet]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]"]
+related: ["[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[Agent Skills]]", "[[Grilling]]", "[[Ubiquitous Language]]", "[[Architecture Decision Records]]", "[[Deep Modules]]", "[[Tracer Bullets]]", "[[Test-Driven Development]]", "[[Spec-Driven Development]]", "[[Software Factory]]", "[[Context Engineering]]", "[[Phase Boundaries]]", "[[Retrospective Loop]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Code Review Agents]]", "[[One-Way and Two-Way Doors]]", "[[Wayfinding]]", "[[Feedback Loops]]", "[[Prototyping]]", "[[Issue Triage]]", "[[Orchestration Engineering]]", "[[Progressive Autonomy]]", "[[LLM Wiki]]", "[[Human-in-the-Loop]]", "[[Agent Verification]]", "[[LangSmith]]", "[[Spec Kit]]", "[[Cursor]]", "[[Codex]]", "[[Agent Instruction Files]]", "[[Domain-Driven Design]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[Factory as Code]]", "[[Progressive Disclosure]]", "[[AI Slop]]", "[[Self-Improvement Loop]]", "[[Prompt Engineering]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Ratchet]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[2026-08-12 show-me Skill Post]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, claude-code, repo-snapshot, domain-driven-design, tdd, code-review]

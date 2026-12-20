@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-06
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/jev/transcript.txt]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]"]
-related: ["[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Stanislav Zmiev]]", "[[Doing the Right Task]]", "[[Diego Almeida]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 Graph Engineering Research]]", "[[Graph Engineering]]", "[[Software Factory]]", "[[Harness Engineering]]", "[[Spec-Driven Development]]", "[[Loop Engineering]]", "[[Prompt Engineering]]"]
+related: ["[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Stanislav Zmiev]]", "[[Doing the Right Task]]", "[[Diego Almeida]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 Graph Engineering Research]]", "[[Graph Engineering]]", "[[Software Factory]]", "[[Harness Engineering]]", "[[Spec-Driven Development]]", "[[Loop Engineering]]", "[[Prompt Engineering]]", "[[2026-12-06 Why Software Factories Fail]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, bitter-lesson, agents]

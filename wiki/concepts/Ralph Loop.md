@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-04
+updated: 2026-12-06
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]"]
-related: ["[[Geoffrey Huntley]]", "[[Loop Engineering]]", "[[Long-Running Agents]]", "[[Inner Loop and Outer Loop]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Agent Instruction Files]]", "[[Encode Lessons in Structure]]", "[[Multi-Agent Systems]]", "[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[Matt Pocock Skills]]", "[[Doom Loop]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-02-05 My AI Adoption Journey]]", "[[Matt Pocock]]", "[[Context Compaction]]", "[[Prompt Engineering]]", "[[Feedback Loops]]", "[[Spec Frameworks Compared]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]"]
+sources: ["[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/dex-horthy]]"]
+related: ["[[Geoffrey Huntley]]", "[[Loop Engineering]]", "[[Long-Running Agents]]", "[[Inner Loop and Outer Loop]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Agent Instruction Files]]", "[[Encode Lessons in Structure]]", "[[Multi-Agent Systems]]", "[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[Matt Pocock Skills]]", "[[Doom Loop]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-02-05 My AI Adoption Journey]]", "[[Matt Pocock]]", "[[Context Compaction]]", "[[Prompt Engineering]]", "[[Feedback Loops]]", "[[Spec Frameworks Compared]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Forward Pressure and Back Pressure]]", "[[Dex Horthy]]", "[[2026-12-06 Why Software Factories Fail]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, loop-engineering, agent-loop, coding-agents]
@@ -47,6 +47,7 @@ The Ralph loop is [[Geoffrey Huntley]]'s technique of running a coding agent aga
 - [[Long-Running Agents]] is Anthropic's name for the same problem (work across many context windows). It stresses a structured hand-off (initializer agent, feature list, progress file, start-of-session routine); Ralph stresses a simple, fixed loop kept honest by backpressure and prompt "signs". Inference: both depend on state in files and git, not on the context window.
 - [[Loop Engineering]] and [[Inner Loop and Outer Loop]]: Ralph is the standard example of an outer loop ([[2026-11-30 Loop Engineering Research]]).
 - [[Doom Loop]]: an uncapped Ralph loop can repeat a failure all night; Huntley says to "expect to wake up to a broken codebase" ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- [[Forward Pressure and Back Pressure]]: [[Dex Horthy]] uses Huntley's word for a whole factory and adds forward pressure, the thing that starts work ([[2026-12-06 12-Factor Factories and the War on Slop]]).
 
 ## Open Questions
 

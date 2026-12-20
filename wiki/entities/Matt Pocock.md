@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]"]
-related: ["[[Matt Pocock Skills]]", "[[poteto]]", "[[Addy Osmani]]", "[[Grilling]]", "[[Ubiquitous Language]]", "[[Deep Modules]]", "[[Wayfinding]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[Ralph Loop]]", "[[Encode Lessons in Structure]]", "[[Retrospective Loop]]", "[[Spec-Driven Development]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Superpowers]]", "[[pstack]]", "[[Spec Kit]]", "[[Andrej Karpathy]]", "[[Agent Instruction Files]]", "[[Domain-Driven Design]]", "[[Agent Skills]]", "[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Progressive Disclosure]]", "[[LLM Wiki]]", "[[Progressive Autonomy]]", "[[Context Engineering]]", "[[Spec Frameworks Compared]]"]
+related: ["[[Matt Pocock Skills]]", "[[poteto]]", "[[Addy Osmani]]", "[[Grilling]]", "[[Ubiquitous Language]]", "[[Deep Modules]]", "[[Wayfinding]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[Ralph Loop]]", "[[Encode Lessons in Structure]]", "[[Retrospective Loop]]", "[[Spec-Driven Development]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Superpowers]]", "[[pstack]]", "[[Spec Kit]]", "[[Andrej Karpathy]]", "[[Agent Instruction Files]]", "[[Domain-Driven Design]]", "[[Agent Skills]]", "[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Progressive Disclosure]]", "[[LLM Wiki]]", "[[Progressive Autonomy]]", "[[Context Engineering]]", "[[Spec Frameworks Compared]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-08-12 show-me Skill Post]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, person]

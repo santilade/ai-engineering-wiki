@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/anthropic-multi-agent-research-system]]", "[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/software-factories/web/hamel-ai-evals-faq]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/warp]]"]
-related: ["[[Evaluation Engineering]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Error Analysis]]", "[[Factory Benchmarks]]", "[[Hamel Husain]]", "[[LangSmith]]", "[[Spotify Honk]]", "[[Warp Factories]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Warp Factories Talk]]", "[[Self-Improvement Loop]]", "[[Loop Engineering]]", "[[Skill Evals]]", "[[Guides and Sensors]]", "[[Shreya Shankar]]", "[[Helios vs Warp Factories]]"]
+related: ["[[Evaluation Engineering]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Error Analysis]]", "[[Factory Benchmarks]]", "[[Hamel Husain]]", "[[LangSmith]]", "[[Spotify Honk]]", "[[Warp Factories]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Warp Factories Talk]]", "[[Self-Improvement Loop]]", "[[Loop Engineering]]", "[[Skill Evals]]", "[[Guides and Sensors]]", "[[Shreya Shankar]]", "[[Helios vs Warp Factories]]", "[[2026-12-06 Why Software Factories Fail]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evaluation, validation, evals]

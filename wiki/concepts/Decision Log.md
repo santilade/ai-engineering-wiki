@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/repos/mattpocock-skills]]"]
-related: ["[[Architecture Decision Records]]", "[[pstack]]", "[[poteto]]", "[[Progressive Autonomy]]", "[[Code Review Agents]]", "[[Harness Engineering]]", "[[Context Graphs]]", "[[Agent Verification]]", "[[Matt Pocock Skills]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-27 Matt Pocock Skills Repository]]"]
+related: ["[[Architecture Decision Records]]", "[[pstack]]", "[[poteto]]", "[[Progressive Autonomy]]", "[[Code Review Agents]]", "[[Harness Engineering]]", "[[Context Graphs]]", "[[Agent Verification]]", "[[Matt Pocock Skills]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[12-Factor Factories]]", "[[2026-07-18 Inside the Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, auditability, coding-agents]

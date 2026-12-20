@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/anthropic-multi-agent-research-system]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/web/anthropic-effective-context-engineering]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/repos/stablyai-orca]]"]
-related: ["[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Graph Engineering]]", "[[Long-Running Agents]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Worktree Isolation]]", "[[Anthropic]]", "[[Cognition]]", "[[LangChain]]", "[[LangChain Deep Agents]]", "[[Google ADK]]", "[[OpenAI]]", "[[Claude Code]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2025-09-29 Effective Context Engineering for AI Agents]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[2026-11-30 Orca Repo]]", "[[Orca]]", "[[Superpowers]]", "[[A2A Protocol]]"]
+related: ["[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Graph Engineering]]", "[[Long-Running Agents]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Worktree Isolation]]", "[[Anthropic]]", "[[Cognition]]", "[[LangChain]]", "[[LangChain Deep Agents]]", "[[Google ADK]]", "[[OpenAI]]", "[[Claude Code]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2025-09-29 Effective Context Engineering for AI Agents]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[2026-11-30 Orca Repo]]", "[[Orca]]", "[[Superpowers]]", "[[A2A Protocol]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-06-15 Factory 2.0]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, llm-agents, multi-agent, context-engineering]

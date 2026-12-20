@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[Factory Metrics]]", "[[Inner Loop and Outer Loop]]", "[[Build the Lever]]", "[[Loop Engineering]]", "[[Sampled Review]]", "[[Software Factory]]", "[[Spotify Honk]]", "[[Shopify River]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Helios vs Warp Factories]]"]
+related: ["[[Factory Metrics]]", "[[Inner Loop and Outer Loop]]", "[[Build the Lever]]", "[[Loop Engineering]]", "[[Sampled Review]]", "[[Software Factory]]", "[[Spotify Honk]]", "[[Shopify River]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Helios vs Warp Factories]]", "[[2026-12-06 Why Software Factories Fail]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents]

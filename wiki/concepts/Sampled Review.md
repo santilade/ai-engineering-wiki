@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]"]
-related: ["[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Encode Lessons in Structure]]", "[[Factory Metrics]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[poteto]]", "[[pstack]]", "[[StrongDM]]", "[[Steve Yegge]]", "[[OpenAI]]", "[[Codex]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Harness Engineering]]", "[[Gardening Loops]]", "[[Helios vs Warp Factories]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]", "[[raw/software-factories/web/faros-ai-engineering-report-2026-acceleration-whiplash.pdf]]"]
+related: ["[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Encode Lessons in Structure]]", "[[Factory Metrics]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[poteto]]", "[[pstack]]", "[[StrongDM]]", "[[Steve Yegge]]", "[[OpenAI]]", "[[Codex]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Harness Engineering]]", "[[Gardening Loops]]", "[[Helios vs Warp Factories]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[Anti-Slop Manifesto]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-12-06 No AI Slop Manifesto]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-review]
@@ -33,6 +33,10 @@ Agents merge their own work behind an independent verifier, and a human reviews 
 - pstack `shipping`: one verifier per PR, verdict from an agent that did not write the code, land only the contiguous verified run from the bottom; `autopilot-stack` keeps merge authority with the operator; `babysit` never authorises merging ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Graduated policy (Firecrawl): mechanical and reversible changes auto-merge; a scoped fix gets one review; a non-trivial agent PR gets two (Faire's practice); auth, payments and data deletion need a named domain owner ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Cursor Rollouts write a monitoring plan before merge with a revert PR awaiting approval; the Linux kernel uses an `Assisted-by:` trailer ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[Dex Horthy]] and the [[Anti-Slop Manifesto]]: people may stop reading most code but still review a plan, a design or a result; the subset depends on the stakes; "there will always be alpha in reviewing something". Horthy also cites a Faros study: 30% of PRs merge without review, with more incidents per PR and more bugs per developer ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- Clarification of the Faros figure above: the report says PRs merged with no review (human or agent) are up 31.3% between low and high AI adoption. This is a relative change; the report gives no share of PRs that merge unreviewed. Incidents per PR are up 242.7% and bugs per developer up 54% (correlations in vendor telemetry) ([[2026-12-06 Faros AI Engineering Report 2026]]).
+- Faros recommends a gate by risk: human, trusted agent, or both ([[2026-12-06 Faros AI Engineering Report 2026]]).
+- Manifesto text: "For now, we still review at least some subset of the outputs. What subset depends on the stakes" ([[2026-12-06 No AI Slop Manifesto]]).
 
 ## Related Ideas
 

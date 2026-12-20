@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
-related: ["[[Self-Improvement Loop]]", "[[Encode Lessons in Structure]]", "[[Trust Ladder]]", "[[Deterministic Agent Guardrails]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[Agent Instruction Files]]", "[[Code Review Agents]]", "[[Error Analysis]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[Gardening Loops]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Superpowers]]", "[[Shopify River]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Matt Pocock]]"]
+related: ["[[Self-Improvement Loop]]", "[[Encode Lessons in Structure]]", "[[Trust Ladder]]", "[[Deterministic Agent Guardrails]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[Agent Instruction Files]]", "[[Code Review Agents]]", "[[Error Analysis]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[Gardening Loops]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Superpowers]]", "[[Shopify River]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Matt Pocock]]", "[[12-Factor Factories]]", "[[2026-12-06 Faros AI Engineering Report 2026]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, harness-engineering]

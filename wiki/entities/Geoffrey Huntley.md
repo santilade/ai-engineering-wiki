@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-04
+updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]"]
-related: ["[[Ralph Loop]]", "[[Loop Engineering]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Encode Lessons in Structure]]", "[[Long-Running Agents]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Loop Engineering Research]]", "[[Agent Instruction Files]]", "[[Prompt Engineering]]", "[[Context Rot]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]"]
+related: ["[[Ralph Loop]]", "[[Loop Engineering]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Encode Lessons in Structure]]", "[[Long-Running Agents]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Loop Engineering Research]]", "[[Agent Instruction Files]]", "[[Prompt Engineering]]", "[[Context Rot]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Forward Pressure and Back Pressure]]", "[[2026-12-06 Why Software Factories Fail]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, loop-engineering]

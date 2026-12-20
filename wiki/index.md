@@ -1,6 +1,11 @@
 Catalog of every wiki page, grouped by folder.
 
 ## Sources
+- [[2026-12-06 12-Factor Factories and the War on Slop]]: Talk by Dex Horthy: a software factory is good engineering with an agent in the build step, steered by forward and back pressure; SlopCodeBench data on slop; the Anti-Slop Manifesto.
+- [[2026-12-06 anti-slop Oxlint Rules README]]: README of `dmmulroy/anti-slop`, a set of opinionated Oxlint rules that "reject low-evidence and low-signal TypeScript and JavaScript patterns".
+- [[2026-12-06 Faros AI Engineering Report 2026]]: Vendor report by Faros, "AI Engineering Report 2026: The Acceleration Whiplash".
+- [[2026-12-06 No AI Slop Manifesto]]: Full text of "No AI Slop: A Manifesto" from slopmanifesto.com, the published form of the Anti-Slop Manifesto.
+- [[2026-12-06 Why Software Factories Fail]]: Essay by Dex Horthy of HumanLayer, "Why Software Factories Fail, or: harness engineering is not enough", based on a keynote at AI Engineer World's Fair 2026.
 - [[2026-11-30 Claude Prompting Best Practices]]: Anthropic Claude Platform documentation page (no named author, no publication date; living page fetched 2026-11-29) on prompting Claude: clarity, context, examples, XML...
 - [[2026-11-30 Context Engineering Research]]: Research notes on the state of Context Engineering in 2025-2026, compiled by Claude from web sources on 2026-11-30 as background for the AI Engineering Disciplines deck.
 - [[2026-11-30 Evaluation Engineering Research]]: Research notes compiled by Claude from web sources on 2026-11-30 for discipline 11 (evaluation) of the AI Engineering Disciplines deck.
@@ -27,17 +32,25 @@ Catalog of every wiki page, grouped by folder.
 - [[2026-11-23 Addy Osmani Agent Skills Repo]]: Markdown snapshot of https://github.com/addyosmani/agent-skills at commit `e997ac5` (2026-11-23), copied on 2026-11-28.
 - [[2026-11-23 Insight Helios Demo]]: Intake notes on Insight Helios, the internal software factory prototype of Insight (www.insight.com), from a demo on 2026-11-23.
 - [[2026-11-18 Agent Skills Philosophies and Tips]]: A long explainer of Addy Osmani's agent-skills repository at commit `8c99fa3` (2026-11-18): its core philosophies, its three-layer structure (skills, personas, commands), the...
+- [[2026-11-12 Slop Is Moving Up the Stack]]: Blog post by Gabriel Orlanski, published 2026-11-12.
 - [[2026-11-03 AI Engineering Disciplines Deck]]: The vault owner's 13-slide teaching deck "The many disciplines of AI engineering: How to make LLM agents reliable, layer by layer" (file dated 2026-11-03).
 - [[2026-10-26 The Bitter Lesson Ate Your AI Factory]]: Opinion post by Stanislav Zmiev (2026-10-26) arguing that each new frontier model makes AI workflows (prompt engineering, SDD, Ralph loops, harness engineering, software and dark factories) useless, per Sutton's bitter lesson.
+- [[2026-10-15 SlopCodeBench Update October 2026]]: Post by Dex Horthy with contributions from Gabe Orlanski, dated 2026-10-15, in the HumanLayer repository `advanced-context-engineering-for-coding-agents`. It reports the first full run (36 problems, 196 checkpoints) of the frontie.
 - [[2026-10-13 Michelin Kitchen Not Software Factory]]: The vault owner's visual report (dated 2026-10-13) on a podcast conversation between host Matt Pocock and guest poteto (Lauren Tan) about how poteto ships about 2,500...
 - [[2026-10-13 Modern AI Engineering Workbook]]: The vault owner's research workbook (one tab of a larger document, dated 13 Oct 2026) that compiles Matt Pocock Skills, poteto's pstack, the eleven AI Engineering Disciplines...
+- [[2026-09-30 LibraryDesignBench Paper and Launch Post]]: Paper "Can Agents Design Libraries for Agents?" (arXiv 2609.36730, v1 dated 29 Sep 2026) by Gabriel Orlanski and six co-authors, with its launch blog post (2026-09-30) and the benchmark site ldbench.com.
 - [[2026-09-18 AI Evals FAQ]]: FAQ by Hamel Husain and Shreya Shankar ("AI Evals: Everything You Need to Know", published 2026-09-18, modified 2026-09-21) on product evals: start with error analysis, prefer...
+- [[2026-08-12 show-me Skill Post]]: Blog post by Dex Horthy on the HumanLayer blog, dated 2026-08-12.
+- [[2026-07-18 Inside the Software Factory]]: Article by Factory, dated 2026-07-18, "Inside the software factory, from task to review".
+- [[2026-06-15 Factory 2.0]]: Company announcement by Matan Grinberg and Eno Reyes of Factory, dated 2026-06-15: "Factory 2.0: From coding agents to software factories".
+- [[2026-03-25 SlopCodeBench Paper]]: Research paper "SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks" by Gabriel Orlanski and nine co-authors (arXiv 2603.24755, first version 2026-03-25), with the landing page of the benchmark .
 - [[2026-02-11 OpenAI Harness Engineering]]: OpenAI engineering post (Ryan Lopopolo, 2026-02-11) on a five-month experiment where Codex wrote an internal beta product with zero manually written lines; the team's work...
 - [[2026-02-05 My AI Adoption Journey]]: Personal blog post by Mitchell Hashimoto (2026-02-05) describing six steps of adopting AI coding agents, from dropping the chatbot to "harness engineering" and always having an...
 - [[2026-01-09 Demystifying Evals for AI Agents]]: Anthropic engineering post (Mikaela Grace, Jeremy Hadfield, Rodrigo Olivares, Jiri De Jonghe, 2026-01-09) on automated evals for agents during development: vocabulary, grader...
 - [[2025-11-26 Effective Harnesses for Long-Running Agents]]: Anthropic engineering post (Justin Young, 2025-11-26) on making a coding agent progress across many context windows: an initializer agent sets up a feature list, progress log,...
 - [[2025-09-29 Effective Context Engineering for AI Agents]]: Anthropic Applied AI post (Prithvi Rajasekaran, Ethan Dixon, Carly Ryan, Jeremy Hadfield, 2025-09-29) that frames context engineering as the successor to prompt engineering,...
 - [[2025-09-11 Writing Effective Tools for Agents]]: Anthropic engineering post (Ken Aizawa, 2025-09-11) on building tools for agents: prototype, evaluate with agents, let Claude Code improve the tools from transcripts, and...
+- [[2025-09-05 Using Linters to Direct Agents]]: Blog post by Alvin Sng of Factory, dated 2025-09-05, and the README of Factory's open-source ESLint plugin.
 - [[2025-07-14 Ralph Wiggum as a Software Engineer]]: Personal blog post by Geoffrey Huntley (2025-07-14) introducing "Ralph": a Bash loop that feeds the same prompt to a coding agent forever, steered by specs, a plan file and...
 - [[2025-07-02 LangChain Context Engineering for Agents]]: LangChain blog post (The LangChain Team, 2025-07-02) that groups context engineering strategies into four buckets (write, select, compress, isolate) and maps each to LangGraph...
 - [[2025-06-25 Karpathy Context Engineering Post]]: X post by Andrej Karpathy (2025-06-25) quote-posting Tobi Lutke (2025-06-19), endorsing "context engineering" over "prompt engineering" and describing LLM apps as a thick...
@@ -53,6 +66,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Agentic AI Foundation]]: The Agentic AI Foundation (AAIF) is a Linux Foundation body formed on 2025-12-09 to govern open agent standards.
 - [[Andrej Karpathy]]: AI researcher who wrote the "LLM Wiki" idea file and helped popularize "context engineering" over "prompt engineering" in June 2025 (2026-11-28 LLM Wiki Pattern; 2025-06-25...
 - [[Anthropic]]: Anthropic is the AI company behind Claude and its products claude.ai, Claude Code and Claude Cowork, and the Claude Agent SDK.
+- [[Anti-Slop Manifesto]]: Statement of values and resolutions on work with AI (slopmanifesto.com), announced by Dex Horthy; defines slop by effort asymmetry.
 - [[Benny]]: Benny is a dormant automation pack inside pstack: two Cursor automations that triage Slack issue reports and then reproduce, and optionally draft-fix, confirmed bugs with real...
 - [[Birgitta Böckeler]]: Birgitta Böckeler is a Thoughtworks technologist who wrote "Harness engineering for coding agent users" on martinfowler.com (2026-04-02), the source of the guides-and-sensors...
 - [[Cindy Sridharan]]: Cindy Sridharan (@copyconstruct) is an engineer whose chart of testing techniques poteto used to argue that verification is what makes agent-written code trustworthy.
@@ -61,13 +75,16 @@ Catalog of every wiki page, grouped by folder.
 - [[Codex]]: Codex is OpenAI's coding agent, as a CLI and as a cloud service, with a documented turn-based agent loop, automatic compaction, three sandbox modes, subagents and a code reviewer.
 - [[Cognition]]: Cognition is the AI company that makes the autonomous coding agent Devin.
 - [[Cursor]]: Cursor is an AI code editor (an Electron app based on VS Code) and cloud-agent platform.
+- [[Dex Horthy]]: Speaker and writer on coding agents, co-founder and former CEO of HumanLayer, now part of Factory; author of 12-Factor Agents and 12-Factor Factories.
 - [[Diego Almeida]]: Diego Almeida is the speaker from TypeSafe AI in the talk "I Love You So Jev Much".
 - [[Dune Framework]]: Dune is an internal, closed-source client framework for Electron apps, "kind of like Next.js for Electron apps", built for Grok Bot.
+- [[Factory AI]]: Factory, a company that sells a coding agent harness (Droids) and a control plane for software factories; HumanLayer joined it in late 2026.
 - [[Geoffrey Huntley]]: Geoffrey Huntley is the engineer who named and popularised the "Ralph" (Ralph Wiggum) technique: running a coding agent in an endless loop on a fixed prompt, steered by specs...
 - [[Google ADK]]: Google ADK (Agent Development Kit) is Google's open agent framework.
 - [[Grok Bot]]: Grok Bot is a desktop agent product (an Electron client built on the Dune Framework) that poteto works on.
 - [[Hamel Husain]]: Hamel Husain is an AI evals practitioner who co-wrote, with Shreya Shankar, the FAQ "AI Evals: Everything You Need to Know" (published 2026-09-18 on hamel.dev).
 - [[Hermes Agent]]: Hermes Agent is an agent with a CLI and a per-profile gateway process.
+- [[HumanLayer]]: Company co-founded by Dex Horthy, "the multiplayer coding agent workspace"; source of frequent intentional compaction; now part of Factory.
 - [[Insight Helios]]: Insight Helios is the internal software factory prototype of Insight (www.insight.com): a web app where named role agents help people write a project's Product Brief, PRD and...
 - [[Kiro]]: AWS agentic IDE with spec features, named in the wiki only by other projects.
 - [[LangChain]]: LangChain is a company and open-source framework for LLM applications.
@@ -95,6 +112,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Shopify River]]: Shopify's Slack-invoked coding agent.
 - [[Shreya Shankar]]: Shreya Shankar co-wrote, with Hamel Husain, the FAQ "AI Evals: Everything You Need to Know" (published 2026-09-18 on hamel.dev), which covers product evals.
 - [[Simon Willison]]: Simon Willison is a developer and blogger whose posts shape much of the vocabulary on LLM agents: the Lethal Trifecta, the definition of an agent as tools in a loop, and...
+- [[SlopCodeBench]]: Benchmark of how well a model evolves a codebase over checkpoints and how much slop it writes; with LibraryUseBench and LibraryDesignBench.
 - [[Spec Kit]]: GitHub's Spec-Driven Development toolkit (`github/spec-kit`).
 - [[Spotify Honk]]: Spotify's background coding agent for fleet-wide migrations.
 - [[Stanislav Zmiev]]: Blogger who argues that AI workflows and software factories are made obsolete by each new frontier model.
@@ -109,6 +127,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Zach Lloyd]]: Zach Lloyd is the founder and CEO of Warp and a former principal engineer at Google, where they led engineering on the Google Docs suite.
 
 ## Concepts
+- [[12-Factor Factories]]: Dex Horthy's list of practices for software factory design, including expected pain as the measure of how much to plan and a unified forge.
 - [[Agent Benchmarks]]: Agent benchmarks are public, shared task sets that compare models and agents, such as SWE-bench, Terminal-Bench, GDPval and the METR time horizon.
 - [[Agent Permissions]]: Agent permissions are the action layer of a harness: which tool calls run freely, which need a human or a classifier to approve them, and when control goes back to a human.
 - [[Agent Sandboxing]]: Agent sandboxing runs an agent inside filesystem and network isolation, so its actions cannot reach beyond an allowed scope, whatever the model decides.
@@ -151,6 +170,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Feature Map]]: A feature map is a user-point-of-view index of every feature of an app, kept inside a verification skill, that tells agents how to reach, drive and prove each feature.
 - [[Feedback Loops]]: Fast, deterministic pass/fail signals that a coding agent can run on its own work: static types, automated tests, browser access, scripts.
 - [[Formal Verification]]: Formal verification checks that a property holds in every case within a stated scope (every step order in a model, every input up to a bound), unlike tests that check chosen cases.
+- [[Forward Pressure and Back Pressure]]: Forward pressure starts work in a factory with no person; back pressure is every check that improves agent output before a person sees it.
 - [[Gardening Loops]]: Recurring background agent tasks that keep a codebase clean: fixing foot-guns, performance regressions, banned patterns, stale docs and migrations through small PRs.
 - [[Graph Engineering]]: Graph engineering is the design of the order of steps in an agent system and the paths between them: nodes (LLM calls, agents, tools, code, humans) joined by edges with...
 - [[Grilling]]: An interview loop in which the agent questions the user about a plan, one decision at a time and with a recommended answer for each, until both share the same understanding;...

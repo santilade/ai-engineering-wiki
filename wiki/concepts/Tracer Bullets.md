@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]"]
-related: ["[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Test-Driven Development]]", "[[Spec-Driven Development]]", "[[Orchestration Engineering]]", "[[Wayfinding]]", "[[Long-Running Agents]]", "[[Phase Boundaries]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]"]
+related: ["[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Test-Driven Development]]", "[[Spec-Driven Development]]", "[[Orchestration Engineering]]", "[[Wayfinding]]", "[[Long-Running Agents]]", "[[Phase Boundaries]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[2026-12-06 Why Software Factories Fail]]", "[[12-Factor Factories]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, planning]

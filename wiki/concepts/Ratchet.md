@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/SNAPSHOT]]"]
-related: ["[[Constraint-Driven Development]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Harness Engineering]]", "[[Software Factory]]", "[[Addy Osmani Agent Skills]]", "[[Matt Pocock Skills]]", "[[Orca]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Reward Hacking]]"]
+related: ["[[Constraint-Driven Development]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Harness Engineering]]", "[[Software Factory]]", "[[Addy Osmani Agent Skills]]", "[[Matt Pocock Skills]]", "[[Orca]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Reward Hacking]]", "[[2025-09-05 Using Linters to Direct Agents]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-verification, lint-rules]

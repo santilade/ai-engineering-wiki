@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]"]
-related: ["[[Sampled Review]]", "[[Progressive Autonomy]]", "[[Agent Verification]]", "[[Formal Verification]]", "[[Architecture Decision Records]]", "[[Doubt-Driven Development]]", "[[Human-in-the-Loop]]", "[[Agent Permissions]]", "[[Dark Factory]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Matt Pocock]]", "[[TLA+]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Phase Boundaries]]", "[[Software Factory]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/dex-horthy]]"]
+related: ["[[Sampled Review]]", "[[Progressive Autonomy]]", "[[Agent Verification]]", "[[Formal Verification]]", "[[Architecture Decision Records]]", "[[Doubt-Driven Development]]", "[[Human-in-the-Loop]]", "[[Agent Permissions]]", "[[Dark Factory]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Matt Pocock]]", "[[TLA+]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Phase Boundaries]]", "[[Software Factory]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[12-Factor Factories]]", "[[Dex Horthy]]", "[[2026-12-06 Faros AI Engineering Report 2026]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-review, autonomy]
@@ -35,6 +35,7 @@ A two-way door is a change or action that is cheap to walk back; a one-way door 
 - pstack worktree cleanup: removing a clean worktree is recoverable from its branch, uncommitted work is not, so work-in-progress worktrees pause ([[2026-11-26 pstack Repository Snapshot]]).
 - pstack `opening-a-pr` requires `## Blast Radius` and `## Verification` headings and prefers five narrow PRs over one large ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Checklist from the Michelin report: decide per area whether PRs are one-way or two-way and whether verification can convert them ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- [[Dex Horthy]]'s "expected pain = P(you'll have to change it) × how painful the change is": no argument with the model about the colour of a button, but care with database schemas, which are hard to change later ([[2026-12-06 12-Factor Factories and the War on Slop]]). See [[12-Factor Factories]].
 
 ## Related Ideas
 

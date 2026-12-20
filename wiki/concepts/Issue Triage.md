@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
-related: ["[[Matt Pocock Skills]]", "[[Grilling]]", "[[Wayfinding]]", "[[Human-in-the-Loop]]", "[[Software Factory]]", "[[Benny]]", "[[pstack]]", "[[Warp Factories]]", "[[Inner Loop and Outer Loop]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]"]
+related: ["[[Matt Pocock Skills]]", "[[Grilling]]", "[[Wayfinding]]", "[[Human-in-the-Loop]]", "[[Software Factory]]", "[[Benny]]", "[[pstack]]", "[[Warp Factories]]", "[[Inner Loop and Outer Loop]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Forward Pressure and Back Pressure]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, issue-tracking]

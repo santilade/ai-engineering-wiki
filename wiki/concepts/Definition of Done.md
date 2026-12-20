@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/fission-ai-openspec]]"]
-related: ["[[Addy Osmani Agent Skills]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Constraint-Driven Development]]", "[[Anti-Rationalization Tables]]", "[[Loop Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Long-Running Agents]]", "[[OpenSpec]]", "[[pstack]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-29 OpenSpec Repo]]"]
+sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/web/factory-using-linters-to-direct-agents]]", "[[raw/software-factories/web/factory-eslint-plugin-readme]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]"]
+related: ["[[Addy Osmani Agent Skills]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Constraint-Driven Development]]", "[[Anti-Rationalization Tables]]", "[[Loop Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Long-Running Agents]]", "[[OpenSpec]]", "[[pstack]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-12-06 No AI Slop Manifesto]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, agent-verification]
@@ -30,6 +30,7 @@ A Definition of Done (DoD) is a fixed, project-wide checklist that every change 
 - Loop stop signals: a completion token the model must emit (Ralph's `--completion-promise "DONE"`); LangChain's `PreCompletionChecklistMiddleware` forces a verification pass against the task spec before exit ([[2026-11-30 Loop Engineering Research]]).
 - pstack's overnight contract needs a finish condition: "a duration is not a finish condition"; a vague finish condition and reporting success off a green build are named pitfalls ([[2026-11-26 pstack Repository Snapshot]]).
 - OpenSpec reviewers check the delta specs to ask whether "done" is defined correctly, before reading the code diff ([[2026-11-29 OpenSpec Repo]]).
+- Factory: "lint green" as the definition of done and the merge gate ([[2025-09-05 Using Linters to Direct Agents]]). The manifesto says linters are "useful but not sufficient" ([[2026-12-06 No AI Slop Manifesto]]).
 
 ## Related Ideas
 

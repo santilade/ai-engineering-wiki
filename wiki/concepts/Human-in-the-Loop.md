@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/jev]]"]
-related: ["[[Graph Engineering]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[Orchestration Engineering]]", "[[Ontology Engineering]]", "[[OpenAI Agents SDK]]", "[[LangGraph]]", "[[OpenAI]]", "[[Matt Pocock Skills]]", "[[Progressive Autonomy]]", "[[Trust Ladder]]", "[[Wayfinding]]", "[[Issue Triage]]", "[[Phase Boundaries]]", "[[Software Factory]]", "[[Assistance vs Automation]]", "[[Agent Permissions]]", "[[Orca]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[Diego Almeida]]", "[[Insight Helios]]", "[[Microsoft Agent Framework]]", "[[Durable Execution]]", "[[One-Way and Two-Way Doors]]", "[[Agents Rule of Two]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/jev]]", "[[raw/software-factories/dex-horthy]]"]
+related: ["[[Graph Engineering]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[Orchestration Engineering]]", "[[Ontology Engineering]]", "[[OpenAI Agents SDK]]", "[[LangGraph]]", "[[OpenAI]]", "[[Matt Pocock Skills]]", "[[Progressive Autonomy]]", "[[Trust Ladder]]", "[[Wayfinding]]", "[[Issue Triage]]", "[[Phase Boundaries]]", "[[Software Factory]]", "[[Assistance vs Automation]]", "[[Agent Permissions]]", "[[Orca]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[Diego Almeida]]", "[[Insight Helios]]", "[[Microsoft Agent Framework]]", "[[Durable Execution]]", "[[One-Way and Two-Way Doors]]", "[[Agents Rule of Two]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Anti-Slop Manifesto]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[2026-07-18 Inside the Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, llm-agents, human-oversight, agent-safety]
@@ -39,6 +39,7 @@ Human-in-the-loop (HITL) means an agent run pauses for a person to approve, reje
 
 - Invoice agent: amounts above 10,000 go to a human ([[2026-11-30 Graph Engineering Research]]).
 - Microsoft Fabric IQ "operational agents" act "under human supervision", for example rerouting trucks when data shows congestion ([[2026-11-30 Ontology Engineering Research]]).
+- [[Anti-Slop Manifesto]]: "AI cannot replace human judgment. It can only amplify our judgment or maybe perhaps our lack of judgment"; people own the intent, taste and consequences of what ships ([[2026-12-06 12-Factor Factories and the War on Slop]]).
 
 ## Related Ideas
 

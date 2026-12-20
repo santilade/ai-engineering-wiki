@@ -1,0 +1,54 @@
+---
+type: entity
+created: 2026-12-06
+updated: 2026-12-06
+confidence: high
+status: current
+sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/web/horthy-why-software-factories-fail]]", "[[raw/software-factories/web/aie-why-software-factories-fail-talk]]", "[[raw/software-factories/web/orlanski-slop-is-moving-up-the-stack]]", "[[raw/software-factories/web/humanlayer-show-me-skill]]", "[[raw/software-factories/web/horthy-slopcodebench-update-2026-10]]"]
+related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[HumanLayer]]", "[[Factory AI]]", "[[SlopCodeBench]]", "[[Anti-Slop Manifesto]]", "[[12-Factor Factories]]", "[[Forward Pressure and Back Pressure]]", "[[AI Slop]]", "[[Software Factory]]", "[[Context Compaction]]", "[[Graph Engineering]]", "[[Matt Pocock Skills]]", "[[poteto]]", "[[Sampled Review]]", "[[Spec-Driven Development]]", "[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Deterministic Agent Guardrails]]", "[[Feedback Loops]]", "[[OpenCode]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[2026-12-06 anti-slop Oxlint Rules README]]", "[[2026-08-12 show-me Skill Post]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, coding-agents, ai-slop, context-engineering]
+aliases: [dexhorthy, "@dexhorthy", Dex]
+---
+
+Dex Horthy is a speaker and writer on coding agents, co-founder and former CEO of [[HumanLayer]], and (from about late 2026) part of [[Factory AI|Factory]]. They are known for 12-Factor Agents, for context engineering work in 2025, and for the talk "12-factor factories and the war on slop" ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+
+## Details
+
+### Background
+
+- Was CEO and co-founder of HumanLayer, "the multiplayer coding agent workspace", until about a week before the talk; HumanLayer is now part of Factory ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- Says they did "the whole context engineering thing" about a year before the talk, and talked about it in June 2025 ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- Author of 12-Factor Agents; factor 8 is "own your control flow" ([[2026-11-30 Graph Engineering Research]]).
+- Described "frequent intentional compaction" at HumanLayer in August 2025: a research-plan-implement workflow that keeps context window use at 40-60% ([[2026-11-30 Context Engineering Research]]). See [[Context Compaction]].
+- Published a skill, "Show Me", for visual alignment (HTML mockups, tables, charts); about 40,000 installs ([[2026-12-06 12-Factor Factories and the War on Slop]]). The `show-me` skill in [[Matt Pocock Skills]] credits it ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Wrote the essay "Why Software Factories Fail, or: harness engineering is not enough", based on a keynote at AI Engineer World's Fair 2026 ([[2026-12-06 Why Software Factories Fail]]).
+- Runs [[SlopCodeBench]] on each frontier model release and publishes the results in the HumanLayer repository `advanced-context-engineering-for-coding-agents`; the October 2026 update is the third in the series ([[2026-10-15 SlopCodeBench Update October 2026]]; [[2026-11-12 Slop Is Moving Up the Stack]]).
+- `show-me` post (2026-08-12): install with `npx skills add humanlayer/skills --skill show-me`; 9 output forms (component trees, call stacks, diagrams, file layouts, pseudocode, types and signatures, diff syntax, HTML mockups, HTML diagrams); a hat tip to Matt Pocock's `/teach` skill for HTML explainers ([[2026-08-12 show-me Skill Post]]).
+
+### Positions
+
+- "Software factories is just good engineering": a factory is the pre-AI delivery process with an agent in the build step ([[2026-12-06 12-Factor Factories and the War on Slop]]). See [[Software Factory]].
+- Not against software factories: an earlier talk, "Why Software Factories Fail", was read that way; the intended point was that certain choices make a factory fail ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- Unattended models do not keep codebase quality over time, so people should keep their understanding of the system and the code; supported with [[SlopCodeBench]] data ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- Think in [[Forward Pressure and Back Pressure]], not in "loops" ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- Plan in proportion to expected pain: the chance that something must change times how hard the change is ([[2026-12-06 12-Factor Factories and the War on Slop]]). See [[12-Factor Factories]].
+- No one can sell a company the verification of its own code ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- AI cannot replace human judgment; it amplifies judgment or the lack of it. People still review a subset of outputs that depends on the stakes ([[2026-12-06 12-Factor Factories and the War on Slop]]). See [[Sampled Review]].
+- Essay thesis: "no amount of harness engineering or loopsmaxxing can solve what is fundamentally a model-training issue". Benchmarks and RL rewards score tests passed, with no penalty for lower maintainability. Advice: "read the dang code"; a safe speed-up is 2 to 3 times, not 10 to 100 times ([[2026-12-06 Why Software Factories Fail]]).
+- Essay workflow: four phases with a human in the loop (product review, system architecture, program design, vertical slices); about 40% of tasks are one-shot; "30 minutes of planning saves hours of review" ([[2026-12-06 Why Software Factories Fail]]).
+
+## Relationships
+
+- [[HumanLayer]]: co-founder and former CEO.
+- [[Factory AI]]: joined with HumanLayer.
+- [[Anti-Slop Manifesto]]: announced it; wrote it with other conference speakers and attendees, with thanks to swyx and "Philipp" ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- [[SlopCodeBench]]: did research with the lab of Gabriel Orlanski that runs it ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- [[poteto]]: Inference: the "Lauren" whom the speaker cites as having said the day before that much of this is long-standing practice ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+
+## Open Questions
+
+- Role at Factory is not stated ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- The essay says "the lights off factory does not work" and "for now we're stuck reading the code"; the later talk says "I actually love software factories" and that people may stop reading most code. The talk frames this as a correction of how the essay was read, not as a change of position ([[2026-12-06 Why Software Factories Fail]]; [[2026-12-06 12-Factor Factories and the War on Slop]]).
+- The essay says there are "no good benchmarks" for codebase quality over time and does not name SlopCodeBench; the later talk presents SlopCodeBench as one ([[2026-12-06 Why Software Factories Fail]]; [[2026-12-06 12-Factor Factories and the War on Slop]]).

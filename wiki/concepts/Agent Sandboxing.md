@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/warp]]"]
-related: ["[[Harness Engineering]]", "[[AI Engineering Disciplines]]", "[[Agent Permissions]]", "[[Deterministic Agent Guardrails]]", "[[Lethal Trifecta]]", "[[Agents Rule of Two]]", "[[Code Mode]]", "[[Worktree Isolation]]", "[[Claude Code]]", "[[Codex]]", "[[Orca]]", "[[Warp Factories]]", "[[Simon Willison]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 Warp Factories Talk]]", "[[Prompt Injection]]", "[[Tool Engineering]]", "[[Helios vs Warp Factories]]"]
+related: ["[[Harness Engineering]]", "[[AI Engineering Disciplines]]", "[[Agent Permissions]]", "[[Deterministic Agent Guardrails]]", "[[Lethal Trifecta]]", "[[Agents Rule of Two]]", "[[Code Mode]]", "[[Worktree Isolation]]", "[[Claude Code]]", "[[Codex]]", "[[Orca]]", "[[Warp Factories]]", "[[Simon Willison]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 Warp Factories Talk]]", "[[Prompt Injection]]", "[[Tool Engineering]]", "[[Helios vs Warp Factories]]", "[[12-Factor Factories]]", "[[2026-07-18 Inside the Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, agent-security]

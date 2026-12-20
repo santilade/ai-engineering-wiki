@@ -1,0 +1,43 @@
+---
+type: concept
+created: 2026-12-06
+updated: 2026-12-06
+confidence: high
+status: current
+sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]"]
+related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[Dex Horthy]]", "[[12-Factor Factories]]", "[[Feedback Loops]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Formal Verification]]", "[[Loop Engineering]]", "[[Software Factory]]", "[[Issue Triage]]", "[[Geoffrey Huntley]]", "[[AI Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, coding-agents, agent-verification, agent-loop]
+aliases: [Backpressure, Back Pressure, Forward Pressure]
+---
+
+Forward pressure is what makes work start in a software factory with no person to start it. Back pressure is every check that rejects or improves agent output before a person sees it. [[Dex Horthy]] presents the pair as a more useful frame than "loops" ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+
+## Explanation
+
+### Forward pressure
+
+- The question: what causes new work to start? ([[2026-12-06 12-Factor Factories and the War on Slop]])
+- Route feature requests directly to the factory.
+- Route incidents to the factory, so that the person paged at 3:00 in the morning gets a pull request that is likely to fix the problem, not only a stack trace.
+
+### Back pressure
+
+- The problem it answers: an agent builds in minutes or hours, but review and testing done the old way still take hours or days ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- Means: agentic code review, agentic regression testing, CI/CD checks, unit tests, static scanning, security checks, linters, and formal verification such as Lean checks ([[2026-12-06 12-Factor Factories and the War on Slop]]). See [[Code Review Agents]], [[Deterministic Agent Guardrails]] and [[Formal Verification]].
+- Aim: agents hill-climb to a better outcome without humans, and the quality of what leaves the build step goes up ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- [[Geoffrey Huntley]] used "backpressure" earlier for the same thing in the Ralph loop: type systems, tests, static analysers and security scanners reject invalid generation, and "the wheel has got to turn fast" ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+
+### The interplay
+
+- The tactical question behind the hype about loops: how to start work automatically, and how to make sure that the easy problems are fixed and the result is as good as it can be autonomously when a person touches it ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- Inference: forward pressure with weak back pressure moves the queue to human review; this matches Matt Pocock's "accelerators without brakes make a slop cannon", recorded in [[AI Slop]].
+
+## Related Ideas
+
+- [[Feedback Loops]] and [[Agent Verification]]: the signals that back pressure is made of.
+- [[Ralph Loop]]: the earlier use of the word.
+- [[Loop Engineering]]: the "loops" frame that this one refines.
+- [[Issue Triage]]: Inference: triage is where forward pressure enters a factory.
+- [[12-Factor Factories]]: this is practice 1.

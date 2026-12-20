@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]"]
-related: ["[[Matt Pocock Skills]]", "[[Test-Driven Development]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Harness Engineering]]", "[[Loop Engineering]]", "[[Deep Modules]]", "[[Ralph Loop]]", "[[Prototyping]]", "[[Mitchell Hashimoto]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2024-12-19 Building Effective Agents]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]", "[[raw/software-factories/dex-horthy]]"]
+related: ["[[Matt Pocock Skills]]", "[[Test-Driven Development]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Harness Engineering]]", "[[Loop Engineering]]", "[[Deep Modules]]", "[[Ralph Loop]]", "[[Prototyping]]", "[[Mitchell Hashimoto]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2024-12-19 Building Effective Agents]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Forward Pressure and Back Pressure]]", "[[Dex Horthy]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-06-15 Factory 2.0]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, debugging, testing]
@@ -45,3 +45,4 @@ Fast, deterministic pass/fail signals that a coding agent can run on its own wor
 - [[Test-Driven Development]]: a failing test is Pocock's first choice of loop ([[2026-11-27 Matt Pocock Skills Repository]]).
 - [[Harness Engineering]] and [[Loop Engineering]]: both treat fast feedback as part of the environment around the agent ([[2026-02-11 OpenAI Harness Engineering]]).
 - [[Deep Modules]]: a clean seam is where a red-capable test can attach ([[2026-11-27 Matt Pocock Skills Repository]]).
+- [[Forward Pressure and Back Pressure]]: [[Dex Horthy]]'s frame for a factory; back pressure is the sum of these signals plus agentic review ([[2026-12-06 12-Factor Factories and the War on Slop]]).

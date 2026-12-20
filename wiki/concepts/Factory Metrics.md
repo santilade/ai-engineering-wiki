@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]"]
-related: ["[[Factory Benchmarks]]", "[[Software Factory]]", "[[Sampled Review]]", "[[Dark Factory]]", "[[Agent Benchmarks]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Shopify River]]", "[[StrongDM]]", "[[Steve Yegge]]", "[[poteto]]", "[[OpenAI]]", "[[Anthropic]]", "[[Cursor]]", "[[METR]]", "[[Warp Factories]]", "[[Harness Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-30 Validation Engineering Research]]", "[[Grok Bot]]", "[[Codex]]", "[[Warp]]", "[[Factory as Code]]", "[[Gardening Loops]]", "[[Evaluation Engineering]]", "[[Helios vs Warp Factories]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/web/horthy-why-software-factories-fail]]", "[[raw/software-factories/web/aie-why-software-factories-fail-talk]]", "[[raw/software-factories/web/factory-inside-the-software-factory]]", "[[raw/software-factories/web/faros-ai-engineering-report-2026-acceleration-whiplash.pdf]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]", "[[raw/software-factories/web/horthy-slopcodebench-update-2026-10]]"]
+related: ["[[Factory Benchmarks]]", "[[Software Factory]]", "[[Sampled Review]]", "[[Dark Factory]]", "[[Agent Benchmarks]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Shopify River]]", "[[StrongDM]]", "[[Steve Yegge]]", "[[poteto]]", "[[OpenAI]]", "[[Anthropic]]", "[[Cursor]]", "[[METR]]", "[[Warp Factories]]", "[[Harness Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-30 Validation Engineering Research]]", "[[Grok Bot]]", "[[Codex]]", "[[Warp]]", "[[Factory as Code]]", "[[Gardening Loops]]", "[[Evaluation Engineering]]", "[[Helios vs Warp Factories]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-10-15 SlopCodeBench Update October 2026]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, metrics]
@@ -41,6 +41,9 @@ All rows below are relayed by the workbook unless another source is cited ([[202
 - Warp's internal factory, last 7 days: 310 PRs opened, 175 merged; 16.6 human interactions per PR; median cycle time kickoff to merge 13h; cost per PR $17.63 ($5,466.13 total) split into compute, platform and inference ([[2026-11-30 Warp Factories Talk]]).
 - Warp's improvement layer tracks autonomy, cost and cycle time as metrics ([[2026-11-30 Warp Factories Talk]]).
 - Spotify (QCon London, Mar 2026): 1,000 merged PRs every 10 days ([[2026-11-30 Validation Engineering Research]]).
+- Faros AI Engineering Report 2026 (22,000 developers, more than 4,000 teams, about 2 years of telemetry; change per team between its lowest and highest AI-adoption quarters; vendor data, correlations): tasks per developer +33.7%, PR size +51.3%, median time in PR review +441.5%, code churn +861%, incidents per PR +242.7%, bugs per developer +54%, PRs merged with no review +31.3%; 25% of PRs reviewed by AI agents ([[2026-12-06 Faros AI Engineering Report 2026]]).
+- Horthy's essay: Ramp, Stripe, WorkOS and Brex say agent factories ship about 75% of their code (as cited by the author) ([[2026-12-06 Why Software Factories Fail]]).
+- SlopCodeBench October 2026: a full campaign costs $178.51 to $1,550.07 per model setup ([[2026-10-15 SlopCodeBench Update October 2026]]).
 
 ### How to read them
 
@@ -49,6 +52,7 @@ All rows below are relayed by the workbook unless another source is cited ([[202
 - Quality critiques: [[METR]] found about half of SWE-bench-passing PRs would not be merged by maintainers; GitClear saw refactoring fall from 25% to under 10% and copy/paste rise from 8.3% to 12.3%; DORA 2025 found AI adoption negatively correlated with delivery stability ([[2026-10-13 Modern AI Engineering Workbook]]).
 - LOC and PR counts measure activity, not value ([[2026-10-13 Modern AI Engineering Workbook]]).
 - 2,500 PRs are not 2,500 features: most of poteto's are gardening (bug fixes, performance work, banned-pattern removal, migrations) ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Manifesto: what shipped and who uses it matters more than lines of code, PRs merged, tokens spent or parallel agents ([[2026-12-06 No AI Slop Manifesto]]). Factory: measure repair and review time against patch time, not completed sessions ([[2026-07-18 Inside the Software Factory]]).
 
 ### What to instrument
 

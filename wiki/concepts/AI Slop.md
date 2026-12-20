@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/jev]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]"]
-related: ["[[pstack]]", "[[poteto]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Organic Architecture]]", "[[Gardening Loops]]", "[[Inner Loop and Outer Loop]]", "[[Dune Framework]]", "[[Software Factory]]", "[[Matt Pocock Skills]]", "[[Assistance vs Automation]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[TypeSafe AI]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]"]
+sources: ["[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/jev]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/horthy-why-software-factories-fail]]", "[[raw/software-factories/web/aie-why-software-factories-fail-talk]]", "[[raw/software-factories/web/orlanski-slop-is-moving-up-the-stack]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]", "[[raw/software-factories/web/orlanski-slopcodebench-paper]]", "[[raw/software-factories/web/slopcodebench-site]]"]
+related: ["[[pstack]]", "[[poteto]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Organic Architecture]]", "[[Gardening Loops]]", "[[Inner Loop and Outer Loop]]", "[[Dune Framework]]", "[[Software Factory]]", "[[Matt Pocock Skills]]", "[[Assistance vs Automation]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[TypeSafe AI]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[SlopCodeBench]]", "[[Anti-Slop Manifesto]]", "[[12-Factor Factories]]", "[[Factory AI]]", "[[Forward Pressure and Back Pressure]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[2026-12-06 anti-slop Oxlint Rules README]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[Reward Hacking]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-quality]
@@ -23,6 +23,14 @@ AI slop is low-quality agent output, in code or prose, that looks plausible but 
 - Agents use markdown and code comments to justify not doing the right thing, and over-rotate on a single correction ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
 - Codex replicates existing patterns, bad ones included ([[2026-02-11 OpenAI Harness Engineering]]).
 - Diego Almeida (TypeSafe AI): AI is unreliable, so it cannot be trusted with decisions that cost the user; the cost is pushed onto others, and that becomes slop ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
+- Definition by effort asymmetry ([[Anti-Slop Manifesto]]): "slop is when we put less effort into producing something than we ask their consumer on the other end to spend understanding it". Use of AI does not make something slop; passing on AI output with no one responsible for its quality does ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- Cost asymmetry: the cost to produce a thousand-line PR or a 10-page document approaches zero, but the cost to review it stays about constant ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- Slop compounds: the more of it sits in a knowledge base, chat or code, the more the next agent reads and copies. It also comes from tools that add and do not subtract, and from pressure on people ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- Measured: on [[SlopCodeBench]], slop-rule hits per 1,000 lines fall through 2026, but models rewrite libraries instead of using them (73% to 100% of solutions), and some patterns grow in newer Claude models (`type(x) == T`, `%` formatting, `class X(object)`, `# pragma: no cover`). [[Dex Horthy]]'s reading: unattended models do not keep codebase quality over time ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- Paper definition: low-quality, high-volume code, in two forms, verbosity and structural erosion. Along a run, duplication grows 96% while the density of rule violations grows 0.3% ([[2026-03-25 SlopCodeBench Paper]]).
+- "Slop is moving up the stack": line-level slop is mostly fixed, erosion during iteration is improving, and design and reuse are now "the core issue". Newer Claude and GLM models write Python 2 idioms (`%` formatting as main style in 14 to 23 of 36 problems) ([[2026-11-12 Slop Is Moving Up the Stack]]).
+- Training cause, per Horthy: RL rewards and benchmarks score tests passed, with "no penalty for eroding codebase maintainability" ([[2026-12-06 Why Software Factories Fail]]). See [[Reward Hacking]].
+- The more slop in a team, the less will to fight it; communication and quality get worse ([[2026-12-06 No AI Slop Manifesto]]).
 
 ### Responses
 
@@ -32,6 +40,10 @@ AI slop is low-quality agent output, in code or prose, that looks plausible but 
 - Background cleanup: OpenAI's weekly manual "AI slop" cleanup (every Friday, 20% of the week) did not scale; golden principles became mechanical rules, and background Codex tasks open small refactoring PRs, like garbage collection ([[2026-02-11 OpenAI Harness Engineering]]). See [[Gardening Loops]].
 - Cleaners in pstack: `/deslop` (code, from `cursor-team-kit`) removes narrating comments, unsupported guards, dead compatibility paths and unrelated edits; `/unslop` (prose) cuts AI tells; `/no-comments` hands comments to a reviewer that did not write them ([[2026-11-26 pstack Repository Snapshot]]).
 - `/unslop` rules include no AI vocabulary (delve, crucial, pivotal, showcase, testament), no em or en dashes, no "not just X but Y", no forced threes, no colon as a mid-sentence connector, at most one hedge, and no abstract metaphor nouns (substrate, harness, surface, flywheel) ([[2026-11-26 pstack Repository Snapshot]]).
+- Lint rule sets against slop: a TypeScript "Anti Slop" repository of about 100 rules, an ESLint plugin from [[Factory AI|Factory]], and the Python rules of SlopCodeBench ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- "Slop is a tool. Not all slop is bad": vibe coding, prototypes, side projects and flagged experiments. Slop is bad when it undermines the outcome ([[2026-12-06 12-Factor Factories and the War on Slop]]). See [[12-Factor Factories]].
+- Published text of the [[Anti-Slop Manifesto]] ("No AI Slop: A Manifesto") ([[2026-12-06 No AI Slop Manifesto]]).
+- A prompt against slop lowers the starting level of slop by up to about a third but not the rate at which it grows, and lowers the strict pass rate ([[2026-03-25 SlopCodeBench Paper]]).
 
 ## Examples
 
@@ -43,3 +55,4 @@ AI slop is low-quality agent output, in code or prose, that looks plausible but 
 - [[Organic Architecture]] and [[Gardening Loops]]: keep the codebase clean so agents copy good patterns; poteto frames it as gardening, OpenAI as garbage collection.
 - [[Assistance vs Automation]]: TypeSafe AI places slop on the assistance side.
 - [[Code Review Agents]] and [[Agent Verification]]: the review and proof layers that catch slop before merge.
+- [[Forward Pressure and Back Pressure]]: back pressure is the set of checks that removes slop before a person sees the output.
