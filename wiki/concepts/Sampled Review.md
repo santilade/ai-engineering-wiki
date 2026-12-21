@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-21
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]", "[[raw/software-factories/web/faros-ai-engineering-report-2026-acceleration-whiplash.pdf]]"]
-related: ["[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Encode Lessons in Structure]]", "[[Factory Metrics]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[poteto]]", "[[pstack]]", "[[StrongDM]]", "[[Steve Yegge]]", "[[OpenAI]]", "[[Codex]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Harness Engineering]]", "[[Gardening Loops]]", "[[Helios vs Warp Factories]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[Anti-Slop Manifesto]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-12-06 No AI Slop Manifesto]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]", "[[raw/software-factories/web/faros-ai-engineering-report-2026-acceleration-whiplash.pdf]]", "[[raw/software-factories/yk-sugi/transcript.txt]]"]
+related: ["[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Encode Lessons in Structure]]", "[[Factory Metrics]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[poteto]]", "[[pstack]]", "[[StrongDM]]", "[[Steve Yegge]]", "[[OpenAI]]", "[[Codex]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Harness Engineering]]", "[[Gardening Loops]]", "[[Helios vs Warp Factories]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[Anti-Slop Manifesto]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[Multimodal Code Review]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-review]
@@ -45,6 +45,7 @@ Agents merge their own work behind an independent verifier, and a human reviews 
 - [[Code Review Agents]] and [[Agent Verification]] provide the independent verdict that replaces the pre-merge human.
 - [[Encode Lessons in Structure]]: what the sample finds becomes a lint rule or constraint, not a comment.
 - [[Progressive Autonomy]]: sampling is the last rung ("step away").
+- [[Multimodal Code Review]]: the other answer to too much code, which slices one large PR into several views ([[2026-12-21 How to Review AI-Generated Code]]).
 
 ## Open Questions
 

@@ -62,3 +62,4 @@
 2026-12-09 | query | Wrote outputs/2026-12-09 Factory Collaboration Questions.md: question list for AI Hub and Dev team software factory meeting
 2026-12-09 | query | Wrote outputs/2026-12-09 Factory Collaboration Key Points.md: seven key points and call order, short version of the question list
 2026-12-20 | query | Wrote outputs/2026-12-20 Software Factory Interview Prep Transcript.md: transcript of Hermes session 2026-12-18 on software factory interview prep, factory-vs-kitchen part removed
+2026-12-21 | ingest | raw/software-factories/yk-sugi/ (transcript.txt) and raw/assets/software-factories/yk-sugi/ (25 screenshots from the video): created 2026-12-21 How to Review AI-Generated Code, YK Sugi, repo-walkthrough, Multimodal Code Review; updated Code Review Agents, Agent Verification, Multi-Agent Systems, Agent Skills, Sampled Review, pstack, Matt Pocock Skills, 2026-08-12 show-me Skill Post; no supersessions; new open question on PR size in Code Review Agents

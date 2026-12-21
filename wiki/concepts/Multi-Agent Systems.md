@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-21
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/web/anthropic-multi-agent-research-system]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/web/anthropic-effective-context-engineering]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/repos/stablyai-orca]]"]
-related: ["[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Graph Engineering]]", "[[Long-Running Agents]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Worktree Isolation]]", "[[Anthropic]]", "[[Cognition]]", "[[LangChain]]", "[[LangChain Deep Agents]]", "[[Google ADK]]", "[[OpenAI]]", "[[Claude Code]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2025-09-29 Effective Context Engineering for AI Agents]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[2026-11-30 Orca Repo]]", "[[Orca]]", "[[Superpowers]]", "[[A2A Protocol]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-06-15 Factory 2.0]]"]
+sources: ["[[raw/software-factories/web/anthropic-multi-agent-research-system]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/web/anthropic-effective-context-engineering]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/yk-sugi/transcript.txt]]", "[[raw/assets/software-factories/yk-sugi/15-visual-qa-six-critics.png]]", "[[raw/assets/software-factories/yk-sugi/16-visual-qa-merged-bug-reports.png]]"]
+related: ["[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Graph Engineering]]", "[[Long-Running Agents]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Worktree Isolation]]", "[[Anthropic]]", "[[Cognition]]", "[[LangChain]]", "[[LangChain Deep Agents]]", "[[Google ADK]]", "[[OpenAI]]", "[[Claude Code]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2025-09-29 Effective Context Engineering for AI Agents]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[2026-11-30 Orca Repo]]", "[[Orca]]", "[[Superpowers]]", "[[A2A Protocol]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-06-15 Factory 2.0]]", "[[2026-12-21 How to Review AI-Generated Code]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, llm-agents, multi-agent, context-engineering]
@@ -44,6 +44,7 @@ A multi-agent system is an architecture where a lead agent spawns subagents, eac
 - [[Ralph Loop|Ralph]]: the main context acts as a scheduler that spawns subagents; many may search or write, but only one runs build and tests ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
 - Anthropic's long-running harness leaves open whether specialized agents (testing, QA, cleanup) beat one general coding agent ([[2025-11-26 Effective Harnesses for Long-Running Agents]]).
 - [[Claude Code]] in June 2025 spawned subtasks but never worked in parallel with them; the subagent usually answered a question rather than writing code ([[2025-06-12 Don't Build Multi-Agents]]).
+- Visual QA: six critics (video and stills for three screen sizes) work in parallel, and one agent merges the six reports and lists the fixes ([[2026-12-21 How to Review AI-Generated Code]]). Inference: this fits the "wide, parallel, read-mostly" case, because the critics do not write code.
 
 ## Related Ideas
 

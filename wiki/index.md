@@ -1,6 +1,7 @@
 Catalog of every wiki page, grouped by folder.
 
 ## Sources
+- [[2026-12-21 How to Review AI-Generated Code]]: Video by YK Sugi (Google Cloud) on how to review a PR too large to read: question its size, then slice the review into interactive, test, architecture, visual QA and audio views.
 - [[2026-12-06 12-Factor Factories and the War on Slop]]: Talk by Dex Horthy: a software factory is good engineering with an agent in the build step, steered by forward and back pressure; SlopCodeBench data on slop; the Anti-Slop Manifesto.
 - [[2026-12-06 anti-slop Oxlint Rules README]]: README of `dmmulroy/anti-slop`, a set of opinionated Oxlint rules that "reject low-evidence and low-signal TypeScript and JavaScript patterns".
 - [[2026-12-06 Faros AI Engineering Report 2026]]: Vendor report by Faros, "AI Engineering Report 2026: The Acceleration Whiplash".
@@ -109,6 +110,7 @@ Catalog of every wiki page, grouped by folder.
 - [[poteto]]: poteto (Lauren Tan, @poteto) is a software engineer at Cursor, formerly on Meta's React team and at Netflix, and the author of the pstack skill plugin.
 - [[pstack]]: pstack is poteto's open-source (MIT) agent plugin for Cursor, also installable in Claude Code: skills, one-rule principle skills, playbooks, two subagents and a dormant...
 - [[qmd]]: Local, on-device search engine for markdown files by tobi (https://github.com/tobi/qmd), recommended for an LLM Wiki that outgrows its index file.
+- [[repo-walkthrough]]: Agent skill in GoogleCloudPlatform/devrel-demos that turns code, a diff, a PR or a repository into an interactive architecture website and an optional narrated video.
 - [[Shopify River]]: Shopify's Slack-invoked coding agent.
 - [[Shreya Shankar]]: Shreya Shankar co-wrote, with Hamel Husain, the FAQ "AI Evals: Everything You Need to Know" (published 2026-09-18 on hamel.dev), which covers product evals.
 - [[Simon Willison]]: Simon Willison is a developer and blogger whose posts shape much of the vocabulary on LLM agents: the Lethal Trifecta, the definition of an agent as tools in a loop, and...
@@ -124,6 +126,7 @@ Catalog of every wiki page, grouped by folder.
 - [[TypeSafe AI]]: TypeSafe AI is the AI company whose logo is on the slides of the talk "I Love You So Jev Much" by Diego Almeida.
 - [[Warp]]: Warp is a company in the agentic development space, founded and led by Zach Lloyd.
 - [[Warp Factories]]: Warp Factories is Warp's commercial platform for building cloud software factories: sandboxed cloud agents, a foreman agent that dispatches gated steps, scorers (online evals),...
+- [[YK Sugi]]: Senior DevRel Engineer at Google Cloud who demonstrates the repo-walkthrough skill; source of the "watermelon" view of code review.
 - [[Zach Lloyd]]: Zach Lloyd is the founder and CEO of Warp and a former principal engineer at Google, where they led engineering on the Google Docs suite.
 
 ## Concepts
@@ -188,6 +191,7 @@ Catalog of every wiki page, grouped by folder.
 - [[METR Time Horizon]]: The METR time horizon is the length of task, measured in human working time, that a model completes 50% of the time.
 - [[Michelin Kitchen]]: poteto's (Lauren Tan) metaphor for agent-driven engineering at scale: a kitchen that scales output but keeps quality, taste and the chef's name on the plate, in contrast to a...
 - [[Multi-Agent Systems]]: A multi-agent system is an architecture where a lead agent spawns subagents, each with its own context window, and combines their results.
+- [[Multimodal Code Review]]: A person reviews a change through several formats (diagram, walkthrough, video, audio, questions to an agent) and not only as a text diff.
 - [[Offline Memory Consolidation]]: A second, offline process that reviews an agent's logs and memory between tasks to fix wrong notes, write new ones, build structured representations and decide what to preload...
 - [[One-Way and Two-Way Doors]]: A two-way door is a change or action that is cheap to walk back; a one-way door cannot be walked back (data loss, force-push, a message sent).
 - [[Ontology Engineering]]: Ontology engineering gives each business term one meaning across an agent system: entity types, properties, relations, and (in some sources) the rules and actions on them...
