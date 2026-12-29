@@ -16,7 +16,10 @@ wiki/syntheses/      Analyses that combine several sources.
 wiki/index.md        Catalog of every wiki page, one-line summary each.
 wiki/log.md          Append-only history of every action.
 outputs/             Answers and reports the user asks for that are not wiki pages.
+VOCABULARY.md        Terms speech-to-text gets wrong, with how they were misheard. Claude maintains it.
+tools/               Helper tools for adding sources (for example tools/video2raw/). Not wiki content.
 .claude/commands/    Slash commands: /ingest, /query, /lint.
+.claude/skills/      Skills: video (/video, or paste a video link).
 ```
 
 ## Roles
@@ -25,6 +28,46 @@ outputs/             Answers and reports the user asks for that are not wiki pag
 - Claude writes and maintains everything in `wiki/` and writes requested reports to `outputs/`.
 - Claude never edits, renames, moves or deletes anything in `raw/`. If a raw file looks wrong (bad encoding, truncated), tell the user.
 - Exception: when the user points to files outside the vault (local folders, repositories, downloads), Claude copies them into `raw/<line>/` as a dated snapshot, then treats the copy as read only. For a repository or project, copy only the text that matters (markdown, docs, config; never secrets such as `.env`) and add a `SNAPSHOT.md` with the origin, commit and date. A newer snapshot goes in a new folder and supersedes the old one.
+
+## Video sources
+
+`/video <url>` runs `tools/video2raw`, which writes `raw/<line>/<channel>/<published>-<title>.md` (timestamped transcript, chapters, description) and key frames in `raw/assets/<line>/<channel>/<published>-<title>/HH-MM-SS.jpg`. Claude may prune frames from a capture made in the same session, using `video2raw prune`, before ingesting it. That pruning is part of adding the source, and after it the capture is immutable like the rest of `raw/`.
+
+When ingesting a video capture:
+
+- Name the source page after the video's publish date and title (from the frontmatter), not the capture date.
+- In the source page, link the video URL and the speaker(s) and channel as entities where they have substance.
+- Cite timestamps. Name the moment in the text, for example "(12:34)", next to the usual wikilink citation to the raw file. Include the YouTube link with `&t=` when a claim is worth checking at the source.
+- Read the frames as well as the text: slides often hold the precise claim, numbers, diagrams and references (links to papers and posts) that the speech only paraphrases. Embed the most useful frames in wiki pages with `![[raw/assets/.../HH-MM-SS.jpg]]`.
+- Treat `Marked slide`, `Marked quote` and `My note` callouts as the user's highlights: they must appear on the source page (Key Points or Notable Quotes), and notes may point to links worth making.
+- Apply the Transcripts rules below to the transcript.
+
+## Transcripts
+
+These rules apply to every transcript ingested: video captures (`transcript_source` auto-captions, manual-captions or whisper) and transcripts pasted or saved into `raw/` (talks, podcasts, interviews, meetings). Speech-to-text mishears names, jargon and acronyms. `raw/` keeps the transcript as captured; corrections happen while compiling into `wiki/`.
+
+**Correction pass.** After reading the transcript and before writing any page, list the likely mishearings. Check the transcript against, in this order:
+
+1. On-screen text: slides and frames (the strongest evidence for spelling).
+2. The source's own metadata: title, description, chapters, speaker names.
+3. `VOCABULARY.md` at the vault root: known terms and how they get misheard.
+4. Existing wiki page names and `aliases` (entities and concepts already in the wiki).
+5. Context: a phrase that makes no sense in place but a domain term fits ("merge domain" in a talk about git → "merge to main").
+
+Rate each correction:
+
+- **Certain** (backed by 1–4, or the context leaves one reading): use the corrected form everywhere in `wiki/`.
+- **Probable** (context only): use the corrected form and mark it once on the source page as "Inference:".
+- **Unclear**: do not guess. Put the original wording in quotes with `[?]` and add it to Open Questions.
+
+**Writing.**
+
+- Paraphrased claims use the correct terms with no marking.
+- Direct quotes use the corrected text, with each changed word in square brackets: "we all merge [to main]". Do not quote passages that are too garbled to fix; paraphrase them instead.
+- Fix only recognition errors. Keep the speaker's meaning and voice. Dropping fillers (um, uh, you know) and false starts from quotes is allowed.
+- The source page gets a `## Transcript Corrections` section (after Notable Quotes) listing every correction that changes a name, term or meaning: `- 00:43 "merge domain" → "merge to main" (context)`, with the evidence in parentheses (slide, description, VOCABULARY.md, wiki page, context). Leave out trivial ones (punctuation, casing, fillers). Write `_None._` if there were none.
+
+**Vocabulary.** After ingesting, add to `VOCABULARY.md` every corrected name, product, acronym or jargon term not already listed, with how it was heard, and add new mishearings to existing rows. Keep the table sorted alphabetically by Term. Whisper reads this list as spelling hints, so each ingest makes later transcripts more accurate.
 
 ## Page format
 
@@ -67,7 +110,7 @@ Body:
 
 Suggested sections:
 
-- Source page: Summary, Key Points, Entities, Concepts, Notable Quotes (short), Open Questions.
+- Source page: Summary, Key Points, Entities, Concepts, Notable Quotes (short), Transcript Corrections (transcripts only), Open Questions.
 - Entity page: Summary, Details, Relationships, Open Questions.
 - Concept page: Summary, Explanation, Examples, Related Ideas, Open Questions.
 - Synthesis page: Summary, Question, Analysis, Conclusion, Open Questions.
@@ -166,6 +209,7 @@ Check for:
 8. Unresolved contradictions: open questions that a later source may answer.
 9. Markdown links `[text](file.md)` to vault files, inline `#tags`, file names that break the naming rules.
 10. Concepts or entities mentioned on several pages that have no page of their own; data gaps worth a new source.
+11. Transcript source pages with no `## Transcript Corrections` section; quotes on any page that contain a term listed under "Heard as" in `VOCABULARY.md`.
 
 Fix the safe ones: broken links with an obvious target (case or spelling), missing reverse links, missing index entries, missing frontmatter fields with an obvious value, `updated` dates, markdown links that convert to wikilinks.
 

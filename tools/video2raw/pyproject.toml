@@ -1,0 +1,25 @@
+[project]
+name = "video2raw"
+version = "0.1.0"
+description = "Turn a video URL into a raw wiki source: transcript + key frames"
+authors = [
+    { name = "Santiago Parladé Adeva", email = "santilade@proton.me" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.6.0",
+    "pillow>=13.0.0",
+    "yt-dlp[default]>=2026.12.12",
+]
+
+[project.scripts]
+video2raw = "video2raw:main"
+
+[project.optional-dependencies]
+whisper = [
+    "faster-whisper>=1.2.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"

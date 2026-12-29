@@ -1,0 +1,54 @@
+# video2raw
+
+Turns a video URL into a raw wiki source: one markdown file with a timestamped transcript and key frames embedded where they appear. It works with YouTube and the other sites yt-dlp supports.
+
+Normally you run it through the `/video` slash command, which also picks out the useful frames and ingests the source. It can also run by itself.
+
+## Setup
+
+Requires [uv](https://docs.astral.sh/uv/) and ffmpeg (`brew install ffmpeg`). For YouTube, yt-dlp also needs a JavaScript runtime: Node or Deno.
+
+```
+uv sync --project tools/video2raw                   # first run does this automatically
+uv sync --project tools/video2raw --extra whisper   # optional: transcribe videos without captions
+```
+
+## Usage
+
+Run from the vault root:
+
+```
+uv run --project tools/video2raw video2raw add URL --line software-factories
+uv run --project tools/video2raw video2raw add URL --line x --mark 12:34=slide --mark 20:10=quote --mark "30:00=note:compare with Warp"
+uv run --project tools/video2raw video2raw prune raw/<line>/<channel>/<file>.md 00-02-32 00-02-36
+uv run --project tools/video2raw video2raw add --help
+```
+
+Output:
+
+```
+raw/<line>/<channel>/<published>-<title>.md            frontmatter (url, channel, dates, transcript source) + description + chapters + transcript
+raw/assets/<line>/<channel>/<published>-<title>/HH-MM-SS.jpg
+```
+
+## How it works
+
+1. **Metadata**: yt-dlp gets the title, channel, publish date, description and chapters. Nothing is downloaded at this step.
+2. **Transcript**: uses the creator's captions if there are any, otherwise YouTube's auto-generated captions. If the video has neither, it runs Whisper locally (`--extra whisper`). Pieces of text are grouped into paragraphs of about 25 to 60 seconds. Paragraphs also break at every chapter and frame, so each paragraph sits next to the slide it talks about.
+3. **Frame detection**: downloads a temporary 360p copy, a few MB per hour for a slide talk. It samples a frame every 2 s at 256x144 grayscale and keeps a sample as a new *view* when:
+   - more than `--threshold` (default 5%) of its pixels changed compared with the current view, and
+   - the picture is stable, meaning it is not mid-transition.
+
+   Views that match an earlier view are dropped, because slides come back after cuts to the speaker. If no view was found for `--max-gap` seconds (default 180), it adds a frame anyway, which covers talking-head videos.
+4. **Extraction**: grabs each kept frame at 1080p by seeking inside the remote stream. If that fails, it downloads a temporary high-res copy. It never keeps a video file.
+5. **Marks**: `slide` marks always become frames. `quote` marks put the paragraph spoken at that moment in a callout. `note` marks insert your text at that timestamp.
+
+## Tuning
+
+- `--threshold 0.03` gives more frames: subtle slide builds, dark slides. `0.08` gives fewer.
+- `--max-frames` (default 60) limits frames on very long videos.
+- `--max-gap 0` turns off gap filling.
+- `--no-frames` saves the transcript only.
+- `--whisper` transcribes locally even when captions exist (useful for bad captions: strong accents, crosstalk, non-English). The default model is `large-v3-turbo`: a 1.6 GB download on first use, then about 3.5 min per 30 min of video on Apple Silicon (Metal). `--whisper-model small` is faster but less accurate than YouTube's captions.
+
+On a 32 min English conference talk (2026-12-29), YouTube auto-captions and `large-v3-turbo` were about equally accurate: same counts for names and jargon, with different small errors in each. `small` was clearly worse. Captions stay the default because they are instant.

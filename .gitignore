@@ -1,2 +1,6 @@
 .obsidian/workspace*.json
 .DS_Store
+
+# Tools
+.venv/
+__pycache__/
