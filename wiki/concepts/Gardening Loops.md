@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-29
 confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[Organic Architecture]]", "[[Encode Lessons in Structure]]", "[[Inner Loop and Outer Loop]]", "[[Sampled Review]]", "[[Harness Engineering]]", "[[AI Slop]]", "[[Retrospective Loop]]", "[[Factory Metrics]]", "[[poteto]]", "[[OpenAI]]", "[[Codex]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Grok Bot]]", "[[Michelin Kitchen]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
+related: ["[[Organic Architecture]]", "[[Encode Lessons in Structure]]", "[[Inner Loop and Outer Loop]]", "[[Sampled Review]]", "[[Harness Engineering]]", "[[AI Slop]]", "[[Retrospective Loop]]", "[[Factory Metrics]]", "[[poteto]]", "[[OpenAI]]", "[[Codex]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Grok Bot]]", "[[Michelin Kitchen]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, maintenance]
@@ -20,6 +20,7 @@ Recurring background agent tasks that keep a codebase clean: fixing foot-guns, p
 - The word "gardening" reframes maintenance as continuous upkeep and changes agent behaviour ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
 - It matters most on large human teams: a tended codebase lets new hires be productive on day one; some work orders come from reading the code, not from users ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
 - Buffer beats instant execution: dispatching a sub-agent per finding hides the big picture, while a queue lets patterns surface; "pure execution misses the big picture" ([[2026-10-13 Michelin Kitchen Not Software Factory]]; [[2026-10-13 Modern AI Engineering Workbook]]).
+- [[poteto]]: the engineer's job "has become kind of like gardening": creating the environment so agents write good code and can be trusted, for your own agents and for other people's (poteto says Theo makes the same point) ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
 
 ## Examples
 

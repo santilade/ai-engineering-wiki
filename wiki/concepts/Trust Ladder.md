@@ -1,15 +1,15 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-29
 confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
-related: ["[[Progressive Autonomy]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Formal Verification]]", "[[Retrospective Loop]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Code Review Agents]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[poteto]]", "[[pstack]]", "[[Dune Framework]]", "[[Matt Pocock Skills]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Anti-Rationalization Tables]]", "[[Organic Architecture]]", "[[Human-in-the-Loop]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-39-24.jpg]]"]
+related: ["[[Progressive Autonomy]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Formal Verification]]", "[[Retrospective Loop]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Code Review Agents]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[poteto]]", "[[pstack]]", "[[Dune Framework]]", "[[Matt Pocock Skills]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Anti-Rationalization Tables]]", "[[Organic Architecture]]", "[[Human-in-the-Loop]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Don't Automate a Bad Loop]]", "[[Skill Evals]]", "[[LLM-as-Judge]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, agent-guardrails]
-aliases: [Agent Trust Pyramid, Inverse Pyramid, Trust Graph, Trust Pyramid, Correction Layers]
+aliases: [Agent Trust Pyramid, Inverse Pyramid, Trust Graph, Trust Pyramid, Correction Layers, poteto pyramid, Potato Pyramid]
 ---
 
 [[poteto]]'s (Lauren Tan) ordering of where to fix agent mistakes, from most durable to least: architecture and code first, then deterministic checks (types, lint, compilers, CI, tests), then verification, and prose rules, skills and human review last. Trust in agents comes from pushing each correction as high up this order as it will go.
@@ -22,6 +22,15 @@ aliases: [Agent Trust Pyramid, Inverse Pyramid, Trust Graph, Trust Pyramid, Corr
 - Next: runtime and formal verification, to find bugs, check properties and invariants, and check whether the agent understood the goals and intent ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
 - Last: "a little bit of prose": rules, skills, AGENTS.md, "things that require judgment" ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
 - "Whenever you're correcting your agent, think about how you can make that a deterministic check instead of adding another line to your rules or your agents.md" ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+
+### The poteto pyramid v2 (stream, December 2026)
+
+- poteto's slide is titled "how do i trust my agents more? the poteto pyramid" and has five layers, cheapest at the top: codebase (good API design, architecture, refactoring); static analysis (lints, types, compilers, tests, CI); verification (formal, runtime); prose (rules, skills, AGENTS.md); human review. A "cost" arrow points down ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
+- The first version "was missing one slice, which was verification" ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
+- Why the bottom is expensive: AGENTS.md and the descriptions of every skill are injected into each conversation, so unused rules and skills cost tokens for everyone in the repo; knowing whether a rule or skill helps needs evals, rerun for every model; and human review costs an engineer's hourly salary per PR ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
+- Checks moved up into the codebase and CI cost no tokens, are always applied, and also catch coworkers who skip the right skill ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
+
+![[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-39-24.jpg]]
 
 ### The workbook's four layers
 
@@ -52,3 +61,6 @@ aliases: [Agent Trust Pyramid, Inverse Pyramid, Trust Graph, Trust Pyramid, Corr
 - Name: "trust ladder" is a podcast's phrase; Tan's own wording appears to be "trust graph"; one transcript says "trust pyramid"; the talk source calls it an inverse pyramid ([[2026-10-13 Modern AI Engineering Workbook]]; [[2026-11-30 poteto Talk Turning Slop Into Gold]]).
 - Layer count: the workbook has four layers with verification orthogonal; one summary (super-board issue #227) splits rules and Bugbot (3) from skills (4) and puts style guides plus review at 5; poteto's talk puts verification inside the pyramid as its own layer between checks and prose ([[2026-10-13 Modern AI Engineering Workbook]]; [[2026-11-30 poteto Talk Turning Slop Into Gold]]).
 - The Michelin report's "trust ladder" is a six-rung autonomy climb, not this correction order; see [[Progressive Autonomy]] ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- Name, partly answered (2026-12-29): poteto's own slides title it "the poteto pyramid" (both versions shown on the December stream), and the stream's chapter list says "The poteto pyramid v2" ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
+- Layer count, partly answered (2026-12-29): poteto's v2 has five layers, with verification as its own layer between static analysis and prose, and human review as the last layer ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
+

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-29
 confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]"]
-related: ["[[TLA+]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Trust Ladder]]", "[[pstack]]", "[[poteto]]", "[[Grok Bot]]", "[[Cindy Sridharan]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[One-Way and Two-Way Doors]]", "[[Semantic Dependent Typing]]", "[[Forward Pressure and Back Pressure]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
+related: ["[[TLA+]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Trust Ladder]]", "[[pstack]]", "[[poteto]]", "[[Grok Bot]]", "[[Cindy Sridharan]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[One-Way and Two-Way Doors]]", "[[Semantic Dependent Typing]]", "[[Forward Pressure and Back Pressure]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, verification]
@@ -22,6 +22,7 @@ Formal verification checks that a property holds in every case within a stated s
 - pstack `/create-formal-verification-skill`: choose the strongest target (a promise whose break harms users and that tests rarely reach); let the question pick the tool (model checker, proof assistant, SMT verifier; [[TLA+]] by default for ordering questions; generated-input testing if no verifier exists for the language); show each property failing on a broken variant ("a check you've never seen fail proves nothing"); never weaken a property to pass; record covered code and a sync commit ([[2026-11-26 pstack Repository Snapshot]]).
 - pstack `/maintain-formal-verification-skill`: after merges and refactors, classify each check as in sync, updated, bug or blocked; a stale pass "looks like a proof" and is the dangerous case ([[2026-11-26 pstack Repository Snapshot]]).
 - pstack `/statechart` turns a TLA+ model into a Mermaid chart in the reader's words for PMs and designers, marks rule-breaking states and gives the shortest path to each; each bug path is replayed against real code before hand-off ([[2026-11-26 pstack Repository Snapshot]]).
+- poteto's techniques list puts formal methods ("proves behavior on all inputs") fourth: model checking with TLA+, proof assistants like Lean or Coq, SMT solvers like Z3, design by contract; pyramid v2 has a verification layer labelled "formal, runtime" ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
 
 ## Examples
 

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-29
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]"]
-related: ["[[Loop Engineering]]", "[[Ralph Loop]]", "[[Long-Running Agents]]", "[[Offline Memory Consolidation]]", "[[Orchestration Engineering]]", "[[Software Factory]]", "[[Progressive Autonomy]]", "[[Gardening Loops]]", "[[Context Engineering]]", "[[Smart Software]]", "[[Michelin Kitchen]]", "[[Grok Bot]]", "[[Benny]]", "[[Cursor]]", "[[Claude Code]]", "[[Orca]]", "[[pstack]]", "[[poteto]]", "[[Stripe Minions]]", "[[Shopify River]]", "[[Steve Yegge]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Memory Engineering Research]]", "[[Issue Triage]]", "[[Doom Loop]]", "[[AI Slop]]"]
+related: ["[[Loop Engineering]]", "[[Ralph Loop]]", "[[Long-Running Agents]]", "[[Offline Memory Consolidation]]", "[[Orchestration Engineering]]", "[[Software Factory]]", "[[Progressive Autonomy]]", "[[Gardening Loops]]", "[[Context Engineering]]", "[[Smart Software]]", "[[Michelin Kitchen]]", "[[Grok Bot]]", "[[Benny]]", "[[Cursor]]", "[[Claude Code]]", "[[Orca]]", "[[pstack]]", "[[poteto]]", "[[Stripe Minions]]", "[[Shopify River]]", "[[Steve Yegge]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Memory Engineering Research]]", "[[Issue Triage]]", "[[Doom Loop]]", "[[AI Slop]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Don't Automate a Bad Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-loops]

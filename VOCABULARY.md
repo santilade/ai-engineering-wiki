@@ -6,6 +6,17 @@ Add a term once it was misheard or is likely to be: product and company names, p
 
 | Term | Heard as | Notes |
 |---|---|---|
+| agent | Asian, agency | |
+| Antithesis | | Deterministic simulation testing company |
+| Bombadil | | Antithesis UI property-based testing library |
+| Grok Bot | Rock Bot, Graphbot, Graphdat, Grokbot | xAI desktop agent (x.ai/bot); poteto works on it |
+| Grok Build | Grokbuild, Grock build, Groq build, drop build | Name poteto uses for Cursor after a rename (spelling inferred) |
+| Lauren | Laura, Lawrence | Lauren Tan (poteto) |
 | LLMs | yellow lamps | Whisper small |
 | merge to main | merge domain | |
+| poteto | potato | Lauren Tan's handle; also "the poteto pyramid" |
+| prose | pros | poteto's pyramid layer: rules, skills, AGENTS.md |
+| pstack | P-stack, potato stack | poteto's agent plugin |
+| SpaceX AI | SpaceX SI | poteto's employer |
 | Tessl | Tessel | AI-native development company; Patrick Debois works there |
+| tldraw | TLDraw, TL Draw | Whiteboard tool |

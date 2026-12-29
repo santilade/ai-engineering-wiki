@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-29
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[Agent Skills]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Addy Osmani Agent Skills]]", "[[pstack]]", "[[Superpowers]]", "[[Claude Code]]", "[[Anti-Rationalization Tables]]", "[[Retrospective Loop]]", "[[Factory Benchmarks]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Code Review Agents]]", "[[Test-Driven Development]]", "[[Skill Libraries Compared]]"]
+sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
+related: ["[[Agent Skills]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Addy Osmani Agent Skills]]", "[[pstack]]", "[[Superpowers]]", "[[Claude Code]]", "[[Anti-Rationalization Tables]]", "[[Retrospective Loop]]", "[[Factory Benchmarks]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Code Review Agents]]", "[[Test-Driven Development]]", "[[Skill Libraries Compared]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Trust Ladder]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, evaluation-engineering, skill-evals]
@@ -41,6 +41,7 @@ Skill evals test whether an [[Agent Skills|agent skill]] triggers on the right p
 - [[Superpowers]] pressure scenarios for discipline skills: 3+ pressures (time, sunk cost, authority), forced A/B/C choices, 5+ repetitions, a no-guidance control that must show the failure ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Usage data: `/skill-doctor`, `claude plugin details`, `/context`, OpenTelemetry `skill_activated`; prune never-invoked skills ([[2026-10-13 Modern AI Engineering Workbook]]).
 - The skill-creator `evals.json` and `claude plugin eval` formats are not interchangeable; re-run baselines when models change; calibrate any judge on human labels ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[poteto]]'s cost argument: to know whether a rule, skill or AGENTS.md helps, hurts or does nothing, run evals (for example [[LLM-as-Judge]] scoring transcripts against a rubric) for every model you use, and again when a new model comes out; this is why prose sits near the expensive bottom of the [[Trust Ladder]] ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
 
 ## Examples
 

@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-29
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]"]
-related: ["[[Grok Bot]]", "[[Cursor]]", "[[poteto]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Organic Architecture]]", "[[Trust Ladder]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[AI Slop]]"]
+sources: ["[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
+related: ["[[Grok Bot]]", "[[Cursor]]", "[[poteto]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Organic Architecture]]", "[[Trust Ladder]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[AI Slop]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, lint-rules, architecture]
@@ -23,6 +23,7 @@ Dune is an internal, closed-source client framework for Electron apps, "kind of 
 - Dune lint rules give helpful error messages that tell the agent to fix the root cause rather than patch around it ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
 - Origin: early Grokbot was about eight god files of 10,000+ lines each, which poteto split into feature directories in spring and summer 2026; Dune and the strict lint came from that pain ([[2026-10-13 Michelin Kitchen Not Software Factory]]). In the same conversation Matt Pocock noted that TypeScript itself once carried a 25,000-line checker file ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
 - The workbook places Dune at layer 1 (architecture and codebase) of poteto's ordering of correction mechanisms, the most durable layer ([[2026-10-13 Modern AI Engineering Workbook]]). See [[Trust Ladder]].
+- poteto: Dune "encodes a lot of our engineering taste" so that a designer or PM who has barely coded can build and ship a production-quality feature end to end "and not worry that they're going to cause, like, an outage" ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
 
 ## Relationships
 

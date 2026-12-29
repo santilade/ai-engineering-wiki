@@ -2,6 +2,7 @@ Catalog of every wiki page, grouped by folder.
 
 ## Sources
 - [[2026-12-21 How to Review AI-Generated Code]]: Video by YK Sugi (Google Cloud) on how to review a PR too large to read: question its size, then slice the review into interactive, test, architecture, visual QA and audio views.
+- [[2026-12-11 Software Factories and Mindset with Lauren Tan]]: Live stream with host Matt Palmer and poteto: a software factory is just a trigger in a high-trust loop, so don't automate a bad loop; the poteto pyramid v2 and the cost of rules, skills and human review; product before factory.
 - [[2026-12-06 12-Factor Factories and the War on Slop]]: Talk by Dex Horthy: a software factory is good engineering with an agent in the build step, steered by forward and back pressure; SlopCodeBench data on slop; the Anti-Slop Manifesto.
 - [[2026-12-06 anti-slop Oxlint Rules README]]: README of `dmmulroy/anti-slop`, a set of opinionated Oxlint rules that "reject low-evidence and low-signal TypeScript and JavaScript patterns".
 - [[2026-12-06 Faros AI Engineering Report 2026]]: Vendor report by Faros, "AI Engineering Report 2026: The Acceleration Whiplash".
@@ -70,6 +71,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Anti-Slop Manifesto]]: Statement of values and resolutions on work with AI (slopmanifesto.com), announced by Dex Horthy; defines slop by effort asymmetry.
 - [[Benny]]: Benny is a dormant automation pack inside pstack: two Cursor automations that triage Slack issue reports and then reproduce, and optionally draft-fix, confirmed bugs with real...
 - [[Birgitta Böckeler]]: Birgitta Böckeler is a Thoughtworks technologist who wrote "Harness engineering for coding agent users" on martinfowler.com (2026-04-02), the source of the guides-and-sensors...
+- [[Bombadil]]: Bombadil is a library from Antithesis for property-based testing of user interfaces, driving the UI with random clicks, typing and keyboard shortcuts.
 - [[Cindy Sridharan]]: Cindy Sridharan (@copyconstruct) is an engineer whose chart of testing techniques poteto used to argue that verification is what makes agent-written code trustworthy.
 - [[Claude Agent SDK]]: The Claude Agent SDK is Anthropic's general-purpose agent harness, with built-in context management such as compaction.
 - [[Claude Code]]: Claude Code is Anthropic's agentic coding tool (CLI, desktop, IDE and web).
@@ -94,6 +96,7 @@ Catalog of every wiki page, grouped by folder.
 - [[LangSmith]]: LangSmith is LangChain's tracing, observability and evaluation platform.
 - [[Letta]]: Agent-memory company and framework in the MemGPT lineage, known for memory blocks, sleep-time agents and its own memory benchmarks.
 - [[Manus]]: General-purpose AI agent product.
+- [[Matt Palmer]]: Matt Palmer (@mattyp) is a video creator and engineer who hosts streams with poteto on Grok Bot and agentic coding, and speaks for Grok Build.
 - [[Matt Pocock]]: TypeScript educator (Total TypeScript, AI Hero) and author of the Matt Pocock Skills repository ("Skills For Real Engineers"), a set of small composable agent skills grounded...
 - [[Matt Pocock Skills]]: Matt Pocock's open agent-skill set, shipped as a Claude Code plugin and through skills.sh: small composable skills aimed at four failure modes (misalignment, verbosity, broken...
 - [[METR]]: METR is an AI evaluation organization.
@@ -161,6 +164,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Deterministic Agent Guardrails]]: Deterministic agent guardrails are code-enforced checks and limits around an agent (lint rules, types, dependency rules, hooks, deny rules, CI gates, proxies) that hold...
 - [[Doing the Right Task]]: Diego Almeida's "bitterest lesson": the choice of training task matters more than algorithms, compute or data.
 - [[Domain-Driven Design]]: Domain-Driven Design (DDD) is a software design method built on a domain model and one shared language per bounded context (Eric Evans) (2026-11-27 Matt Pocock Skills...
+- [[Don't Automate a Bad Loop]]: poteto's rule to make an agent loop high-trust before automating it; a software factory is just an automated trigger on top of that loop ("a trigger in a loop").
 - [[Doom Loop]]: A doom loop is an agent stuck repeating the same edit or the same failing tool call.
 - [[Doubt-Driven Development]]: Doubt-driven development is a skill in Addy Osmani Agent Skills: before a non-trivial output stands, a fresh-context reviewer that is biased to disprove it cross-examines the...
 - [[Durable Execution]]: Durable execution saves an agent run's state at each node or step, so a crash resumes the run instead of restarting it from zero.

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-29
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]", "[[raw/software-factories/dex-horthy]]"]
-related: ["[[Matt Pocock Skills]]", "[[Test-Driven Development]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Harness Engineering]]", "[[Loop Engineering]]", "[[Deep Modules]]", "[[Ralph Loop]]", "[[Prototyping]]", "[[Mitchell Hashimoto]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2024-12-19 Building Effective Agents]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Forward Pressure and Back Pressure]]", "[[Dex Horthy]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-06-15 Factory 2.0]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]", "[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
+related: ["[[Matt Pocock Skills]]", "[[Test-Driven Development]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Harness Engineering]]", "[[Loop Engineering]]", "[[Deep Modules]]", "[[Ralph Loop]]", "[[Prototyping]]", "[[Mitchell Hashimoto]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2024-12-19 Building Effective Agents]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Forward Pressure and Back Pressure]]", "[[Dex Horthy]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-06-15 Factory 2.0]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Matt Palmer]]", "[[poteto]]", "[[Don't Automate a Bad Loop]]", "[[Grok Bot]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, debugging, testing]
@@ -31,6 +31,9 @@ Fast, deterministic pass/fail signals that a coding agent can run on its own wor
 - Tag debug logs with a unique prefix such as `[DEBUG-a4f2]` for grep cleanup; for performance, measure a baseline, then bisect ([[2026-11-27 Matt Pocock Skills Repository]]).
 - "If no correct seam exists, that itself is the finding": the architecture prevents locking the bug down ([[2026-11-27 Matt Pocock Skills Repository]]).
 - Redact secrets as `<REDACTED>` and build loops against environment variables ([[2026-11-27 Matt Pocock Skills Repository]]).
+- "Everything is developer experience" ([[Matt Palmer]]): the DevEx triangle of flow state, feedback loops and cognitive load applies to agents too: give the agent the same tools you have (logs, database insights), shorten its loops with tests and formal methods, and follow the [[pstack]] principle "never block the human" ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
+- Cycle time: getting good at anything is about the number of feedback cycles; riding a bike is learned in days because the loop is real-time, a university subject slowly because the exam comes months later ([[Matt Palmer]], [[poteto]]) ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
+- Observability turns a metric into a trigger: an alert can start agents that reproduce and fix the issue ([[poteto]]) ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]). See [[Don't Automate a Bad Loop]].
 
 ## Examples
 
