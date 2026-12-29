@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-29
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
-related: ["[[Matt Pocock Skills]]", "[[Grilling]]", "[[Wayfinding]]", "[[Human-in-the-Loop]]", "[[Software Factory]]", "[[Benny]]", "[[pstack]]", "[[Warp Factories]]", "[[Inner Loop and Outer Loop]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Forward Pressure and Back Pressure]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]"]
+related: ["[[Matt Pocock Skills]]", "[[Grilling]]", "[[Wayfinding]]", "[[Human-in-the-Loop]]", "[[Software Factory]]", "[[Benny]]", "[[pstack]]", "[[Warp Factories]]", "[[Inner Loop and Outer Loop]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Forward Pressure and Back Pressure]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Patrick Debois]]", "[[Concurrent Delivery]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, issue-tracking]
@@ -32,6 +32,7 @@ Moving incoming issues (and external PRs) through a set of states until each one
 - pstack's Babysit playbook triages Bugbot review comments with a fix, dismiss or ask rubric ([[2026-11-26 pstack Repository Snapshot]]).
 - [[Warp Factories]]: the factory loop is Triage, Spec, Implement, Verify, Ship, Monitor; the triage agent "Triages requests and establishes task state", and an orchestrator decides whether work goes next to triage, spec, implementation or review ([[2026-11-30 Warp Factories Talk]]).
 - poteto's connected setup: a bug report arrives, an agent triages it, reproduces it with the verification skill, and confirms it exists on main, with no human carrying it between steps ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- [[Patrick Debois]]'s "start" step: an agent joins the team chat, opens the ticket with the decisions already made (Ana's constraint, Raj's scope) and three questions (for whom, which period, refunds how); once answered, the ticket carries agreed checks so "agents build to a check, not a guess" ([[2026-12-14 Multiplayer Software Factories]]). See [[Concurrent Delivery]].
 
 ## Related Ideas
 

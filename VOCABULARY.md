@@ -14,9 +14,12 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Lauren | Laura, Lawrence | Lauren Tan (poteto) |
 | LLMs | yellow lamps | Whisper small |
 | merge to main | merge domain | |
+| Patrick Debois | | Speaker at Tessl; concurrent delivery (concurrent.cd) |
 | poteto | potato | Lauren Tan's handle; also "the poteto pyramid" |
 | prose | pros | poteto's pyramid layer: rules, skills, AGENTS.md |
 | pstack | P-stack, potato stack | poteto's agent plugin |
 | SpaceX AI | SpaceX SI | poteto's employer |
 | Tessl | Tessel | AI-native development company; Patrick Debois works there |
 | tldraw | TLDraw, TL Draw | Whiteboard tool |
+| unsure | on shore | Phrase: "the agent is unsure" |
+| worktree | work tree | git worktree |

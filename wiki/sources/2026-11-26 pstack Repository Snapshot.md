@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-29
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]"]
-related: ["[[pstack]]", "[[poteto]]", "[[Cursor]]", "[[Claude Code]]", "[[Grok Bot]]", "[[Benny]]", "[[TLA+]]", "[[Agent Skills]]", "[[Encode Lessons in Structure]]", "[[Agent Verification]]", "[[Feature Map]]", "[[Formal Verification]]", "[[AI Slop]]", "[[Orchestration Engineering]]", "[[Code Review Agents]]", "[[Test-Driven Development]]", "[[Spec-Driven Development]]", "[[Retrospective Loop]]", "[[Skill Evals]]", "[[Progressive Autonomy]]", "[[Context Engineering]]", "[[One-Way and Two-Way Doors]]", "[[Decision Log]]", "[[Deterministic Agent Guardrails]]", "[[Inner Loop and Outer Loop]]", "[[Trust Ladder]]", "[[Dark Factory]]", "[[Architecture Decision Records]]", "[[Issue Triage]]", "[[Worktree Isolation]]", "[[Organic Architecture]]", "[[Prototyping]]", "[[Reward Hacking]]", "[[Definition of Done]]", "[[Software Factory]]", "[[Build the Lever]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Spec Frameworks Compared]]", "[[Helios vs Warp Factories]]", "[[Skill Libraries Compared]]"]
+related: ["[[pstack]]", "[[poteto]]", "[[Cursor]]", "[[Claude Code]]", "[[Grok Bot]]", "[[Benny]]", "[[TLA+]]", "[[Agent Skills]]", "[[Encode Lessons in Structure]]", "[[Agent Verification]]", "[[Feature Map]]", "[[Formal Verification]]", "[[AI Slop]]", "[[Orchestration Engineering]]", "[[Code Review Agents]]", "[[Test-Driven Development]]", "[[Spec-Driven Development]]", "[[Retrospective Loop]]", "[[Skill Evals]]", "[[Progressive Autonomy]]", "[[Context Engineering]]", "[[One-Way and Two-Way Doors]]", "[[Decision Log]]", "[[Deterministic Agent Guardrails]]", "[[Inner Loop and Outer Loop]]", "[[Trust Ladder]]", "[[Dark Factory]]", "[[Architecture Decision Records]]", "[[Issue Triage]]", "[[Worktree Isolation]]", "[[Organic Architecture]]", "[[Prototyping]]", "[[Reward Hacking]]", "[[Definition of Done]]", "[[Software Factory]]", "[[Build the Lever]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Spec Frameworks Compared]]", "[[Helios vs Warp Factories]]", "[[Skill Libraries Compared]]", "[[Agent Conflict Resolution]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, cursor, claude-code, verification, multi-agent, coding-agents]

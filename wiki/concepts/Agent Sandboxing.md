@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-29
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/warp]]"]
-related: ["[[Harness Engineering]]", "[[AI Engineering Disciplines]]", "[[Agent Permissions]]", "[[Deterministic Agent Guardrails]]", "[[Lethal Trifecta]]", "[[Agents Rule of Two]]", "[[Code Mode]]", "[[Worktree Isolation]]", "[[Claude Code]]", "[[Codex]]", "[[Orca]]", "[[Warp Factories]]", "[[Simon Willison]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 Warp Factories Talk]]", "[[Prompt Injection]]", "[[Tool Engineering]]", "[[Helios vs Warp Factories]]", "[[12-Factor Factories]]", "[[2026-07-18 Inside the Software Factory]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-07-30.jpg]]"]
+related: ["[[Harness Engineering]]", "[[AI Engineering Disciplines]]", "[[Agent Permissions]]", "[[Deterministic Agent Guardrails]]", "[[Lethal Trifecta]]", "[[Agents Rule of Two]]", "[[Code Mode]]", "[[Worktree Isolation]]", "[[Claude Code]]", "[[Codex]]", "[[Orca]]", "[[Warp Factories]]", "[[Simon Willison]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 Warp Factories Talk]]", "[[Prompt Injection]]", "[[Tool Engineering]]", "[[Helios vs Warp Factories]]", "[[12-Factor Factories]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Patrick Debois]]", "[[Concurrent Delivery]]", "[[StrongDM]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, agent-security]
@@ -31,6 +31,9 @@ Agent sandboxing runs an agent inside filesystem and network isolation, so its a
 - [[Code Mode]] (the model writes code that calls tools) needs a secure sandbox, resource limits and monitoring ([[2026-11-30 Tool Engineering Research]]).
 - [[Orca]] warns: "A worktree is an isolated checkout, not a security sandbox"; for stronger isolation it offers a disposable VM, sandbox or Docker container per worktree from a recipe in `orca.yaml` ([[2026-11-30 Orca Repo]]). See [[Worktree Isolation]].
 - [[Warp Factories]]: a compromised local agent can act as the signed-in user, so Warp argues to sandbox agents and move them to the cloud; its compute layer offers sandboxes (Docker image, Kubernetes, any remote environment) ([[2026-11-30 Warp Factories Talk]]).
+- [[Patrick Debois]]: "A Git branch forks code. An agent forks a view of reality." Snapshots keep each agent in its own world so tests and context do not change mid-run: the machine forked from a snapshot of disk and memory (E2B, forkd), the outside world as stateful, replayable API twins ([[StrongDM]] digital twins), the database as a copy-on-write branch (Databricks Lakebase), its own test data, and a private context scratchpad with AGENTS.md changed only via PR. "The code is the easy part. Fork the machine, branch the data, twin the APIs, keep context private." ([[2026-12-14 Multiplayer Software Factories]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-07-30.jpg]]
 
 ## Related Ideas
 

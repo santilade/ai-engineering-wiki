@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-29
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]"]
-related: ["[[Ubiquitous Language]]", "[[Ontology Engineering]]", "[[Tool Engineering]]", "[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[AI Engineering Disciplines]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[Semantic Layer]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]"]
+related: ["[[Ubiquitous Language]]", "[[Ontology Engineering]]", "[[Tool Engineering]]", "[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[AI Engineering Disciplines]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[Semantic Layer]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, domain-driven-design, ontology, software-design]
@@ -26,6 +26,7 @@ Domain-Driven Design (DDD) is a software design method built on a domain model a
 
 - [[Matt Pocock]] credits *Domain-Driven Design* (and *The Pragmatic Programmer*) as the lineage of the skill pack ([[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]).
 - [[Matt Pocock Skills]]: the `domain-modeling` skill challenges terms against `GLOSSARY.md`, invents edge-case scenarios, cross-checks code and writes glossary entries and decision records inline ([[2026-11-27 Matt Pocock Skills Repository]]). Multi-context repos use a root `GLOSSARY-MAP.md` that points to one glossary per context ([[2026-11-27 Matt Pocock Skills Repository]]).
+- [[Patrick Debois]] splits parallel agents' work by domain directories (billing, authentication) and modules, as a team splits tickets by expertise, and reads a change's risk from the folder it touches and its code owners: "we're reinventing DDD, but it's all cool" ([[2026-12-14 Multiplayer Software Factories]]). See [[Agent Conflict Resolution]].
 
 ## Related Ideas
 

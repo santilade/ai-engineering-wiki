@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-29
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/cognition-dont-build-multi-agents]]"]
-related: ["[[Cognition]]", "[[Multi-Agent Systems]]", "[[Context Engineering]]", "[[Prompt Engineering]]", "[[Context Compaction]]", "[[Claude Code]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[OpenAI]]", "[[Microsoft Agent Framework]]", "[[Worktree Isolation]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]"]
+related: ["[[Cognition]]", "[[Multi-Agent Systems]]", "[[Context Engineering]]", "[[Prompt Engineering]]", "[[Context Compaction]]", "[[Claude Code]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[OpenAI]]", "[[Microsoft Agent Framework]]", "[[Worktree Isolation]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[Agent Conflict Resolution]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, multi-agent, context-engineering, agents]

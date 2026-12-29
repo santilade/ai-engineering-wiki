@@ -1,18 +1,18 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-29
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/repos/mattpocock-skills]]"]
-related: ["[[Architecture Decision Records]]", "[[pstack]]", "[[poteto]]", "[[Progressive Autonomy]]", "[[Code Review Agents]]", "[[Harness Engineering]]", "[[Context Graphs]]", "[[Agent Verification]]", "[[Matt Pocock Skills]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[12-Factor Factories]]", "[[2026-07-18 Inside the Software Factory]]"]
+sources: ["[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-18-00.jpg]]"]
+related: ["[[Architecture Decision Records]]", "[[pstack]]", "[[poteto]]", "[[Progressive Autonomy]]", "[[Code Review Agents]]", "[[Harness Engineering]]", "[[Context Graphs]]", "[[Agent Verification]]", "[[Matt Pocock Skills]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[12-Factor Factories]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Concurrent Delivery]]", "[[Patrick Debois]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, auditability, coding-agents]
-aliases: [decision trail, show-me-your-work, decisions.tsv]
+aliases: [decision trail, show-me-your-work, decisions.tsv, Team Ledger, Decision Ledger, Team's Ledger]
 ---
 
-An append-only log of the decisions an agent makes during a run, each with its reason and a pointer to evidence, so a human can audit unattended work afterward ([[2026-11-26 pstack Repository Snapshot]]). OpenAI's harness team also checks execution plans with decision logs into the repo ([[2026-02-11 OpenAI Harness Engineering]]).
+An append-only log of the decisions an agent makes during a run, each with its reason and a pointer to evidence, so a human can audit unattended work afterward ([[2026-11-26 pstack Repository Snapshot]]). OpenAI's harness team also checks execution plans with decision logs into the repo ([[2026-02-11 OpenAI Harness Engineering]]). [[Patrick Debois]] proposes a team-wide version for multiplayer factories, the team's ledger, which every agent reads at start ([[2026-12-14 Multiplayer Software Factories]]).
 
 ## Explanation
 
@@ -21,6 +21,17 @@ An append-only log of the decisions an agent makes during a run, each with its r
 - Append-only: a wrong call gets a superseding row, not an edit; an end-of-run audit checks each row against the transcript and adds missing forks or pivots ([[2026-11-26 pstack Repository Snapshot]]).
 - Local by default (`decisions.tsv` or `.audit/<task-slug>.tsv`); it is committed only when a reviewer needs the trail to trust the result ([[2026-11-26 pstack Repository Snapshot]]).
 - Before hand-back, a model from another vendor reads the trail and the transcript; the reply ends with an "Attention" section that names the reviewer model ([[2026-11-26 pstack Repository Snapshot]]).
+
+### The team's ledger
+
+[[Patrick Debois]] proposes a team-wide form for multiplayer factories: "Every decision goes into the team's ledger" ([[2026-12-14 Multiplayer Software Factories]]).
+
+- Each entry is one line, appended, with a type: `did` (BIL-142: CSV writer + tests), `decided` (refund VAT: origin country (Ana)), `blocked` (Stripe sandbox key missing), `next` (BIL-142: refund rows) ([[2026-12-14 Multiplayer Software Factories]]).
+- "Record the answer now: one line, never edited, read by every agent at start. Promoting it to a skill comes later, only if it recurs." ([[2026-12-14 Multiplayer Software Factories]]). See [[Agent Skills]].
+- Why not skills or tickets: personal lessons in markdown files and skills are not enough when many people steer the work, it "needs to be more global"; storing decisions with the ticket "feels like the wrong way to me", because tickets are not built for search. He compares it to "your git commit and the log", but for decisions ([[2026-12-14 Multiplayer Software Factories]]).
+- It closes the "decide" step of [[Concurrent Delivery]]: the owner decides, "and the ledger remembers" ([[2026-12-14 Multiplayer Software Factories]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-18-00.jpg]]
 
 ## Examples
 
@@ -32,4 +43,9 @@ An append-only log of the decisions an agent makes during a run, each with its r
 - [[Architecture Decision Records]]: a decision log is a per-run trail of every decision point for auditing one piece of agent work ([[2026-11-26 pstack Repository Snapshot]]); an ADR is a curated, permanent record of a few hard-to-reverse design choices ([[2026-11-27 Matt Pocock Skills Repository]]). [[poteto]]'s pstack uses the log form; [[Matt Pocock Skills]] uses ADRs.
 - [[Progressive Autonomy]]: an auditable trail is what lets a human trust work done without watching it. Inference: the log is the evidence that supports moving work up the autonomy ladder.
 - [[Code Review Agents]]: the cross-vendor review of the trail before hand-back is a review agent applied to the decisions, not only the diff ([[2026-11-26 pstack Repository Snapshot]]).
-- [[Context Graphs]]: Foundation Capital argues agents should record decision traces "at decision time, as a first-class record" in systems of record for decisions ([[2026-11-30 Ontology Engineering Research]]).
+- [[Context Graphs]]: Foundation Capital argues agents should record decision traces "at decision time, as a first-class record" in systems of record for decisions ([[2026-11-30 Ontology Engineering Research]]). Inference: Debois's team ledger is a small version of that idea, scoped to one team's running work.
+
+## Open Questions
+
+- Scope differs: pstack's log is per run and local by default ([[2026-11-26 pstack Repository Snapshot]]); Debois's ledger is team-wide and read by every agent at start ([[2026-12-14 Multiplayer Software Factories]]). No source says how a team ledger stays small enough to read at every start.
+- Debois's own example lands decisions on the ticket (BIL-142's Decisions field) while he argues the ticket is the wrong home; the talk does not say how ticket and ledger sync ([[2026-12-14 Multiplayer Software Factories]]).

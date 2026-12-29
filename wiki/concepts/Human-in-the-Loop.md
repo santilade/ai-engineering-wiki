@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-29
 confidence: high
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/jev]]", "[[raw/software-factories/dex-horthy]]"]
-related: ["[[Graph Engineering]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[Orchestration Engineering]]", "[[Ontology Engineering]]", "[[OpenAI Agents SDK]]", "[[LangGraph]]", "[[OpenAI]]", "[[Matt Pocock Skills]]", "[[Progressive Autonomy]]", "[[Trust Ladder]]", "[[Wayfinding]]", "[[Issue Triage]]", "[[Phase Boundaries]]", "[[Software Factory]]", "[[Assistance vs Automation]]", "[[Agent Permissions]]", "[[Orca]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[Diego Almeida]]", "[[Insight Helios]]", "[[Microsoft Agent Framework]]", "[[Durable Execution]]", "[[One-Way and Two-Way Doors]]", "[[Agents Rule of Two]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Anti-Slop Manifesto]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[2026-07-18 Inside the Software Factory]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/jev]]", "[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]"]
+related: ["[[Graph Engineering]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[Orchestration Engineering]]", "[[Ontology Engineering]]", "[[OpenAI Agents SDK]]", "[[LangGraph]]", "[[OpenAI]]", "[[Matt Pocock Skills]]", "[[Progressive Autonomy]]", "[[Trust Ladder]]", "[[Wayfinding]]", "[[Issue Triage]]", "[[Phase Boundaries]]", "[[Software Factory]]", "[[Assistance vs Automation]]", "[[Agent Permissions]]", "[[Orca]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[Diego Almeida]]", "[[Insight Helios]]", "[[Microsoft Agent Framework]]", "[[Durable Execution]]", "[[One-Way and Two-Way Doors]]", "[[Agents Rule of Two]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Anti-Slop Manifesto]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Patrick Debois]]", "[[Concurrent Delivery]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, llm-agents, human-oversight, agent-safety]
@@ -35,6 +35,12 @@ Human-in-the-loop (HITL) means an agent run pauses for a person to approve, reje
 - Software-factory runs never wait for a human; a human re-enters through a later tracker or git change ([[2026-11-27 Matt Pocock Skills Repository]]). See [[Software Factory]].
 - `loop-me`'s "push right": defer the human checkpoint as far as possible and present a brief, not a draft ([[2026-11-27 Matt Pocock Skills Repository]]).
 
+### Options, not questions
+
+- [[Patrick Debois]]: "Only real decisions reach a person, as options to pick from." Most asks never reach you: already decided → look it up (the team's ledger, see [[Decision Log]]); cheap to be wrong → just go; routine → daily batch. A real decision goes to its owner as options with a recommendation and an "Other: refine it yourself" choice; "We don't actually want questions. We want options." ([[2026-12-14 Multiplayer Software Factories]]).
+- "When an agent is unsure, a person joins its running task": the agent pauses and flags its ticket, and a person steps into its pre-configured desktop or IDE, "like pair programming", then returns to normal mode; the other running agents need nothing ([[2026-12-14 Multiplayer Software Factories]]).
+- Attention is the limit: Debois's slide cites "waiting on a person: ~80% of interactive session time (Anthropic)" and "They work in parallel, but my attention doesn't." ([[2026-12-14 Multiplayer Software Factories]]).
+
 ## Examples
 
 - Invoice agent: amounts above 10,000 go to a human ([[2026-11-30 Graph Engineering Research]]).
@@ -51,4 +57,4 @@ Human-in-the-loop (HITL) means an agent run pauses for a person to approve, reje
 
 ## Open Questions
 
-- Inference: Pocock's factory runs "never wait for a human", while OpenAI and the graph frameworks pause runs for approval. The two may fit together (pause inside one run vs re-enter between runs), but no source compares them.
+- Inference: Pocock's factory runs "never wait for a human", while OpenAI and the graph frameworks pause runs for approval. The two may fit together (pause inside one run vs re-enter between runs), but no source compares them. Debois's example is a third shape: one agent pauses inside its run and a person joins it, while the other agents keep running ([[2026-12-14 Multiplayer Software Factories]]).

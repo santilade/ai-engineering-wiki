@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-29
 confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
-related: ["[[Organic Architecture]]", "[[Encode Lessons in Structure]]", "[[Inner Loop and Outer Loop]]", "[[Sampled Review]]", "[[Harness Engineering]]", "[[AI Slop]]", "[[Retrospective Loop]]", "[[Factory Metrics]]", "[[poteto]]", "[[OpenAI]]", "[[Codex]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Grok Bot]]", "[[Michelin Kitchen]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]"]
+related: ["[[Organic Architecture]]", "[[Encode Lessons in Structure]]", "[[Inner Loop and Outer Loop]]", "[[Sampled Review]]", "[[Harness Engineering]]", "[[AI Slop]]", "[[Retrospective Loop]]", "[[Factory Metrics]]", "[[poteto]]", "[[OpenAI]]", "[[Codex]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Grok Bot]]", "[[Michelin Kitchen]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Tessl]]", "[[Patrick Debois]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, maintenance]
@@ -27,6 +27,7 @@ Recurring background agent tasks that keep a codebase clean: fixing foot-guns, p
 - poteto's ban-pattern routine: an agent scans for banned React patterns, appends each finding to a document instead of fixing it; poteto reads the document every couple of days, spots shared root causes, and fixes at the root, often as a lint rule or convention ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
 - [[OpenAI]]: a recurring "doc-gardening" agent opens fix-up PRs for stale docs ([[2026-02-11 OpenAI Harness Engineering]]).
 - OpenAI: weekly manual "AI slop" cleanup (every Friday, 20% of the week) did not scale; "golden principles" became mechanical rules, and background [[Codex]] tasks open small refactoring PRs, like garbage collection ([[2026-02-11 OpenAI Harness Engineering]]).
+- The factory needs gardening too: [[Tessl]] is automating maintenance of its own factory, because context goes stale and skills and coding standards drift; some checks fit at commit level, others need a nightly or weekly loop that looks more holistically. Factory upkeep (model bump and eval rerun, flaky sandbox, stale AGENTS.md) arrives as its own kind of ticket ([[2026-12-14 Multiplayer Software Factories]]).
 
 ## Related Ideas
 

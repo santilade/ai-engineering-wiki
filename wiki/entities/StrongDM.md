@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-29
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/web/horthy-why-software-factories-fail]]", "[[raw/software-factories/web/aie-why-software-factories-fail-talk]]"]
-related: ["[[Software Factory]]", "[[Dark Factory]]", "[[Factory Metrics]]", "[[Sampled Review]]", "[[Simon Willison]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Helios vs Warp Factories]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Stanislav Zmiev]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/web/horthy-why-software-factories-fail]]", "[[raw/software-factories/web/aie-why-software-factories-fail-talk]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]"]
+related: ["[[Software Factory]]", "[[Dark Factory]]", "[[Factory Metrics]]", "[[Sampled Review]]", "[[Simon Willison]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Helios vs Warp Factories]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Stanislav Zmiev]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Agent Sandboxing]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories]
@@ -21,6 +21,7 @@ Company whose software factory charter (Justin McCarthy, 6 Feb 2026) gave "softw
 - Cost: at least $1,000 per engineer per day, about $20,000 per month according to [[Simon Willison]] ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Defenders say humans still decide what to build and what done means ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Horthy's essay found no definitive outcome data for StrongDM's factory; public reports were sparse from February to June 2026 ([[2026-12-06 Why Software Factories Fail]]).
+- Patrick Debois cites "StrongDM digital twins" as the example of stateful, replayable twins of outside APIs that keep each agent in its own world ([[2026-12-14 Multiplayer Software Factories]]). See [[Agent Sandboxing]].
 
 ## Relationships
 

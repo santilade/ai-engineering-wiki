@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-29
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[Software Factory]]", "[[Factory Metrics]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Loop Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]"]
+related: ["[[Software Factory]]", "[[Factory Metrics]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Loop Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Merge Queue]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents]

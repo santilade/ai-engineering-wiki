@@ -2,6 +2,7 @@ Catalog of every wiki page, grouped by folder.
 
 ## Sources
 - [[2026-12-21 How to Review AI-Generated Code]]: Video by YK Sugi (Google Cloud) on how to review a PR too large to read: question its size, then slice the review into interactive, test, architecture, visual QA and audio views.
+- [[2026-12-14 Multiplayer Software Factories]]: Talk by Patrick Debois (Tessl) on concurrent delivery: when a whole team's agents share one main and one board, conflict becomes routine; split, claim, isolate, adapt, rerun, check reads, merge trains; options not questions, a team ledger, review by risk.
 - [[2026-12-11 Software Factories and Mindset with Lauren Tan]]: Live stream with host Matt Palmer and poteto: a software factory is just a trigger in a high-trust loop, so don't automate a bad loop; the poteto pyramid v2 and the cost of rules, skills and human review; product before factory.
 - [[2026-12-06 12-Factor Factories and the War on Slop]]: Talk by Dex Horthy: a software factory is good engineering with an agent in the build step, steered by forward and back pressure; SlopCodeBench data on slop; the Anti-Slop Manifesto.
 - [[2026-12-06 anti-slop Oxlint Rules README]]: README of `dmmulroy/anti-slop`, a set of opinionated Oxlint rules that "reject low-evidence and low-signal TypeScript and JavaScript patterns".
@@ -109,6 +110,7 @@ Catalog of every wiki page, grouped by folder.
 - [[OpenCode]]: OpenCode is an open-source coding agent harness.
 - [[OpenSpec]]: Open-source (MIT) Spec-Driven Development framework by Fission AI: an `openspec` CLI plus installed agent skills that make the human and the coding agent agree on behavior in...
 - [[Orca]]: Orca is an open-source (MIT) desktop "agent IDE" from the stablyai GitHub organization.
+- [[Patrick Debois]]: Speaker from DevOps who works remotely for Tessl; names multiplayer software factories "concurrent delivery" and collects what teams try at concurrent.cd.
 - [[Philipp Schmid]]: Author of "The importance of Agent Harness in 2026" (2026-01-05), a piece on Harness Engineering that argues for light harnesses that can be deleted as models improve.
 - [[poteto]]: poteto (Lauren Tan, @poteto) is a software engineer at Cursor, formerly on Meta's React team and at Netflix, and the author of the pstack skill plugin.
 - [[pstack]]: pstack is poteto's open-source (MIT) agent plugin for Cursor, also installable in Claude Code: skills, one-rule principle skills, playbooks, two subagents and a dormant...
@@ -125,6 +127,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Stripe Minions]]: Stripe's one-shot, end-to-end coding agents, started from Slack.
 - [[StrongDM]]: Company whose software factory charter (Justin McCarthy, 6 Feb 2026) gave "software factory" its software meaning: specs and scenarios drive agents, no human writes code and no...
 - [[Superpowers]]: Skill pack and development method by Jesse Vincent (obra), built around one strict loop (brainstorm, plan, execute, review) and subagent-driven development.
+- [[Tessl]]: Company that offers the Tessl Factory and runs an internal factory; employer of Patrick Debois.
 - [[TLA+]]: TLA+ is a specification language with a model checker (TLC) that explores every reachable state of a model.
 - [[TypeSafe AI]]: TypeSafe AI is the AI company whose logo is on the slides of the talk "I Love You So Jev Much" by Diego Almeida.
 - [[Warp]]: Warp is a company in the agentic development space, founded and led by Zach Lloyd.
@@ -135,6 +138,7 @@ Catalog of every wiki page, grouped by folder.
 ## Concepts
 - [[12-Factor Factories]]: Dex Horthy's list of practices for software factory design, including expected pain as the measure of how much to plan and a unified forge.
 - [[Agent Benchmarks]]: Agent benchmarks are public, shared task sets that compare models and agents, such as SWE-bench, Terminal-Bench, GDPval and the METR time horizon.
+- [[Agent Conflict Resolution]]: How parallel coding agents avoid and repair conflicts: split the work, adapt or renegotiate scope during a run, rerun instead of hand-merging, and check what agents read to catch clean merges that break intent.
 - [[Agent Permissions]]: Agent permissions are the action layer of a harness: which tool calls run freely, which need a human or a classifier to approve them, and when control goes back to a human.
 - [[Agent Sandboxing]]: Agent sandboxing runs an agent inside filesystem and network isolation, so its actions cannot reach beyond an allowed scope, whatever the model decides.
 - [[Agent Skills]]: Agent Skills are folders with a `SKILL.md` file (a name, a description and instructions) plus optional scripts and reference files, which an agent loads only when a task needs...
@@ -150,6 +154,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Build the Lever]]: Build the lever means splitting each workflow into mechanical parts, which become a scripted, rerunnable tool, and judgement parts, which stay with the model.
 - [[Code Mode]]: Code mode lets the model write code that calls tools, instead of emitting one JSON tool call per step.
 - [[Code Review Agents]]: Code review agents are agents, separate from the one that wrote the code, that review a change, usually with a clean context and often on a different model.
+- [[Concurrent Delivery]]: Patrick Debois's term for many writers, people and agents, sharing one main and one board: Act 1 split, claim, isolate, adapt, rerun, check reads, verify; Act 2 start, join, decide, review, tell.
 - [[Constraint-Driven Development]]: Constraint-driven development writes a project's quality bar as a numeric, tool-checked contract (`CONSTRAINTS.md`) and stops agents from lowering that bar to get a green result.
 - [[Context Compaction]]: Replacing older turns of an agent's conversation with a summary once a threshold is reached, so a long-running agent stays inside its context window.
 - [[Context Engineering]]: Selecting what goes into the model's context window at each step (instructions, facts, history, tool definitions, tool results, memory) and what stays out.
@@ -192,6 +197,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Long-Running Agents]]: Long-running agents work on one goal across many context windows or sessions, over hours or days.
 - [[Loop Engineering]]: Loop engineering designs the cycle an agent repeats (act, observe, adjust) and the rules that end it: the definition of "done", hard caps and the feedback each cycle gets.
 - [[Memory Engineering]]: Deciding what an agent keeps at the end of a session, where it keeps it, how it finds it again and when it deletes it.
+- [[Merge Queue]]: A queue that tests approved PRs against the main they will land on; speculative queues (merge trains) test combinations in parallel so only the failing PR reruns.
 - [[METR Time Horizon]]: The METR time horizon is the length of task, measured in human working time, that a model completes 50% of the time.
 - [[Michelin Kitchen]]: poteto's (Lauren Tan) metaphor for agent-driven engineering at scale: a kitchen that scales output but keeps quality, taste and the chef's name on the plate, in contrast to a...
 - [[Multi-Agent Systems]]: A multi-agent system is an architecture where a lead agent spawns subagents, each with its own context window, and combines their results.

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-29
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]"]
-related: ["[[Orca]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Agent Sandboxing]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Superpowers]]", "[[OpenAI]]", "[[Claude Code]]", "[[Agent Verification]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2025-06-12 Don't Build Multi-Agents]]"]
+sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]"]
+related: ["[[Orca]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Agent Sandboxing]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Superpowers]]", "[[OpenAI]]", "[[Claude Code]]", "[[Agent Verification]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Merge Queue]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, llm-agents, git, multi-agent]
@@ -38,6 +38,9 @@ Worktree isolation runs each agent task in its own git worktree: a separate on-d
 - [[Orchestration Engineering]]: worktrees are how orchestrators give parallel writers separate state ([[2026-11-30 Orca Repo]]).
 - [[Agent Sandboxing]]: the stronger isolation a worktree does not give ([[2026-11-30 Orca Repo]]).
 - [[Multi-Agent Systems]]: Cognition's 2025 warning is that parallel subagents cannot see each other's work and make conflicting choices ([[2025-06-12 Don't Build Multi-Agents]]). Inference: worktrees stop file conflicts, not conflicting design decisions.
+- [[Agent Conflict Resolution]]: [[Patrick Debois]]'s talk shows the solo factory as `git worktree list` with one agent per worktree, and then argues worktrees are not enough for a team: agents with opposing goals fight "turf wars", and a clean merge can still break intent, so merges must check what each agent read ([[2026-12-14 Multiplayer Software Factories]]).
+- [[Merge Queue]]: where isolated work meets main again; in the solo factory the developer is the merge queue ([[2026-12-14 Multiplayer Software Factories]]).
+- [[Agent Sandboxing]]: "A Git branch forks code. An agent forks a view of reality." Debois's isolation goes beyond the worktree: fork the machine from a snapshot, branch the database copy-on-write, twin the outside APIs, give test data and context to each agent, and return changes "only via review / PR"; "The code is the easy part." ([[2026-12-14 Multiplayer Software Factories]]).
 
 ## Open Questions
 

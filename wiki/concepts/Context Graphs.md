@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-29
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
-related: ["[[Ontology Engineering]]", "[[Memory Engineering]]", "[[Decision Log]]", "[[poteto]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Architecture Decision Records]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]"]
+related: ["[[Ontology Engineering]]", "[[Memory Engineering]]", "[[Decision Log]]", "[[poteto]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Architecture Decision Records]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Patrick Debois]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ontology, memory, knowledge-graphs]
@@ -27,6 +27,7 @@ A context graph is a proposed "system of record for decisions": agents in a work
 - [[Ontology Engineering]]: entity grounding is the ontology half of a context graph ([[2026-11-30 Ontology Engineering Research]]).
 - [[Memory Engineering]]: the research notes treat decision traces as long-term organizational memory ([[2026-11-30 Ontology Engineering Research]]).
 - [[Decision Log]]: Inference: a project-level decision log is a small, hand-kept form of decision traces.
+- [[Patrick Debois]]'s team ledger records each decision as one appended line that every agent reads at start, and he expects "some kind of new hybrid" infrastructure for it, since tickets are not built for search ([[2026-12-14 Multiplayer Software Factories]]). Inference: a team-scoped decision-trace store.
 
 ## Open Questions
 
