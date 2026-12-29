@@ -73,17 +73,78 @@ def detect_views(samples: np.ndarray, every_s: float, threshold: float) -> list[
     return out
 
 
-def dedupe(frames: list[Frame], threshold: float) -> list[Frame]:
-    """Keep frames unlike every kept frame. Blank frames go; marked frames always stay."""
+def dedupe(frames: list[Frame], threshold: float, blockers: list[np.ndarray] | None = None) -> list[Frame]:
+    """Keep frames unlike every kept frame.
+
+    Marked frames go first and always stay, so an automatic frame of the same view is dropped
+    in their favour. Blank frames go, and so does any automatic frame that looks like a
+    blocker (a slide the user marked "ignore").
+    """
+    blockers = blockers or []
     kept: list[Frame] = []
-    for f in sorted(frames, key=lambda x: x.t):
+    for f in sorted(frames, key=lambda x: (x.reason != "mark", x.t)):
         if f.reason != "mark":
             if f.thumb is None or is_blank(f.thumb):
+                continue
+            if any(changed(f.thumb, b) <= threshold for b in blockers):
                 continue
             if any(k.thumb is not None and changed(f.thumb, k.thumb) <= threshold for k in kept):
                 continue
         kept.append(f)
-    return kept
+    return sorted(kept, key=lambda x: x.t)
+
+
+def coarse(thumbs: np.ndarray) -> np.ndarray:
+    """256x144 thumbnails -> 32x18 block means. Small movements (people talking) vanish at this scale."""
+    n = thumbs.shape[0]
+    return thumbs.reshape(n, H // 8, 8, W // 8, 8).mean(axis=(2, 4))
+
+
+FACE_MODEL = Path(__file__).parent / "models" / "face_detection_yunet_2023mar.onnx"  # YuNet, MIT (opencv_zoo)
+
+
+def largest_face(path: Path, t: float, detector) -> float:
+    """Height of the largest face in the frame at t, as a fraction of the frame height."""
+    cmd = ["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(path), "-frames:v", "1",
+           "-vf", "scale=640:360", "-pix_fmt", "bgr24", "-f", "rawvideo", "-"]
+    raw = subprocess.run(cmd, capture_output=True).stdout
+    if len(raw) != 640 * 360 * 3:
+        return 0.0
+    _, faces = detector.detect(np.frombuffer(raw, np.uint8).reshape(360, 640, 3).copy())
+    return max((float(f[3]) for f in faces), default=0.0) / 360 if faces is not None else 0.0
+
+
+def filter_people_shots(low_res: Path, frames: list[Frame], min_face: float = 0.17, max_diff: float = 8.0) -> tuple[list[Frame], int]:
+    """Drop camera shots of people (podcasts, interviews), keeping one frame per camera angle.
+
+    A frame is a people shot when its largest face is at least `min_face` of the frame height.
+    Measured on a conference talk and a podcast (2026-12-29): slides with a speaker inset and
+    screen shares with a picture-in-picture have faces of 0.06-0.13; camera shots 0.20-0.24.
+    Of similar people shots (same angle, compared at 32x18) only the first is kept, as context
+    for who is talking (reason "shot"). Marked frames are never touched.
+    Returns the filtered frames and how many were dropped.
+    """
+    import cv2
+
+    detector = cv2.FaceDetectorYN.create(str(FACE_MODEL), "", (640, 360), 0.7)
+    out: list[Frame] = []
+    reps: list[np.ndarray] = []
+    dropped = 0
+    for f in frames:
+        if f.reason == "mark" or f.thumb is None:
+            out.append(f)
+            continue
+        if largest_face(low_res, f.t, detector) < min_face:
+            out.append(f)
+            continue
+        c = coarse(f.thumb[None])[0]
+        if any(np.abs(c - r).mean() < max_diff for r in reps):
+            dropped += 1
+            continue
+        reps.append(c)
+        f.reason = "shot"
+        out.append(f)
+    return out, dropped
 
 
 def thumb_at(samples: np.ndarray, t: float, every_s: float) -> np.ndarray:

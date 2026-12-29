@@ -15,6 +15,16 @@ Arguments: `$ARGUMENTS` (when triggered from a message instead of `/video`, take
 - **Whisper**: if the user asks for Whisper or a better transcript, add `--whisper`.
 - **Marks**: the user's highlights, in any wording ("slide at 12:34", "quote 20:10", "note at 30:00: compare with X"). Convert each to `--mark TIME=slide`, `--mark TIME=quote` or `--mark "TIME=note:text"`. A marks JSON file goes to `--marks PATH`.
 
+## Watch first (optional)
+
+If the user wants to watch and mark the video before it is captured ("let me watch it first", "open the player"), start the watch UI in the background:
+
+```
+uv run --project tools/video2raw video2raw watch "<url>"
+```
+
+It opens a local page in the browser with the player, the transcript and these keys: `H` highlight text, `S` pick an exact frame, `N` note, then `1` "This is important", `2` "Ignore this" or a typed note. Marks autosave to `marks/<video-id>.json`. Tell the user to press **Done** when finished; the command then exits and prints the marks file. Continue with step 2: capture loads the marks file automatically.
+
 ## 2. Capture
 
 From the vault root:
@@ -33,12 +43,19 @@ If it fails:
 
 ## 3. Curate the frames
 
-The tool keeps one frame per distinct view, so it still includes some low-value frames. Before the source counts as added to `raw/`, look at every frame in `frames_dir` and drop the ones that add nothing:
+The tool keeps one frame per distinct view and already drops camera shots of people (one per camera angle stays, as context), so what is left is mostly content plus some near-duplicates. Before the source counts as added to `raw/`, review the frames as contact sheets, not one by one:
+
+```
+uv run --project tools/video2raw video2raw sheet <source.md>
+```
+
+It prints the paths of labeled sheets (12 frames each, labeled HH-MM-SS). Look at the sheets; open a single frame from `frames_dir` only when a sheet is too small to judge. Drop the frames that add nothing:
 
 - the speaker or audience only, title cards, sponsor or event branding, blank or transition frames;
-- near-duplicates: the same slide as an earlier kept frame, differing only in a banner, the speaker's pose or a cursor. Keep the most complete version of a slide that builds up step by step.
+- near-duplicates: the same slide as an earlier kept frame, differing only in a banner, the speaker's pose or a cursor. Keep the most complete version of a slide that builds up step by step, and one frame of a scrolled page unless the scroll reveals new content;
+- more than one or two camera shots of people (keep one that shows who is talking).
 
-Keep slides, diagrams, code, charts, demos and on-screen text. Never drop a frame inside a `Marked slide` callout.
+Keep slides, diagrams, code, charts, demos and on-screen text. Never drop a frame inside a `Marked slide` callout. Slides the user marked "Ignore this" are already removed.
 
 Remove frames with:
 

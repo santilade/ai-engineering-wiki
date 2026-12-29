@@ -16,6 +16,7 @@ wiki/syntheses/      Analyses that combine several sources.
 wiki/index.md        Catalog of every wiki page, one-line summary each.
 wiki/log.md          Append-only history of every action.
 outputs/             Answers and reports the user asks for that are not wiki pages.
+marks/               Highlights made in the video watch UI, one JSON file per video. Input to /video.
 VOCABULARY.md        Terms speech-to-text gets wrong, with how they were misheard. Claude maintains it.
 tools/               Helper tools for adding sources (for example tools/video2raw/). Not wiki content.
 .claude/commands/    Slash commands: /ingest, /query, /lint.
@@ -39,7 +40,9 @@ When ingesting a video capture:
 - In the source page, link the video URL and the speaker(s) and channel as entities where they have substance.
 - Cite timestamps. Name the moment in the text, for example "(12:34)", next to the usual wikilink citation to the raw file. Include the YouTube link with `&t=` when a claim is worth checking at the source.
 - Read the frames as well as the text: slides often hold the precise claim, numbers, diagrams and references (links to papers and posts) that the speech only paraphrases. Embed the most useful frames in wiki pages with `![[raw/assets/.../HH-MM-SS.jpg]]`.
-- Treat `Marked slide`, `Marked quote` and `My note` callouts as the user's highlights: they must appear on the source page (Key Points or Notable Quotes), and notes may point to links worth making.
+- Treat `Marked slide`, `Marked quote` and `My note` callouts as the user's highlights: they must appear on the source page (Key Points or Notable Quotes), and notes may point to links worth making. A `My note:` line inside a callout is the user's comment on that slide or passage.
+- `Marked to ignore` callouts mark passages the user judged not worth keeping (off-topic, wrong, filler). Do not use them for claims, quotes or pages. Mention them only if they contradict something else.
+- The user's marks come from the watch UI (`video2raw watch`) and are kept in `marks/<video-id>.json`. They are input to capture, not wiki content.
 - Apply the Transcripts rules below to the transcript.
 
 ## Transcripts
@@ -59,6 +62,8 @@ Rate each correction:
 - **Certain** (backed by 1–4, or the context leaves one reading): use the corrected form everywhere in `wiki/`.
 - **Probable** (context only): use the corrected form and mark it once on the source page as "Inference:".
 - **Unclear**: do not guess. Put the original wording in quotes with `[?]` and add it to Open Questions.
+
+**What to compile.** Only substance goes into the wiki: claims, explanations, arguments, examples, numbers, decisions, references. Leave out small talk and filler: greetings, intros and outros, sponsor reads, banter, personal anecdotes with no point for the wiki's topics, logistics ("can you hear me", "next slide"), and tangents unrelated to the wiki's lines of investigation. If a tangent has substance on another topic, mention it in one line on the source page under Open Questions as a possible source for a new line, instead of compiling it. When in doubt about relevance, check whether it would answer a question someone researching this line might ask.
 
 **Writing.**
 

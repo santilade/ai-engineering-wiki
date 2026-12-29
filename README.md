@@ -32,6 +32,7 @@ wiki/index.md        Catalog of every page, with a one-line summary each.
 wiki/log.md          Append-only history of every ingest, query and lint.
 outputs/             Reports and answers that are not wiki pages.
 CLAUDE.md            The schema: page format, linking rules, workflows.
+marks/               Highlights from the video watch UI (one JSON file per video).
 VOCABULARY.md        Terms speech-to-text gets wrong; grows with every transcript ingest.
 tools/               Helper tools for adding sources (tools/video2raw: video -> transcript + key frames).
 .claude/commands/    Slash commands: /ingest, /query, /lint.
@@ -50,7 +51,7 @@ Three operations, run as Claude Code slash commands:
 
 - `/ingest`: read a new source, write its source page, create or update every entity and concept page it touches, update the index and the log. One source often touches 10 or more pages.
 - `/query`: answer a question from the wiki with wikilink citations. Answers worth keeping become synthesis pages, so exploration compounds.
-- `/video <url>`: capture a video (YouTube or any site yt-dlp supports) as a raw source, with a timestamped transcript and key frames, then ingest it. Your own highlights can be passed in: `/video <url> slide at 12:34, quote at 20:10`. See `tools/video2raw/README.md`.
+- `/video <url>`: capture a video (YouTube or any site yt-dlp supports) as a raw source, with a timestamped transcript and key frames, then ingest it. To mark things while you watch, ask Claude to open the watch UI first (`video2raw watch <url>`): `H` highlights transcript text, `S` picks an exact frame, `N` adds a note. Highlights can also be typed: `/video <url> slide at 12:34, quote at 20:10`. See `tools/video2raw/README.md`.
 - `/lint`: health check for broken links, orphan pages, missing index entries, unsourced claims, stale claims and contradictions.
 
 ## Conventions

@@ -21,6 +21,8 @@ Run from the vault root:
 uv run --project tools/video2raw video2raw add URL --line software-factories
 uv run --project tools/video2raw video2raw add URL --line x --mark 12:34=slide --mark 20:10=quote --mark "30:00=note:compare with Warp"
 uv run --project tools/video2raw video2raw prune raw/<line>/<channel>/<file>.md 00-02-32 00-02-36
+uv run --project tools/video2raw video2raw watch URL      # watch and mark in the browser
+uv run --project tools/video2raw video2raw sheet raw/<line>/<channel>/<file>.md   # contact sheets for curation
 uv run --project tools/video2raw video2raw add --help
 ```
 
@@ -31,6 +33,27 @@ raw/<line>/<channel>/<published>-<title>.md            frontmatter (url, channel
 raw/assets/<line>/<channel>/<published>-<title>/HH-MM-SS.jpg
 ```
 
+## Watch UI
+
+`video2raw watch URL` serves a local page (http://localhost:8765) with the YouTube player, a transcript that follows playback, a timeline with chapters and your marks, and a list of marks.
+
+| Key | While watching |
+|---|---|
+| `Space` / `K` | play / pause |
+| `←` `→` | back / forward 5 s (`J` `L`: 10 s) |
+| `H` | highlight text: the video pauses and you select the passage in the transcript (`←` `→` move 5 s). Selecting text with the mouse does the same. `Enter` confirms |
+| `S` | pick a frame: the video pauses and the page shows the exact frame capture will save. `←` `→` 1 frame, `Shift` 1 s, `Alt` 5 s, or drag the timeline. `Enter` confirms |
+| `N` | note at the current moment |
+| after `Enter` | `1` This is important · `2` Ignore this · type a note · `Enter` no note · `Esc` back |
+
+Click a word or timestamp in the transcript to jump there. Marks autosave to `marks/<video-id>.json`, and `add` loads that file automatically. Press **Done** to stop the server. Supports YouTube only for now. Marks made after a video was captured need a re-capture (`add --force`), because `raw/` is immutable.
+
+Marks in the capture:
+- Text highlight: a `Marked quote` callout with the exact selected text and your note, placed before that passage.
+- Frame: always kept, replacing the automatic frame of the same view.
+- "Ignore this" on a frame drops every automatic frame that looks like it. On text, it becomes a `Marked to ignore` callout that ingest skips.
+- Note: a `My note` callout at its timestamp.
+
 ## How it works
 
 1. **Metadata**: yt-dlp gets the title, channel, publish date, description and chapters. Nothing is downloaded at this step.
@@ -39,9 +62,9 @@ raw/assets/<line>/<channel>/<published>-<title>/HH-MM-SS.jpg
    - more than `--threshold` (default 5%) of its pixels changed compared with the current view, and
    - the picture is stable, meaning it is not mid-transition.
 
-   Views that match an earlier view are dropped, because slides come back after cuts to the speaker. If no view was found for `--max-gap` seconds (default 180), it adds a frame anyway, which covers talking-head videos.
+   Views that match an earlier view are dropped, because slides come back after cuts to the speaker. Then **camera shots of people** are dropped, keeping one per camera angle: a frame counts as one when its largest face is at least 17% of the frame height (YuNet face detector, model vendored in `src/video2raw/models/`, MIT license from opencv_zoo). Slides with a speaker inset and screen shares with a picture-in-picture have faces of 6–13%, camera shots 20–24%. On a 1h33 podcast this took 125 views to 42 (all diagrams, tweets and lists kept); on a slide talk it removed nothing. `--keep-people-shots` turns it off. If no view was found for `--max-gap` seconds (default 180), it adds a frame anyway, which covers talking-head videos.
 4. **Extraction**: grabs each kept frame at 1080p by seeking inside the remote stream. If that fails, it downloads a temporary high-res copy. It never keeps a video file.
-5. **Marks**: `slide` marks always become frames. `quote` marks put the paragraph spoken at that moment in a callout. `note` marks insert your text at that timestamp.
+5. **Marks**: from `marks/<video-id>.json` (watch UI) and `--mark`/`--marks`. See Watch UI above.
 
 ## Tuning
 

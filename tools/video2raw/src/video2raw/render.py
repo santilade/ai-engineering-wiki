@@ -17,7 +17,24 @@ SOFT_PARAGRAPH_S = 25
 class Mark:
     t: float
     kind: str  # slide | quote | note
-    text: str = ""
+    text: str = ""  # quote: the selected transcript text; note: the note itself
+    t_end: float | None = None  # quote: end of the selected passage
+    note: str = ""  # optional note on a slide or quote
+    flag: str | None = None  # important | ignore
+
+    @property
+    def ignored(self) -> bool:
+        return self.flag == "ignore"
+
+    def label(self) -> str:
+        span = f"{hms(self.t)}–{hms(self.t_end)}" if self.t_end and self.t_end - self.t >= 1 else hms(self.t)
+        return span
+
+    def note_lines(self) -> list[str]:
+        note = self.note.strip()
+        if not note or note.lower() in ("this is important", "ignore this"):
+            return []
+        return [f"> My note: {note}"]
 
 
 def hms(t: float, sep: str = ":") -> str:
@@ -82,7 +99,7 @@ def render(
     info = video.info
     published = info.get("upload_date")
     published = f"{published[:4]}-{published[4:6]}-{published[6:]}" if published else ""
-    marked_frames = {int(m.t) for m in marks if m.kind == "slide"}
+    slide_marks = [m for m in marks if m.kind == "slide" and not m.ignored]
 
     fm = [
         "---",
@@ -121,43 +138,45 @@ def render(
     body += ["## Transcript", ""]
 
     chapter_starts = [float(c["start_time"]) for c in video.chapters]
-    breaks = chapter_starts + [f.t for f in frames] + [m.t for m in marks if m.kind == "note"]
+    breaks = chapter_starts + [f.t for f in frames] + [m.t for m in marks if m.kind in ("note", "quote")]
     paras = paragraphs(transcript.pieces, breaks)
 
-    # Interleave: events (chapter heading, frame, note) are emitted before the first paragraph at/after them.
+    # Interleave: events (chapter heading, frame, marks) are emitted before the first paragraph at/after them.
     events: list[tuple[float, int, str]] = []
     for c in video.chapters:
         events.append((float(c["start_time"]), 0, f"### {hms(c['start_time'])} {c['title']}\n"))
     for f in frames:
         embed = f"![[{asset_dir_rel}/{f.path.name}]]"
-        if f.reason == "mark" or int(f.t) in marked_frames:
-            events.append((f.t, 1, f"> [!important] Marked slide ({hms(f.t)})\n> {embed}\n"))
+        mark = next((m for m in slide_marks if abs(m.t - f.t) < 0.05), None) if f.reason == "mark" else None
+        if mark:
+            lines = [f"> [!important] Marked slide ({hms(mark.t)})", f"> {embed}", *mark.note_lines()]
+            events.append((f.t, 1, "\n".join(lines) + "\n"))
         else:
             events.append((f.t, 1, f"{embed}\n"))
     for m in marks:
         if m.kind == "note":
             events.append((m.t, 2, f"> [!note] My note ({hms(m.t)})\n> {m.text}\n"))
+        elif m.kind == "quote":
+            if m.ignored:
+                head = f"> [!ignore] Marked to ignore ({m.label()})"
+            else:
+                head = f"> [!important] Marked quote ({m.label()})"
+            body_lines = [head]
+            if m.text.strip():
+                body_lines.append(f"> \"{' '.join(m.text.split())}\"")
+            body_lines += m.note_lines()
+            events.append((m.t, 3, "\n".join(body_lines) + "\n"))
     events.sort(key=lambda e: (e[0], e[1]))
 
-    # Each quote mark highlights the one paragraph being spoken at that moment.
-    quoted_idx: dict[int, float] = {}
-    for m in marks:
-        if m.kind == "quote":
-            idx = max((i for i, p in enumerate(paras) if p[0] <= m.t + 0.5), default=0)
-            quoted_idx.setdefault(idx, m.t)
-
     ei = 0
-    for i, (t, text) in enumerate(paras):
+    for t, text in paras:
         while ei < len(events) and events[ei][0] <= t + 0.5:
             body.append(events[ei][2])
             ei += 1
         stamp = hms(t)
         link = video.link_at(t)
         head = f"**[{stamp}]({link})**" if link else f"**[{stamp}]**"
-        if i in quoted_idx:
-            body.append(f"> [!important] Marked quote ({hms(quoted_idx[i])})\n> {head} {text}\n")
-        else:
-            body.append(f"{head} {text}\n")
+        body.append(f"{head} {text}\n")
     while ei < len(events):
         body.append(events[ei][2])
         ei += 1

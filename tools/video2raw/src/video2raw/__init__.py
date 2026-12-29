@@ -3,6 +3,7 @@
 Usage (from the vault root):
   uv run --project tools/video2raw video2raw add URL --line software-factories [--mark 12:34=slide ...]
   uv run --project tools/video2raw video2raw prune raw/<line>/.../file.md 00-12-34 00-15-02
+  uv run --project tools/video2raw video2raw watch URL      # watch and mark; marks go to marks/<video-id>.json
 """
 
 from __future__ import annotations
@@ -55,13 +56,25 @@ def parse_mark(spec: str) -> Mark:
 
 
 def load_marks(path: Path) -> list[Mark]:
+    """Marks JSON: a list, or {"marks": [...]}. Each item: t, type, text?, t_end?, note?, flag?."""
     data = json.loads(path.read_text())
     items = data.get("marks", data) if isinstance(data, dict) else data
     out = []
     for it in items:
         t = it["t"] if isinstance(it["t"], (int, float)) else parse_time(str(it["t"]))
-        out.append(Mark(t=float(t), kind=it.get("type") or it.get("kind") or "quote", text=it.get("text", "")))
+        out.append(Mark(
+            t=float(t),
+            kind=it.get("type") or it.get("kind") or "quote",
+            text=it.get("text") or "",
+            t_end=float(it["t_end"]) if it.get("t_end") is not None else None,
+            note=it.get("note") or "",
+            flag=it.get("flag"),
+        ))
     return out
+
+
+def marks_path(vault: Path, video_id: str) -> Path:
+    return vault / "marks" / f"{video_id}.json"
 
 
 # ---------------------------------------------------------------- add
@@ -78,6 +91,11 @@ def cmd_add(a: argparse.Namespace) -> None:
     log("fetching metadata")
     video = fetch_video(a.url, a.cookies_from_browser)
     info = video.info
+    saved = marks_path(vault, video.id)
+    if saved.exists() and not a.no_saved_marks:
+        loaded = load_marks(saved)
+        marks += loaded
+        log(f"loaded {len(loaded)} marks from {saved.relative_to(vault)}")
     channel = slugify(info.get("channel") or info.get("uploader") or info.get("extractor_key") or "unknown", 40)
     published = info.get("upload_date") or ""
     published = f"{published[:4]}-{published[4:6]}-{published[6:]}" if published else "undated"
@@ -138,11 +156,24 @@ def capture_frames(video, marks: list[Mark], asset_dir: Path, a: argparse.Namesp
         cands = list(views)
         for t in fr.gap_fill_times([v.t for v in views], duration, a.max_gap):
             cands.append(fr.Frame(t=t, reason="gap", thumb=fr.thumb_at(samples, t, a.sample_every)))
+        blockers = []
         for m in marks:
-            if m.kind == "slide":
-                cands.append(fr.Frame(t=m.t, reason="mark", thumb=fr.thumb_at(samples, m.t, a.sample_every)))
-        kept = fr.dedupe(cands, a.threshold)
+            if m.kind != "slide":
+                continue
+            thumb = fr.thumb_at(samples, m.t, a.sample_every)
+            if m.ignored:
+                blockers.append(thumb)
+            else:
+                cands.append(fr.Frame(t=m.t, reason="mark", thumb=thumb))
+        kept = fr.dedupe(cands, a.threshold, blockers)
+        if blockers:
+            log(f"{len(blockers)} slide(s) marked ignore: matching frames dropped")
         log(f"candidates: {len(views)} views + {len(cands) - len(views)} gap/mark -> {len(kept)} after dedupe")
+        if not a.keep_people_shots:
+            kept, dropped = fr.filter_people_shots(low_file, kept)
+            if dropped:
+                shots = sum(f.reason == "shot" for f in kept)
+                log(f"people shots: dropped {dropped}, kept {shots} (one per camera angle) -> {len(kept)} frames")
         if len(kept) > a.max_frames:
             marked = [f for f in kept if f.reason == "mark"]
             rest = [f for f in kept if f.reason != "mark"]
@@ -155,8 +186,13 @@ def capture_frames(video, marks: list[Mark], asset_dir: Path, a: argparse.Namesp
         asset_dir.mkdir(parents=True, exist_ok=True)
         src, headers = hi["url"], hi.get("http_headers")
         log(f"grabbing {len(kept)} frames at {hi.get('height')}p")
+        used: set[str] = set()
         for f in kept:
-            out = asset_dir / frame_name(f.t)
+            name = frame_name(f.t)
+            while name in used:  # two frames in the same second (e.g. a marked frame next to an automatic one)
+                name = name.removesuffix(".jpg") + "b.jpg"
+            used.add(name)
+            out = asset_dir / name
             ok = fr.grab_frame(src, f.t, out, headers)
             if not ok and src.startswith("http"):
                 log("remote seek failed; downloading high-res copy (temporary)")
@@ -194,6 +230,64 @@ def cmd_prune(a: argparse.Namespace) -> None:
     print(json.dumps({"removed": removed, "frames_left": count}))
 
 
+# ---------------------------------------------------------------- sheet
+
+
+def cmd_sheet(a: argparse.Namespace) -> None:
+    """Tile a capture's frames into labeled contact sheets, so curation needs a few images, not dozens."""
+    from PIL import Image, ImageDraw, ImageFont
+
+    md = Path(a.source)
+    fm = re.search(r"^frames_dir: (.+)$", md.read_text(), re.M)
+    if not fm:
+        raise SystemExit("Not a video2raw source (no frames_dir in frontmatter)")
+    vault = find_vault(md.resolve().parent)
+    imgs = sorted((vault / fm.group(1).strip()).glob("*.jpg"))
+    if not imgs:
+        raise SystemExit("No frames to show")
+    out_dir = Path(a.out) if a.out else Path(tempfile.mkdtemp(prefix="video2raw-sheets-"))
+    out_dir.mkdir(parents=True, exist_ok=True)
+    cols, rows, tw = a.cols, a.rows, a.width
+    th = tw * 9 // 16
+    label_h = 28
+    try:
+        font = ImageFont.load_default(size=20)
+    except TypeError:
+        font = ImageFont.load_default()
+    per = cols * rows
+    paths = []
+    for si in range(0, len(imgs), per):
+        batch = imgs[si:si + per]
+        sheet = Image.new("RGB", (cols * tw, ((len(batch) + cols - 1) // cols) * (th + label_h)), (12, 12, 12))
+        draw = ImageDraw.Draw(sheet)
+        for k, path in enumerate(batch):
+            x, y = (k % cols) * tw, (k // cols) * (th + label_h)
+            with Image.open(path) as im:
+                im.thumbnail((tw - 6, th))
+                sheet.paste(im, (x + 3, y + label_h))
+            draw.text((x + 6, y + 4), path.stem, fill=(255, 220, 90), font=font)
+        dest = out_dir / f"sheet-{si // per + 1:02d}.jpg"
+        sheet.save(dest, quality=85)
+        paths.append(str(dest))
+    print(json.dumps({"frames": len(imgs), "sheets": paths}, indent=2))
+
+
+# ---------------------------------------------------------------- watch
+
+
+def cmd_watch(a: argparse.Namespace) -> None:
+    from .watch import serve
+
+    vault = Path(a.vault).resolve() if a.vault else find_vault(Path.cwd())
+    log("fetching metadata and transcript")
+    video = fetch_video(a.url)
+    transcript = captions_transcript(video, PREFERRED_LANGS)
+    fmt = pick_video_format(video, 1080)
+    path = marks_path(vault, video.id)
+    fps = float((fmt or {}).get("fps") or 30)
+    serve(video, transcript, fps, fmt, path, vault, a.port, not a.no_open, log)
+
+
 # ---------------------------------------------------------------- main
 
 
@@ -206,7 +300,8 @@ def main() -> None:
     add.add_argument("--line", required=True, help="Line of investigation (raw/<line>/ folder)")
     add.add_argument("--vault", help="Vault root (default: search upward from cwd)")
     add.add_argument("--mark", action="append", help="TIME=slide | TIME=quote | TIME=note:text (repeatable)")
-    add.add_argument("--marks", help="JSON file: [{t, type, text}]")
+    add.add_argument("--marks", help="JSON file: [{t, type, text, t_end, note, flag}]")
+    add.add_argument("--no-saved-marks", action="store_true", help="Ignore marks/<video-id>.json from the watch UI")
     add.add_argument("--lang", action="append", help="Preferred caption language(s), default: video language, then en")
     add.add_argument("--whisper", action="store_true", help="Ignore captions, always transcribe with Whisper")
     add.add_argument("--whisper-model", default="large-v3-turbo", help="faster-whisper model: large-v3-turbo (default, ~1.6 GB), small, medium, large-v3")
@@ -215,6 +310,7 @@ def main() -> None:
     add.add_argument("--sample-every", type=float, default=2.0, help="Seconds between detection samples")
     add.add_argument("--max-gap", type=float, default=180, help="Add a frame if no scene change for this many seconds (0 = off)")
     add.add_argument("--max-frames", type=int, default=60)
+    add.add_argument("--keep-people-shots", action="store_true", help="Keep every camera shot of people (default: one per camera angle)")
     add.add_argument("--max-height", type=int, default=1080)
     add.add_argument("--cookies-from-browser", help="e.g. chrome, firefox, safari (age-restricted/members-only videos)")
     add.add_argument("--force", action="store_true", help="Overwrite an existing capture")
@@ -224,6 +320,21 @@ def main() -> None:
     pr.add_argument("source", help="Path to the captured .md")
     pr.add_argument("frames", nargs="+", help="Frame names, e.g. 00-12-34")
     pr.set_defaults(func=cmd_prune)
+
+    sh = sub.add_parser("sheet", help="Contact sheets of a capture's frames (for curation)")
+    sh.add_argument("source", help="Path to the captured .md")
+    sh.add_argument("--out", help="Output folder (default: a new temp folder)")
+    sh.add_argument("--cols", type=int, default=4)
+    sh.add_argument("--rows", type=int, default=3)
+    sh.add_argument("--width", type=int, default=480, help="Tile width in px")
+    sh.set_defaults(func=cmd_sheet)
+
+    w = sub.add_parser("watch", help="Watch a video in the browser and mark text, frames and notes")
+    w.add_argument("url")
+    w.add_argument("--vault", help="Vault root (default: search upward from cwd)")
+    w.add_argument("--port", type=int, default=8765)
+    w.add_argument("--no-open", action="store_true", help="Do not open the browser")
+    w.set_defaults(func=cmd_watch)
 
     a = ap.parse_args()
     a.func(a)

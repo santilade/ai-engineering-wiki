@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>video2raw · watch</title>
+<style>
+  :root {
+    --bg: #0e1014; --panel: #151920; --panel2: #1b2029; --line: #262c37;
+    --text: #e7e9ee; --muted: #8a93a3; --faint: #5c6573;
+    --quote: #f2b544; --slide: #3cc7b0; --note: #a78bfa; --ignore: #8b8f98; --danger: #f06a6a;
+    --radius: 10px;
+    font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); }
+  body { display: grid; grid-template-rows: auto 1fr; overflow: hidden; font-size: 14px; }
+  button { font: inherit; color: inherit; background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+  button:hover { border-color: #3a4250; }
+  kbd { font: 600 11px ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--panel2); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 1px 6px; color: var(--text); }
+
+  header { display: flex; align-items: center; gap: 16px; padding: 10px 18px; border-bottom: 1px solid var(--line); min-width: 0; }
+  header .titles { min-width: 0; flex: 1; }
+  header h1 { font-size: 15px; font-weight: 600; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  header .sub { color: var(--muted); font-size: 12px; margin-top: 2px; }
+  #status { color: var(--muted); font-size: 12px; white-space: nowrap; }
+  #done { background: var(--slide); color: #04201b; border: none; font-weight: 600; }
+
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 420px; min-height: 0; }
+  #left { display: flex; flex-direction: column; min-height: 0; padding: 16px 18px; gap: 12px; overflow-y: auto; }
+  #right { border-left: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; }
+
+  #stage { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius); overflow: hidden; outline: 2px solid transparent; outline-offset: 2px; transition: outline-color .15s; }
+  #stage iframe, #player { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  #shield { position: absolute; inset: 0; cursor: pointer; display: grid; place-items: center; }
+  #shield .big { width: 64px; height: 64px; border-radius: 50%; background: rgba(0,0,0,.55); display: none; place-items: center; font-size: 24px; }
+  body.paused.mode-watch #shield .big { display: grid; }
+  body.mode-frame #stage { outline-color: var(--slide); }
+  body.mode-text #stage, body.mode-note #stage { outline-color: var(--quote); }
+  #badge { position: absolute; left: 12px; top: 12px; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; display: none; }
+  body.mode-frame #badge { display: block; background: var(--slide); color: #04201b; }
+  #fprev { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; display: none; }
+  body.mode-frame #fprev.has, body.mode-notestep.from-frame #fprev.has { display: block; }
+  #fload { position: absolute; right: 12px; top: 12px; font-size: 12px; color: var(--muted); background: rgba(0,0,0,.6); padding: 3px 9px; border-radius: 999px; display: none; }
+  body.mode-frame #fload.on { display: block; }
+
+  #fs { position: absolute; right: 12px; bottom: 12px; width: 36px; height: 36px; padding: 0; display: grid; place-items: center; background: rgba(0,0,0,.55); border: 1px solid rgba(255,255,255,.15); opacity: .75; }
+  #fs:hover { opacity: 1; }
+  #fs .exit { display: none; }
+  #viewer:fullscreen #fs .enter { display: none; }
+  #viewer:fullscreen #fs .exit { display: inline; }
+  #viewer { display: flex; flex-direction: column; gap: 8px; background: var(--bg); }
+  #viewer:fullscreen { padding: 10px 16px 8px; justify-content: center; }
+  #viewer:fullscreen #stage { aspect-ratio: auto; flex: 1; min-height: 0; border-radius: 0; }
+
+  /* timeline */
+  #tl-wrap { user-select: none; }
+  #timeline { position: relative; height: 34px; cursor: pointer; touch-action: none; }
+  #timeline .track { position: absolute; left: 0; right: 0; top: 14px; height: 6px; }
+  #timeline .seg { position: absolute; top: 0; height: 6px; background: #2a313d; border-radius: 3px; }
+  #timeline .played { position: absolute; left: 0; top: 14px; height: 6px; background: #c8ced8; border-radius: 3px; pointer-events: none; }
+  #timeline .head { position: absolute; top: 9px; width: 14px; height: 16px; margin-left: -7px; border-radius: 4px; background: #fff; box-shadow: 0 0 0 3px rgba(0,0,0,.4); pointer-events: none; }
+  #timeline .mk { position: absolute; top: 4px; width: 4px; height: 7px; margin-left: -2px; border-radius: 2px; pointer-events: none; }
+  #timeline .mk.span { margin-left: 0; height: 4px; top: 5px; }
+  #timeline .hover { position: absolute; bottom: 32px; transform: translateX(-50%); background: var(--panel2); border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px; font-size: 12px; white-space: nowrap; pointer-events: none; display: none; }
+  #timeline:hover .hover { display: block; }
+  .times { display: flex; justify-content: space-between; color: var(--muted); font: 12px ui-monospace, Menlo, monospace; }
+  .times #now { color: var(--text); }
+
+  /* mode panel */
+  #panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; min-height: 64px; }
+  #panel .row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  #panel .hint { color: var(--muted); }
+  #panel .hint kbd { margin-right: 3px; }
+  #panel .hint span { margin-right: 14px; white-space: nowrap; }
+  #panel h3 { margin: 0 0 8px; font-size: 13px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+  #panel .dot { width: 8px; height: 8px; border-radius: 50%; }
+  #panel .preview { color: var(--text); background: var(--panel2); border-left: 3px solid var(--quote); padding: 8px 10px; border-radius: 6px; margin: 4px 0 10px; max-height: 96px; overflow: auto; line-height: 1.45; }
+  #panel .preview.empty { color: var(--faint); border-left-color: var(--line); }
+  #panel .framebox { font: 600 22px ui-monospace, Menlo, monospace; }
+  #panel .framebox small { font: 12px ui-monospace, Menlo, monospace; color: var(--muted); margin-left: 8px; }
+  .quick { display: flex; gap: 8px; margin: 2px 0 10px; }
+  .quick button { display: flex; gap: 8px; align-items: center; padding: 8px 12px; }
+  .quick button.imp { border-color: color-mix(in srgb, var(--quote) 50%, var(--line)); }
+  .quick button.ign { border-color: color-mix(in srgb, var(--ignore) 60%, var(--line)); }
+  #panel input[type=text] { width: 100%; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; outline: none; }
+  #panel input[type=text]:focus { border-color: #4a5466; }
+
+  /* marks list */
+  #marks h2, #right h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 4px 0 8px; font-weight: 600; }
+  .mark { display: grid; grid-template-columns: 22px 64px 1fr auto; gap: 10px; align-items: start; padding: 8px 6px; border-top: 1px solid var(--line); }
+  .mark .ic { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; font-size: 12px; font-weight: 700; color: #111; }
+  .mark .tm { font: 12px ui-monospace, Menlo, monospace; color: var(--muted); background: none; border: none; padding: 3px 0; text-align: left; }
+  .mark .tm:hover { color: var(--text); }
+  .mark .body { min-width: 0; line-height: 1.4; }
+  .mark .body .q { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .mark .body .n { color: var(--muted); font-size: 12px; margin-top: 2px; }
+  .chip { display: inline-block; font-size: 11px; padding: 0 7px; border-radius: 999px; margin-right: 6px; border: 1px solid var(--line); }
+  .chip.important { color: var(--quote); border-color: color-mix(in srgb, var(--quote) 45%, transparent); }
+  .chip.ignore { color: var(--ignore); }
+  .mark .del { background: none; border: none; color: var(--faint); padding: 2px 6px; }
+  .mark .del:hover { color: var(--danger); }
+  .empty-marks { color: var(--faint); padding: 10px 6px; border-top: 1px solid var(--line); }
+
+  /* transcript */
+  #right .top { padding: 14px 18px 6px; display: flex; justify-content: space-between; align-items: baseline; }
+  #follow { font-size: 12px; padding: 3px 9px; }
+  #transcript { overflow-y: auto; padding: 0 18px 40vh; line-height: 1.6; color: #b9c0cc; flex: 1; }
+  #transcript .chap { color: var(--text); font-weight: 600; font-size: 13px; margin: 18px 0 6px; }
+  #transcript p { margin: 0 0 12px; padding: 4px 8px; border-radius: 8px; border-left: 2px solid transparent; }
+  #transcript p.cur { background: #171c24; border-left-color: #3a4250; }
+  #transcript .ts { font: 11px ui-monospace, Menlo, monospace; color: var(--faint); margin-right: 6px; cursor: pointer; user-select: none; }
+  #transcript .ts:hover { color: var(--text); }
+  #transcript .w { cursor: text; border-radius: 3px; }
+  #transcript .w.now { color: #fff; background: #2b3340; }
+  #transcript .w.marked { box-shadow: inset 0 -2px 0 var(--quote); }
+  #transcript .w.marked.ign { box-shadow: inset 0 -2px 0 var(--ignore); }
+  #transcript .w.picked { background: color-mix(in srgb, var(--quote) 30%, transparent); color: #fff; }
+  #transcript ::selection { background: color-mix(in srgb, var(--quote) 45%, transparent); color: #fff; }
+  #transcript .none { color: var(--faint); padding: 20px 0; }
+
+  #toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(20px); background: var(--panel2); border: 1px solid var(--line); padding: 9px 16px; border-radius: 999px; opacity: 0; transition: .2s; pointer-events: none; }
+  #toast.on { opacity: 1; transform: translateX(-50%); }
+  #finished { position: fixed; inset: 0; background: rgba(8,10,13,.92); display: none; place-items: center; z-index: 10; }
+  #finished div { text-align: center; line-height: 1.6; }
+  #finished h2 { margin: 0 0 6px; }
+  @media (max-width: 1000px) { main { grid-template-columns: 1fr; } #right { border-left: 0; border-top: 1px solid var(--line); height: 45vh; } body { overflow: auto; } }
+</style>
+</head>
+<body class="mode-watch paused">
+<header>
+  <div class="titles"><h1 id="title">Loading…</h1><div class="sub" id="sub"></div></div>
+  <span id="status"></span>
+  <button id="done" title="Finish: saves marks and stops the local server">Done</button>
+</header>
+<main>
+  <section id="left">
+    <div id="viewer">
+    <div id="stage">
+      <div id="player"></div>
+      <div id="shield"><div class="big">▶</div></div>
+      <img id="fprev" alt="">
+      <div id="fload">loading frame…</div>
+      <div id="badge">Frame picker</div>
+      <button id="fs" title="Fullscreen (F)" aria-label="Fullscreen">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="enter" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><path class="exit" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+      </button>
+    </div>
+    <div id="tl-wrap">
+      <div id="timeline"><div class="track"></div><div class="played"></div><div class="marks-layer"></div><div class="head"></div><div class="hover"></div></div>
+      <div class="times"><span id="now">0:00</span><span id="chap"></span><span id="dur">0:00</span></div>
+    </div>
+    </div>
+    <div id="panel"></div>
+    <div id="marks"><h2>Marks</h2><div id="mark-list"></div></div>
+  </section>
+  <section id="right">
+    <div class="top"><h2>Transcript</h2><button id="follow" title="Scroll the transcript along with the video">Follow</button></div>
+    <div id="transcript"></div>
+  </section>
+</main>
+<div id="toast"></div>
+<div id="finished"><div><h2>Done</h2><div id="finished-msg"></div><div style="color:var(--muted);margin-top:8px">You can close this tab.</div></div></div>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const COLORS = { quote: 'var(--quote)', slide: 'var(--slide)', note: 'var(--note)' };
+const ICON = { quote: '❝', slide: '▣', note: '✎' };
+const S = {
+  data: null, player: null, ready: false, mode: 'watch', marks: [], pending: null,
+  frameT: 0, wasPlaying: false, prevMode: null, follow: true, lastScroll: 0, T: [], spans: [], paraOf: [],
+  curWord: -1, curPara: -1,
+};
+
+// ---------- utils
+function fmt(t, ms = false) {
+  t = Math.max(0, t || 0);
+  const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = Math.floor(t % 60);
+  const base = (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(s).padStart(2, '0');
+  return ms ? base + '.' + String(Math.floor((t % 1) * 1000)).padStart(3, '0') : base;
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+function toast(msg) { const el = $('#toast'); el.textContent = msg; el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), 1800); }
+function upper(arr, x) { let lo = 0, hi = arr.length; while (lo < hi) { const mid = (lo + hi) >> 1; if (arr[mid] <= x) lo = mid + 1; else hi = mid; } return lo; }
+const duration = () => (S.ready && S.player.getDuration()) || S.data.duration || 0;
+const playing = () => S.ready && S.player.getPlayerState() === 1;
+const now = () => S.mode === 'frame' ? S.frameT : (S.ready ? S.player.getCurrentTime() : 0);
+function seek(t, ahead = true) { if (!S.ready) return; t = Math.min(Math.max(0, t), duration() - 0.05); S.player.seekTo(t, ahead); if (S.mode === 'frame') S.frameT = t; S.lastSeek = t; }
+function play() { S.ready && S.player.playVideo(); }
+function pause() { S.ready && S.player.pauseVideo(); }
+function chapterAt(t) { const c = S.data.chapters; let r = null; for (const x of c) if (x.t <= t) r = x; return r; }
+
+// ---------- load
+fetch('/api/video').then(r => r.json()).then(init);
+
+function init(d) {
+  S.data = d; S.marks = d.marks || [];
+  document.title = d.title + ' · watch';
+  $('#title').textContent = d.title;
+  $('#sub').textContent = [d.channel, fmt(d.duration), d.transcript.source ? 'transcript: ' + d.transcript.source : 'no transcript'].filter(Boolean).join(' · ');
+  $('#dur').textContent = fmt(d.duration);
+  renderTranscript(); renderTimeline(); renderMarks(); renderPanel();
+  if (!d.youtube) { $('#player').innerHTML = '<div style="padding:24px;color:var(--muted)">The watch UI supports YouTube videos for now.</div>'; return; }
+  const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.appendChild(s);
+  requestAnimationFrame(tick);
+}
+
+window.onYouTubeIframeAPIReady = () => {
+  S.player = new YT.Player('player', {
+    videoId: S.data.id,
+    playerVars: { controls: 0, disablekb: 1, rel: 0, modestbranding: 1, playsinline: 1, iv_load_policy: 3, fs: 0, cc_load_policy: 0, origin: location.origin },
+    events: {
+      onReady: () => { S.ready = true; try { S.player.unloadModule('captions'); } catch (e) {} renderTimeline(); },
+      onStateChange: (e) => document.body.classList.toggle('paused', e.data !== 1),
+    },
+  });
+};
+
+// ---------- transcript
+function renderTranscript() {
+  const box = $('#transcript');
+  const pieces = S.data.transcript.pieces;
+  if (!pieces.length) { box.innerHTML = '<div class="none">This video has no captions. <kbd>H</kbd> marks the current moment instead of a text selection.</div>'; return; }
+  const chapters = S.data.chapters.slice();
+  let html = '', ci = 0, pStart = null, pi = -1, prev = '';
+  S.T = pieces.map(p => p[0]);
+  pieces.forEach(([t, txt], i) => {
+    let newChap = false;
+    while (ci < chapters.length && chapters[ci].t <= t) { if (pStart !== null) html += '</p>'; html += `<div class="chap">${esc(chapters[ci].title)}</div>`; ci++; newChap = true; pStart = null; }
+    const span = pStart === null ? 0 : t - pStart;
+    if (pStart === null || newChap || span >= 50 || (span >= 22 && /[.?!]$/.test(prev))) {
+      if (pStart !== null) html += '</p>';
+      pi++; pStart = t;
+      html += `<p data-p="${pi}"><span class="ts" data-t="${t}">${fmt(t)}</span>`;
+    }
+    S.paraOf[i] = pi;
+    html += `<span class="w" data-i="${i}">${esc(txt)}</span> `;
+    prev = txt;
+  });
+  box.innerHTML = html + '</p>';
+  S.spans = [...box.querySelectorAll('.w')];
+  S.paras = [...box.querySelectorAll('p')];
+  paintMarkedText();
+  box.addEventListener('scroll', () => { if (!S.autoScrolling) S.lastScroll = Date.now(); }, { passive: true });
+  box.addEventListener('mouseup', onTranscriptMouseUp);
+  box.addEventListener('click', (e) => { const ts = e.target.closest('.ts'); if (ts) { seek(+ts.dataset.t); if (S.mode === 'frame') S.frameT = +ts.dataset.t; } });
+}
+
+function paintMarkedText() {
+  S.spans.forEach(s => s.classList.remove('marked', 'ign'));
+  for (const m of S.marks) {
+    if (m.type !== 'quote' || m.i0 == null) continue;
+    for (let i = m.i0; i <= m.i1; i++) S.spans[i]?.classList.add('marked', ...(m.flag === 'ignore' ? ['ign'] : []));
+  }
+}
+
+function onTranscriptMouseUp(e) {
+  const sel = getSelection();
+  if (!sel.isCollapsed && sel.rangeCount) {
+    if (S.mode === 'watch') enterText();
+    if (S.mode === 'text') readSelection();
+    return;
+  }
+  const w = e.target.closest('.w');
+  if (w && (S.mode === 'watch' || S.mode === 'text')) seek(S.T[+w.dataset.i]);
+}
+
+function readSelection() {
+  const sel = getSelection();
+  if (sel.isCollapsed || !sel.rangeCount) return;
+  const range = sel.getRangeAt(0);
+  if (!$('#transcript').contains(range.commonAncestorContainer)) return;
+  const hit = S.spans.filter(s => range.intersectsNode(s) && s.textContent.trim());
+  if (!hit.length) return;
+  const i0 = +hit[0].dataset.i, i1 = +hit[hit.length - 1].dataset.i;
+  const text = sel.toString().replace(/\b\d{1,2}:\d{2}(:\d{2})?\b/g, ' ').replace(/\s+/g, ' ').trim();
+  const t_end = S.T[i1 + 1] ?? S.T[i1] + 2;
+  S.pending = { type: 'quote', t: S.T[i0], t_end, text, i0, i1 };
+  S.spans.forEach(s => s.classList.remove('picked'));
+  for (let i = i0; i <= i1; i++) S.spans[i].classList.add('picked');
+  renderPanel();
+}
+
+function highlightNow(t) {
+  if (!S.T.length) return;
+  const i = Math.max(0, upper(S.T, t) - 1);
+  if (i !== S.curWord) { S.spans[S.curWord]?.classList.remove('now'); S.spans[i]?.classList.add('now'); S.curWord = i; }
+  const p = S.paraOf[i];
+  if (p !== S.curPara) {
+    S.paras[S.curPara]?.classList.remove('cur'); S.paras[p]?.classList.add('cur'); S.curPara = p;
+    const canFollow = S.follow && S.mode !== 'text' && Date.now() - S.lastScroll > 5000;
+    if (canFollow && S.paras[p]) { S.autoScrolling = true; S.paras[p].scrollIntoView({ block: 'center', behavior: 'smooth' }); setTimeout(() => S.autoScrolling = false, 600); }
+  }
+}
+$('#follow').onclick = () => { S.lastScroll = 0; S.curPara = -1; toast('Following the video'); };
+
+// ---------- timeline
+function renderTimeline() {
+  const D = duration(); if (!D) return;
+  const track = $('#timeline .track'); track.innerHTML = '';
+  const ch = S.data.chapters.length ? S.data.chapters : [{ t: 0, title: '' }];
+  ch.forEach((c, i) => {
+    const end = ch[i + 1]?.t ?? D;
+    const seg = document.createElement('div'); seg.className = 'seg';
+    seg.style.left = `calc(${(c.t / D) * 100}% + ${i ? 1.5 : 0}px)`;
+    seg.style.width = `calc(${((end - c.t) / D) * 100}% - ${i ? 3 : 0}px)`;
+    track.appendChild(seg);
+  });
+  const layer = $('#timeline .marks-layer'); layer.innerHTML = '';
+  for (const m of S.marks) {
+    const el = document.createElement('div');
+    const color = m.flag === 'ignore' ? 'var(--ignore)' : COLORS[m.type];
+    el.className = 'mk'; el.style.left = (m.t / D) * 100 + '%'; el.style.background = color;
+    layer.appendChild(el);
+    if (m.type === 'quote' && m.t_end) {
+      const sp = document.createElement('div'); sp.className = 'mk span';
+      sp.style.left = (m.t / D) * 100 + '%'; sp.style.width = ((m.t_end - m.t) / D) * 100 + '%'; sp.style.background = color;
+      layer.appendChild(sp);
+    }
+  }
+}
+
+(function timelineEvents() {
+  const tl = $('#timeline'), hover = tl.querySelector('.hover');
+  const tAt = (e) => { const r = tl.getBoundingClientRect(); return Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * duration(); };
+  let dragging = false;
+  tl.addEventListener('pointerdown', (e) => { dragging = true; tl.setPointerCapture(e.pointerId); scrubTo(tAt(e), false); });
+  tl.addEventListener('pointermove', (e) => {
+    const t = tAt(e), c = chapterAt(t), r = tl.getBoundingClientRect();
+    hover.style.left = (e.clientX - r.left) + 'px'; hover.textContent = fmt(t) + (c?.title ? ' · ' + c.title : '');
+    if (dragging) scrubTo(t, false);
+  });
+  tl.addEventListener('pointerup', (e) => { if (dragging) { dragging = false; scrubTo(tAt(e), true); } });
+})();
+
+function scrubTo(t, final) {
+  if (S.mode === 'frame') t = Math.round(t * S.data.fps) / S.data.fps;
+  seek(t, final);
+  if (S.mode === 'frame') { S.frameT = t; renderPanel(); loadPreview(); }
+}
+
+// ---------- main loop
+function tick() {
+  if (S.ready) {
+    const t = now(), D = duration();
+    const pct = D ? (t / D) * 100 : 0;
+    $('#timeline .played').style.width = pct + '%';
+    $('#timeline .head').style.left = pct + '%';
+    $('#now').textContent = S.mode === 'frame' ? fmt(t, true) : fmt(t);
+    $('#chap').textContent = chapterAt(t)?.title || '';
+    if (!tick.last || performance.now() - tick.last > 200) { highlightNow(t); tick.last = performance.now(); }
+  }
+  requestAnimationFrame(tick);
+}
+
+// ---------- modes
+function setMode(m) {
+  document.body.classList.toggle('from-frame', m === 'notestep' && S.mode === 'frame');
+  document.body.classList.remove('mode-' + S.mode);
+  S.mode = m;
+  document.body.classList.add('mode-' + m);
+  renderPanel();
+}
+const isFull = () => document.fullscreenElement === $('#viewer');
+function enterFull() { $('#viewer').requestFullscreen?.().catch(() => {}); }
+function toggleFull() { isFull() ? document.exitFullscreen() : enterFull(); }
+// Marks need the transcript and panel, so leave fullscreen while marking and return after saving.
+function begin() { S.wasPlaying = playing(); pause(); S.wasFull = isFull(); if (S.wasFull) document.exitFullscreen(); }
+function finish(resume = true) {
+  S.pending = null; S.prevMode = null;
+  S.spans.forEach(s => s.classList.remove('picked'));
+  getSelection().removeAllRanges();
+  setMode('watch');
+  if (resume && S.wasFull) enterFull();
+  S.wasFull = false;
+  if (resume && S.wasPlaying) play();
+}
+function enterText() {
+  if (S.mode !== 'watch') return;
+  begin();
+  if (!S.T.length) { S.pending = { type: 'quote', t: now(), text: '' }; S.prevMode = 'watch'; setMode('notestep'); return; }
+  setMode('text'); readSelection();
+}
+function enterFrame() {
+  if (S.mode !== 'watch') return;
+  begin();
+  S.frameT = Math.round(S.player.getCurrentTime() * S.data.fps) / S.data.fps;
+  $('#fprev').classList.remove('has');
+  setMode('frame'); seek(S.frameT); loadPreview();
+}
+function enterNote() {
+  if (S.mode !== 'watch') return;
+  begin();
+  S.pending = { type: 'note', t: S.player.getCurrentTime(), text: '' };
+  setMode('note');
+  setTimeout(() => $('#note-input')?.focus(), 0);
+}
+function loadPreview() {
+  if (!S.data.frame_preview || S.mode !== 'frame') return;
+  clearTimeout(loadPreview.t);
+  loadPreview.t = setTimeout(() => {
+    const t = S.frameT, img = $('#fprev'), want = t.toFixed(3);
+    $('#fload').classList.add('on');
+    const probe = new Image();
+    probe.onload = () => { if (S.frameT.toFixed(3) === want) { img.src = probe.src; img.classList.add('has'); $('#fload').classList.remove('on'); } };
+    probe.onerror = () => { $('#fload').textContent = 'preview unavailable'; };
+    probe.src = '/api/frame?t=' + want;
+  }, 180);
+}
+function stepFrames(n) { S.frameT = Math.max(0, Math.round((S.frameT + n / S.data.fps) * S.data.fps) / S.data.fps); seek(S.frameT); renderPanel(); loadPreview(); }
+function toNoteStep() {
+  if (S.mode === 'text' && !S.pending) { toast('Select some transcript text first'); return; }
+  if (S.mode === 'frame') S.pending = { type: 'slide', t: +S.frameT.toFixed(3) };
+  S.prevMode = S.mode;
+  setMode('notestep');
+}
+function save(flag = null, note = '') {
+  const p = S.pending; if (!p) return;
+  if (p.type === 'note' && !note.trim()) { toast('Type a note first'); return; }
+  const m = { id: crypto.randomUUID(), type: p.type, t: +p.t.toFixed(3), created: new Date().toISOString() };
+  if (p.type === 'quote') Object.assign(m, { t_end: p.t_end != null ? +p.t_end.toFixed(3) : null, text: p.text, i0: p.i0, i1: p.i1 });
+  if (p.type === 'note') m.text = note.trim();
+  else { m.flag = flag; m.note = flag === 'important' ? 'This is important' : flag === 'ignore' ? 'Ignore this' : note.trim(); }
+  S.marks.push(m); S.marks.sort((a, b) => a.t - b.t);
+  persist();
+  const what = { quote: 'Text', slide: 'Frame', note: 'Note' }[m.type];
+  toast(`${what} marked at ${fmt(m.t)}${flag ? ' · ' + (flag === 'important' ? 'important' : 'ignore') : ''}`);
+  finish(true);
+}
+function removeMark(id) { S.marks = S.marks.filter(m => m.id !== id); persist(); }
+function persist() {
+  renderMarks(); renderTimeline(); paintMarkedText();
+  $('#status').textContent = 'Saving…';
+  fetch('/api/marks', { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ marks: S.marks }) })
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(() => $('#status').textContent = `Saved · ${S.marks.length} mark${S.marks.length === 1 ? '' : 's'}`)
+    .catch(() => $('#status').textContent = 'Not saved: is the server still running?');
+}
+
+// ---------- panel
+const hint = (pairs) => `<div class="hint">${pairs.map(([k, v]) => `<span>${k.split(' ').map(x => `<kbd>${x}</kbd>`).join('')} ${v}</span>`).join('')}</div>`;
+function renderPanel() {
+  const P = $('#panel'), p = S.pending;
+  if (S.mode === 'watch') {
+    P.innerHTML = hint([['Space', 'play/pause'], ['← →', '5 s'], ['J L', '10 s'], ['H', 'highlight text'], ['S', 'pick a frame'], ['N', 'note'], ['F', 'fullscreen']]);
+  } else if (S.mode === 'text') {
+    P.innerHTML = `<h3><span class="dot" style="background:var(--quote)"></span>Highlight text</h3>
+      <div class="preview ${p ? '' : 'empty'}">${p ? '“' + esc(p.text) + '”' : 'Select the passage in the transcript →'}</div>
+      ${hint([['← →', '5 s'], ['Enter', 'confirm'], ['Esc', 'cancel']])}`;
+  } else if (S.mode === 'frame') {
+    const f = Math.round(S.frameT * S.data.fps);
+    P.innerHTML = `<h3><span class="dot" style="background:var(--slide)"></span>Pick the exact frame</h3>
+      <div class="row" style="margin-bottom:8px"><span class="framebox">${fmt(S.frameT, true)}<small>frame ${f}</small></span></div>
+      ${hint([['← →', '1 frame'], ['Shift ← →', '1 s'], ['Alt ← →', '5 s'], ['Enter', 'confirm'], ['Esc', 'cancel']])}`;
+  } else if (S.mode === 'notestep') {
+    const what = p.type === 'slide' ? `Frame at <b>${fmt(p.t, true)}</b>` : p.text ? '“' + esc(p.text) + '”' : `Moment at <b>${fmt(p.t)}</b>`;
+    P.innerHTML = `<h3><span class="dot" style="background:${COLORS[p.type]}"></span>Add a note (optional)</h3>
+      <div class="preview" style="border-left-color:${COLORS[p.type]}">${what}</div>
+      <div class="quick"><button class="imp" data-flag="important"><kbd>1</kbd> This is important</button><button class="ign" data-flag="ignore"><kbd>2</kbd> Ignore this</button></div>
+      <input id="note-input" type="text" placeholder="…or type a note and press Enter" autocomplete="off">
+      <div style="margin-top:8px">${hint([['Enter', 'save'], ['Esc', 'back']])}</div>`;
+    P.querySelectorAll('.quick button').forEach(b => b.onclick = () => save(b.dataset.flag));
+  } else if (S.mode === 'note') {
+    P.innerHTML = `<h3><span class="dot" style="background:var(--note)"></span>Note at ${fmt(p.t)}</h3>
+      <input id="note-input" type="text" placeholder="Type your note and press Enter" autocomplete="off">
+      <div style="margin-top:8px">${hint([['Enter', 'save'], ['Esc', 'cancel']])}</div>`;
+  }
+}
+
+function renderMarks() {
+  const box = $('#mark-list');
+  if (!S.marks.length) { box.innerHTML = '<div class="empty-marks">No marks yet. While watching, press <kbd>H</kbd>, <kbd>S</kbd> or <kbd>N</kbd>.</div>'; return; }
+  box.innerHTML = S.marks.map(m => {
+    const color = m.flag === 'ignore' ? 'var(--ignore)' : COLORS[m.type];
+    const main = m.type === 'quote' ? (m.text ? '“' + esc(m.text) + '”' : 'Moment') : m.type === 'slide' ? 'Frame ' + fmt(m.t, true) : esc(m.text);
+    const chip = m.flag ? `<span class="chip ${m.flag}">${m.flag === 'important' ? 'important' : 'ignore'}</span>` : '';
+    const note = m.type !== 'note' && m.note && !m.flag ? `<div class="n">${esc(m.note)}</div>` : '';
+    return `<div class="mark"><div class="ic" style="background:${color}">${ICON[m.type]}</div>
+      <button class="tm" data-t="${m.t}">${fmt(m.t)}</button>
+      <div class="body"><div class="q">${chip}${main}</div>${note}</div>
+      <button class="del" data-id="${m.id}" title="Delete mark">✕</button></div>`;
+  }).join('');
+  box.querySelectorAll('.tm').forEach(b => b.onclick = () => seek(+b.dataset.t));
+  box.querySelectorAll('.del').forEach(b => b.onclick = () => removeMark(b.dataset.id));
+}
+
+// ---------- keyboard
+document.addEventListener('keydown', (e) => {
+  if (!S.data || e.metaKey || e.ctrlKey) return;
+  const input = document.activeElement?.id === 'note-input';
+  const k = e.key;
+
+  if (S.mode === 'note' || (S.mode === 'notestep' && input)) {
+    if (k === 'Enter') { e.preventDefault(); save(null, $('#note-input').value); }
+    else if (k === 'Escape') { e.preventDefault(); if (S.mode === 'note') finish(true); else document.activeElement.blur(); }
+    return;
+  }
+  if (S.mode === 'notestep') {
+    if (k === '1') { e.preventDefault(); save('important'); }
+    else if (k === '2') { e.preventDefault(); save('ignore'); }
+    else if (k === 'Enter') { e.preventDefault(); save(null); }
+    else if (k === 'Escape') { e.preventDefault(); const back = S.prevMode; if (back === 'watch' || !back) finish(true); else { if (back === 'frame') S.pending = null; setMode(back); if (back === 'frame') { seek(S.frameT); loadPreview(); } } }
+    else if (k.length === 1) $('#note-input').focus(); // typing starts a note
+    return;
+  }
+  if (input) return;
+
+  if (S.mode === 'frame') {
+    const n = e.altKey ? 5 * S.data.fps : e.shiftKey ? S.data.fps : 1;
+    if (k === 'ArrowLeft' || k === ',') { e.preventDefault(); stepFrames(-n); }
+    else if (k === 'ArrowRight' || k === '.') { e.preventDefault(); stepFrames(n); }
+    else if (k === 'Enter') { e.preventDefault(); toNoteStep(); }
+    else if (k === 'Escape') { e.preventDefault(); finish(true); }
+    return;
+  }
+  if (S.mode === 'text') {
+    if (k === 'ArrowLeft') { e.preventDefault(); seek(S.player.getCurrentTime() - 5); S.lastScroll = 0; S.curPara = -1; }
+    else if (k === 'ArrowRight') { e.preventDefault(); seek(S.player.getCurrentTime() + 5); S.lastScroll = 0; S.curPara = -1; }
+    else if (k === 'Enter') { e.preventDefault(); readSelection(); toNoteStep(); }
+    else if (k === 'Escape') { e.preventDefault(); finish(true); }
+    return;
+  }
+  // watch
+  const t = () => S.player.getCurrentTime();
+  switch (k.toLowerCase()) {
+    case ' ': case 'k': e.preventDefault(); playing() ? pause() : play(); break;
+    case 'arrowleft': e.preventDefault(); seek(t() - 5); break;
+    case 'arrowright': e.preventDefault(); seek(t() + 5); break;
+    case 'j': seek(t() - 10); break;
+    case 'l': seek(t() + 10); break;
+    case 'h': e.preventDefault(); enterText(); break;
+    case 's': e.preventDefault(); enterFrame(); break;
+    case 'n': e.preventDefault(); enterNote(); break;
+    case 'f': e.preventDefault(); toggleFull(); break;
+    case ',': case '.': e.preventDefault(); enterFrame(); stepFrames(k === ',' ? -1 : 1); break;
+  }
+});
+
+$('#fs').addEventListener('click', (e) => { e.stopPropagation(); toggleFull(); });
+$('#shield').addEventListener('click', () => { if (S.mode === 'watch') playing() ? pause() : play(); });
+$('#done').onclick = () => {
+  pause();
+  fetch('/api/done', { method: 'POST' }).finally(() => {
+    $('#finished-msg').innerHTML = `${S.marks.length} mark${S.marks.length === 1 ? '' : 's'} saved to <code>${esc(S.data.marks_file)}</code>.`;
+    $('#finished').style.display = 'grid';
+  });
+};
+</script>
+</body>
+</html>
