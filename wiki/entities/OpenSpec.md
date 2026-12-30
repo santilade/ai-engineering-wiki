@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/fission-ai-openspec]]"]
-related: ["[[Spec-Driven Development]]", "[[Delta Specs]]", "[[Agent Skills]]", "[[Agent Verification]]", "[[Context Engineering]]", "[[Spec Kit]]", "[[Kiro]]", "[[Superpowers]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[Architecture Decision Records]]", "[[2026-11-29 OpenSpec Repo]]", "[[Test-Driven Development]]", "[[Harness Engineering]]", "[[Definition of Done]]", "[[Spec Frameworks Compared]]"]
+related: ["[[Spec-Driven Development]]", "[[Delta Specs]]", "[[Agent Skills]]", "[[Agent Verification]]", "[[Context Engineering]]", "[[Spec Kit]]", "[[Kiro]]", "[[Superpowers]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[Architecture Decision Records]]", "[[2026-11-29 OpenSpec Repo]]", "[[Test-Driven Development]]", "[[Harness Engineering]]", "[[Definition of Done]]", "[[Spec Frameworks Compared]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, spec-driven-development, coding-agents]
@@ -50,3 +50,7 @@ Open-source (MIT) [[Spec-Driven Development]] framework by Fission AI: an `opens
 - The maintainers say the explore skill serves a purpose similar to [[Superpowers]] and [[Matt Pocock Skills]]; the choice between them is UX and preference ([[2026-11-29 OpenSpec Repo]]).
 - Its verify skill is a form of [[Agent Verification]] against the spec ([[2026-11-29 OpenSpec Repo]]).
 - Supported tools include [[Claude Code]], [[Codex]] and [[Cursor]] ([[2026-11-29 OpenSpec Repo]]).
+
+## Open Questions
+
+- OpenSpec's claim that [[Kiro]] is "limited to Claude models": Kiro's November 2025 preview build also listed "AGI Nova Beta 1M" ([[2026-01-09 Spec-Driven Development at FAANG Scale]]).

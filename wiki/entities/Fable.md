@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-11-12-rethinking-claude-code-best-practices-lydia-hallie-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]"]
-related: ["[[Anthropic]]", "[[Claude Code]]", "[[Thariq Shihipar]]", "[[2026-07-06 Field Guide to Fable]]", "[[Capability Overhang]]", "[[Finding Your Unknowns]]", "[[2026-11-12 Rethinking Claude Code Best Practices]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Agent Benchmarks]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-11-12-rethinking-claude-code-best-practices-lydia-hallie-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]", "[[raw/software-factories/ai-engineer/2026-09-11-building-ambitious-software-jonathan-kelley-dioxus-labs-cogn]]"]
+related: ["[[Anthropic]]", "[[Claude Code]]", "[[Thariq Shihipar]]", "[[2026-07-06 Field Guide to Fable]]", "[[Capability Overhang]]", "[[Finding Your Unknowns]]", "[[2026-11-12 Rethinking Claude Code Best Practices]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Agent Benchmarks]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Steve Yegge]]", "[[Model Welfare]]", "[[2026-09-11 Building Ambitious Software]]", "[[Dioxus]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, models, anthropic]
@@ -23,6 +23,8 @@ Fable is a family of [[Anthropic]] models, alongside the Opus line, that the wik
 - Anthropic's vendor-reported SWE-bench Pro (test settings vary by model): Fable 5 (June 2026) 80%, Fable 5.1 (September) 81%, against Opus 5 79% and Opus 5.5 90%; Fable 5.2 launched in November 2026 ([[2026-11-12 Rethinking Claude Code Best Practices]]). See [[Agent Benchmarks]].
 - [[Lydia Hallie]] (November 2026) says Fable "is also really good at verifying its own output" and recommends it for the orchestrating session in Claude Code projects, "a model really good at deciding what to do and judging what comes back", with Opus 5.5 doing the work in the threads ([[2026-11-12 Rethinking Claude Code Best Practices]]).
 - In a UC Berkeley harness study shown by [[Jediah Katz]], Claude Fable 5 scored 96.7%, 96.7% and 97.8% on SWE-Bench-Lite in Pi, Codex and [[Claude Code]] ([[2026-10-19 Is the Agent Harness Dead]]).
+- [[Steve Yegge]] (November 2026) claims Fable 5.2 "writes better code when told it owns the codebase", and predicts distillation will bring "Fable-class models for all by mid-2027" ([[2026-11-24 Escape from Trash Mountain]]).
+- Jonathan Kelley ([[Dioxus]], July 2026): "with [Fable]-level tools, the actual code quality itself is so high, provided you properly communicate your intent, that proper software architecture will probably take the vast majority of time in the future" ([[2026-09-11 Building Ambitious Software]]).
 
 ## Relationships
 

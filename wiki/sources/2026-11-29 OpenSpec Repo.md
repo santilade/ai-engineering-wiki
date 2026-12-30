@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/fission-ai-openspec]]"]
-related: ["[[OpenSpec]]", "[[Spec-Driven Development]]", "[[Delta Specs]]", "[[Agent Skills]]", "[[Agent Verification]]", "[[Context Engineering]]", "[[Spec Kit]]", "[[Kiro]]", "[[Superpowers]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[Test-Driven Development]]", "[[Architecture Decision Records]]", "[[Reward Hacking]]", "[[Harness Engineering]]", "[[Definition of Done]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]"]
+related: ["[[OpenSpec]]", "[[Spec-Driven Development]]", "[[Delta Specs]]", "[[Agent Skills]]", "[[Agent Verification]]", "[[Context Engineering]]", "[[Spec Kit]]", "[[Kiro]]", "[[Superpowers]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[Test-Driven Development]]", "[[Architecture Decision Records]]", "[[Reward Hacking]]", "[[Harness Engineering]]", "[[Definition of Done]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, spec-driven-development, agent-skills, coding-agents, brownfield]

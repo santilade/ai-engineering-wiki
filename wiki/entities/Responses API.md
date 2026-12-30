@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-08-10-how-codex-works-dominik-kundel-openai]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]"]
-related: ["[[2026-08-10 How Codex Works]]", "[[OpenAI]]", "[[Codex]]", "[[Dominik Kundel]]", "[[Tool Search]]", "[[Context Compaction]]", "[[Prompt Caching]]", "[[Code Mode]]", "[[Harness Engineering]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-09-14 Agents Without Code]]", "[[Gemini]]", "[[Antigravity]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Romain Huet]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-08-10-how-codex-works-dominik-kundel-openai]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-10-09-building-on-the-codex-harness-dominik-kundel-openai]]"]
+related: ["[[2026-08-10 How Codex Works]]", "[[OpenAI]]", "[[Codex]]", "[[Dominik Kundel]]", "[[Tool Search]]", "[[Context Compaction]]", "[[Prompt Caching]]", "[[Code Mode]]", "[[Harness Engineering]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-09-14 Agents Without Code]]", "[[Gemini]]", "[[Antigravity]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Romain Huet]]", "[[2026-10-09 Building on the Codex Harness]]", "[[Codex App Server]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-harness, openai, llm-agents]
@@ -25,6 +25,8 @@ The Responses API is [[OpenAI]]'s inference API for agents, released in 2025 as 
 - `previous_response_id` carries reasoning between tool calls; OpenAI reports Tau-Bench Retail rising from 73.9% to 78.2% with it ([[2026-11-30 Prompt Engineering Research]]).
 
 - [[Romain Huet]] (July 2026): the Codex app uses the same models through the same API developers get, and when Codex needs a capability OpenAI builds it into the API first; compaction for long-running tasks is his example ([[2026-07-09 The Golden Age of AI Engineering]]).
+
+- Because the Codex harness speaks the Responses API, it works with any Responses-compatible provider, with presets for LM Studio and Ollama; [[Codex App Server]] clients can switch provider and model per thread ([[2026-10-09 Building on the Codex Harness]]).
 
 ## Relationships
 

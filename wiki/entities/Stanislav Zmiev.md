@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]"]
-related: ["[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Bitter Lesson]]", "[[Software Factory]]", "[[Dark Factory]]", "[[StrongDM]]", "[[Matt Pocock Skills]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Harness Engineering]]"]
+related: ["[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Bitter Lesson]]", "[[Software Factory]]", "[[Dark Factory]]", "[[StrongDM]]", "[[Matt Pocock Skills]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Harness Engineering]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]

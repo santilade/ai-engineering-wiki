@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]"]
-related: ["[[Harness Engineering]]", "[[Encode Lessons in Structure]]", "[[Agent Instruction Files]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Feedback Loops]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Taste]]"]
+related: ["[[Harness Engineering]]", "[[Encode Lessons in Structure]]", "[[Agent Instruction Files]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Feedback Loops]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Taste]]", "[[2026-11-24 Escape from Trash Mountain]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, people]

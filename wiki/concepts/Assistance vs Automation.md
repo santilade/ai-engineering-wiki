@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/insight-helios]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]"]
-related: ["[[Warp]]", "[[Smart Software]]", "[[Doing the Right Task]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[AI Slop]]", "[[Diego Almeida]]", "[[TypeSafe AI]]", "[[Insight Helios]]", "[[Warp Factories]]", "[[Claude Code]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-23 Insight Helios Demo]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Alexander Embiricos]]"]
+sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/insight-helios]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]"]
+related: ["[[Warp]]", "[[Smart Software]]", "[[Doing the Right Task]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[AI Slop]]", "[[Diego Almeida]]", "[[TypeSafe AI]]", "[[Insight Helios]]", "[[Warp Factories]]", "[[Claude Code]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-23 Insight Helios Demo]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Alexander Embiricos]]", "[[2026-10-18 Stop Telling Agents How]]", "[[OpenProse]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, reliability]
@@ -31,6 +31,7 @@ The split between AI that helps a human who stays in the loop (assistance) and A
 - Lloyd's "evolution of agentic development" (Sep 2026): Chat → AI Autocomplete → Interactive Agents ("today") → Automated Agents, with the move to automation expected within six months to a year ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 
 - [[Alexander Embiricos]] ([[OpenAI]], July 2026): "the goal is squarely not to automate engineers"; Codex should "maximally empower" them, with chat for delegation and a hands-on UI to dig in ([[2026-07-09 The Golden Age of AI Engineering]]).
+- [[OpenProse]] (October 2026): "Event-driven · not chat". In chat "the work stops when you stop"; with events a job runs its saved contract and "nobody has to be watching". The team says chat suits one-off and exploratory work, and its contracts suit work that must be frequent, reliable, repeatable and auditable; models RLHF-trained "to be convincing chat partners" are not the best AI for workflows without a human conversation ([[2026-10-18 Stop Telling Agents How]]).
 
 ## Related Ideas
 
@@ -42,3 +43,4 @@ The split between AI that helps a human who stays in the loop (assistance) and A
 ## Open Questions
 
 - Warp treats cloud coding agents as automation, while TypeSafe lists coding agents under assistance. Whether coding agents can move to the automation column without the reliability TypeSafe asks for is not settled by either source ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]; [[2026-11-30 Warp Factories Talk]]).
+- Code or prose as the language of automation? [[Diego Almeida]] says "code is the language of automation": make the AI decision, then return control to code ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]). [[OpenProse]] puts the whole workflow, compiler and VM in Markdown ("let everything be in fuzzy land"), yet plans to add TypeSafe's Jev as a cheap verifier at the end of jobs ([[2026-10-18 Stop Telling Agents How]]). Both kept.

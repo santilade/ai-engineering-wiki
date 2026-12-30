@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-06-cooking-with-codex-charlie-guo-gabriel-chua-openai]]", "[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]"]
-related: ["[[2026-10-06 Cooking with Codex]]", "[[Gabriel Chua]]", "[[OpenAI]]", "[[Codex]]", "[[Orchestration Engineering]]", "[[Definition of Done]]", "[[Deterministic Agent Guardrails]]", "[[Loop Engineering]]", "[[Software Factory]]", "[[Computer Use]]", "[[Jason Liu]]", "[[Obsidian]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Charlie Holtz]]"]
+related: ["[[2026-10-06 Cooking with Codex]]", "[[Gabriel Chua]]", "[[OpenAI]]", "[[Codex]]", "[[Orchestration Engineering]]", "[[Definition of Done]]", "[[Deterministic Agent Guardrails]]", "[[Loop Engineering]]", "[[Software Factory]]", "[[Computer Use]]", "[[Jason Liu]]", "[[Obsidian]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Charlie Holtz]]", "[[2026-10-09 Building on the Codex Harness]]", "[[Codex App Server]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, openai]

@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm]]", "[[raw/assets/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm/00-18-24.jpg]]", "[[raw/software-factories/ai-engineer/2026-12-03-build-a-coding-agent-harness-from-an-empty-loop-tejas-kumar]]"]
-related: ["[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[IBM]]", "[[Harness Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]", "[[Claude Managed Agents]]", "[[Prompt Caching]]", "[[Context Compaction]]", "[[Multi-Agent Systems]]", "[[Tool Engineering]]", "[[Durable Execution]]", "[[Anthropic]]"]
+related: ["[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[IBM]]", "[[Harness Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]", "[[Claude Managed Agents]]", "[[Prompt Caching]]", "[[Context Compaction]]", "[[Multi-Agent Systems]]", "[[Tool Engineering]]", "[[Durable Execution]]", "[[Anthropic]]", "[[2026-10-09 Building on the Codex Harness]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, agent-harness]

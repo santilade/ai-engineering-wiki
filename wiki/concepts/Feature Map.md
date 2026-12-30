@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]"]
-related: ["[[Agent Verification]]", "[[pstack]]", "[[poteto]]", "[[Benny]]", "[[Ubiquitous Language]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Spec Frameworks Compared]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/ai-engineer/2026-10-26-how-to-build-an-ai-code-review-agent-daksh-gupta-greptile]]"]
+related: ["[[Agent Verification]]", "[[pstack]]", "[[poteto]]", "[[Benny]]", "[[Ubiquitous Language]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Spec Frameworks Compared]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[Greptile]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, verification, agent-skills]
@@ -27,6 +27,7 @@ A feature map is a user-point-of-view index of every feature of an app, kept ins
 - pstack's worked example: a Notes app with "Create a note" and "Search notes" features driven by a `control-notes` CLI ([[2026-11-26 pstack Repository Snapshot]]).
 - A swarm can split a full verification pass by feature-map entry ([[2026-11-26 pstack Repository Snapshot]]); the workbook fans out a `swarm` per feature-map entry only after verification exists ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Benny's repro automation requires a user-owned feature map and refuses to run without it ([[2026-11-26 pstack Repository Snapshot]]).
+- [[Greptile]]'s "flow map" (October 2026) is a close cousin: mappings from code to user flows ("Auth code → Sign-in flow", "Checkout code → Purchase flow") that tell its browser agent which flows a PR touches and how to test them ([[2026-10-26 How to Build an AI Code Review Agent]]).
 
 ## Related Ideas
 

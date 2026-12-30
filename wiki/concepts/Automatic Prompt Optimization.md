@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]"]
-related: ["[[Prompt Engineering]]", "[[Evaluation Engineering]]", "[[Codex]]", "[[OpenAI]]", "[[2026-11-30 Prompt Engineering Research]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]"]
+related: ["[[Prompt Engineering]]", "[[Evaluation Engineering]]", "[[Codex]]", "[[OpenAI]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-05-03 Context Is the New Code]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
@@ -24,6 +24,8 @@ Using an algorithm or a model to search for and rewrite prompts against a metric
 
 - [[OpenAI]] offers a Prompt Optimizer in the Playground for migrating and improving prompts; [[Codex]] can migrate a project's prompts to a new model with an `$openai-docs migrate this project to gpt-5.5` command ([[2026-11-30 Prompt Engineering Research]]).
 - Metaprompting is a manual form: ask the model for "minimal edits/additions" that fix one bad behaviour ([[2026-11-30 Prompt Engineering Research]]).
+
+- Skill optimization ([[Tessl]], May 2026): `tessl skill review --optimize ./arduinoskill` rewrites a skill from eval feedback, from a 33% to a 96% "skill quality score" in 3 automated iterations (adding concrete best practices, code examples and evals); [[Patrick Debois]] frames it as a Code Action that runs "fix this context" ([[2026-05-03 Context Is the New Code]]). The score is Tessl's own metric.
 
 ## Related Ideas
 

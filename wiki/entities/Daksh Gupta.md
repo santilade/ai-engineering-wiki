@@ -1,0 +1,25 @@
+---
+type: entity
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-10-26-how-to-build-an-ai-code-review-agent-daksh-gupta-greptile]]"]
+related: ["[[Greptile]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[Code Review Agents]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, code-review, people]
+aliases: [Daksh]
+---
+
+Daksh Gupta is a co-founder of [[Greptile]], an AI code review and testing company. At AI Engineer New York (October 2026) he explained how to build your own code review agent ([[2026-10-26 How to Build an AI Code Review Agent]]).
+
+## Details
+
+- His recipe: start from a sandbox, a model-independent open-source harness and a PR webhook, then fix its failures with bug-type prompts that skip nitpicks, a dataset of historical incident PRs, model inversion, codebase context and a living wiki, end-to-end testing with computer use, and cheaper models for most subtasks ([[2026-10-26 How to Build an AI Code Review Agent]]).
+- Earlier in 2026 he gave an AI Engineer talk in San Francisco on how coding agents fail, which found that Claude and GPT models make different kinds of bugs (Claude about three times more off-by-one errors; GPT more auth bypasses). That talk is not in the wiki ([[2026-10-26 How to Build an AI Code Review Agent]]).
+- Positions: grep is not a solution to codebase context ("grep is extremely imprecise" and expensive); "end to end QA is nearly solved" by current vision models; a reviewer "can't tell you about the absence of bugs", so you need a dataset to know whether a change made it worse ([[2026-10-26 How to Build an AI Code Review Agent]]).
+
+## Relationships
+
+- Co-founder of [[Greptile]]. See [[Code Review Agents]] for how his advice compares with [[Matt Pocock]]'s and [[Laurie Voss]]'s.

@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]"]
-related: ["[[2026-09-30 The Death of the Code Review]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Anthropic]]", "[[LangChain]]", "[[OpenAI]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Agent Conflict Resolution]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[Agent Benchmarks]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]", "[[raw/software-factories/ai-engineer/2026-09-11-building-ambitious-software-jonathan-kelley-dioxus-labs-cogn]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]"]
+related: ["[[2026-09-30 The Death of the Code Review]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Anthropic]]", "[[LangChain]]", "[[OpenAI]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Agent Conflict Resolution]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[Agent Benchmarks]]", "[[2026-09-11 Building Ambitious Software]]", "[[Dioxus]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[WorkOS]]"]
 supersedes: []
 superseded_by: ["[[2026-11-30 Orchestration Engineering Research#What changed in 2025-2026]]"]
 tags: [software-factories, ai-labs, coding-agents, multi-agent]
@@ -39,10 +39,16 @@ Cognition is the AI company that makes the autonomous coding agent Devin ([[2026
 - Per [[Laurie Voss]] (October 2026), Cognition built a benchmark that asks not whether a PR passes the tests but whether the repo's maintainer would merge it; the pass rate falls to 54% from about 80% on tests. Cognition "defined 'mergeable', then shipped SWE-2, a model trained to score on it" (slide) ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). See [[Agent Benchmarks]].
 - Voss's earlier talk (July 2026) names it FrontierCode, launched June 2026: more than 20 maintainers, 150 tasks from their own repositories (each over 40 hours of expert work), graded on behavioural correctness, regression safety, scope discipline, test quality and maintainability. Fable 5: 88% on SWE-bench Pro, 29% on FrontierCode's hardest slice; GPT-5.5 under 6% ([[2026-09-30 The Death of the Code Review]]). Horthy's essay also lists Frontier Code among newer benchmarks ([[2026-12-06 Why Software Factories Fail]]).
 
+### Dioxus acquisition
+
+- Cognition acquired Dioxus Labs, makers of the Rust app framework [[Dioxus]]; by the AI Engineer World's Fair (1 July 2026) the slide said "recently acquired by Cognition!" and the Dioxus team had joined Cognition, which was hiring "to work on the tools of the next generation of software" ([[2026-09-11 Building Ambitious Software]]).
+
 ## Relationships
 
 - Its 2025 post and [[Anthropic]]'s multi-agent research post frame the [[Multi-Agent Systems]] debate ([[2025-06-12 Don't Build Multi-Agents]]).
 - Devin Review is an example of [[Code Review Agents]] ([[2026-11-30 Orchestration Engineering Research]]).
+- Owns [[Dioxus]] after acquiring Dioxus Labs ([[2026-09-11 Building Ambitious Software]]).
+- Devin is popular at [[WorkOS]], where engineers point it at the factory's tickets and documentation instead of the in-house agent ([[2026-09-27 No That's Not a Software Factory]]).
 
 ## Open Questions
 

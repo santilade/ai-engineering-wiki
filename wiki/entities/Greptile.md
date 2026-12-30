@@ -1,0 +1,36 @@
+---
+type: entity
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-10-26-how-to-build-an-ai-code-review-agent-daksh-gupta-greptile]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]"]
+related: ["[[Daksh Gupta]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[2026-09-30 The Death of the Code Review]]", "[[Code Review Agents]]", "[[Model Routing]]", "[[Agentic Search]]", "[[Computer Use]]", "[[Laurie Voss]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, code-review, companies]
+aliases: [Greptile Inc]
+---
+
+Greptile is a company that builds agents to review and test pull requests with the full context of the codebase. Its co-founder [[Daksh Gupta]] says more than 1% of GitHub PRs go through it each day ([[2026-10-26 How to Build an AI Code Review Agent]]).
+
+## Details
+
+- Started in 2023 as a codebase-context company, teaching models to understand very large codebases, and became a code-validation company later; it targets bugs, logic errors and quality issues "primarily from the AI-generated code" ([[2026-10-26 How to Build an AI Code Review Agent]]).
+- Customers on the slide: NVIDIA (the CUDA codebase), Coinbase (the wallet codebase), Scale, Vanta, Decagon, PostHog ([[2026-10-26 How to Build an AI Code Review Agent]]).
+- Three selling points (slide "Why Greptile"): codebase context, "It runs your code", and "The right model for each task" ([[2026-10-26 How to Build an AI Code Review Agent]]):
+  - Context: a crawled, indexed knowledge base of the codebase and a "living wiki" fed by reverts and incidents, telemetry, docs and tickets.
+  - Running code: "dependency-rich sandboxes" (configurable VMs) where the customer's stack runs and a vision-capable browser agent tests user flows; four deployed engineers help customers set up dev boxes and flow maps.
+  - Models: about 20 review subtasks, each with its own models; about 20% of spend on frontier models for the critical steps, smaller models for exploration and file reads; a small research team tunes the assignment.
+- Evaluates its reviewer across a large corpus of PRs from many companies, which Gupta presents as its edge over internal reviewers ([[2026-10-26 How to Build an AI Code Review Agent]]).
+- Helps for free companies whose needs are esoteric enough to build their own reviewer ([[2026-10-26 How to Build an AI Code Review Agent]]).
+- [[Laurie Voss]]'s outside description (July 2026): Greptile "builds a graph of the whole repository" so the reviewer sees how a change lands in distant code ([[2026-09-30 The Death of the Code Review]]).
+
+## Relationships
+
+- [[Daksh Gupta]]: co-founder.
+- One of the production reviewers in [[Code Review Agents]], next to CodeRabbit, Graphite, Cursor Bugbot and GitHub Copilot ([[2026-09-30 The Death of the Code Review]]).
+
+## Open Questions
+
+- All figures (1% of GitHub PRs, 10% catch-rate gain from model inversion, –25 per PR for a naive reviewer) are Greptile's own statements, without method ([[2026-10-26 How to Build an AI Code Review Agent]]).

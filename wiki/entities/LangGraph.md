@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]"]
-related: ["[[LangChain]]", "[[LangSmith]]", "[[Graph Engineering]]", "[[Orchestration Engineering]]", "[[Memory Engineering]]", "[[Context Engineering]]", "[[Durable Execution]]", "[[Human-in-the-Loop]]", "[[Tool Search]]", "[[Microsoft Agent Framework]]", "[[Google ADK]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-11-30 Graph Engineering Research]]", "[[Loop Engineering]]", "[[Structured Outputs]]"]
+sources: ["[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineer/2026-01-09-spec-driven-development-agentic-coding-at-faang-scale-and-qu]]"]
+related: ["[[LangChain]]", "[[LangSmith]]", "[[Graph Engineering]]", "[[Orchestration Engineering]]", "[[Memory Engineering]]", "[[Context Engineering]]", "[[Durable Execution]]", "[[Human-in-the-Loop]]", "[[Tool Search]]", "[[Microsoft Agent Framework]]", "[[Google ADK]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-11-30 Graph Engineering Research]]", "[[Loop Engineering]]", "[[Structured Outputs]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-frameworks, agent-workflows]
@@ -23,6 +23,7 @@ LangGraph is [[LangChain]]'s graph-based framework and runtime for agents and wo
 - Memory: short-term memory is agent state saved by a checkpointer per thread; long-term memory lives in stores as JSON documents under a namespace and key, with semantic search ([[2026-11-30 LangChain Memory Overview]]).
 - Context-engineering features: a checkpointed scratchpad, LangMem long-term memory, Bigtool semantic tool search, summarize and trim utilities, state schemas, sandboxes (E2B, Pyodide), and supervisor and swarm libraries ([[2025-07-02 LangChain Context Engineering for Agents]]).
 - 1.0 (2025-10-22) keeps the same primitives (state, nodes, edges) and focuses on the runtime: durable state, built-in persistence and a human-in-the-loop pause. LangChain's `create_agent` loop runs on it; named users include Uber, LinkedIn and Klarna ([[2026-11-30 Graph Engineering Research]]).
+- In the [[Kiro]] workshop demo (November 2025), the spec agent implemented session persistence as a custom S3 checkpointer on LangGraph's `BaseCheckpointSaver` interface, threaded by `thread_id`, for an agent deployed to AWS AgentCore ([[2026-01-09 Spec-Driven Development at FAANG Scale]]).
 
 ## Relationships
 

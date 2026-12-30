@@ -4,8 +4,8 @@ created: 2026-12-06
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]"]
-related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[Dex Horthy]]", "[[12-Factor Factories]]", "[[Feedback Loops]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Formal Verification]]", "[[Loop Engineering]]", "[[Software Factory]]", "[[Issue Triage]]", "[[Geoffrey Huntley]]", "[[AI Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-09-26 Fixing the PR Bottleneck]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Agentic Control Loops]]"]
+sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]"]
+related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[Dex Horthy]]", "[[12-Factor Factories]]", "[[Feedback Loops]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Formal Verification]]", "[[Loop Engineering]]", "[[Software Factory]]", "[[Issue Triage]]", "[[Geoffrey Huntley]]", "[[AI Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-09-26 Fixing the PR Bottleneck]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Agentic Control Loops]]", "[[2026-10-18 Stop Telling Agents How]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, agent-verification, agent-loop]
@@ -28,6 +28,7 @@ Forward pressure is what makes work start in a software factory with no person t
 - Means: agentic code review, agentic regression testing, CI/CD checks, unit tests, static scanning, security checks, linters, and formal verification such as Lean checks ([[2026-12-06 12-Factor Factories and the War on Slop]]). See [[Code Review Agents]], [[Deterministic Agent Guardrails]] and [[Formal Verification]].
 - Aim: agents hill-climb to a better outcome without humans, and the quality of what leaves the build step goes up ([[2026-12-06 12-Factor Factories and the War on Slop]]).
 - [[Geoffrey Huntley]] used "backpressure" earlier for the same thing in the Ralph loop: type systems, tests, static analysers and security scanners reject invalid generation, and "the wheel has got to turn fast" ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
+- [[OpenProse]] (October 2026) uses PR-triggered review jobs as "backpressure from the app itself" on its developer agents: dozens of PRs in a few days, some through 14 review rounds ([[2026-10-18 Stop Telling Agents How]]).
 
 ### The interplay
 

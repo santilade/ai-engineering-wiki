@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]"]
-related: ["[[poteto]]", "[[pstack]]", "[[Grok Bot]]", "[[Dune Framework]]", "[[Cursor]]", "[[Cindy Sridharan]]", "[[TLA+]]", "[[Software Factory]]", "[[Trust Ladder]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Organic Architecture]]", "[[Agent Verification]]", "[[Feature Map]]", "[[Formal Verification]]", "[[AI Slop]]", "[[Inner Loop and Outer Loop]]", "[[Dark Factory]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Code Review Agents]]", "[[Sampled Review]]", "[[Progressive Autonomy]]", "[[Context Engineering]]", "[[Factory Metrics]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[Ratchet]]", "[[Helios vs Warp Factories]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Bombadil]]"]
+related: ["[[poteto]]", "[[pstack]]", "[[Grok Bot]]", "[[Dune Framework]]", "[[Cursor]]", "[[Cindy Sridharan]]", "[[TLA+]]", "[[Software Factory]]", "[[Trust Ladder]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Organic Architecture]]", "[[Agent Verification]]", "[[Feature Map]]", "[[Formal Verification]]", "[[AI Slop]]", "[[Inner Loop and Outer Loop]]", "[[Dark Factory]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Code Review Agents]]", "[[Sampled Review]]", "[[Progressive Autonomy]]", "[[Context Engineering]]", "[[Factory Metrics]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[Ratchet]]", "[[Helios vs Warp Factories]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Bombadil]]", "[[Property-Based Testing]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, verification, formal-verification, lint-rules, agent-trust, coding-agents]

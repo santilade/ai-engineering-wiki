@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-06-cooking-with-codex-charlie-guo-gabriel-chua-openai]]"]
-related: ["[[2026-10-06 Cooking with Codex]]", "[[Charlie Guo]]", "[[OpenAI]]", "[[Codex]]", "[[Long-Running Agents]]", "[[Computer Use]]", "[[Self-Improvement Loop]]", "[[Prompt Engineering]]", "[[Issue Triage]]", "[[Jason Liu]]"]
+related: ["[[2026-10-06 Cooking with Codex]]", "[[Charlie Guo]]", "[[OpenAI]]", "[[Codex]]", "[[Long-Running Agents]]", "[[Computer Use]]", "[[Self-Improvement Loop]]", "[[Prompt Engineering]]", "[[Issue Triage]]", "[[Jason Liu]]", "[[2026-10-09 Building on the Codex Harness]]", "[[Codex App Server]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, openai]

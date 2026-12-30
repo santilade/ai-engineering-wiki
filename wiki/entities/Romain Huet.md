@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]"]
-related: ["[[2026-07-09 The Golden Age of AI Engineering]]", "[[OpenAI]]", "[[Codex]]", "[[Responses API]]", "[[Alexander Embiricos]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[OpenCode]]", "[[Agent Verification]]", "[[Dominik Kundel]]", "[[Jason Liu]]"]
+related: ["[[2026-07-09 The Golden Age of AI Engineering]]", "[[OpenAI]]", "[[Codex]]", "[[Responses API]]", "[[Alexander Embiricos]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[OpenCode]]", "[[Agent Verification]]", "[[Dominik Kundel]]", "[[Jason Liu]]", "[[2026-10-09 Building on the Codex Harness]]", "[[Codex App Server]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, openai]

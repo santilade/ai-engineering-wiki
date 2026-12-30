@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]"]
-related: ["[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[WorkOS]]", "[[Case Harness]]", "[[Harness Engineering]]", "[[Agent Skills]]", "[[Agent Verification]]", "[[Bitter Lesson]]", "[[Claude Code]]", "[[Deterministic Agent Guardrails]]", "[[Luke Alvoeiro]]", "[[Pi Coding Agent]]", "[[Retrospective Loop]]", "[[Reward Hacking]]", "[[Skill Evals]]"]
+related: ["[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[WorkOS]]", "[[Case Harness]]", "[[Harness Engineering]]", "[[Agent Skills]]", "[[Agent Verification]]", "[[Bitter Lesson]]", "[[Claude Code]]", "[[Deterministic Agent Guardrails]]", "[[Luke Alvoeiro]]", "[[Pi Coding Agent]]", "[[Retrospective Loop]]", "[[Reward Hacking]]", "[[Skill Evals]]", "[[2026-09-27 No That's Not a Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]

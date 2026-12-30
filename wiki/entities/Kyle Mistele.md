@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]"]
-related: ["[[2026-07-25 Loop Engineering from First Principles]]", "[[HumanLayer]]", "[[Dex Horthy]]", "[[Agentic Control Loops]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Human-in-the-Loop]]"]
+related: ["[[2026-07-25 Loop Engineering from First Principles]]", "[[HumanLayer]]", "[[Dex Horthy]]", "[[Agentic Control Loops]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Human-in-the-Loop]]", "[[2026-05-03 Context Is the New Code]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, loop-engineering]

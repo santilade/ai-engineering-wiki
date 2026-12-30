@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-02-14.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-03-36.jpg]]"]
-related: ["[[2026-07-09 The Golden Age of AI Engineering]]", "[[OpenAI]]", "[[Codex]]", "[[Loop Engineering]]", "[[Orchestration Engineering]]", "[[Inner Loop and Outer Loop]]", "[[Context Compaction]]", "[[Human-in-the-Loop]]", "[[Theory of Constraints]]", "[[Capability Overhang]]", "[[Harness Engineering]]", "[[Software Factory]]", "[[Graph Engineering]]", "[[Hamel Husain]]", "[[Laurie Voss]]", "[[Jason Liu]]", "[[Alexander Embiricos]]", "[[2026-09-30 The Death of the Code Review]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Kyle Mistele]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-02-14.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-03-36.jpg]]", "[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]"]
+related: ["[[2026-07-09 The Golden Age of AI Engineering]]", "[[OpenAI]]", "[[Codex]]", "[[Loop Engineering]]", "[[Orchestration Engineering]]", "[[Inner Loop and Outer Loop]]", "[[Context Compaction]]", "[[Human-in-the-Loop]]", "[[Theory of Constraints]]", "[[Capability Overhang]]", "[[Harness Engineering]]", "[[Software Factory]]", "[[Graph Engineering]]", "[[Hamel Husain]]", "[[Laurie Voss]]", "[[Jason Liu]]", "[[Alexander Embiricos]]", "[[2026-09-30 The Death of the Code Review]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Kyle Mistele]]", "[[2026-04-17 State of the Claw]]", "[[OpenClaw]]", "[[Lethal Trifecta]]", "[[Dark Factory]]", "[[Taste]]", "[[Offline Memory Consolidation]]", "[[Prompt Injection]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, openai, agent-loops]
@@ -15,6 +15,14 @@ aliases: [steipete, Clawfather, The Clawfather]
 Peter Steinberger (steipete) created OpenClaw, an open-source personal-assistant agent, and is now a Member of Technical Staff at [[OpenAI]] (name card: "Clawfather, OpenClaw & Member of Technical Staff, OpenAI"). His line "you should be designing loops that prompt your agents" is a starting point for [[Loop Engineering]], and in July 2026 he described managing a long-running manager agent instead of many terminals ([[2026-07-09 The Golden Age of AI Engineering]]).
 
 ## Details
+
+### State of the Claw (April 2026)
+
+- At AI Engineer Europe (posted 17 Apr 2026) he gave a five-month update on [[OpenClaw]]: about 30,000 commits and nearly 2,000 contributors, 1,142 security advisories in 69 days (87% of "critical" ones rejected), a strict documented trust model, and an independent OpenClaw Foundation so the project "cannot be under one company" even though he joined [[OpenAI]] ([[2026-04-17 State of the Claw]]).
+- On security: "If you build a permission system, finish it"; the real risk is the [[Lethal Trifecta]], which is "not anything special to OpenClaw" ([[2026-04-17 State of the Claw]]).
+- Workflow then: from almost 10 parallel sessions down to five or six windows as models got faster; parallel work is "basically a workaround" until tokens are faster ([[2026-04-17 State of the Claw]]).
+- Against the [[Dark Factory]]: it assumes you know everything you want up front, "the waterfall model again"; good software comes from building in steps and changing your mind, and "the bottleneck is still [thinking] and like having taste" ([[2026-04-17 State of the Claw]]). See [[Taste]].
+- Skills he wants engineers to build: taste, system design and saying no, "because even the wildest idea is just a prompt away" ([[2026-04-17 State of the Claw]]).
 
 ### Loops over prompts
 
@@ -36,6 +44,7 @@ Peter Steinberger (steipete) created OpenClaw, an open-source personal-assistant
 - Works at [[OpenAI]]; introduced by [[Alexander Embiricos]] and [[Romain Huet]] as having "pushed us to be more AGI pilled" ([[2026-07-09 The Golden Age of AI Engineering]]). Uses [[Codex]] threads, automations and compaction for his manager loop.
 - Inference: his manager thread is close to [[Jason Liu]]'s pinned Chief of Staff and monitor threads ([[2026-07-24 Setting Yourself Up for Success]]).
 - OpenClaw appears across the wiki as an always-on agent people run on Mac minis or VPSs ([[2026-07-13 From Fork to Fleet]]) and as a coding agent with all three legs of the [[Lethal Trifecta]] ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
+- Created [[OpenClaw]] and is setting up its foundation; part of his OpenAI role is helping OpenAI avoid mistakes OpenClaw already made ([[2026-04-17 State of the Claw]]).
 
 ## Open Questions
 
@@ -45,3 +54,5 @@ Peter Steinberger (steipete) created OpenClaw, an open-source personal-assistant
 - Does the OpenClaw loop setup work? Mistele says "it's not clear how well this works yet": OpenClaw "notoriously has stability issues" (slide: an openclaw/openclaw "Install Confidence 0–10" history that falls to 0.5 before recovering to 10.0) and the approach is "really expensive" without a lab's token budget ([[2026-07-25 Loop Engineering from First Principles]]). The slide does not say who computes the score.
 
 ![[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-03-36.jpg]]
+- Stability, from his side: in April 2026 he said many releases broke over the previous two or three months because security advisories consumed him ([[2026-04-17 State of the Claw]]), which supports Mistele's July remark.
+- Parallel sessions: in April 2026 he ran five or six windows and called parallel work a workaround until models are faster ([[2026-04-17 State of the Claw]]); in July 2026 he described moving from 10+ terminals to a single manager agent ([[2026-07-09 The Golden Age of AI Engineering]]). Inference: two stages of the same move away from hand-scheduling many sessions.

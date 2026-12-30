@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]"]
-related: ["[[Orca]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-11-30 Orca Repo]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]"]
+related: ["[[Orca]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-11-30 Orca Repo]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[OpenClaw]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents]

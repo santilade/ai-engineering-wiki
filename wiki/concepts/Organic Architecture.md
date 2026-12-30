@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[Gardening Loops]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Trust Ladder]]", "[[AI Slop]]", "[[Dune Framework]]", "[[poteto]]", "[[pstack]]", "[[Grok Bot]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Context Engineering]]"]
+sources: ["[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-09-11-building-ambitious-software-jonathan-kelley-dioxus-labs-cogn]]"]
+related: ["[[Gardening Loops]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Trust Ladder]]", "[[AI Slop]]", "[[Dune Framework]]", "[[poteto]]", "[[pstack]]", "[[Grok Bot]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Context Engineering]]", "[[2026-09-11 Building Ambitious Software]]", "[[Dioxus]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, architecture]
@@ -28,6 +28,7 @@ aliases: [Codebase as a Garden]
 - React's `useEffect` is banned in product code and allowed only inside some Dune APIs, so the problem is "categorically eliminated" from review ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
 - Imperative timers used as quick fixes in Cursor spread because agents wrote comments justifying each one; Grok Bot banned "99% of comments" ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
 - [[pstack]] `/correct`: "Delete old ways and dead code an agent would copy" ([[2026-11-26 pstack Repository Snapshot]]).
+- Jonathan Kelley ([[Dioxus]], July 2026): "if the substrate on which your coding agents code lands is bad, their contributions will be bad as well"; agents are not afraid to start a huge refactor or redesign when a feature does not fit, "they'll typically just ship", and "just like human engineers can write spaghetti code, so can the agents, but now just faster". Most of his team's time now goes to architecture and how the system will evolve ([[2026-09-11 Building Ambitious Software]]).
 
 ## Related Ideas
 
@@ -35,3 +36,7 @@ aliases: [Codebase as a Garden]
 - [[Encode Lessons in Structure]] and [[Deterministic Agent Guardrails]]: the foundations are lessons turned into lint, types and architecture.
 - [[Trust Ladder]]: architecture and code are its widest layer.
 - [[AI Slop]]: what spreads when the codebase holds bad examples.
+
+## Open Questions
+
+- Comments: [[Grok Bot]] banned "99% of comments" because agents used them to justify workarounds ([[2026-11-30 poteto Talk Turning Slop Into Gold]]), while [[Dioxus]] has agents keep doc comments in sync with the code and every API documented with an example ([[2026-09-11 Building Ambitious Software]]). Inference: public API docs and inline justifications are different kinds of comment, so this is probably not a conflict.

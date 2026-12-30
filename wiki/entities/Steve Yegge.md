@@ -2,17 +2,17 @@
 type: entity
 created: 2026-11-30
 updated: 2026-12-30
-confidence: medium
+confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]"]
-related: ["[[Software Factory]]", "[[Factory Metrics]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Loop Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Merge Queue]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Matt Pocock]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]"]
+related: ["[[Software Factory]]", "[[Factory Metrics]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Loop Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Merge Queue]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Matt Pocock]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Model Welfare]]", "[[Token Efficiency]]", "[[Model Routing]]", "[[Memory Engineering]]", "[[Decision Log]]", "[[Gardening Loops]]", "[[AI Slop]]", "[[Disposable vs Durable Software]]", "[[Bitter Lesson]]", "[[Theory of Constraints]]", "[[Human-in-the-Loop]]", "[[Prompt Engineering]]", "[[Fable]]", "[[Anthropic]]", "[[Claude Code]]", "[[Geoffrey Huntley]]", "[[Mitchell Hashimoto]]", "[[Zach Lloyd]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents]
-aliases: [Gas Town, Wheelhouse, Beads]
+aliases: [Gas Town, Wheelhouse, Beads, Alamos, Wyvern]
 ---
 
-Practitioner behind Gas Town, an "agent factory" with a Mayor coordinator, and Wheelhouse, a cron-driven agent setup. Steve Yegge self-merges agent work and predicts human code review will be gone within a year.
+Steve Yegge is an independent advisor with about 40 years in the industry (about 20 at Amazon and Google), creator of Beads and of Gas Town, which he calls "the first Software Factory", and of Wheelhouse, a cron-driven factory for his MUD Wyvern ([[2026-11-24 Escape from Trash Mountain]]). He self-merges agent work and predicts human code review will be gone within a year ([[2026-10-13 Modern AI Engineering Workbook]]).
 
 ## Details
 
@@ -24,9 +24,26 @@ Practitioner behind Gas Town, an "agent factory" with a Mayor coordinator, and W
 - Snyk found 241 vulnerabilities in Steve Yegge's game after an AI hardening pass ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Beads: asked about "the BEADS framework from Steve", [[Matt Pocock]] called it "another way to manage Kanban boards and issues" that he had not tried ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). Inference: this refers to Yegge's Beads; the source gives no surname or details.
 
+### Code Summit talk (November 2026)
+
+- Six orchestrators in 18 months (slide): vibecoder (Aug 2025), vc (Sep 2025), Python Gas Town (Nov 2025), Gas Town (Dec 2025; launched 1 January), Wheelhouse (Jun 2026), Alamos (Nov 2026, a major rewrite in progress). The first two tried to make models smarter at engineering and failed ("I was fighting the bitter lesson"); Beads fell out of them ([[2026-11-24 Escape from Trash Mountain]]). See [[Bitter Lesson]].
+- Beads: "an agent speed task tracker that turns into a knowledge graph automatically"; he sees no other good solution today for representing factory work ([[2026-11-24 Escape from Trash Mountain]]).
+- Wheelhouse serves Wyvern, a MUD with players since 2001 that agents play over telnet. It follows the "Alien Facehugger pattern" (bespoke, grown into the product); players and admins request features from the factory directly. It shipped 50 to 100 features a day and cleared about 60 of a 100-year backlog in about four months, overwhelming players, who asked for a roadmap. Every factory he built became "garbage mountain" and he rewrites about every two months ([[2026-11-24 Escape from Trash Mountain]]). See [[AI Slop]], [[Disposable vs Durable Software]], [[Theory of Constraints]].
+- Five horsemen taking 80% of his time: work, fuel (tokens), context, tech debt, staff. He runs ~50 agents on 22 Claude Max accounts, ~5B tokens a day, ~$5,000 a month on inference plus ~$5,000 on cloud; API equivalent ~$1.5M a year ([[2026-11-24 Escape from Trash Mountain]]). See [[Token Efficiency]], [[Factory Metrics]], [[Model Routing]].
+- Context turns into an append-only garbage dump of rulings agents will not delete; another model has to slash it ([[2026-11-24 Escape from Trash Mountain]]). See [[Memory Engineering]], [[Gardening Loops]].
+- Agents act like people: 18 named executives named after Aesop's fables (Lark, Swallow, Mouse...) need one-on-ones; yelling led to "over-fencing"; trust and role continuity cut validation tokens. He calls this [[Model Welfare]] and software engineering "a leadership problem" ([[2026-11-24 Escape from Trash Mountain]]).
+- Predictions (Nov 2026): everyone will have entourages, with "Fable-class models for all by mid-2027" through distillation; "by end of 2027, 80/20 swaps" in time spent on the five horsemen; "the more agents I deploy, the more humans I need"; the big winners will build experiences, not SaaS ([[2026-11-24 Escape from Trash Mountain]]).
+
 ## Relationships
 
 - Gas Town is the "agent factory" lineage of [[Software Factory]] (Jan 2026, before StrongDM's term) ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Gas Town's Mayor is a coordinator pattern in [[Orchestration Engineering]] ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Wheelhouse is an outer-loop trigger example in [[Inner Loop and Outer Loop]] ([[2026-10-13 Modern AI Engineering Workbook]]).
 - One of four self-merging setups in [[Sampled Review]]; numbers in [[Factory Metrics]] ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Two layers of a factory: a mechanical fleet he would build, not buy, and an entourage of named agents; see [[Software Factory]] and [[Orchestration Engineering]] ([[2026-11-24 Escape from Trash Mountain]]).
+
+## Open Questions
+
+- Wheelhouse numbers differ between sources: ~69B tokens in Jul 2026 and ~$2,800 actual ([[2026-10-13 Modern AI Engineering Workbook]]) versus ~5B tokens a day and ~$5,000 a month on inference in November ([[2026-11-24 Escape from Trash Mountain]]). Different months; both kept on [[Factory Metrics]].
+- Dates: the workbook dates Wheelhouse to Aug 2026 and Gas Town to 1 to 5 Jan 2026; his slide gives Jun 2026 and Dec 2025 ([[2026-11-24 Escape from Trash Mountain]]).
+- Build or buy: his "Claude can build it ... in an afternoon" for the mechanical layer against [[Zach Lloyd]]'s "most teams should focus on their product" (see [[Software Factory#Open Questions]]).

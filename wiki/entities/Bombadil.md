@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/software-factories/poteto/transcript.txt]]"]
-related: ["[[Agent Verification]]", "[[Formal Verification]]", "[[Grok Bot]]", "[[poteto]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]"]
+related: ["[[Agent Verification]]", "[[Formal Verification]]", "[[Grok Bot]]", "[[poteto]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Property-Based Testing]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, verification, testing]

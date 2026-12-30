@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]"]
-related: ["[[Andrej Karpathy]]", "[[Retrieval-Augmented Generation]]", "[[Obsidian]]", "[[qmd]]", "[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[Agent Instruction Files]]", "[[Context Engineering]]", "[[Progressive Disclosure]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]"]
+sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]", "[[raw/software-factories/ai-engineer/2026-10-26-how-to-build-an-ai-code-review-agent-daksh-gupta-greptile]]"]
+related: ["[[Andrej Karpathy]]", "[[Retrieval-Augmented Generation]]", "[[Obsidian]]", "[[qmd]]", "[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[Agent Instruction Files]]", "[[Context Engineering]]", "[[Progressive Disclosure]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[2026-04-17 State of the Claw]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[Greptile]]"]
 supersedes: []
 superseded_by: []
 tags: [llm-wiki, knowledge-management, llm, software-factories]
@@ -51,6 +51,9 @@ A pattern from [[Andrej Karpathy]] in which an LLM agent builds and maintains a 
 - Failure modes from the same research: several agents writing to one page lose facts (one writer per page fixed this), and one wiki grew to 1.77x its source corpus with unlinked pages ([[2026-11-30 Memory Engineering Research]]).
 - Inference: this vault follows the pattern (a CLAUDE.md schema, `raw/`, `wiki/`, `index.md`, `log.md`).
 - Inference: [[Jason Liu]]'s personal monorepo is a close cousin: an agent maintains project and people pages from email, Slack and meetings, the vault is a git repo reviewed by diff, and he keeps [[Obsidian]] for viewing; he mentions an optional automation to "garden" the vault ([[2026-07-24 Setting Yourself Up for Success]]).
+
+- [[OpenClaw]] (April 2026) lets users add a wiki as a memory plugin; asked about Karpathy's idea, [[Peter Steinberger]] said "wiki is more memory but like everything kind of blends a little bit together" ([[2026-04-17 State of the Claw]]).
+- A living wiki for agents in production ([[Greptile]], October 2026): periodic crawls of the codebase, reverts and incidents, telemetry, docs and tickets feed a wiki that is "a sort of world model of how your company works", which the code review agent reads instead of each source; Gupta says it makes code search precise ([[2026-10-26 How to Build an AI Code Review Agent]]).
 
 ## Related Ideas
 

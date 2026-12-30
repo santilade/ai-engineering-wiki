@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: low
 status: current
-sources: ["[[raw/software-factories/jev]]"]
-related: ["[[Diego Almeida]]", "[[Assistance vs Automation]]", "[[Doing the Right Task]]", "[[Smart Software]]", "[[Semantic Dependent Typing]]", "[[AI Slop]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]"]
+sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]"]
+related: ["[[Diego Almeida]]", "[[Assistance vs Automation]]", "[[Doing the Right Task]]", "[[Smart Software]]", "[[Semantic Dependent Typing]]", "[[AI Slop]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-18 Stop Telling Agents How]]", "[[OpenProse]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, reliability, automation]
@@ -22,6 +22,7 @@ TypeSafe AI is the AI company whose logo is on the slides of the talk "I Love Yo
 - The team says it rethinks AI from first principles for "machine native AI" instead of RLHF-trained assistance ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]). See [[Assistance vs Automation]].
 - The company has raised money and wants to fund "software research" ideas, such as [[Semantic Dependent Typing]], where a "Jev-like" model could run inside a lint checker; it lacks operations help ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
 - A "stop Gen AI" baseball bat prop appears; stopping slop is a theme of the talk ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]). See [[AI Slop]].
+- [[OpenProse]] (October 2026) plans to use Jev, which it calls a "general class decision model" or "system one" model, as a fast, cheap verifier that checks a job's real-world state against its contract, as a router for incoming GitHub events, and as a "semantic memoizer" that decides when upstream state changed; not yet built in ([[2026-10-18 Stop Telling Agents How]]).
 
 ## Relationships
 
@@ -31,3 +32,4 @@ TypeSafe AI is the AI company whose logo is on the slides of the talk "I Love Yo
 
 - "Jev" may be a transcription error for the real product name ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
 - The talk gives no numbers or method for the reliability claim ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
+- Spelling: the OpenProse workshop's auto-captions also hear "Jev" (alongside "Jeff") for the same model ([[2026-10-18 Stop Telling Agents How]]). Two independent auto-caption hearings make "Jev" more likely, but no slide shows the name.

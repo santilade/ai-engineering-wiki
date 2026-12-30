@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]"]
-related: ["[[poteto]]", "[[Agent Verification]]", "[[Formal Verification]]", "[[Validation Engineering]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]"]
+related: ["[[poteto]]", "[[Agent Verification]]", "[[Formal Verification]]", "[[Validation Engineering]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Property-Based Testing]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, verification, testing]

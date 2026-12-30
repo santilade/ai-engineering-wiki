@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-03-24.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-05-28.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]"]
-related: ["[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[Model Context Protocol]]", "[[Model Routing]]", "[[Prompt Caching]]", "[[Deterministic Agent Guardrails]]", "[[Lethal Trifecta]]", "[[Coder]]", "[[Michael Patterson]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Shadow AI]]", "[[Factory Metrics]]", "[[Token Efficiency]]", "[[Software Factory]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-03-24.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-05-28.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]"]
+related: ["[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[Model Context Protocol]]", "[[Model Routing]]", "[[Prompt Caching]]", "[[Deterministic Agent Guardrails]]", "[[Lethal Trifecta]]", "[[Coder]]", "[[Michael Patterson]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Shadow AI]]", "[[Factory Metrics]]", "[[Token Efficiency]]", "[[Software Factory]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[WorkOS]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-infrastructure, agent-security, enterprise]
@@ -36,11 +36,13 @@ A model gateway is a single internal endpoint that every model call in an organi
 - Because every call passes through one place, the gateway is also where the token cost of tools is cut: Omni MCP, CLI projection and a code mode skill gave more than 40% fleet-wide savings ([[2026-08-21 Building Blocks for Uber's Software Factory]]). See [[Model Context Protocol#Context cost and fixes]], [[Code Mode]].
 
 ![[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-05-28.jpg]]
+- [[WorkOS]]'s MCP gateway, the "context engine" (July 2026): besides connecting internal systems it builds system prompts and tool descriptions on how and when to use each tool, for example which Snowflake semantic tables hold product utilization or customer conversations and when to query them. Cooke calls an internal MCP gateway the investment to make first for a factory; it is now used from Slack and by other internal tools, not only the coding agent ([[2026-09-27 No That's Not a Software Factory]]).
 
 ## Examples
 
 - Uber: 800+ active projects, 100M+ model requests a day through the model gateway; 1,000+ MCP tools behind the MCP gateway ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
 - Coder: the model proxy is one of three guardrails, with cloud development environments and an agent firewall; no measurements of how well it strips injections are given ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
+- WorkOS: one MCP gateway serves TARS, Devin, local Claude Code and Slack users; no request or tool counts are given ([[2026-09-27 No That's Not a Software Factory]]).
 
 ## Related Ideas
 
@@ -54,3 +56,4 @@ A model gateway is a single internal endpoint that every model call in an organi
 
 - Neither source reports how often redaction or the guard models miss, or how the 100 ms budget is split across middlewares.
 - How a gateway interacts with prompt caching at the provider (a cache in the gateway versus provider-side caching) is not discussed.
+- What the MCP gateway is for: Uber stresses auth, discovery and token savings (40%+) ([[2026-08-21 Building Blocks for Uber's Software Factory]]); WorkOS stresses tool descriptions as context and reuse outside coding ([[2026-09-27 No That's Not a Software Factory]]). Inference: both are compatible roles of the same layer.

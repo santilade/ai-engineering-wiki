@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen]]"]
-related: ["[[2026-08-28 From AI-Assisted to AI-Native]]", "[[Kiro]]", "[[Frontier Development]]", "[[Factory Metrics]]", "[[Theory of Constraints]]"]
+related: ["[[2026-08-28 From AI-Assisted to AI-Native]]", "[[Kiro]]", "[[Frontier Development]]", "[[Factory Metrics]]", "[[Theory of Constraints]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]
@@ -27,3 +27,4 @@ Clare Liguori is a senior principal engineer at Amazon Web Services who works mo
 
 - Works on [[Kiro]] at AWS ([[2026-08-28 From AI-Assisted to AI-Native]]).
 - Her pilot numbers are listed in [[Factory Metrics]] ([[2026-08-28 From AI-Assisted to AI-Native]]).
+- An earlier AWS source on Kiro is Al Harris's November 2025 workshop on how its specs work ([[2026-01-09 Spec-Driven Development at FAANG Scale]]).

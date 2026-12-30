@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-00-34.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-11-08.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-17-14.jpg]]"]
-related: ["[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Software Factory]]", "[[Factory Metrics]]", "[[Model Gateway]]", "[[Model Context Protocol]]", "[[Context Graphs]]", "[[Agent Skills]]", "[[Agent Sandboxing]]", "[[Inner Loop and Outer Loop]]", "[[Code Review Agents]]", "[[Gardening Loops]]", "[[Theory of Constraints]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Shopify River]]", "[[Zach Lloyd]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[Merge Queue]]"]
+related: ["[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Software Factory]]", "[[Factory Metrics]]", "[[Model Gateway]]", "[[Model Context Protocol]]", "[[Context Graphs]]", "[[Agent Skills]]", "[[Agent Sandboxing]]", "[[Inner Loop and Outer Loop]]", "[[Code Review Agents]]", "[[Gardening Loops]]", "[[Theory of Constraints]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Shopify River]]", "[[Zach Lloyd]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[Merge Queue]]", "[[2026-09-27 No That's Not a Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, enterprise, uber]

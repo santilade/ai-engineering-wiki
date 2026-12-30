@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]"]
-related: ["[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[OpenCode]]", "[[Hermes Agent]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Agent Skills]]", "[[Progressive Disclosure]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Agent Verification]]", "[[Test-Driven Development]]", "[[Inner Loop and Outer Loop]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[2026-11-30 Orca Repo]]", "[[Context Engineering]]", "[[Human-in-the-Loop]]", "[[Ratchet]]", "[[Helios vs Warp Factories]]", "[[Skill Libraries Compared]]", "[[Computer Use]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Conductor]]"]
+related: ["[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[OpenCode]]", "[[Hermes Agent]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Agent Skills]]", "[[Progressive Disclosure]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Agent Verification]]", "[[Test-Driven Development]]", "[[Inner Loop and Outer Loop]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[2026-11-30 Orca Repo]]", "[[Context Engineering]]", "[[Human-in-the-Loop]]", "[[Ratchet]]", "[[Helios vs Warp Factories]]", "[[Skill Libraries Compared]]", "[[Computer Use]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Conductor]]", "[[OpenClaw]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, worktrees, multi-agent]

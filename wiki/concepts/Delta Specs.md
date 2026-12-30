@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]"]
-related: ["[[Spec-Driven Development]]", "[[OpenSpec]]", "[[Addy Osmani Agent Skills]]", "[[Architecture Decision Records]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[Spec Frameworks Compared]]"]
+sources: ["[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineer/2026-01-09-spec-driven-development-agentic-coding-at-faang-scale-and-qu]]"]
+related: ["[[Spec-Driven Development]]", "[[OpenSpec]]", "[[Addy Osmani Agent Skills]]", "[[Architecture Decision Records]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[Spec Frameworks Compared]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Kiro]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, spec-driven-development]
@@ -27,6 +27,7 @@ Specs written as a diff against current behavior (added, modified, removed, rena
 
 - OpenSpec: delta specs live under `openspec/changes/<name>/specs/` and merge into `openspec/specs/` on archive ([[2026-11-29 OpenSpec Repo]]).
 - agent-skills: `SPEC-<change>.md` with Current Behavior, New Behavior and Success Criteria (including what must not change), merged after release; "The original spec always describes the current system; delta specs describe transitions" ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- [[Kiro]] (November 2025) amends the existing spec of a feature when a change touches it, so the reviewer sees "just a diff of requirements"; in the demo it found the chat-ui-telemetry spec and added requirements to it. Kiro keeps no separate delta file; the spec itself changes ([[2026-01-09 Spec-Driven Development at FAANG Scale]]).
 
 ## Related Ideas
 

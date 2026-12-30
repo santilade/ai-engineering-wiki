@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-09-56.jpg]]"]
-related: ["[[Ontology Engineering]]", "[[Memory Engineering]]", "[[Decision Log]]", "[[poteto]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Architecture Decision Records]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Patrick Debois]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[Token Efficiency]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-09-56.jpg]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]"]
+related: ["[[Ontology Engineering]]", "[[Memory Engineering]]", "[[Decision Log]]", "[[poteto]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Architecture Decision Records]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Patrick Debois]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[Token Efficiency]]", "[[2026-05-03 Context Is the New Code]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ontology, memory, knowledge-graphs]
@@ -28,6 +28,8 @@ A context graph is a proposed "system of record for decisions": agents in a work
 - Uber's example question "What % of Mobility trips in India use Cash?": both runs answered correctly; with the graph 44 s, $0.38 and 8 tool calls, without it 627 s, $2.75 and 94 tool calls (93 of them bash calls exploring) ([[2026-08-21 Building Blocks for Uber's Software Factory]]). See [[Token Efficiency]].
 
 ![[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-09-56.jpg]]
+
+- Agent logs as decision traces ([[Patrick Debois]], May 2026): his slide on the Agent Trace Spec (v0.1.0 RFC, January 2026, backed by Cursor, Cognition, Cloudflare, Vercel, git-ai, opencode, Jules and Amp) quotes Foundation Capital's context-graphs definition, "not just what happened, but why"; Entire indexes agent sessions alongside commits. He uses such logs to find context agents were missing ([[2026-05-03 Context Is the New Code]]).
 
 ## Related Ideas
 

@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-04
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/jev]]"]
-related: ["[[Diego Almeida]]", "[[TypeSafe AI]]", "[[Assistance vs Automation]]", "[[Semantic Dependent Typing]]", "[[Smart Software]]", "[[Doing the Right Task]]", "[[Claude Code]]", "[[Ontology Engineering]]", "[[AI Slop]]", "[[Factory Benchmarks]]", "[[Agent Benchmarks]]", "[[Orchestration Engineering]]", "[[Human-in-the-Loop]]", "[[Helios vs Warp Factories]]", "[[Bitter Lesson]]"]
+related: ["[[Diego Almeida]]", "[[TypeSafe AI]]", "[[Assistance vs Automation]]", "[[Semantic Dependent Typing]]", "[[Smart Software]]", "[[Doing the Right Task]]", "[[Claude Code]]", "[[Ontology Engineering]]", "[[AI Slop]]", "[[Factory Benchmarks]]", "[[Agent Benchmarks]]", "[[Orchestration Engineering]]", "[[Human-in-the-Loop]]", "[[Helios vs Warp Factories]]", "[[Bitter Lesson]]", "[[2026-10-18 Stop Telling Agents How]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, talk, llm-reliability, automation, rlhf]

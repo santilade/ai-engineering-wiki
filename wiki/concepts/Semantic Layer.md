@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-36-20.jpg]]"]
-related: ["[[Ontology Engineering]]", "[[Context Engineering]]", "[[Validation Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Domain-Driven Design]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Ignacio Martinez]]", "[[Memory Engineering]]", "[[Harness Engineering]]", "[[Oracle]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-36-20.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]"]
+related: ["[[Ontology Engineering]]", "[[Context Engineering]]", "[[Validation Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Domain-Driven Design]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Ignacio Martinez]]", "[[Memory Engineering]]", "[[Harness Engineering]]", "[[Oracle]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[WorkOS]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ontology, data, text-to-sql]
@@ -31,6 +31,7 @@ A semantic layer is a modeled layer of datasets, keys, relationships, fields and
 - data.world benchmark (Sequeda et al., November 2023, vendor-run): GPT-4 zero-shot over an insurance SQL schema answered 16.7% of 43 questions; with a knowledge-graph representation, 54.2% ([[2026-11-30 Ontology Engineering Research]]).
 - dbt Labs rerun (April 2026, 11 questions × 20 runs): on the modeled project, text-to-SQL 90.0% (Claude Sonnet 4.6) and 84.1% (GPT-5.3 Codex) vs semantic layer 98.2% and 100.0%. On the original schema, text-to-SQL rose from 32.7% (2023) to 64.5% (2026) and the semantic layer from 60.5% to 72.7%. Questions with too many entity hops scored 0% until three LLM-generated models were added. Vendor-run, small sample ([[2026-11-30 Ontology Engineering Research]]).
 - Independent paired benchmark (Rumiantsau and Fokeev, April 2026): 100 Contoso Retail questions on three models; schema only 45.5-50.5%, schema plus a 4 KB semantic document 67.7-68.7%; gain 17-23 points, p < 0.01 ([[2026-11-30 Ontology Engineering Research]]).
+- [[WorkOS]] (July 2026): semantic tables in Snowflake describe product utilization and customer conversations, and the MCP gateway's tool descriptions tell the agent which table holds what and to write queries against them; no accuracy numbers are given ([[2026-09-27 No That's Not a Software Factory]]).
 
 ## Related Ideas
 
