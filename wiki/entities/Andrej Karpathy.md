@@ -4,11 +4,11 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/web/karpathy-context-engineering-post]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]", "[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]"]
-related: ["[[2026-09-30 The Death of the Code Review]]", "[[LLM Wiki]]", "[[Context Engineering]]", "[[Prompt Engineering]]", "[[Loop Engineering]]", "[[Dark Factory]]", "[[Software Factory]]", "[[Philipp Schmid]]", "[[Matt Pocock]]", "[[poteto]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2025-06-25 Karpathy Context Engineering Post]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Harness Engineering Research]]", "[[Retrieval-Augmented Generation]]", "[[2026-04-17 State of the Claw]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[Automatic Prompt Optimization]]"]
+sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/web/karpathy-context-engineering-post]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]", "[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]"]
+related: ["[[2026-09-30 The Death of the Code Review]]", "[[LLM Wiki]]", "[[Context Engineering]]", "[[Prompt Engineering]]", "[[Loop Engineering]]", "[[Dark Factory]]", "[[Software Factory]]", "[[Philipp Schmid]]", "[[Matt Pocock]]", "[[poteto]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2025-06-25 Karpathy Context Engineering Post]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Harness Engineering Research]]", "[[Retrieval-Augmented Generation]]", "[[2026-04-17 State of the Claw]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[Automatic Prompt Optimization]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-05-04 Training an LLM From Scratch Locally]]", "[[Pretraining]]", "[[Angelos Perivolaropoulos]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Daniel Han]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, llm-wiki, ai-engineering, llm-agents]
+tags: [software-factories, llm-wiki, ai-engineering, llm-agents, self-hosting]
 aliases: [Karpathy]
 ---
 
@@ -43,6 +43,12 @@ AI researcher who wrote the "LLM Wiki" idea file and helped popularize "context 
 ### Autoresearch
 
 - Anthropic's hill-climb skill for Claude Code is described as "taking ... Andrej Karpathy's [autoresearch] and sort of baking it into a skill that everybody can use" to iteratively improve prompts ([[2026-10-16 Why One AI Agent Isn't Enough]]). See [[Automatic Prompt Optimization]].
+
+### nanoGPT and training from scratch
+
+- His nanoGPT, a few hundred lines of PyTorch that reproduce GPT-2 (124M params), is the blueprint of [[Angelos Perivolaropoulos]]'s llm-from-scratch workshop, which shrinks it to a ~10M model that trains on a laptop. The workshop's reading list adds his microgpt (a GPT in 200 lines of pure Python), the build-nanogpt video lecture (4 hours, GPT-2 from an empty file) and nanochat (a full ChatGPT-clone training pipeline) ([[2026-05-04 Training an LLM From Scratch Locally]]). See [[Pretraining]].
+
+- RL quote: on the Dwarkesh Podcast Karpathy called reinforcement learning "sucking supervision bits through a straw", quoted on a slide by [[Daniel Han]] (July 2026) ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]). See [[Post-Training#Outcome versus process rewards]].
 
 ## Relationships
 

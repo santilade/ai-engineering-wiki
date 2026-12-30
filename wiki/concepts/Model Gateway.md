@@ -4,11 +4,11 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-03-24.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-05-28.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]"]
-related: ["[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[Model Context Protocol]]", "[[Model Routing]]", "[[Prompt Caching]]", "[[Deterministic Agent Guardrails]]", "[[Lethal Trifecta]]", "[[Coder]]", "[[Michael Patterson]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Shadow AI]]", "[[Factory Metrics]]", "[[Token Efficiency]]", "[[Software Factory]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[WorkOS]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-03-24.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-05-28.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]", "[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]"]
+related: ["[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[Model Context Protocol]]", "[[Model Routing]]", "[[Prompt Caching]]", "[[Deterministic Agent Guardrails]]", "[[Lethal Trifecta]]", "[[Coder]]", "[[Michael Patterson]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Shadow AI]]", "[[Factory Metrics]]", "[[Token Efficiency]]", "[[Software Factory]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[WorkOS]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[Self-Hosted Inference]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, agent-infrastructure, agent-security, enterprise]
+tags: [software-factories, agent-infrastructure, agent-security, enterprise, self-hosting]
 aliases: [AI Gateway, LLM Gateway, Model Proxy, MCP Gateway, LLM Proxy]
 ---
 
@@ -43,6 +43,8 @@ A model gateway is a single internal endpoint that every model call in an organi
 - Uber: 800+ active projects, 100M+ model requests a day through the model gateway; 1,000+ MCP tools behind the MCP gateway ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
 - Coder: the model proxy is one of three guardrails, with cloud development environments and an agent firewall; no measurements of how well it strips injections are given ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
 - WorkOS: one MCP gateway serves TARS, Devin, local Claude Code and Slack users; no request or tool counts are given ([[2026-09-27 No That's Not a Software Factory]]).
+- [[Revolut]]: its self-hosted GLM endpoints are exposed as an OpenAI-compatible API with the [[Responses API]], so OpenCode, Claude Code, Codex and the Codex app use them unchanged, with a local router for image tasks and OpenTelemetry logs for audits; the talk does not name a gateway product ([[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]). See [[Self-Hosted Inference]].
+
 
 ## Related Ideas
 

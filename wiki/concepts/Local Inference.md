@@ -1,0 +1,120 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-05-28.jpg]]", "[[raw/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-01-36.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-13-36.jpg]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]", "[[raw/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor/00-18-12.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor/00-44-32.jpg]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]"]
+related: ["[[2026-04-29 Training Frontier Small Models]]", "[[Small Language Models]]", "[[Self-Hosted Inference]]", "[[Quantization]]", "[[Liquid AI]]", "[[Open-Weight Models]]", "[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[LiteRT-LM]]", "[[FunctionGemma]]", "[[Google AI Edge Gallery]]", "[[Cormac Brick]]", "[[Gemini]]", "[[Fine-Tuning]]", "[[Agent Skills]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]", "[[EXO Labs]]", "[[Model Routing]]", "[[Continual Learning]]", "[[Harness Engineering]]", "[[2026-05-04 Training an LLM From Scratch Locally]]", "[[Pretraining]]", "[[Gemma]]", "[[2026-04-27 Gemma 4 Deep Dive]]", "[[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Unsloth]]"]
+supersedes: []
+superseded_by: []
+tags: [self-hosting, on-device, inference]
+aliases: [On-Device Inference, Edge Inference, Local Models, On-Device AI, Edge AI]
+---
+
+Running a model on the user's own device (phone, laptop, car, workstation) rather than on a server. It trades model size for no network dependency, low latency and data that never leaves the device ([[2026-04-29 Training Frontier Small Models]]). Server-side self-hosting is on [[Self-Hosted Inference]]. A July 2026 panel stretches "local" to any hardware you control end to end, including desk-side machines such as [[NVIDIA]]'s DGX Spark and DGX Station, on-premises servers, colocated or rented clusters ([[2026-07-11 State of the Union Why Local Why Now]]); this page keeps the device and desk end and leaves server fleets to Self-Hosted Inference.
+
+## Why local
+
+- No reliable connection (in-car deployment), latency-sensitive workloads ("small models running locally are always going to be better"), and privacy in regulated settings such as finance or health care ([[2026-04-29 Training Frontier Small Models]]).
+- Google's list: latency, privacy, offline use, reliability and savings ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]).
+- Google's examples: live voice translation on Pixel (cloud latency too high), private assistance in messaging apps, and laptop users moving some agentic-workflow tokens to a small local model to save cost ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]).
+- Always-on agents (July 2026 panel): reasoning models generate long runs of thinking tokens and agents run continuously, so "suddenly costs matter"; on owned hardware cost plateaus, and personal or enterprise data (health records, home camera footage, company IP) "sits in that room" ([[2026-07-11 State of the Union Why Local Why Now]]).
+- Sovereignty: enterprises want to switch models, pin an exact model version and choose when to update, and not be "rugpulled ... because of some safety risk or whatever" or "told what they can do" by a frontier lab ([[2026-07-11 State of the Union Why Local Why Now]]). See [[Self-Hosted Inference#Why self-host]].
+- Continual learning: Ahmad Osman argues per-business weight updates from employees' agent traces "need to happen locally", since frontier labs train on everyone's average feedback ([[2026-07-11 State of the Union Why Local Why Now]]). See [[Continual Learning]].
+- Constraint: device memory is fixed, so models stay small and knowledge capacity low ([[2026-04-29 Training Frontier Small Models]]). See [[Small Language Models]].
+
+## System versus in-app models
+
+- On a phone, an app developer has two options ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]):
+  - **System GenAI**: a model preinstalled with the OS, such as Gemini Nano via AICore on Android (base models Gemma 4 E2B and E4B) or Apple Intelligence on iOS; most capable (2B-4B), highly optimized, and the app does not grow. Start here if it covers the use case.
+  - **In-app GenAI**: a tiny model (100M-1B) shipped with the app or web page on [[LiteRT-LM]]; full customization and wider device reach, but "definitely more work", usually a fine-tune. See [[Fine-Tuning]].
+- Memory layout for phones: Gemma 4 E2B/E4B store their per-layer embedding tables in flash instead of VRAM, since "VRAM is one of the largest constraints on on-device"; E2B thus runs on 2.3B effective of 5.1B total parameters ([[2026-04-27 Gemma 4 Deep Dive]]). See [[Gemma]].
+- On-device agents: [[Google AI Edge Gallery]] runs agent skills on Gemma 4 with a prompt-only harness (skill descriptions in the prompt, `load skill` on demand, JavaScript UI in the app) ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]). See [[Agent Skills]].
+
+## Runtimes
+
+- llama.cpp with 4-bit quantization is the CPU benchmark setup Liquid AI uses ([[2026-04-29 Training Frontier Small Models]]). See [[Quantization]].
+- [[LiteRT-LM]] (Google, open source): runs a single `.litertlm` file (weights plus tokenizer) on CPU, GPU or NPU across Android, iOS, Chrome and desktop, on top of LiteRT (formerly TensorFlow Lite, built into Android OS); export from Hugging Face with LiteRT-Torch (`litert-torch export_hf`, then `litert-lm run ... --backend gpu`) ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]).
+- CPU and GPU share one artifact (JIT: XNNPACK kernels, ML Drift shader generation for OpenCL, WebGPU, Metal); NPUs need an ahead-of-time build per vendor (Qualcomm, MediaTek, Samsung/Pixel, OpenVINO), behind the same app API ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]).
+
+![[raw/assets/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor/00-44-32.jpg]]
+
+![[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-01-36.jpg]]
+
+- vLLM on the DGX Spark: [[EXO Labs]] used vLLM as the inference back end, plus quantized and re-tuned models, to get about 10x over NVIDIA's existing Spark playbook (self-reported, no benchmark numbers) ([[2026-07-11 State of the Union Why Local Why Now]]).
+- [[EXO Labs]] (exo) runs big models across several local machines: Llama 405B on two MacBooks, Nemotron 3 Ultra on four DGX Sparks ([[2026-07-11 State of the Union Why Local Why Now]]).
+- ODS (Osmantic, open source): sets up a set of open-source tools and agents per hardware, end to end; on first run it downloads a 2B model to play with, then the next model that fits the device ([[2026-07-11 State of the Union Why Local Why Now]]).
+- Other runtimes (Ollama, MLX...): not covered yet.
+
+- Big models locally via dynamic GGUFs: [[Unsloth]] quantizes models such as DeepSeek and GLM so they run on local computers (1-bit DeepSeek-V3.1 192 GB instead of 671 GB; 1-bit GLM 5.2 86% smaller than 1.5 TB), and recommends llama.cpp / llama-server for running them (self-reported) ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]). See [[Quantization#Dynamic quantization]].
+
+## Hardware and measured speeds
+
+Vendor-reported, llama.cpp, 4-bit, 2K-token input ([[2026-04-29 Training Frontier Small Models]]):
+
+| Device | LFM2.5-350M prefill / decode tok/s, memory | Qwen3.5-0.8B | Gemma 3 1B IT |
+|---|---|---|---|
+| AMD Ryzen AI Max+ 395 | 2,991 / 313, 434 MB | 905 / 109, 726 MB | 1,451 / 113, 881 MB |
+| Snapdragon 8 Gen 4 (Galaxy S25 Ultra) | 1,286 / 188, 425 MB | 471 / 74, 999 MB | 506 / 67, 1,409 MB |
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-05-28.jpg]]
+
+- Google, vendor-reported, runtime settings not stated: [[FunctionGemma]] (270M) on a Pixel 7 does 1,916 tokens/s prefill and 142 tokens/s decode; Apple FastVLM (500M) runs on a Qualcomm NPU through LiteRT ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]).
+
+![[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-13-36.jpg]]
+
+- Gemma 4 E4B on [[LiteRT-LM]], vendor snapshot of 2026-04-08 (quantization and context not stated) ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]):
+
+| Device | Backend | Prefill tok/s | Decode tok/s |
+|---|---|---|---|
+| Samsung S26 Ultra | CPU / OpenCL | 195 / 1,293 | 17.7 / 22.1 |
+| iPhone 17 Pro | CPU / Metal | 159 / 1,189 | 9.7 / 25.1 |
+| Linux, RTX 4090 (CPU: Arm) | CPU / WebGPU | 82 / 7,260 | 17.5 / 91.2 |
+| MacBook Pro M4 | CPU / WebGPU | 277 / 2,560 | 27.0 / 101.1 |
+| Windows, Intel Raptor Lake + UHD 770 | CPU / WebGPU | 95 / 154 | 4.2 / 8.6 |
+| Raspberry Pi 5 16GB | CPU | 51 | 3.2 |
+
+![[raw/assets/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor/00-18-12.jpg]]
+
+- Inference from the table: on phones the GPU raises prefill 6-7x but decode only 1.2-2.6x, consistent with decode being memory-bandwidth bound.
+- Gemma 4 E2B (spoken): "thousands of tokens per second" on a high-end Android GPU and a MacBook, about 133 tok/s on a Raspberry Pi (probably prefill), faster on a Qualcomm IoT board's NPU ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]).
+- Context: Gallery defaults to about 8K-12K tokens "just for performance reasons" ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]).
+
+- Profile on the target device: Liquid chose its operators by measuring them on two target devices; on M4 Max CPU decode, short convolutions are the cheapest operator ([[2026-04-29 Training Frontier Small Models]]).
+
+## Desk-side hardware
+
+- **DGX Spark** ([[NVIDIA]]): the same Grace Blackwell architecture as the data center, so kernels "are already really good"; the tuning and configuration defaults target the data center and must be re-tuned for the Spark. "It is data center level hardware that literally can sit on your desk" (Alex Cheema) ([[2026-07-11 State of the Union Why Local Why Now]]).
+- Reported speeds, July 2026 (spoken, not benchmarked) ([[2026-07-11 State of the Union Why Local Why Now]]):
+
+| Setup | Model | Speed |
+|---|---|---|
+| 2 MacBooks (exo, earlier) | Llama 405B (dense) | ~2 tok/s, "so it wasn't useful" |
+| Mac Studio or DGX Spark | DeepSeek V3/R1 (sparse) | "decent performance ... comparable with ... the cloud" |
+| 4 DGX Sparks | Nemotron 3 Ultra, 550B | 30 tok/s |
+| DGX Station | GLM 5.2 ("Opus level") | not given |
+| RTX 3090s (homelab) | Qwen 3.5, Qwen 3.6 27B | "excellent performance" |
+| iPhone | Qwen 3.5 4B ("GPT-4o" quality) | not given |
+
+- Lesson: "we already have the hardware"; the gains come from configuration and compression. Sparse models (DeepSeek V3) made big models usable on local hardware where dense Llama 405B was not ([[2026-07-11 State of the Union Why Local Why Now]]). See [[Quantization]].
+
+## Adoption gap
+
+- Capability is not the blocker: local AI is in "the '90s of the Linux operating system" (Ahmad Osman); Matthew Berman's bar is "as simple as opening Cursor" or installing Codex, and today it is "quite far from that" ([[2026-07-11 State of the Union Why Local Why Now]]).
+- Needed: point-and-click setup that picks the model for the device, and guidance on which use case suits which model, harness and hardware, "not just in documentation"; "don't make them sit down and have to think about all these quantizations" ([[2026-07-11 State of the Union Why Local Why Now]]).
+- Trade-off that stays: simplicity (hosted works out of the box) against customizability (local is yours to optimize) (Joseph Nelson) ([[2026-07-11 State of the Union Why Local Why Now]]).
+- Vision has always been local: it runs with poor connectivity on devices and robots, which pushed it to specialized models early (Joseph Nelson); Roboflow's MBARI pipeline runs a distilled model on a submarine in real time ([[2026-07-11 State of the Union Why Local Why Now]]). See [[Fine-Tuning#Distillation]].
+
+## Related Ideas
+
+- [[Small Language Models]], [[Quantization]], [[Self-Hosted Inference]], [[Fine-Tuning]].
+- [[Model Routing]]: the panel's pattern of frontier planning with local execution ([[2026-07-11 State of the Union Why Local Why Now]]).
+- [[Harness Engineering]]: the 2026 inflection is credited to harnesses as much as to models ([[2026-07-11 State of the Union Why Local Why Now]]).
+- [[Pretraining]]: at ~10M parameters a laptop can also train the model: the same PyTorch code picks MPS, CUDA or CPU, MPS is "roughly 2-3x" faster than CPU on a MacBook, and an M3 Pro trains the 10M model in ~45 minutes ([[2026-05-04 Training an LLM From Scratch Locally]]).
+
+## Open Questions
+
+- Only vendor numbers so far (Liquid AI, Google); no independent device benchmarks. The Gemma 4 E4B table omits quantization and prompt length ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]). Google's Pixel 7 FunctionGemma figures and Liquid's llama.cpp 4-bit figures use different devices, runtimes and settings, so they are not comparable ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]; [[2026-04-29 Training Frontier Small Models]]).
+- The desk-side speeds (Nemotron 3 Ultra on four Sparks at 30 tok/s, the 10x Spark speedup) are spoken claims from NVIDIA's own summit, without model settings, metrics or baselines ([[2026-07-11 State of the Union Why Local Why Now]]).
+- Scope of "local": earlier sources mean the user's own device ([[2026-04-29 Training Frontier Small Models]]; [[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]); Ahmad Osman includes on-premises, colocated and rented clusters as long as you control them end to end ([[2026-07-11 State of the Union Why Local Why Now]]). A definitional difference, not a factual conflict.

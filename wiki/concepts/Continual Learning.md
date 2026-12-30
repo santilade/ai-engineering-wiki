@@ -4,11 +4,11 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-39-34.jpg]]", "[[raw/software-factories/web/factory-2-0-from-coding-agents-to-software-factories]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]"]
-related: ["[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Memory Engineering]]", "[[Self-Improvement Loop]]", "[[Agent Skills]]", "[[Offline Memory Consolidation]]", "[[Retrieval-Augmented Generation]]", "[[Context Engineering]]", "[[Ignacio Martinez]]", "[[2026-06-15 Factory 2.0]]", "[[Data Flywheel]]", "[[Harness Engineering]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-39-34.jpg]]", "[[raw/software-factories/web/factory-2-0-from-coding-agents-to-software-factories]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime/00-10-22.jpg]]"]
+related: ["[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Memory Engineering]]", "[[Self-Improvement Loop]]", "[[Agent Skills]]", "[[Offline Memory Consolidation]]", "[[Retrieval-Augmented Generation]]", "[[Context Engineering]]", "[[Ignacio Martinez]]", "[[2026-06-15 Factory 2.0]]", "[[Data Flywheel]]", "[[Harness Engineering]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[Local Inference]]", "[[Fine-Tuning]]", "[[Self-Hosted Inference]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Prime Intellect]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, continual-learning, agent-memory, llm-agents]
+tags: [software-factories, continual-learning, agent-memory, llm-agents, self-hosting]
 aliases: [Skill Promotion, Workflow Promotion, Parametric Memory, Non-Parametric Memory, Representational Memory]
 ---
 
@@ -37,6 +37,18 @@ Continual learning is an agent getting better over time from what it has done. B
 - Continual Learning Bench ([[Lance Martin]], [[Anthropic]], June 2026): an open-source benchmark; on its sequential SQL question-answering task, with memory writes between questions, a memory store raised [[Fable]] 5 from 0.555 to 0.839 and Opus 4.7 from 0.383 to 0.700 but Sonnet 4.6 only from 0.330 to 0.364. Martin reads it as models getting "natively better" at in-band memory writing, with offline dreaming to fix bad writes ([[2026-07-22 Claude for Long-Horizon Tasks]]). See [[Memory Engineering]] and [[Offline Memory Consolidation]]. Inference: context-space continual learning in Martinez's terms.
 - [[Factory AI|Factory]] lists "continual learning and self-improvement" as one of three requirements of a software factory, with every lifecycle stage instrumented ([[2026-06-15 Factory 2.0]]).
 
+- Weight-space continual learning as the case for local (Ahmad Osman, July 2026): frontier labs train on "the normal distribution" of everyone's feedback, while each business needs updates from its own traces; today's agents save skills and memories to markdown until "context [length] becomes inefficient", and "the next one will be updating the weights and that needs to happen locally" ([[2026-07-11 State of the Union Why Local Why Now]]). See [[Local Inference]] and [[Fine-Tuning]]. Inference: in Martinez's terms this argues for moving from the context branch to the weight branch.
+
+- Weight-space loop as a product ([[Prime Intellect]], July 2026): environments double as evals, so teams retrain open models iteratively "as you are getting more signal from the real world" ([[2026-07-13 Modern Post-Training Deep Dive]]). See [[Post-Training]].
+
+- Weight-space loop as the business case ([[Will Brown]], November 2026) ([[2026-11-02 Your Company Should Train Its Own AI Models]]):
+  - What agents relearn each session: preferences, where things live, how the team works, and the biggest model re-reading full context "same task as yesterday": "paying to relearn" (slide). Rules (scripts, skills, procedures) "live in code"; patterns (preferences, friction, heuristics, trends) "live in data" and are learned.
+  - "Types of learning" slide: people (decisions, reviews, what good looks like), harness (orchestrator, routing, decision model), knowledge (docs, skills, search), models (frontier, open, your checkpoints), with harness traces feeding your checkpoints.
+  - "The version of continual learning that I think is like most practical for most organizations is just treating a model kind of like a code base", with evals from traces as its test cases; routing and decision models are a form "a lot of people could just plug in tomorrow".
+  - Nightly loop (internal prototype): collect traces, review the proposed experiment and flagged issues, train overnight on the inference capacity agents use by day; a checkpoint × suite matrix re-scores each checkpoint on every suite it has seen. Inference: a guard against the catastrophic forgetting Martinez lists as the weight-space risk.
+
+![[raw/assets/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime/00-10-22.jpg]]
+
 ## Related Ideas
 
 - [[Memory Engineering]]: the non-parametric branch is what that page covers; the survey "Memory in the Age of AI Agents" also counts parametric and latent forms, which Anthropic excludes ([[2026-11-30 Memory Engineering Research]]).
@@ -45,5 +57,7 @@ Continual learning is an agent getting better over time from what it has done. B
 - [[Data Flywheel]]: the weight-space branch at lab scale, where agent usage becomes training data ([[2026-10-19 Is the Agent Harness Dead]]).
 
 ## Open Questions
+
+- Which branch first? Martinez stays in context space as cheapest and most achievable ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]); Brown (a training vendor) argues skills and AGENTS.md lines accumulate and need constant refactoring and that patterns belong in the weights, though "you kind of need to earn it" and training comes last on his adoption path ([[2026-11-02 Your Company Should Train Its Own AI Models]]). Both put context first; they differ on whether the weight branch is practical for most organizations now.
 
 - Martinez's three-branch taxonomy is from one vendor talk; whether representational memory (embedding training) belongs under "learning" for an agent, rather than retrieval engineering, is not argued ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).

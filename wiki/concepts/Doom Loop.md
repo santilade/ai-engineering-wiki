@@ -4,12 +4,12 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]"]
-related: ["[[Loop Engineering]]", "[[LangChain Deep Agents]]", "[[Harness Engineering]]", "[[Inner Loop and Outer Loop]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Ralph Loop]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Agentic Control Loops]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]", "raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-15-26.jpg"]
+related: ["[[Loop Engineering]]", "[[LangChain Deep Agents]]", "[[Harness Engineering]]", "[[Inner Loop and Outer Loop]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Ralph Loop]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Agentic Control Loops]]", "[[2026-04-29 Training Frontier Small Models]]", "[[Post-Training]]", "[[Small Language Models]]", "[[Liquid AI]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, loop-engineering, agent-loop]
-aliases: [Doom Loops, Loop Detection, Stuck Detector]
+tags: [software-factories, loop-engineering, agent-loop, self-hosting]
+aliases: [Doom Loops, Loop Detection, Stuck Detector, Doom Looping, Repetition Loops, Degenerate Repetition]
 ---
 
 A doom loop is an agent stuck repeating the same edit or the same failing tool call. Harnesses detect it by counting edits per file or by fingerprinting recent tool calls, then tell the agent to change approach ([[2026-11-30 Loop Engineering Research]]).
@@ -29,6 +29,18 @@ A doom loop is an agent stuck repeating the same edit or the same failing tool c
 - Detection after the run: [[Case Harness|Case]]'s retro agent reads session transcripts and flags the same tool call made three times in a row with nothing changed, "getting in a doom loop", then writes a hint into memory for the next run ([[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]).
 
 - Patience budget ([[Ignacio Martinez]], [[Oracle]], 2026): the harness needs a cutoff "because we don't have infinite money"; for the model in his workshop 8 to 12 tool calls before giving up worked, depending on the model's accuracy. He holds it in "a hysteresis variable that holds the amount of patience that the harness will get with the model" ([56:41](https://www.youtube.com/watch?v=xs-ob87TTzg&t=3401s)) ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]). Inference: a fixed cap, the coarse counter the research notes warn about, though tuned per model.
+
+## In model output
+
+The same name is used one level down, for a model that repeats a sequence of tokens "over and over" inside a single generation and never stops ([[2026-04-29 Training Frontier Small Models]]).
+
+- Worst case: a small model, in reasoning mode, on a task too hard for it ("a tiny reasoning model on super difficult math") ([[2026-04-29 Training Frontier Small Models]]).
+- Fixed in training, not in the harness ([[Liquid AI]], LFM2.5-1.2B-Thinking): the doom-loop ratio was 15.74% after mid-training, 14.98% after SFT, 4.32% after on-policy DPO (looping rollouts become rejected answers) and 0.36% after RL with verifiable rewards plus an n-gram repetition penalty. Vendor-reported ([[2026-04-29 Training Frontier Small Models]]). See [[Post-Training]].
+- Claim: Qwen3.5-0.8B in reasoning mode loops "over 50%" of the time ([[2026-04-29 Training Frontier Small Models]]). See [[Small Language Models]].
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-15-26.jpg]]
+
+Inference: a token-level loop inside one response is what the agent-level detectors above would see as a stuck call that never returns; training fixes the first, harness middleware the second.
 
 ## Related Ideas
 

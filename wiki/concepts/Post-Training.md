@@ -1,0 +1,162 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-09-18.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-12-56.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-15-26.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-17-08.jpg]]", "[[raw/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor]]", "[[raw/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo]]", "[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-16-04.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-35-54.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-40-14.jpg]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime/00-19-28.jpg]]", "[[raw/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/02-07-44.jpg]]"]
+related: ["[[2026-04-29 Training Frontier Small Models]]", "[[Fine-Tuning]]", "[[Small Language Models]]", "[[Liquid AI]]", "[[Maxime Labonne]]", "[[Doom Loop]]", "[[LLM-as-Judge]]", "[[Reward Hacking]]", "[[OpenClaw]]", "[[Open-Weight Models]]", "[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[FunctionGemma]]", "[[2026-05-04 Training an LLM From Scratch Locally]]", "[[Pretraining]]", "[[Angelos Perivolaropoulos]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Will Brown]]", "[[Prime Intellect]]", "[[verifiers]]", "[[prime-rl]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Self-Hosted Inference]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Daniel Han]]", "[[Unsloth]]", "[[GPU Kernels]]", "[[Andrej Karpathy]]"]
+supersedes: []
+superseded_by: []
+tags: [self-hosting, post-training, reinforcement-learning, rl-environments, distillation]
+aliases: [RLHF, RLVR, Reinforcement Learning, RL for LLMs, Preference Optimization, DPO, GRPO, Preference Alignment, Agentic RL, Agentic Reinforcement Learning, Asynchronous RL, Async RL, RL Environments, On-Policy Distillation, OPD, Self-Distillation, OPSD, Knowledge Distillation, Rejection Sampling Fine-Tuning, RFT]
+---
+
+Everything done to a pre-trained model before release: supervised fine-tuning (SFT), preference alignment (DPO and relatives) and reinforcement learning (RLHF, RL with verifiable rewards, agentic RL in environments). This page is the pipeline view; [[Fine-Tuning]] is the practical adaptation of an existing model to one task ([[2026-04-29 Training Frontier Small Models]]). [[Prime Intellect]]'s view adds that SFT, RL and distillation are corners of one space, all run as rollouts in environments that double as evals ([[2026-07-13 Modern Post-Training Deep Dive]]).
+
+## Pipeline stages
+
+| Stage | What it buys (Liquid AI, small models) |
+|---|---|
+| Pre- and mid-training | 28T tokens for LFM2.5 |
+| SFT | narrow, task-specific is better |
+| Preference alignment | general improvements beyond benchmarks; on-policy, length-normalized DPO |
+| RL | "extremely efficient even at very small scale"; narrow, so use many environments and tasks |
+
+Source: [[2026-04-29 Training Frontier Small Models]].
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-09-18.jpg]]
+
+- [[Will Brown]] ([[Prime Intellect]], July 2026): the frontier recipe has historically been SFT then RL, with on-policy distillation now in many workflows; for a model that must be good at many different environments, train separate RL experts on one base model and distill them into one checkpoint, which "generally ends up being more reliable". The result ships as full weights or a LoRA adapter and is served at scale ([[2026-07-13 Modern Post-Training Deep Dive]]).
+- Post-training as a loop, not a stage: the answer to "why post-train if frontier models will get better?" is "your model should get better, too"; training compute should be a small, amortized fraction of the inference budget, refreshed by real-world signal, though getting production feedback into environments is "largely an open question" ([[2026-07-13 Modern Post-Training Deep Dive]]). See [[Data Flywheel]] and [[Continual Learning]].
+- Start from evals: environments and evals are "essentially the same thing", so a team's evals for choosing between API models are already the unit post-training needs; most of Prime Intellect's customers end up using both trained models and frontier APIs ([[2026-07-13 Modern Post-Training Deep Dive]]). See [[Evaluation Engineering]].
+
+## The post-training family
+
+Prime Intellect's [[prime-rl]] treats every recipe as two dials: whether the student samples its own rollouts (A, on-policy) and whether it matches a teacher's distribution (Λ, distillation). The advantage generalizes: SFT is negative log-likelihood with advantage 1, on-policy distillation uses the teacher's log-probs, RL uses reward minus a baseline (usually the group mean). Loss and data-preparing "algorithm" are separate classes, so infrastructure does not change when the loss does ([[2026-07-13 Modern Post-Training Deep Dive]]):
+
+| Method | A | Λ | Teacher | Note |
+|---|---|---|---|---|
+| SFT, max-likelihood | 0 | 1 | the label | teacher is the data |
+| Off-policy distill (SFT) | 0 | 1 | a strong model | standard knowledge distillation |
+| SFT-RS / RFT | 0 | 1 | reward-filtered data | SFT on rollouts that passed |
+| RL / GRPO | 1 | 0 | none | on-policy, sequence-level reward |
+| ECHO | 1 | 0 | the environment | reward on model tokens, cross-entropy on environment tokens |
+| On-policy distill (OPD) | 1 | 1 | a same-family model | needs tokenizer + recipe match |
+| Self-distill (OPSD) | 1 | 1 | self + a demo | differs from OPD only in the hint |
+| DAgger | 1 | 1 | an expert policy | Ross et al. 2010 |
+
+![[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-40-14.jpg]]
+
+- Mixed recipes: one run can train the same policy with GRPO on one environment and OPD on another; every actor other than the policy is a frozen reference ([[2026-07-13 Modern Post-Training Deep Dive]]).
+
+## Supervised fine-tuning
+
+- Small models are sensitive to cold-start SFT data: put samples similar to each RL task into the SFT mixture; when a task does not train in RL, add cold-start data at SFT and retry ([[2026-04-29 Training Frontier Small Models]]).
+- SFT barely moves failure modes such as doom loops (15.74% to 14.98%) ([[2026-04-29 Training Frontier Small Models]]).
+- SFT as an environment: Brown argues that teams who "upload a data set" are really cobbling together an environment, running rollouts, saving and reformatting them; [[verifiers]] runs SFT data generation as rollouts in an environment "just in this case there's a teacher" (a model, or a replayed dataset). Rejection-sampling SFT (SFT-RS, RFT) trains on rollouts that passed the reward ([[2026-07-13 Modern Post-Training Deep Dive]]).
+
+## Preference alignment
+
+- On-policy preference data (Liquid AI): ~1M prompts, five temperature-sampled rollouts plus one greedy rollout from the policy, an LLM jury scores them, best = chosen, worst = rejected, then heuristic filtering. This took the doom-loop ratio from 14.98% to 4.32% ([[2026-04-29 Training Frontier Small Models]]). See [[LLM-as-Judge]].
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-12-56.jpg]]
+
+## Reinforcement learning
+
+- RLVR: an answer with no extractable final answer earns no reward, which already penalizes loops; Liquid adds a small n-gram repetition penalty and temperature sampling; doom loops fell to 0.36% ([[2026-04-29 Training Frontier Small Models]]). See [[Doom Loop#In model output]].
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-15-26.jpg]]
+
+### Reward design
+
+- Rewards and metrics are functions over the rollout record: rewards drive learning, metrics (tool calls, errors) are only logged ([[2026-07-13 Modern Post-Training Deep Dive]]).
+- Group rewards: score a rollout against its siblings (pairwise judging, ranking); many RL frameworks make this hard by treating rollouts as independent ([[2026-07-13 Modern Post-Training Deep Dive]]).
+- Length: "models will love to think and think and think if you let them", and open models' chains of thought grow "out of control if you don't counteract it". The right token budget is unknowable per problem and shifts as the model improves, so use group variance: among correct samples, give a bonus to the most concise, next to the correctness reward ([[2026-07-13 Modern Post-Training Deep Dive]]). Inference: like Liquid AI's n-gram penalty above, a shaping term against a degenerate behaviour.
+
+### Outcome versus process rewards
+
+From [[Daniel Han]]'s RL primer (July 2026) ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]):
+
+- RL "can only work if the probability of a good answer is more than zero", so it needs good pretraining, an SFT warm-up and the right output format first; far out-of-distribution tasks do not train.
+- "Patience is all you need" (or luck): reward stays at zero for a long time before it jumps. [[Andrej Karpathy]] (Dwarkesh Podcast) calls RL "sucking supervision bits through a straw"; Han: "reinforcement learning is terrible, but everything else is even worse".
+- Outcome rewards assign the same score to every line of a trace, so wrong intermediate steps in a right answer get rewarded; process supervision scores each line (+30, 0, −100) and works well but does not scale with human labelers; labs will use LLM judges for it, with the same self-verification risk as LLM-verified benchmarks. See [[Reward Hacking#Reward hacking in RL training]] and [[LLM-as-Judge]].
+
+![[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/02-07-44.jpg]]
+
+- Anti-hack guards: GLM 5.2 monitors every tool call during RL with a rule filter plus an LLM judge and returns dummy results for hacks while the rollout continues ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]).
+- Numerics: Han lists FP8 RL among the software gains that now matter more than hardware ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]). See [[GPU Kernels]].
+
+### Asynchronous RL
+
+- Agentic rollouts have a long tail (30 seconds to 3 hours for coding agents), so synchronous RL waits on the slowest; [[prime-rl]] separates inference and trainer, updates the policy in flight and accepts rollouts sampled by older policies, typically about 16 steps off-policy on average, which also hides sandbox boot, weight sync and slow judges ([[2026-07-13 Modern Post-Training Deep Dive]]).
+
+![[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-35-54.jpg]]
+
+- Scale and cost (self-reported, July 2026): a GLM-5 step on 28 nodes in under 5 minutes at 131K context for long-horizon coding, a 1,000-step run in 3 days for about $50K at rental prices; DPPO loss stable to thousands of steps ([[2026-07-13 Modern Post-Training Deep Dive]]). See [[Open-Weight Models#GLM]].
+- The RL inference side reuses serving optimizations (wide expert parallelism, disaggregated prefill, FP8, KV offloading); routing replay for MoE models requires storing per-layer routing metadata per rollout ([[2026-07-13 Modern Post-Training Deep Dive]]). See [[Self-Hosted Inference]].
+
+## Agentic RL and environments
+
+- Liquid's next step: a GRPO-style loop (group of rollouts, group-computed advantages, reference model) over Terminal, Search, [[OpenClaw]] and recursive-language-model environments, so small models learn to use tools reliably ([[2026-04-29 Training Frontier Small Models]]). Inference: "Group Computation" is GRPO's group-relative advantage.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-17-08.jpg]]
+
+- An environment is "a language for specifying what you want your model to do": data, scenario, interaction and scoring. [[verifiers]] V1 composes it from a taskset (data + scoring: HF datasets, Harbor, NeMo Gym, OpenEnv), a harness (default tool loop, recursive language models, Codex, mini-SWE-agent) and a runtime (subprocess, Docker, sandboxes) ([[2026-07-13 Modern Post-Training Deep Dive]]). See [[Agent Benchmarks]] and [[Agent Sandboxing]].
+
+![[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-16-04.jpg]]
+
+- Real harnesses in training: an interception server gives each rollout a fake OpenAI- or Anthropic-compatible base URL and forwards requests to the RL inference server with log-probs and temperature set, so "the harness doesn't know that it's doing RL" ([[2026-07-13 Modern Post-Training Deep Dive]]). See [[Harness Engineering]].
+- User simulators: MCP servers presented to the model as a user, for multi-turn training with users in the loop ([[2026-07-13 Modern Post-Training Deep Dive]]).
+- Tokens vs messages: re-tokenizing text is not guaranteed to reproduce the sampled tokens, and chat-template quirks (a stripped newline) cause trainer/inference mismatch that forces training off-policy; Prime Intellect keeps message and token streams side by side (trace graph) and replaces Jinja chat templates with its renderers library ([[2026-07-13 Modern Post-Training Deep Dive]]).
+
+## Distillation
+
+- Distilling from big-vocabulary teachers leaves small students with oversized embeddings ([[2026-04-29 Training Frontier Small Models]]). See [[Small Language Models#Architecture]].
+- Distillation alone probably will not carry a teacher's doom-loop fix to a student, being "too close to SFT"; top-k logit distillation might help partially (speaker's opinion) ([[2026-04-29 Training Frontier Small Models]]).
+- Loss: distillation into a smaller model uses a KL-divergence loss that matches the student's logits to the teacher's token distribution, not plain cross-entropy ([[2026-05-04 Training an LLM From Scratch Locally]]).
+- On-policy distillation (OPD): the student samples its own rollouts, then the teacher scores them by prefill (ask for a one-token response to get reference log-probs); it needs a same-family teacher with a matching tokenizer and recipe ([[2026-07-13 Modern Post-Training Deep Dive]]).
+- On-policy self-distillation (OPSD): the teacher is the live policy given a demonstration as a hint; score demo-conditioned, then drop the hint, so no extra model is needed ([[2026-07-13 Modern Post-Training Deep Dive]]).
+- Expert distillation: per-environment RL experts on one base, distilled into one checkpoint ([[2026-07-13 Modern Post-Training Deep Dive]]).
+
+- Distillation from closed APIs (Han, July 2026): closed labs expose no logits and only summarized reasoning, so open labs keep the teacher's final answers and use GRPO/RL to regenerate a reasoning trace that reaches them; to keep the student general, call the teacher with very diverse prompts ("10 million times") so it fills gaps as pretraining does. He estimates that losing distillation would widen the open-closed gap from about four to eight months, temporarily ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]). See [[Open-Weight Models#Open versus frontier]].
+
+## Reasoning and post-training data
+
+- Reasoning is usually taught in post-training on a pretrained base or instruct model with the same architecture; base and reasoning releases often share the base. The bottleneck is high-quality chain-of-thought data, which is why labs pay PhD-level labelers (speaker's account, ElevenLabs) ([[2026-05-04 Training an LLM From Scratch Locally]]).
+- The speaker attributes most of the gap between model generations (GPT-4, 4o, 5; Gemini 3 to 3.1) to post-training data, which is "a little bit like benchmarking", close to current benchmarks (speaker's opinion) ([[2026-05-04 Training an LLM From Scratch Locally]]). Inference: that is the [[Reward Hacking]] worry at the dataset level, benchmark gains that may not carry over.
+- Data supply: labeling vendors (Scale AI the largest) and in-house contractor teams, with a QA tier of senior labelers checking entry-level work; people, not LLMs, review the data, and "even some small issues ... can literally make or break your model" ([[2026-05-04 Training an LLM From Scratch Locally]]).
+- Losses: cross-entropy fits pretraining but "doesn't really work as well" for post-training, which uses other losses ([[2026-05-04 Training an LLM From Scratch Locally]]). See [[Pretraining]].
+
+## Why a company would post-train its own model
+
+The business case, from [[Will Brown]]'s November 2026 keynote; the mechanics are in the sections above from his July workshop and are not repeated ([[2026-11-02 Your Company Should Train Its Own AI Models]]).
+
+- **What it buys**: agents stop relearning a company's implicit knowledge (preferences, where files live, who signs off) each session at full input cost; patterns that "live in data" go into the weights instead of piling up in skills and AGENTS.md.
+- **When**: last on the adoption path, after workflow discovery with frontier models, skills, evals from traces and routing ("the loop runs on its own record"). Things "don't just go in the weights right away ... you kind of need to earn it".
+- **Where to start**: routing and decision models, which have clear labels (did the small model match the big one? did the human approve?), and orchestration-layer models rather than every model in the stack.
+- **Data**: production traces of a high-volume use case turned into "blended, real and synthetic" environments, with agents doing much of the environment building; human choices captured through decision cards as explicit labels, which he says sidesteps much [[Reward Hacking]] (no evidence given).
+- **Cost**: a partner's knowledge-work model trained for about $300K, "an employee scale investment ... you could like go hire a software engineer or you could like train a model" (self-reported, no benchmark). Compare the July talk's estimate of about $50K for a 1,000-step GLM-5 RL run ([[2026-07-13 Modern Post-Training Deep Dive]]).
+- **Cadence**: nightly runs on inference capacity idle at night, promoted by a human from per-suite results. See [[Continual Learning]].
+- **Owning weights**: Inference: the argument assumes open weights the company controls and serves itself, since the checkpoint, its traces and the night-time GPUs are all the company's; Brown does not discuss licensing.
+
+![[raw/assets/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime/00-19-28.jpg]]
+
+- Checkpoint choice for adapters (Google, May 2026): Gemma ships PT (post-pre-training, no instruction tuning) and IT checkpoints; start from PT for full fine-tuning on a large corpus so you set the personality yourself, from IT when the capability you need (function calling, for FunctionGemma) comes from instruction tuning ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]). See [[Fine-Tuning#Methods (SFT, LoRA, QLoRA)]].
+
+## Related Ideas
+
+- [[Fine-Tuning]]: the practitioner's subset (SFT, LoRA) applied to one task; Google's FunctionGemma result (46% to over 90% after SFT on synthetic data) is the first before/after number there ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]).
+- [[Reward Hacking]]: the risk on the RL side when rewards can be gamed; Inference: the repetition penalty is a reward-shaping guard of the same kind.
+- [[Pretraining]]: the stage before; produces the base model.
+- [[Small Language Models]].
+- [[verifiers]] and [[prime-rl]]: Prime Intellect's open-source environment library and async RL trainer ([[2026-07-13 Modern Post-Training Deep Dive]]).
+- [[Evaluation Engineering]]: the same environments serve as evals.
+
+## Open Questions
+
+- Liquid AI's talk gives no jury size, RL algorithm details or reward weights ([[2026-04-29 Training Frontier Small Models]]).
+- Distillation and failure modes: [[Maxime Labonne]] doubts distillation carries a teacher's doom-loop fix to a student, being "too close to SFT" ([[2026-04-29 Training Frontier Small Models]]); [[Will Brown]] finds on-policy distillation from RL experts more reliable than training one model on everything ([[2026-07-13 Modern Post-Training Deep Dive]]). Inference: Labonne's worry fits off-policy distillation, where the student never samples; neither compares OPD with off-policy distillation on the same task.
+- Losses: Perivolaropoulos says cross-entropy "doesn't really work as well" for post-training ([[2026-05-04 Training an LLM From Scratch Locally]]); Brown treats SFT's NLL as one corner of a shared loss family ([[2026-07-13 Modern Post-Training Deep Dive]]). Different framings rather than a contradiction.
+- Prime Intellect's scale and cost numbers are self-reported, with no quality result for the run ([[2026-07-13 Modern Post-Training Deep Dive]]); the $300K partner model also comes without a benchmark, base model or company name that could be confirmed ([[2026-11-02 Your Company Should Train Its Own AI Models]]).
+- Train or just self-host? [[Revolut]] cut costs 90% with an untrained, off-the-shelf GLM ([[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]); Brown argues training on your own traces is the next step ([[2026-11-02 Your Company Should Train Its Own AI Models]]). No source measures the marginal gain of training over a good off-the-shelf open model on a company's own work.

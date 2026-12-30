@@ -4,11 +4,11 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/assets/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h/01-21-14.jpg]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/assets/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic/00-05-20.jpg]]"]
-related: ["[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Claude Managed Agents]]", "[[Anthropic]]", "[[Harrison Stall]]", "[[Prompt Injection]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Lance Martin]]", "[[Context Compaction]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/assets/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h/01-21-14.jpg]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/assets/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic/00-05-20.jpg]]", "[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]"]
+related: ["[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Claude Managed Agents]]", "[[Anthropic]]", "[[Harrison Stall]]", "[[Prompt Injection]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Lance Martin]]", "[[Context Compaction]]", "[[2026-04-29 Training Frontier Small Models]]", "[[Small Language Models]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, agent-safety, sandboxing, agent-harness]
+tags: [software-factories, agent-safety, sandboxing, agent-harness, self-hosting]
 aliases: [Brain and Hands, Decoupling the Brain from the Hands, Separating the Brain from the Hands, Egress Credential Injection, Credential Vaults, Declare Contain Detect]
 ---
 
@@ -43,6 +43,8 @@ An agent architecture that runs the "brain" (the agent loop and session state) a
 - [[Agent Permissions]]: the action layer (auto mode, `always_ask`, per-tool enabling) sits between brain and hands ([[2026-10-16 Why One AI Agent Isn't Enough]]).
 - [[Lethal Trifecta]] and [[Prompt Injection]]: placeholder credentials remove one leg (secrets the agent can read), but network allowlists are still needed against exfiltration of data the agent can see. Inference.
 - [[Harness Engineering]]: [[Jediah Katz]] calls the harness "the eyes and the hands for the model" ([[2026-10-19 Is the Agent Harness Dead]]); Anthropic's usage puts the harness loop in the brain and only execution in the hands.
+
+- Small models ([[Liquid AI]], April 2026): a recursive language model environment, where the model uses Python over the context, is proposed as the workaround for small models' weak long context, and is one of Liquid's agentic RL environments ([[2026-04-29 Training Frontier Small Models]]). See [[Small Language Models]].
 
 ## Open Questions
 

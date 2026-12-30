@@ -4,11 +4,11 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]"]
-related: ["[[Peter Steinberger]]", "[[2026-04-17 State of the Claw]]", "[[OpenAI]]", "[[Codex]]", "[[Lethal Trifecta]]", "[[Prompt Injection]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Agent Skills]]", "[[Offline Memory Consolidation]]", "[[Hermes Agent]]", "[[Orca]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[2026-07-13 From Fork to Fleet]]", "[[2026-05-03 Context Is the New Code]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Kilo Code]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]", "[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]"]
+related: ["[[Peter Steinberger]]", "[[2026-04-17 State of the Claw]]", "[[OpenAI]]", "[[Codex]]", "[[Lethal Trifecta]]", "[[Prompt Injection]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Agent Skills]]", "[[Offline Memory Consolidation]]", "[[Hermes Agent]]", "[[Orca]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[2026-07-13 From Fork to Fleet]]", "[[2026-05-03 Context Is the New Code]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Kilo Code]]", "[[2026-04-29 Training Frontier Small Models]]", "[[Post-Training]]", "[[Liquid AI]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, openclaw, personal-agents, open-source, agent-security]
+tags: [software-factories, openclaw, personal-agents, open-source, agent-security, self-hosting]
 aliases: [Open Claw, Clawdbot, OpenClaw Foundation]
 ---
 
@@ -39,6 +39,8 @@ OpenClaw is an open-source personal-assistant agent, created by [[Peter Steinber
 
 - `SOUL.md` personality work, a start-up message that "sometimes roasts people", a canvas feature that projects onto displays, warnings when a small local model is used, and "Dreaming" (REM backfill plus a diary UI for agent memory) ([[2026-04-17 State of the Claw]]). See [[Offline Memory Consolidation]].
 - Loops: Codex reviews each landed commit and spins up fix and review agents, up to five loops (April 2026 tweet) ([[2026-07-25 Loop Engineering from First Principles]]).
+
+- As an RL environment: [[Liquid AI]]'s agentic RL slide (April 2026) lists an "OpenClaw Env" next to Terminal, Search and RLM environments for training small models to use tools ([[2026-04-29 Training Frontier Small Models]]). See [[Post-Training]].
 
 ## Relationships
 

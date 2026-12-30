@@ -4,11 +4,11 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: low
 status: current
-sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]"]
-related: ["[[Diego Almeida]]", "[[Assistance vs Automation]]", "[[Doing the Right Task]]", "[[Smart Software]]", "[[Semantic Dependent Typing]]", "[[AI Slop]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-18 Stop Telling Agents How]]", "[[OpenProse]]"]
+sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]"]
+related: ["[[Diego Almeida]]", "[[Assistance vs Automation]]", "[[Doing the Right Task]]", "[[Smart Software]]", "[[Semantic Dependent Typing]]", "[[AI Slop]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-18 Stop Telling Agents How]]", "[[OpenProse]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, reliability, automation]
+tags: [software-factories, reliability, automation, self-hosting]
 aliases: [Jev]
 ---
 
@@ -23,6 +23,8 @@ TypeSafe AI is the AI company whose logo is on the slides of the talk "I Love Yo
 - The company has raised money and wants to fund "software research" ideas, such as [[Semantic Dependent Typing]], where a "Jev-like" model could run inside a lint checker; it lacks operations help ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
 - A "stop Gen AI" baseball bat prop appears; stopping slop is a theme of the talk ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]). See [[AI Slop]].
 - [[OpenProse]] (October 2026) plans to use Jev, which it calls a "general class decision model" or "system one" model, as a fast, cheap verifier that checks a job's real-world state against its contract, as a router for incoming GitHub events, and as a "semantic memoizer" that decides when upstream state changed; not yet built in ([[2026-10-18 Stop Telling Agents How]]).
+
+- [[Will Brown]] ([[Prime Intellect]], November 2026) refers to "the decision model craze ... in the past couple weeks with Jev" (auto-captions; Inference: this Jev) and pairs decision models with routing as the easiest entry point for training on a company's own labels ([[2026-11-02 Your Company Should Train Its Own AI Models]]).
 
 ## Relationships
 

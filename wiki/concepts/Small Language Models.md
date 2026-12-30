@@ -1,0 +1,92 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-01-50.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-03-26.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-05-02.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-06-32.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-08-30.jpg]]", "[[raw/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-03-40.jpg]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]", "[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]"]
+related: ["[[2026-04-29 Training Frontier Small Models]]", "[[Liquid AI]]", "[[Maxime Labonne]]", "[[Local Inference]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[Quantization]]", "[[Doom Loop]]", "[[Agent Benchmarks]]", "[[Model Routing]]", "[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[FunctionGemma]]", "[[LiteRT-LM]]", "[[Cormac Brick]]", "[[Google AI Edge Gallery]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[Data Flywheel]]", "[[2026-05-04 Training an LLM From Scratch Locally]]", "[[Pretraining]]", "[[Angelos Perivolaropoulos]]", "[[Gemma]]", "[[2026-04-27 Gemma 4 Deep Dive]]", "[[Cassidy Hardin]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Daniel Han]]"]
+supersedes: []
+superseded_by: []
+tags: [self-hosting, small-language-models, on-device]
+aliases: [SLM, SLMs, Small Models, Tiny LLMs, TLMs, Edge Models, Small LLMs]
+---
+
+Models from roughly a few hundred million to a few billion parameters, small enough to run on a phone, laptop, car or a cheap GPU at high concurrency. The core claim so far: they are "not just scaled-down versions of bigger models" and need their own architecture, training and use patterns ([[2026-04-29 Training Frontier Small Models]]).
+
+## Why and when small
+
+- Edge deployment has three traits: memory-bound (fixed hardware, so low knowledge capacity), task-specific (narrow jobs such as extraction or tool use, easy to adapt) and latency-sensitive (sub-100 ms responses) ([[2026-04-29 Training Frontier Small Models]]).
+- Pick a small local model when there is no reliable connection (in-car), when latency matters most, or for privacy in regulated domains such as finance and health care ([[2026-04-29 Training Frontier Small Models]]). See [[Local Inference]].
+- Google's split (May 2026): **SLMs** of 2B-4B are the system models preinstalled on the device (Gemini Nano on Gemma 4 E2B/E4B), **TLMs** (tiny LLMs) of 100M-1B ship inside an app; Cormac Brick defines tiny LLMs as "smaller than a billion parameters" ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]). See [[Local Inference#System versus in-app models]].
+
+![[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-03-40.jpg]]
+
+- Narrow or nothing at the tiny end: at 100-200M parameters a model "needs to have a very narrow and focused task", so you either use a fixed-function model (VLM, transcription) or fine-tune ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]). See [[Fine-Tuning]].
+- Google's bands (workshop, May 2026): fine-tuned 100M-500M models are reliable on single tasks; below 500M fine-tuning is required for production; from 500M up more general tasks become possible; general-purpose tiny models exist when trained narrowly from the start (Apple FastVLM at 500M, EmbeddingGemma at 300M, small transcription and pair-wise translation models) ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]).
+- Why tiny stays: phone memory "doesn't look to be getting larger anytime soon given the cost", so tiny models are "where it's at" for wide reach; system models on phones sit at 2B-5B ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]).
+- Modularity playbook: separate tiny models (ASR, text polishing) instead of one, so other features reuse the same weights and the intermediate output stays inspectable ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]).
+- Safety: tiny models ship behind narrow APIs and tasks, which narrows the safety problem; OS vendors add input and output checkers to system models ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]).
+- Target a few capabilities and ignore the rest: Liquid's 350M model aims at data extraction and tool use; code and math do not matter because "people don't use it that way anyway" ([[2026-04-29 Training Frontier Small Models]]).
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-01-50.jpg]]
+
+- The pendulum view (Joseph Nelson, Roboflow, July 2026): vision had to specialize early because it runs on devices and robots with only the compute at hand; language is following, with specialized harnesses and last-mile fine-tunes for tax or legal work, after the "one model will rule them all" phase ([[2026-07-11 State of the Union Why Local Why Now]]).
+- Start collecting data now: Ahmad Osman argues small specialized models per use case and workflow are the future, so businesses should gather agent traces and feedback today to decide later which use case goes to which model ([[2026-07-11 State of the Union Why Local Why Now]]). See [[Data Flywheel]].
+- Counterpoint from the same panel: Matthew Berman "keep[s] flip-flopping" between a generalist with the right context and a team of fine-tuned small models; end users only care whether it solves the use case within budget ([[2026-07-11 State of the Union Why Local Why Now]]).
+
+## Architecture
+
+- "Effective" parameters (Google, April 2026): Gemma 4 E2B runs on 2.3B effective parameters out of 5.1B total, because its per-layer embedding tables (256-dim, one per layer over a 262K vocabulary) sit in flash rather than VRAM; E2B and E4B target Pixel and Qualcomm devices with 128K context and text, vision and audio input (vendor-reported) ([[2026-04-27 Gemma 4 Deep Dive]]). See [[Gemma]].
+- Embedding tax: small models distilled from big-vocabulary teachers carry huge embeddings, 63% of Gemma 3 270M (effective size about 100M) and 29% of Qwen3.5-0.8B (about 600M); LFM2.5-350M keeps it to 19% (effective 287M) with tied embeddings ([[2026-04-29 Training Frontier Small Models]]).
+- Hybrid layers are the norm: SWA/GQA (Gemma 3), Gated DeltaNet/gated attention (Qwen3.5), short convolution/GQA (LFM2). On an M4 Max CPU decode, gated short convolutions cost about half as much as GQA and about 0.6x SWA or GDN (vendor chart) ([[2026-04-29 Training Frontier Small Models]]).
+- Choose operators by profiling on the target device, not by theory ([[2026-04-29 Training Frontier Small Models]]).
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-03-26.jpg]]
+
+## Pretraining and scaling laws
+
+- Overtrain: LFM2.5-350M saw 28T tokens, far beyond Chinchilla-optimal, and kept improving; under the test-time-aware scaling laws of Roberts et al. (arXiv 2604.01411, April 2026) it is still under-trained. Small models are cheap enough to make this affordable ([[2026-04-29 Training Frontier Small Models]]).
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-06-32.jpg]]
+
+- At the toy end: a ~10M character-level GPT on ~1M characters of Shakespeare (10:1 parameters to data) gets the best samples fastest but overfits by step ~1,500-2,500, while a 0.5M model barely overfits but writes worse; on an M3 Pro the 10M, 4M and 0.5M models take ~45, ~20 and ~5 minutes for 5,000 steps (repo slide). "Scale the model with the data" ([[2026-05-04 Training an LLM From Scratch Locally]]). Full recipe on [[Pretraining]].
+- Inference: the two sources pull opposite ways only on the surface. Liquid AI overtrains (far more data than parameters justify), the workshop overfits (more parameters than the data justifies); both say data size, not model size, is the binding constraint.
+
+## Post-training
+
+- Same stages as big models (SFT, preference alignment, RL), run differently: narrow SFT, on-policy DPO for general quality, RL across many environments, and cold-start SFT data for every RL task ([[2026-04-29 Training Frontier Small Models]]). See [[Post-Training]] and [[Fine-Tuning]].
+- Small reasoning models doom-loop on hard tasks; DPO and RL fix it, SFT does not ([[2026-04-29 Training Frontier Small Models]]). See [[Doom Loop#In model output]].
+
+- Distillation from RL experts and on-policy self-distillation, now standard recipes for open models, are described on [[Post-Training#The post-training family]] ([[2026-07-13 Modern Post-Training Deep Dive]]).
+
+## Agentic use
+
+- Function calling at 270M: [[FunctionGemma]] goes from about 46% to over 90% on eight of ten app-intent functions after synthetic-data fine-tuning, and runs at 1,916 / 142 tok/s prefill/decode on a Pixel 7 (vendor-reported) ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]).
+- Agent skills on a 4B on-device model: Gemma 4 in [[Google AI Edge Gallery]] chooses among about eight skills "reasonably well" and chains skills across turns, but several skills in one answer "works sometimes" ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]).
+- Small models need a short context: loading only skill descriptions keeps context condensed, which "will ... up your batting average" on quality; constrained decoding limited to the declared tools "helps a lot" at 2B and matters less above 10B ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]).
+- Chain tiny models: Google AI Edge Eloquent pipes an ASR model into a text-polishing model, each a few hundred million parameters ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]).
+
+- Make up for low knowledge capacity with tools: web search against hallucination, a recursive language model environment (Python over the context) against weak long context. Small models with agentic tools are "currently underexplored" ([[2026-04-29 Training Frontier Small Models]]).
+
+- Tool calling is where small open models fail ([[Daniel Han]], July 2026): consumer-GPU favourites (Qwen 3.6 35B and 27B, Gemma 26B, GLM 4.7 Flash) "fail very bad at tool calling", looping continuously "because they're small"; his remedy is the harness, "how do you actually call the model" ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]). See [[Harness Engineering]].
+
+## Benchmarks and comparisons
+
+- Vendor-reported, post-trained, April 2026: LFM2.5-350M beats Gemma 3 1B IT and Qwen3.5-0.8B on GPQA Diamond (30.64), IFBench (40.69), CaseReportBench (32.45), BFCLv4 (21.86) and τ²-Bench Telecom/Retail (18.86/17.84). Full table and speed numbers on the source page ([[2026-04-29 Training Frontier Small Models]]).
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-08-30.jpg]]
+
+## Related Ideas
+
+- [[Local Inference]]: where small models usually run.
+- [[Self-Hosted Inference]]: small models also serve tens of thousands of tokens per second on one GPU (SGLang chart on the source page).
+- [[Model Routing]]: Inference: small task-specific models are natural routing targets for narrow jobs, though no source in the wiki routes to one yet.
+- [[Pretraining]]: training small models from scratch, from a 10M laptop toy to Liquid AI's 28T-token run.
+- [[Quantization]], [[Open-Weight Models]].
+
+## Open Questions
+
+- Two vendor sources so far (Liquid AI, Google); independent comparisons are missing.
+- Naming: Liquid AI calls 350M models "small" ([[2026-04-29 Training Frontier Small Models]]); Google calls anything under 1B a "tiny" LLM (TLM) and reserves SLM for 2B-4B ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]). This page uses SLM for both.
+- Base-model quality at 270M: Liquid AI says Gemma 3 270M is mostly embeddings (63%) ([[2026-04-29 Training Frontier Small Models]]); Google ships a Gemma 3-based 270M function caller that reaches over 90% after fine-tuning ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]). Neither tests the other's claim. Google's Gemma 4 design keeps large embeddings but offloads per-layer tables to flash instead of shrinking them ([[2026-04-27 Gemma 4 Deep Dive]]); see [[Gemma#Open Questions]].

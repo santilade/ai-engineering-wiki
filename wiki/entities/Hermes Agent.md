@@ -4,11 +4,11 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]"]
-related: ["[[Orca]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-11-30 Orca Repo]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[OpenClaw]]"]
+sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]"]
+related: ["[[Orca]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-11-30 Orca Repo]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[OpenClaw]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, coding-agents]
+tags: [software-factories, coding-agents, self-hosting]
 aliases: [Hermes]
 ---
 
@@ -21,6 +21,8 @@ Hermes Agent is an agent with a CLI and a per-profile gateway process. In this w
 - Orca can import a Hermes bot: `SOUL.md`, `memories/MEMORY.md`, `memories/USER.md`, skills under `skills/` (except bundled ones) and cron jobs from `cron/jobs.json`; imports are read-only, never read secrets, and create automations paused ([[2026-11-30 Orca Repo]]). Inference: Hermes keeps its memory and persona as plain files, like Orca's own bots. See [[Memory Engineering]].
 - Inference: Orca's docs link to `hermes-agent.nousresearch.com`, so Hermes Agent appears to come from Nous Research ([[2026-11-30 Orca Repo]]).
 - Asked how his Codex setup differs from OpenClaw or Hermes Agent, [[Jason Liu]] (July 2026) said he had not tried them deeply and expects them to become "very very similar very quickly" ([[2026-07-24 Setting Yourself Up for Success]]).
+
+- [[NVIDIA]]'s pre-existing DGX Spark playbook used Hermes Agent; [[EXO Labs]]' work reached about 10x the performance of that setup (July 2026, self-reported) ([[2026-07-11 State of the Union Why Local Why Now]]).
 
 ## Relationships
 

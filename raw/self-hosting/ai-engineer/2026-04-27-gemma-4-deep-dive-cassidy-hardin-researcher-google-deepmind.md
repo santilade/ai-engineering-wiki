@@ -1,0 +1,249 @@
+---
+title: "Gemma 4 Deep Dive — Cassidy Hardin, Researcher, Google DeepMind"
+url: https://www.youtube.com/watch?v=_A367W_qvc8
+channel: "AI Engineer"
+channel_url: https://www.youtube.com/channel/UCLKPca3kwwd-B59HNr-_lvA
+published: 2026-04-27
+captured: 2026-12-30
+duration: 19:02
+language: en
+transcript_source: auto-captions
+frames: 24
+frames_dir: raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind
+marks: 0
+line: self-hosting
+generator: video2raw
+---
+
+## Description
+
+> Open models are getting smaller, faster, and far more capable. In this talk, Cassidy Hardin walks through the latest advances in the Gemma family, with a focus on Gemma 4 and what it enables for developers building on-device and open-weight AI systems. She covers the architecture behind Gemma’s dense, effective, and mixture-of-experts models, including improvements to attention, multimodal support for text, vision, and audio, and the design decisions that make strong reasoning, coding, and agentic workflows possible at practical sizes.
+>
+> Speaker info:
+> - https://uk.linkedin.com/in/cassidyhardin
+>
+> Timestamps:
+> 00:00:28 - Introduction to the Gemma 4 model family and its four size categories
+> 00:01:54 - Shift to Apache 2.0 licensing for developer accessibility
+> 00:02:25 - Deep dive into the 31B dense reasoning and 26B mixture-of-experts (MoE) models
+> 00:03:30 - Overview of on-device effective models (2B and 4B) with multimodal support
+> 00:04:21 - Architectural updates: interleaved local/global attention and grouped query attention
+> 00:06:51 - Explanation of the new MoE architecture (128 experts, 8 active)
+> 00:07:44 - Implementation of Per Layer Embeddings (PLE) to optimize on-device memory
+> 00:11:06 - Multimodal advances: variable aspect ratios and resolutions for vision encoders
+> 00:16:31 - Audio processing enhancements via conformer architecture and audio tokenizers
+> 00:18:07 - Getting started: self-hosting (Hugging Face, Ollama) and cloud deployment (Vertex AI)
+>
+> ---
+>
+> Watch along with the corrected transcript, summary, timestamps and resources on this talk's official AIE page:
+> https://ai.engineer/talks/_A367W_qvc8-gemma-4-deep-dive-cassidy-hardin-google-deepmind
+>
+> Join our upcoming AI Engineer conferences (see https://ai.engineer landing page):
+>
+> - AIEi Shanghai, November 5–6 — the first for meeting top Chinese labs and engineers
+> - AIE CODE in SF, November 10–12 — the top AI Coding conference returns
+> - AIEi Sydney, December 7–8 — the first AIEi run alongside NeurIPS 2026 in Sydney
+>
+> ---
+
+## Chapters
+
+- 00:00 <Untitled Chapter 1>
+- 00:28 Introduction to the Gemma 4 model family and its four size categories
+- 01:54 Shift to Apache 2.0 licensing for developer accessibility
+- 02:25 Deep dive into the 31B dense reasoning and 26B mixture-of-experts (MoE) models
+- 03:30 Overview of on-device effective models (2B and 4B) with multimodal support
+- 04:21 Architectural updates: interleaved local/global attention and grouped query attention
+- 06:51 Explanation of the new MoE architecture (128 experts, 8 active)
+- 07:44 Implementation of Per Layer Embeddings (PLE) to optimize on-device memory
+- 11:06 Multimodal advances: variable aspect ratios and resolutions for vision encoders
+- 16:31 Audio processing enhancements via conformer architecture and audio tokenizers
+- 18:07 Getting started: self-hosting (Hugging Face, Ollama) and cloud deployment (Vertex AI)
+
+> [!info] Auto-generated captions: expect mis-heard words and names. Read for meaning, quote carefully.
+
+## Transcript
+
+### 00:00 <Untitled Chapter 1>
+
+**[00:14](https://www.youtube.com/watch?v=_A367W_qvc8&t=14s)** Hi everyone. My name is Cassidy and I'm a researcher at Google DeepMind. Today, I'm really excited to share with you some of the technical improvements and architecture that we have with Gemma 4.
+
+### 00:28 Introduction to the Gemma 4 model family and its four size categories
+
+**[00:28](https://www.youtube.com/watch?v=_A367W_qvc8&t=28s)** Last week, we launched Gemma 4, which is the latest addition to our family
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-00-32.jpg]]
+
+**[00:32](https://www.youtube.com/watch?v=_A367W_qvc8&t=32s)** of open-source models. Gemma 4 brought incredible improvements at a scale that has not been seen before. We have a family of very small models with incredible performance setting a new precedent for what's possible with small open-source models. Gemma
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-00-52.jpg]]
+
+**[00:52](https://www.youtube.com/watch?v=_A367W_qvc8&t=52s)** 4 comes in four sizes. We have two smaller effective models which are geared towards on-device applications. These models have been adapted and and improved in order to provide incredible performance at a small scale which are able to run locally on phones, iPads, and laptops. We have two larger models starting with a 26B mixture of experts model, which is the first ever Gemma MoE.
+
+**[01:19](https://www.youtube.com/watch?v=_A367W_qvc8&t=79s)** This model has been adapted to have incredible performance while only requiring 3.9 billion active parameters. And our largest model is our 31B dense. This has insane performance, a huge improvement upon what existed within Gemma 3 at a new precedent that hasn't been seen before. Taking a look at our larger models,
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-01-42.jpg]]
+
+**[01:42](https://www.youtube.com/watch?v=_A367W_qvc8&t=102s)** our 31B and our 26B, these models have both ranked in the top six of all open-source models on the LM the LM arena.
+
+### 01:54 Shift to Apache 2.0 licensing for developer accessibility
+
+**[01:54](https://www.youtube.com/watch?v=_A367W_qvc8&t=114s)** One of the most exciting improvements and things that we've launched alongside Gemma 4 is the move to an Apache 2.0 license. This was deliberately done in order to make our models more accessible for the everyday developer. You should easily be able to integrate Gemma into your life cycle of development through initial testing all the way to deployment and building within the Gemma in in within the Gemma universe. Now, let's take a little look at what each of these models are and some of the use cases that we've adapted this for.
+
+### 02:25 Deep dive into the 31B dense reasoning and 26B mixture-of-experts (MoE) models
+
+**[02:25](https://www.youtube.com/watch?v=_A367W_qvc8&t=145s)** Starting with
+
+**[02:26](https://www.youtube.com/watch?v=_A367W_qvc8&t=146s)** our 31B dense model. This is a state-of-the-art multimodal model, which has been purposely built for advanced reasoning. This model ranked number three on the global arena for the AI leaderboard. This is outperforming models over 20 times its size. This is a huge improvement. The 31B has a 256K
+
+**[02:48](https://www.youtube.com/watch?v=_A367W_qvc8&t=168s)** context length, which has been purpose-built for autonomous workflows with native support for thinking, function calling, and structured JSON outputs.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-02-58.jpg]]
+
+**[02:59](https://www.youtube.com/watch?v=_A367W_qvc8&t=179s)** We also have a slightly smaller 26B. This 26B is the first edition of a mixture of experts model into the Gemma family. Only requiring 3.8 billion parameters during any forward pass, this model is small and efficient. Utilizing a total of 128 experts while only requiring eight experts during any inference, this is efficient for running while still maintaining some of the incredible performance that we saw with our 31B.
+
+### 03:30 Overview of on-device effective models (2B and 4B) with multimodal support
+
+**[03:30](https://www.youtube.com/watch?v=_A367W_qvc8&t=210s)** On the smaller side, we introduced two effective models. These models are geared towards on-device applications with the additional support of audio. These are vision, text, and image vision, text, and audio input models while remaining being text-only output models. Similarly,
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-03-48.jpg]]
+
+**[03:48](https://www.youtube.com/watch?v=_A367W_qvc8&t=228s)** we have our effective 2B model.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-03-52.jpg]]
+
+**[03:52](https://www.youtube.com/watch?v=_A367W_qvc8&t=232s)** Across a variety of benchmarks, these models are incredible. Looking at our performance across agentic capabilities, coding, multimodal, multilingual, we've truly set a new frontier for what's capable with the Gemma models. This is significantly outperforming everything we had with the Gemma 3 family of models.
+
+**[04:13](https://www.youtube.com/watch?v=_A367W_qvc8&t=253s)** Now, let's take a look at what's actually new in Gemma 4 and what have we done and how have we actually been able to achieve this incredible performance.
+
+### 04:21 Architectural updates: interleaved local/global attention and grouped query attention
+
+**[04:21](https://www.youtube.com/watch?v=_A367W_qvc8&t=261s)** Starting on the architecture side.
+
+**[04:24](https://www.youtube.com/watch?v=_A367W_qvc8&t=264s)** We have our standard dense model. This is our 31B as well as our smaller effective 2B and 4B models. We have our standard decoder block. What we've done with Gemma 4 is we've made several improvements within attention. We've introduced a 5:1 ratio of interleaving local to global layers with our smaller effective 2B having a 4:1 ratio. This
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-04-48.jpg]]
+
+**[04:48](https://www.youtube.com/watch?v=_A367W_qvc8&t=288s)** means that within our local layers, we have a sliding window of how many tokens we're attending to. And lastly, with our global layers, we've now ensured that the last layer is always a global layer, meaning that our last layer is attending to all preceding tokens.
+
+**[05:03](https://www.youtube.com/watch?v=_A367W_qvc8&t=303s)** In practice, what this looks like is our global layers are attending to every token that is preceded within this, whereas our local models are only attending to a specific number of preceding tokens. In our smaller models, we have a sliding window of 512 tokens, while in our larger models, we have a sliding window of 1,024 tokens. This sliding window has provided significant improvements in the efficiency and optimizations of our local layers while still maintaining passing through information to the preceding layers.
+
+**[05:37](https://www.youtube.com/watch?v=_A367W_qvc8&t=337s)** However, our global layers remain to be quite expensive.
+
+**[05:40](https://www.youtube.com/watch?v=_A367W_qvc8&t=340s)** Despite this interleaving of local and global layers, all of our global layers are still required to attend to all preceding tokens, which makes it quite memory intensive and expensive to run. And this is where
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-05-52.jpg]]
+
+**[05:52](https://www.youtube.com/watch?v=_A367W_qvc8&t=352s)** we've looked into introducing grouped query attention. Within our local layers, we group together two queries to share the same key and value heads. However, in our global layers, we're grouping together eight queries sharing the same key and value heads. Since reducing the number of key and value heads can have a big impact on performance, we've doubled the length of the key value heads within our global layers to have a length of 512 as opposed to 256 as used within the local layers.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-06-24.jpg]]
+
+**[06:24](https://www.youtube.com/watch?v=_A367W_qvc8&t=384s)** This grouped query attention has provided significant performance improvements without massive memory cost and inference increases in the cost of being able to serve these models. This ratio of eight queries to one key value across all of our models has provided significant improvements in the efficiency of our global layers. These attention changes were present across all of our models, but
+
+### 06:51 Explanation of the new MoE architecture (128 experts, 8 active)
+
+**[06:51](https://www.youtube.com/watch?v=_A367W_qvc8&t=411s)** we also introduced a new architecture with Gemma 4, and this is our MoE. Our MoE has one shared router expert with a total of 128 total experts with eight activated experts on each forward pass. All of these experts are small feedforward neural networks. Similar to the architecture that we had with our dense model, we've now replaced that standard feedforward neural network with an
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-07-18.jpg]]
+
+**[07:18](https://www.youtube.com/watch?v=_A367W_qvc8&t=438s)** MoE. In practice, what this looks like is having our constant shared expert, which is activated on every pass of the model. This shared expert is three times the size of our of our regular experts. We then have 128 experts, each of which eight of which are selected by the router during any pass of the model.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-07-40.jpg]]
+
+**[07:42](https://www.youtube.com/watch?v=_A367W_qvc8&t=462s)** And lastly, on an architecture
+
+### 07:44 Implementation of Per Layer Embeddings (PLE) to optimize on-device memory
+
+**[07:44](https://www.youtube.com/watch?v=_A367W_qvc8&t=464s)** side, we get into our dense effective models. So, what does it mean when we're saying our model is effectively 2B, effectively 4B? This is where we're looking at the difference in the number of parameters which are required to operate the model as opposed to the total number of representational parameters present. Our 2B is effectively 2.3 billion parameters while having a representational depth of 5.1 billion parameters.
+
+**[08:11](https://www.youtube.com/watch?v=_A367W_qvc8&t=491s)** These models have been specifically designated and optimized in order to have the best on-device performance. These are designed to run on phones, run on laptops without requiring expensive API calls to models served somewhere else in the world. These advancements were made possible through PLE. This is our per-layer embeddings, where within each of our layers, we now have a dedicated embedding table.
+
+**[08:36](https://www.youtube.com/watch?v=_A367W_qvc8&t=516s)** Before digging into exactly how our per-layer layer embedding table looks, let's take a look at how the entire token embedding layer works. This hasn't been replaced within our effective models. We still have your standard embedding table where you're looking at the mapping of an ID for a token into our towards its embedding vector. In our E2B, we have an embedding vector size of 1,536, and in our larger E4B, we have an embedding vector size of 2,560.
+
+**[09:07](https://www.youtube.com/watch?v=_A367W_qvc8&t=547s)** This is where we're storing the vector embeddings of each of these tokens.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-09-12.jpg]]
+
+**[09:13](https://www.youtube.com/watch?v=_A367W_qvc8&t=553s)** Now, we also have a per-embedding table. A per-layer embedding table. This is where, similarly, we have our entire vocabulary size and have an embedding representation for each of these tokens, but now we also have one of these for each of the layers. The big advancement that comes here is the fact that we store our PLE, our per-layer embedding table, in flash memory as opposed to VRAM. VRAM is one of the largest constraints on on-device.
+
+**[09:38](https://www.youtube.com/watch?v=_A367W_qvc8&t=578s)** It's where you quickly run out of memory in phones and laptops. So, by requiring that we no longer need to store this additional embedding table in VRAM, and we can store it in flash memory, we're able to get incredible improvements on the inference side without having an expensive cost of this additional storage and memory. The big difference in our PLE embedding table as opposed to the standard embedding table is our embedding dimension now is only 256.
+
+**[10:05](https://www.youtube.com/watch?v=_A367W_qvc8&t=605s)** So, this is significantly reduced from the size of the full model.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-10-10.jpg]]
+
+**[10:10](https://www.youtube.com/watch?v=_A367W_qvc8&t=610s)** For each token, for example, hi, we now have an embedding for this token at each separate layer within the model. And as you progress through the layers of the models, 35 for the 2B and 42 for our larger model, you'll see the progression and improvements in the embedding representation for each of these tokens at the next sequential layer.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-10-32.jpg]]
+
+**[10:32](https://www.youtube.com/watch?v=_A367W_qvc8&t=632s)** And how does this work in practice? Now, at the end of our decoder block, we're able to look up the per-layer embedding for each of our tokens. This is where we're able to look up the 256-dimension and project this up to the full embedding size that's expected for each of our models. Ultimately, these improvements with PLE allow for our E2B and our E4B to be significantly outperforming prior generations of Gemma small models.
+
+**[11:02](https://www.youtube.com/watch?v=_A367W_qvc8&t=662s)** In addition to everything that we've done on an architecture side,
+
+### 11:06 Multimodal advances: variable aspect ratios and resolutions for vision encoders
+
+**[11:06](https://www.youtube.com/watch?v=_A367W_qvc8&t=666s)** we've also really set a new frontier for what's possible with multi-modality. In Gemma 3, we introduced vision for the first time. We added vision in Gemma 3, adding support across all of our sizes. And in the Gemma 3N model, we launched open-sourced audio, vision, and text model for the first time. This really paved the way for Gemma 4 being natively multimodal models. Multimodal has been integrated from the very beginning across all of these models with quite incredible performance.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-11-36.jpg]]
+
+**[11:36](https://www.youtube.com/watch?v=_A367W_qvc8&t=696s)** Starting on the vision side, our 31B model you and 26B model both use a 550 million parameter vision encoder. Our effective 2B and effective 4B have a smaller compact, more designed encoder of 150 million parameters. We've made big strides and improvements from Gemma 3 by the introduction of variable aspect ratios and variable resolutions.
+
+**[12:02](https://www.youtube.com/watch?v=_A367W_qvc8&t=722s)** What this means in practice for you as developers is you now have a choice when you're running a Gemma model to select the resolution and the soft token budget that you want to allocate for images. This is available in five different resolutions across all of our models. Let's take a second
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-12-20.jpg]]
+
+**[12:20](https://www.youtube.com/watch?v=_A367W_qvc8&t=740s)** to revisit how our vision encoder works. What we want to understand here is we get an initial image, and this image is split into patches, patches of 16 by 16 pixels. These patches are then flattened and linear projected up into patch embeddings. These embeddings are then transformed to account for their positional encodings, and this is what's ultimately showed to our model. With this in mind, let's take a look back
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-12-46.jpg]]
+
+**[12:46](https://www.youtube.com/watch?v=_A367W_qvc8&t=766s)** at variable aspect. We can have images of different variable aspects where we have an image of 4 by 2 and image of 3 by 3. What's important to under Okay, what's important to understand here now is patch four is now in a completely different position. If we're encoding both of these images in the same way, we need our model to understand that patch four in the one on the left is in the second row.
+
+**[13:15](https://www.youtube.com/watch?v=_A367W_qvc8&t=795s)** It's right below our first. Versus patch four in the image on the right is now at the very end. So, what's been a critical development here is that we need to ensure that the spatial positional encoding is also passed through to our model.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-13-28.jpg]]
+
+**[13:28](https://www.youtube.com/watch?v=_A367W_qvc8&t=808s)** In addition to variable aspect ratios, we've also had to introduce variable resolution. This is where, despite the fact that both of our images have a ratio of 3 to 2, they're both very different resolutions. We have a higher resolution on the right with a lower resolution on the left. And this is where we introduce the variable resolutions where you can select how many images and token how many tokens you want to allocate to each image.
+
+**[13:55](https://www.youtube.com/watch?v=_A367W_qvc8&t=835s)** This is critical because it allows you to determine how much of your token budget you want to be spent on images. For tasks such as OCR, spatial object recognition, you want to allocate a much higher budget to ensure that you're processing high-quality, high-resolution images. If your applications are purely text-based and you're not using some of the multimodal capabilities, you can allocate a much smaller and low lower token budget.
+
+**[14:22](https://www.youtube.com/watch?v=_A367W_qvc8&t=862s)** What's important to understand here is this is a huge improvement from Gemma 3. In Gemma 3, we had to introduce pan and scan. And this is where you would give an image of variable resolutions, variable aspect ratios, and we split it into a sequence of squares and padded whatever else was necessary. Then your one image was passed to the model as two, three, four different images, which were each processed sequentially. Now, with these advancements across variable resolution and variable aspect ratios, we're now able to process images with varying number of patches depending upon the actual image which was provided by the user.
+
+**[15:00](https://www.youtube.com/watch?v=_A367W_qvc8&t=900s)** The next thing to understand here is how do we actually take these patches of images and patch and pass this through to the model? This is where we take 3 by 3 grids of patches and they become a single embedding. And this single embedding is then passed forward to a model. So, if you're running a Gemma model with a token budget of 280, this actually equates to 2,520 different patches which will be constructed from each of your images.
+
+**[15:27](https://www.youtube.com/watch?v=_A367W_qvc8&t=927s)** For anything that doesn't fit within a sequence of 16 by 16 patches of 16 by 16 pixels for each of the patches, we'll provide additional padding.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-15-38.jpg]]
+
+**[15:39](https://www.youtube.com/watch?v=_A367W_qvc8&t=939s)** For an example of square images across the five different soft token budgets and resolutions which are supported with Gemma, here's an instance of the resolutions, patches, and the pooled elements embeddings which would exist at each of these different sizes. And this is where you really see that if you're doing something such as object detection, OCR, you really want to be running with a higher quality resolution and token budget. And this is where we have 560 and 1120 available for these use cases.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-16-10.jpg]]
+
+**[16:11](https://www.youtube.com/watch?v=_A367W_qvc8&t=971s)** And pulling this all together, we start with an image of N patches. These patches are each turned into N patch embeddings. We then pull this together to produce N over 9 soft tokens, and these soft tokens are linear projected up to what is actually showed to our models.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-16-30.jpg]]
+
+### 16:31 Audio processing enhancements via conformer architecture and audio tokenizers
+
+**[16:31](https://www.youtube.com/watch?v=_A367W_qvc8&t=991s)** Now, for the audio side. Audio has been added into the E2B and the E4B with the goal of being able to support translation and speak speech recognition. This is made possible through the combination of an audio tokenizer and a conformer. This is a 305 million parameter conformer which processes as an audio encoder processing embeddings rather than tokens.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-16-58.jpg]]
+
+**[16:58](https://www.youtube.com/watch?v=_A367W_qvc8&t=1018s)** On the audio tokenizer side, we start with raw audio. This raw audio is run through a mel spectrogram which is able to process features out of the raw audio files. This mel spectrogram is then split into N mel chunks which are downsampled through two convolutional layers. This ultimately outputs N over 4 soft tokens. These audio embeddings are what's passed forward into the conformer.
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-17-24.jpg]]
+
+**[17:25](https://www.youtube.com/watch?v=_A367W_qvc8&t=1045s)** Our conformer follows a similar architecture to what we've already seen across the dense models and the MoE architecture. Although this time we're adding in a convolutional layer. Returning back to where we started today, the Gemma family of models has four models which we've released to you externally last week. We have two smaller models which have been geared towards on-device applications with support for text, vision, and audio.
+
+**[17:54](https://www.youtube.com/watch?v=_A367W_qvc8&t=1074s)** Our two larger models are designed for more complex and reasoning tasks with support for agentic workflows and coding. And that's what brings us to what can you do
+
+![[raw/assets/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind/00-18-04.jpg]]
+
+**[18:04](https://www.youtube.com/watch?v=_A367W_qvc8&t=1084s)** with Gemma today and how can you get started? There's
+
+### 18:07 Getting started: self-hosting (Hugging Face, Ollama) and cloud deployment (Vertex AI)
+
+**[18:07](https://www.youtube.com/watch?v=_A367W_qvc8&t=1087s)** two main options for getting started with Gemma. You have the option to download and self-host all of our models. These are available across Hugging Face, Kaggle, and Ollama. We also have cloud-hosted options for our larger models, our 31B and our 26B, and these can be accessible across AI Studio and Vertex. This is what's going to allow you to immediately get started with prototyping, building agentic workflows, and testing out function calling in these larger models.
+
+**[18:37](https://www.youtube.com/watch?v=_A367W_qvc8&t=1117s)** Thank you, and I'm happy to answer any questions about Gemma.
+

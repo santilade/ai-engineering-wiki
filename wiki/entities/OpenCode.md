@@ -4,11 +4,11 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/software-factories/ai-engineer/2026-10-26-how-to-build-an-ai-code-review-agent-daksh-gupta-greptile]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]"]
-related: ["[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[Orca]]", "[[Agent Skills]]", "[[Addy Osmani Agent Skills]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-30 Orca Repo]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Romain Huet]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[Greptile]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[WorkOS]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/software-factories/ai-engineer/2026-10-26-how-to-build-an-ai-code-review-agent-daksh-gupta-greptile]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]", "[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]"]
+related: ["[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[Orca]]", "[[Agent Skills]]", "[[Addy Osmani Agent Skills]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-30 Orca Repo]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Romain Huet]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[Greptile]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[WorkOS]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, coding-agents, agent-harness]
+tags: [software-factories, coding-agents, agent-harness, self-hosting]
 aliases: []
 ---
 
@@ -23,6 +23,8 @@ OpenCode is an open-source coding agent harness. The wiki's sources cover it onl
 - [[Kyle Mistele]] (July 2026): the OpenCode team wrote a terminal renderer in a fraction of the 6 months [[Claude Code]] took to fix its flicker ([[2026-07-25 Loop Engineering from First Principles]]).
 - [[Daksh Gupta]] ([[Greptile]], October 2026) recommends OpenCode or Pi as the harness for a home-built review agent, because both are open source and model independent, which model inversion needs ([[2026-10-26 How to Build an AI Code Review Agent]]).
 - [[WorkOS]]'s factory infrastructure Horizon uses an OpenCode runtime in Cloudflare Containers (July 2026) ([[2026-09-27 No That's Not a Software Factory]]).
+- [[Revolut]] names OpenCode among the harnesses that work with its self-hosted GLM endpoints (OpenAI-compatible, Responses API) ([[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]).
+
 
 ## Relationships
 
