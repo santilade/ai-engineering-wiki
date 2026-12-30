@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]"]
-related: ["[[Orca]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-11-30 Orca Repo]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[OpenClaw]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]"]
+sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]"]
+related: ["[[Orca]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-11-30 Orca Repo]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[OpenClaw]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]", "[[2026-08-07 Local Models Trust Control Optimization]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, self-hosting]
@@ -23,6 +23,8 @@ Hermes Agent is an agent with a CLI and a per-profile gateway process. In this w
 - Asked how his Codex setup differs from OpenClaw or Hermes Agent, [[Jason Liu]] (July 2026) said he had not tried them deeply and expects them to become "very very similar very quickly" ([[2026-07-24 Setting Yourself Up for Success]]).
 
 - [[NVIDIA]]'s pre-existing DGX Spark playbook used Hermes Agent; [[EXO Labs]]' work reached about 10x the performance of that setup (July 2026, self-reported) ([[2026-07-11 State of the Union Why Local Why Now]]).
+
+- Named on the July 2026 open-models panel as one of the harnesses Nemotron is tuned to work in, and in Chris Alexiuk's prediction of a DGX Spark sold "preloaded with Hermes"; Nous Research post-trains models for its own harness (Inference: Hermes) ([[2026-08-07 Local Models Trust Control Optimization]]).
 
 ## Relationships
 

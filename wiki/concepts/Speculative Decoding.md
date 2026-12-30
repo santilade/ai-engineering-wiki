@@ -1,0 +1,71 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-12-24.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-14-42.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-16-32.jpg]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-39-50.jpg]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]"]
+related: ["[[Self-Hosted Inference]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Philip Kiely]]", "[[Baseten]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[GPU Kernels]]", "[[Quantization]]", "[[Continual Learning]]", "[[Post-Training]]", "[[NVIDIA]]", "[[Daniel Han]]", "[[EXO Labs]]", "[[Local Inference]]"]
+supersedes: []
+superseded_by: []
+tags: [self-hosting, inference, speculative-decoding]
+aliases: [Speculation, Spec Dec, Spec Decoding, Draft Models, Speculator, EAGLE-3, EAGLE3, DFlash, DSpark, Medusa, MTP, Multi-Token Prediction, Continuous Speculator Retraining]
+---
+
+A serving technique that has a cheap drafter propose several tokens, which the target model verifies in one forward pass, so each pass yields more than one token. It raises user-facing tokens per second and is lossless: output quality is unchanged ([[2026-09-19 What's New in Inference Engineering]]). In 2026 it is the fastest-moving of the "big three" inference techniques (with [[Quantization]] and caching, see [[Prompt Caching]]).
+
+## Explanation
+
+- Mechanism: draft tokens, verification (accept, reject, discard) and final tokens; "each forward pass generates and validates multiple tokens to increase observed TPS per user" (Baseten slide). "In speculation acceptance rate is everything" ([[2026-09-19 What's New in Inference Engineering]]).
+- It is "highly customized per deployment": the speculator is a model you train for your target model and traffic ([[2026-09-19 What's New in Inference Engineering]]).
+- In the self-hosting tuning list it sits under the "more esoteric" knobs, next to prefill/decode disaggregation ([[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]). See [[Self-Hosted Inference#Tuning parameters]].
+
+![[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-12-24.jpg]]
+
+## Drafter generations
+
+As told by [[Philip Kiely]] ([[Baseten]], July 2026) unless noted ([[2026-09-19 What's New in Inference Engineering]]):
+
+| Method | Drafter | Notes |
+|---|---|---|
+| Spec Dec (classic) | small model from the same family | "small models are like not great draft token generators. They're great small models" |
+| Medusa | extra decoder heads on the target | |
+| MTP (multi-token prediction) | built into the model | DeepSeek's baseline for DSpark ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]) |
+| EAGLE-3 | ~1B-parameter model trained on the target's hidden states | best method as of February 2026 |
+| DFlash | diffusion language model drafting a block of 8 or 16 tokens | a pass is 2-4x slower than an EAGLE step but faster than EAGLE's whole draft phase; tokens cross-attend, so acceptance is higher |
+| DSpark (DeepSeek-AI, Peking University) | parallel (diffusion-style) backbone plus a lightweight sequential module | semi-autoregressive; intra-block dependency for acceptance; confidence-scheduled, load-aware verification |
+
+- DFlash training uses an attention mask for bidirectional drafting: the target model's context conditions the drafter, a random subset of clean tokens in each block serves as anchors, and the mask keeps causal consistency across blocks while allowing bidirectional attention inside one ([[2026-09-19 What's New in Inference Engineering]]).
+
+## Measured results
+
+- Baseten "DFlash performance in the wild" (vendor-reported; single B200, Qwen3 8B per the speech): no speculation 215 TPS; Baseten EAGLE 457 (2.1x); Baseten DFlash 654 (3.0x); vLLM DFlash 596 (2.8x). DFlash runs in Baseten production ([[2026-09-19 What's New in Inference Engineering]]). Inference: about 1.4x over EAGLE on the same stack.
+
+![[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-14-42.jpg]]
+
+- DSpark (DeepSeek slide shown by [[Daniel Han]]): +51% to +400% throughput over MTP on DeepSeek V4 Flash and Pro, "works on other OSS models", with a table comparing EAGLE-3 and DFlash drafters on Qwen3 and Gemma 4 targets (vendor-reported) ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]). Han's summary range for speculative decoding methods: 2-6x. Baseten had no production results for DSpark as of July 2026 ([[2026-09-19 What's New in Inference Engineering]]).
+
+![[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-39-50.jpg]]
+
+- Pace: Alex Cheema ([[EXO Labs]]) counted about three speculative-decoding breakthroughs in one week of July 2026, from DeepSeek and from Modal with the SGLang team (DFlash draft models for Qwen models) ([[2026-07-11 State of the Union Why Local Why Now]]).
+
+## Continuous speculator retraining
+
+- Acceptance depends on the actual prompts and responses in your system, so retraining the speculator continuously on live traffic lifts token acceptance by "20% to even 2x" (Baseten, in production on DFlash) ([[2026-09-19 What's New in Inference Engineering]]).
+- System: KV-aware routing frontend → inference nodes that pass iteration data over CUDA-IPC to an offloading process → raw iteration data streamed to data- and context-parallel training nodes ([[2026-09-19 What's New in Inference Engineering]]).
+- Costs: storage, compute, data movement, permission to train on customer data, and a new speculator whenever the target model changes; worthwhile "for very very large scale systems" ([[2026-09-19 What's New in Inference Engineering]]).
+
+![[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-16-32.jpg]]
+
+## Related Ideas
+
+- [[Self-Hosted Inference]]: one of the serving knobs; only a self-hosted or dedicated deployment can train its own speculator.
+- [[Continual Learning]] and [[Post-Training]]: continuous speculator retraining is "training for inference", a small model trained nightly-or-faster on production traffic without touching the target's weights (Inference).
+- [[GPU Kernels]]: Han lists speculative decoding among the algorithmic gains that matter now that FP4 is the end of precision scaling ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]).
+- [[Local Inference]]: diffusion LLMs (diffusion Gemma at about 2,000 tok/s) are a related direction ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]).
+
+## Open Questions
+
+- Batch size: no source gives acceptance rates or speed-ups at high concurrency, where verification competes for batch capacity (the problem DSpark's abstract names). Revolut's coding workload runs at several requests per second on 56 B200s ([[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]); how much speculation would add there is not measured.
+- The YouTube description of Kiely's talk says DFlash "more than tripled acceptance over the previous best"; the slide shows 3.0x TPS over no speculation, about 1.4x over EAGLE ([[2026-09-19 What's New in Inference Engineering]]).
+- Who built DFlash: Cheema credits Modal with the SGLang team (name inferred from captions) ([[2026-07-11 State of the Union Why Local Why Now]]); Kiely's slides confirm the DFlash name but not its authors.

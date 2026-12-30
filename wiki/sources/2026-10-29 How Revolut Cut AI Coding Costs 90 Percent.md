@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod/00-02-42.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod/00-04-34.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod/00-06-10.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod/00-09-20.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod/00-10-16.jpg]]"]
-related: ["[[David Abitbol]]", "[[Revolut]]", "[[Together AI]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Quantization]]", "[[Prompt Caching]]", "[[Model Routing]]", "[[Model Gateway]]", "[[Token Efficiency]]", "[[Factory Metrics]]", "[[Theory of Constraints]]", "[[Agent Sandboxing]]", "[[Human-in-the-Loop]]", "[[Prompt Injection]]", "[[Gemini]]", "[[Claude Code]]", "[[Codex]]", "[[OpenCode]]", "[[Responses API]]", "[[2026-07-11 State of the Union Why Local Why Now]]"]
+related: ["[[David Abitbol]]", "[[Revolut]]", "[[Together AI]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Quantization]]", "[[Prompt Caching]]", "[[Model Routing]]", "[[Model Gateway]]", "[[Token Efficiency]]", "[[Factory Metrics]]", "[[Theory of Constraints]]", "[[Agent Sandboxing]]", "[[Human-in-the-Loop]]", "[[Prompt Injection]]", "[[Gemini]]", "[[Claude Code]]", "[[Codex]]", "[[OpenCode]]", "[[Responses API]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Speculative Decoding]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[Long Context]]", "[[MiniMax]]", "[[Agent Observability]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, open-weight-models, inference, cost, enterprise]
@@ -146,3 +146,4 @@ Slide "Metrics that matter for happy engineers" (04:34) ([[raw/self-hosting/ai-e
 - Unclear terms: "sequential pre-fill" [?] (maybe chunked prefill or sticky sessions, which the slide lists); "Open Codex" [?] as a local router (maybe OpenCode, which supports per-task models); "Gemini 5G Flash" [?]; whether "Luna" is OpenAI's GPT Luna model.
 - $0.30 per M tokens "in/out" with free cache: how it is computed (GPU rental divided by tokens served?) is not shown.
 - Warp's router found "UI tasks are really well done with GLM" ([[2026-09-27 Building Self-Improving Agent Software Factories]]), while Revolut sends vision (mockup) work away from GLM because it is text-only; compatible if Warp's UI tasks are text-to-code, but neither says.
+- Conflict on long context: Olive Song ([[MiniMax]]) argues agents need a functional 1M-token context, because tool responses and multi-round interaction overflow shorter windows, and MiniMax built M3's sparse attention for it ([[2026-09-04 Why AI Agents Need Million-Token Context]]). That is the opposite of "long context is a scam" here. Inference: Revolut's claim is about serving cost (KV cache) on a dense-attention GLM for its coding workload; MiniMax's is about model capability with sparse attention. See [[Long Context#Open Questions]].

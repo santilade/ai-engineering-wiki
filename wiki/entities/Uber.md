@@ -1,18 +1,18 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-00-34.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-11-08.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-17-14.jpg]]"]
-related: ["[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Software Factory]]", "[[Factory Metrics]]", "[[Model Gateway]]", "[[Model Context Protocol]]", "[[Context Graphs]]", "[[Agent Skills]]", "[[Agent Sandboxing]]", "[[Inner Loop and Outer Loop]]", "[[Code Review Agents]]", "[[Gardening Loops]]", "[[Theory of Constraints]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Shopify River]]", "[[Zach Lloyd]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[Merge Queue]]", "[[2026-09-27 No That's Not a Software Factory]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-00-34.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-11-08.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-17-14.jpg]]", "[[raw/evals/ai-engineer/2026-07-24-building-closed-loop-evals-for-a-multimodal-agent-at-scale-s]]", "[[raw/assets/evals/ai-engineer/2026-07-24-building-closed-loop-evals-for-a-multimodal-agent-at-scale-s/00-06-22.jpg]]", "[[raw/assets/evals/ai-engineer/2026-07-24-building-closed-loop-evals-for-a-multimodal-agent-at-scale-s/00-19-44.jpg]]"]
+related: ["[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Software Factory]]", "[[Factory Metrics]]", "[[Model Gateway]]", "[[Model Context Protocol]]", "[[Context Graphs]]", "[[Agent Skills]]", "[[Agent Sandboxing]]", "[[Inner Loop and Outer Loop]]", "[[Code Review Agents]]", "[[Gardening Loops]]", "[[Theory of Constraints]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Shopify River]]", "[[Zach Lloyd]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[Merge Queue]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[Soumya Gupta]]", "[[Jai Chopra]]", "[[Agent Observability]]", "[[Evaluation Engineering]]", "[[Self-Improvement Loop]]", "[[Eval Datasets]]", "[[2026-09-26 How We Built an Agent That Improves Itself]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, coding-agents, enterprise, uber]
-aliases: [Uber Minion, Uber Cortana, Cortana, Uber DevPods, Uber Software Factory, uReview]
+tags: [software-factories, coding-agents, enterprise, uber, evals]
+aliases: [Uber Minion, Uber Cortana, Cortana, Uber DevPods, Uber Software Factory, uReview, Uber Eats, Uber Eats Food Enhancement Agent]
 ---
 
-Uber, the ride-hailing and delivery company, is one of the enterprise software-factory examples in the wiki. At AI Engineer World's Fair (June 2026) two of its engineers described a "managed software factory" built from six in-house building blocks plus a cloud coding agent, Minion; more than 70% of Uber's PRs now come from local or cloud agents (self-reported) ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
+Uber, the ride-hailing and delivery company, is one of the enterprise software-factory examples in the wiki. At AI Engineer World's Fair (June 2026) two of its engineers described a "managed software factory" built from six in-house building blocks plus a cloud coding agent, Minion; more than 70% of Uber's PRs now come from local or cloud agents (self-reported) ([[2026-08-21 Building Blocks for Uber's Software Factory]]). On the evals side, its applied AI team runs a multimodal agent that enhances Uber Eats menu photos, with per-stage evals and closed feedback loops that auto-tune the agents ([[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]).
 
 ## Details
 
@@ -45,6 +45,14 @@ Presented by Uday Kiran Medisetty; all are "in various stages of maturity and ro
 
 ![[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-17-14.jpg]]
 
+### Uber Eats food-photo enhancement agent (evals)
+
+- [[Soumya Gupta]] and [[Jai Chopra]] (applied AI and computer vision team, World's Fair Evals track, July 2026) presented a multimodal agent that enhances menu photos for small merchants without making them look AI-generated, homogenizing the marketplace or changing the dish; Uber Eats was described as a ~$90 billion run rate business in 10,000 cities, as big as mobility (self-reported) ([[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]).
+- Pipeline: image understanding and router (enhance or skip, graded as a classifier with recall as the guardrail metric), per-image prompt, edit, multi-dimensional LLM QA with retries (pass@k), post-processing and a redundant "publish-ready QA" ("Swiss cheese model"); every agent logs into one flat JSON ([[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]). See [[Agent Observability]].
+- Three feedback loops (model drift on sampled human-labeled production data, dogfooding thumbs up/down from merchants and internal teams, marketplace A/B tests on conversion) feed a diagnoser agent that auto-tunes the failing agent's config and registers it after benchmarking, with no human in the loop ([[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]). See [[Self-Improvement Loop]], [[Evaluation Engineering]].
+
+![[raw/assets/evals/ai-engineer/2026-07-24-building-closed-loop-evals-for-a-multimodal-agent-at-scale-s/00-19-44.jpg]]
+
 ## Relationships
 
 - An enterprise factory next to [[Stripe Minions]], [[Spotify Honk]] and [[Shopify River]]; numbers in [[Factory Metrics]]. Like Stripe and Shopify, work can start from Slack (Cortana), and like all three a human reviews the PR ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
@@ -56,3 +64,4 @@ Presented by Uday Kiran Medisetty; all are "in various stages of maturity and ro
 - All numbers are self-reported, without quality, revert, incident or cost figures, and the demo screens are marked "tooling UI reconstructed for demo" ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
 - Uber's own talk on agentic code review (presumably uReview), given next in the same room, is not in raw/; a possible source ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
 - Uber's Minion and [[Stripe Minions]] share a name but are unrelated products.
+- The food-enhancement talk gives no eval or business results (recall, pass@k, conversion lift) ([[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]).

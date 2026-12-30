@@ -4,12 +4,12 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-04-12.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-45-40.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime/00-03-44.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime/00-18-14.jpg]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]"]
-related: ["[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Will Brown]]", "[[verifiers]]", "[[prime-rl]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[Agent Sandboxing]]", "[[Continual Learning]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-04-12.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-45-40.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime/00-03-44.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime/00-18-14.jpg]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]"]
+related: ["[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Will Brown]]", "[[verifiers]]", "[[prime-rl]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[Agent Sandboxing]]", "[[Continual Learning]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[Arcee AI]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, company, prime-intellect, post-training]
-aliases: [PrimeIntellect, Prime Intellect Lab, Lab platform, Environments Hub, Prime Sandboxes, lab-cookbook, renderers, INTELLECT, Prime Agent]
+aliases: [PrimeIntellect, Prime Intellect Lab, Lab platform, Environments Hub, Prime Sandboxes, lab-cookbook, renderers, INTELLECT, Prime Agent, Vincent Weisser]
 ---
 
 AI research infrastructure company that builds "the open superintelligence stack": a GPU compute marketplace, the open-source [[verifiers]] environment library and [[prime-rl]] RL trainer, an Environments Hub, and the hosted Lab platform for training, evaluation, inference and sandboxes. Its stated goal is to let companies train their own models on open weights and keep improving them on production scenarios ([[2026-07-13 Modern Post-Training Deep Dive]]).
@@ -54,6 +54,12 @@ Source for the table: [[2026-07-13 Modern Post-Training Deep Dive]] (slide "full
 - Internal prototype of a nightly continual-learning loop: a dashboard with a Continual Learning section and Traces, reward per RL step with a held-out eval, and a checkpoint × suite eval matrix (M0 to M10) re-scoring each checkpoint on every suite it has seen ([[2026-11-02 Your Company Should Train Its Own AI Models]]). See [[Continual Learning]].
 - A partner company ("a Paper Instruments" as heard) trained a knowledge-work model for about $300K with some of its tooling (self-reported, no benchmark shown) ([[2026-11-02 Your Company Should Train Its Own AI Models]]).
 
+### Panel positions (July 2026, Vincent Weisser)
+
+- CEO and founder Vincent Weisser: the goal from the beginning was that frontier intelligence be "open and accessible, not just the models but also the full stack to train the models"; it helps [[Arcee AI]] train frontier open models and supports NVIDIA's Nemotron coalition ([[2026-08-07 Local Models Trust Control Optimization]]).
+- Post-training is the focus because it is "the most economically viable way" to customize an open model; it helps companies post-train specialized agentic models from bases such as Trinity or Nemotron, including a finance customer said to beat Opus "at a fraction of the cost of Haiku" within one or two weeks (self-reported, no numbers) ([[2026-08-07 Local Models Trust Control Optimization]]).
+- Works with "big AI natives" on computer-use agents trained on millions of production traces; argues "outcome maxing" over "token maxing" and predicts open models with better-than-Fable-level capability within 12 months ([[2026-08-07 Local Models Trust Control Optimization]]).
+
 ### Elsewhere in the wiki
 
 - Runs the Prime RL Residency, credited in Gabriel Orlanski's SlopCodeBench work ([[2026-11-12 Slop Is Moving Up the Stack]]); named in passing in [[2026-04-17 State of the Claw]].
@@ -62,6 +68,8 @@ Source for the table: [[2026-07-13 Modern Post-Training Deep Dive]] (slide "full
 
 - [[Will Brown]]: leads applied research.
 - Open-weight models it trains with RL: GLM-5, Kimi K2.5/K2.6 ([[2026-07-13 Modern Post-Training Deep Dive]]). See [[Open-Weight Models]].
+
+- [[Arcee AI]]: training partner ([[2026-08-07 Local Models Trust Control Optimization]]).
 
 ## Open Questions
 

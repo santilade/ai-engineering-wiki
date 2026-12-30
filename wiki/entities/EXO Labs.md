@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]"]
-related: ["[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Quantization]]"]
+related: ["[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Quantization]]", "[[Speculative Decoding]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, local-inference, company]

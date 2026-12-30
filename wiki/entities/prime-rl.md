@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-35-54.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-42-00.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-42-14.jpg]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]"]
-related: ["[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Prime Intellect]]", "[[Will Brown]]", "[[verifiers]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-35-54.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-42-00.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-42-14.jpg]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]"]
+related: ["[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Prime Intellect]]", "[[Will Brown]]", "[[verifiers]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-08-07 Local Models Trust Control Optimization]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, tool, prime-intellect, reinforcement-learning, post-training]
@@ -44,3 +44,5 @@ aliases: [Prime RL, PrimeRL, prime rl]
 - [[verifiers]]: environment side; prime-rl is the training side ([[2026-07-13 Modern Post-Training Deep Dive]]).
 - Maintained by a research team of under 10 at [[Prime Intellect]] ([[2026-07-13 Modern Post-Training Deep Dive]]).
 - Listed in November 2026 as "async RL training at scale" in the open-source half of the stack; the hosted platform's managed RL and nightly continual-learning prototype sit on top ([[2026-11-02 Your Company Should Train Its Own AI Models]]).
+
+- Cited by Lucas Atkins ([[Arcee AI]]) with vLLM and SGLang as open implementations that let anyone read the code running an open model (July 2026) ([[2026-08-07 Local Models Trust Control Optimization]]).

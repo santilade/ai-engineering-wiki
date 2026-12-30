@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]"]
-related: ["[[Evaluation Engineering]]", "[[AI Engineering Disciplines]]", "[[Agent Benchmarks]]", "[[LLM-as-Judge]]", "[[Reward Hacking]]", "[[Agent Verification]]", "[[Harness Engineering]]", "[[METR]]", "[[LangSmith]]", "[[LangChain]]", "[[Cursor]]", "[[Hamel Husain]]", "[[Anthropic]]", "[[OpenAI]]", "[[Spotify Honk]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[Claude Code]]", "[[Simon Willison]]", "[[Ontology Engineering]]", "[[Orchestration Engineering]]", "[[METR Time Horizon]]", "[[Validation Engineering]]", "[[Error Analysis]]", "[[Shreya Shankar]]", "[[Helios vs Warp Factories]]"]
+related: ["[[Evaluation Engineering]]", "[[AI Engineering Disciplines]]", "[[Agent Benchmarks]]", "[[LLM-as-Judge]]", "[[Reward Hacking]]", "[[Agent Verification]]", "[[Harness Engineering]]", "[[METR]]", "[[LangSmith]]", "[[LangChain]]", "[[Cursor]]", "[[Hamel Husain]]", "[[Anthropic]]", "[[OpenAI]]", "[[Spotify Honk]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[Claude Code]]", "[[Simon Willison]]", "[[Ontology Engineering]]", "[[Orchestration Engineering]]", "[[METR Time Horizon]]", "[[Validation Engineering]]", "[[Error Analysis]]", "[[Shreya Shankar]]", "[[Helios vs Warp Factories]]", "[[Agent Observability]]", "[[Eval Datasets]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering-disciplines, evaluation, evals, benchmarks, research-notes]

@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/web/anthropic-writing-effective-tools]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]", "[[raw/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor]]"]
-related: ["[[Validation Engineering]]", "[[Tool Engineering]]", "[[Agent Verification]]", "[[Anthropic]]", "[[OpenAI]]", "[[LangGraph]]", "[[2025-09-11 Writing Effective Tools for Agents]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[Smart Software]]", "[[Claude Agent SDK]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[2026-04-27 Gemma 4 Deep Dive]]", "[[Gemma]]", "[[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]", "[[Google AI Edge Gallery]]"]
+sources: ["[[raw/software-factories/web/anthropic-writing-effective-tools]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]", "[[raw/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor]]", "[[raw/evals/ai-engineer/2026-07-24-building-closed-loop-evals-for-a-multimodal-agent-at-scale-s]]"]
+related: ["[[Validation Engineering]]", "[[Tool Engineering]]", "[[Agent Verification]]", "[[Anthropic]]", "[[OpenAI]]", "[[LangGraph]]", "[[2025-09-11 Writing Effective Tools for Agents]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[Smart Software]]", "[[Claude Agent SDK]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[2026-04-27 Gemma 4 Deep Dive]]", "[[Gemma]]", "[[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]", "[[Google AI Edge Gallery]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, validation, tools, self-hosting]
+tags: [software-factories, validation, tools, self-hosting, evals]
 aliases: [Constrained Decoding, JSON Mode, Strict Tool Use, Strict Mode]
 ---
 
@@ -31,6 +31,8 @@ Structured outputs are provider-side constrained decoding that makes a model's r
 - The [[Claude Agent SDK]] added structured outputs (late 2025) for workflow-style agents, such as a triage bot whose free-flowing middle steps end in structured output ([[2026-01-05 Claude Agent SDK Workshop]]).
 
 - On device ([[Google AI Edge Gallery]] on [[LiteRT-LM]], May 2026): constrained decoding is applied only while the model emits a tool call, and constrained to the finite set of declared tools rather than generic JSON ("strict constraint decoding"); it "helps a lot" for a 2B model, and the margin shrinks for models of 10B and up ([[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]).
+
+- Multimodal to structured ([[Uber]], July 2026): an LLM describes a food photo, the description becomes structured output (dish description, enhancement directives), and the router grades it against pass/fail rubric criteria; the same fields feed the per-image edit prompt ([[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]).
 
 ## Related Ideas
 

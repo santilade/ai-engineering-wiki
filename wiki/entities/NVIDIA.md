@@ -4,12 +4,12 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]", "[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-42-18.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-49-20.jpg]]"]
-related: ["[[2026-07-11 State of the Union Why Local Why Now]]", "[[EXO Labs]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Quantization]]", "[[Hermes Agent]]", "[[Revolut]]", "[[OpenClaw]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-04-17 State of the Claw]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Daniel Han]]", "[[GPU Kernels]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]", "[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-42-18.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-49-20.jpg]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten]]"]
+related: ["[[2026-07-11 State of the Union Why Local Why Now]]", "[[EXO Labs]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Quantization]]", "[[Hermes Agent]]", "[[Revolut]]", "[[OpenClaw]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-04-17 State of the Claw]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Daniel Han]]", "[[GPU Kernels]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[Arcee AI]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Baseten]]", "[[Philip Kiely]]", "[[Speculative Decoding]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, software-factories, gpu, hardware, company]
-aliases: [Nvidia, DGX Spark, DGX Station, Nemotron, Nemotron 3 Ultra, Brev, NVIDIA Brev]
+aliases: [Nvidia, DGX Spark, DGX Station, Nemotron, Nemotron 3 Ultra, Brev, NVIDIA Brev, NeMo RL, NeMo Gym]
 ---
 
 GPU maker whose hardware runs most self-hosted inference in the wiki, from B200s in data centers to the DGX Spark and DGX Station on a desk. It also publishes the Nemotron open models and runs Brev, a service for getting a GPU. NVIDIA hosted the Local AI Summit at AI Engineer in July 2026 ([[2026-07-11 State of the Union Why Local Why Now]]).
@@ -29,6 +29,10 @@ GPU maker whose hardware runs most self-hosted inference in the wiki, from B200s
 
 - NVIDIA's open model family, released with data, weights and training recipes all open, "so that it is a model that ... you can safely use and customize"; the moderator gives this as NVIDIA's answer to why fine-tuning as a service has not taken off ([[2026-07-11 State of the Union Why Local Why Now]]). See [[Open-Weight Models]] and [[Fine-Tuning]].
 
+- Chris Alexiuk (senior product research engineer on Nemotron, July 2026): AI "should be open, open as in weights, data, training methodology, training frameworks"; NVIDIA releases datasets and RL environments with the models; the mantra "faster models are smarter models" drives design choices toward speed, so models run well on hardware outside data centers ([[2026-08-07 Local Models Trust Control Optimization]]).
+- Designed to work as well as possible across many harnesses, which Alexiuk argues leaves capability for teams to recover by post-training on their own; NeMo RL and NeMo Gym are NVIDIA's training and environment tools ([[2026-08-07 Local Models Trust Control Optimization]]).
+- Nemotron (like [[Arcee AI]]'s Trinity) adopted the OpenMDW license, which explicitly permits training on outputs; NVIDIA helped Arcee pretrain and leads a Nemotron coalition that [[Prime Intellect]] supports ([[2026-08-07 Local Models Trust Control Optimization]]).
+
 ### Brev
 
 - Makes it "really easy to get a GPU"; it now treats agents as "a first class audience" because agents increasingly grab GPUs directly ([[2026-07-11 State of the Union Why Local Why Now]]).
@@ -44,6 +48,12 @@ GPU maker whose hardware runs most self-hosted inference in the wiki, from B200s
 
 - Where GPU speed came from (slide in [[Daniel Han]]'s July 2026 seminar): single-chip inference speed-up of about 1000x in 10 years splits into number representation FP32 → FP4 32x, tensor cores (HMMA) 12.5x, 28 nm → 4 nm 3x, 2:4 sparsity 2x, die size 2x; an inference chip prototype at 96 TOPS/W vs 20 for B200 (int4, 5 nm) ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]). Han concludes hardware gains are nearly exhausted. See [[GPU Kernels]].
 - Dynamo (as shown on the slide): heterogeneous serving with GPUs for prefill and attention and LPUs or ASICs for decode and MLP/MoE; Han says NVIDIA "acquired Groq or something", unconfirmed in the wiki ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]).
+
+- Carter Abdallah (NVIDIA) moderated the Local AI Summit's open-models panel; predictions there include a capable daily-work model on a MacBook within a year and computers sold with "agent operating systems", like a DGX Spark preloaded with Hermes (Alexiuk) ([[2026-08-07 Local Models Trust Control Optimization]]).
+
+### Data-center serving (Baseten view)
+
+- [[Baseten]] (July 2026) uses NCCL and Dynamo for KV sharing and offloading, runs weights in NVFP4 on Blackwell (B200), and expects Rubin's NVFP4 performance to be "fantastic"; [[Philip Kiely]]'s three hardware cycles: Ampere (FP16), Hopper (FP8, 70B to 671B models), Blackwell (NVFP4, 1T-parameter LLMs) ([[2026-09-19 What's New in Inference Engineering]]).
 
 ## Relationships
 

@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/hamel-ai-evals-faq]]"]
-related: ["[[Hamel Husain]]", "[[Evaluation Engineering]]", "[[Error Analysis]]", "[[LLM-as-Judge]]", "[[Deterministic Agent Guardrails]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Agent Benchmarks]]", "[[Validation Engineering]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[Shreya Shankar]]"]
+related: ["[[Hamel Husain]]", "[[Evaluation Engineering]]", "[[Error Analysis]]", "[[LLM-as-Judge]]", "[[Deterministic Agent Guardrails]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Agent Benchmarks]]", "[[Validation Engineering]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[Shreya Shankar]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[2026-06-18 The Production AI Playbook]]", "[[Eval Datasets]]", "[[2026-10-25 How to Write Your First AI Eval]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evals, error-analysis, llm-as-judge, guardrails]

@@ -1,0 +1,27 @@
+---
+type: entity
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-00-58.jpg]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]"]
+related: ["[[2026-09-19 What's New in Inference Engineering]]", "[[Baseten]]", "[[Self-Hosted Inference]]", "[[Speculative Decoding]]", "[[Quantization]]", "[[Anti-Slop Manifesto]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[Local Inference]]"]
+supersedes: []
+superseded_by: []
+tags: [self-hosting, software-factories, inference, person, baseten]
+aliases: [Philip, philip_kiely]
+---
+
+Engineer at [[Baseten]] and author of the book *Inference Engineering* (published 23 February 2026), a regular speaker at the AI Engineer World's Fair since 2024 ([[2026-09-19 What's New in Inference Engineering]]).
+
+## Details
+
+- The book: more than 11,300 paper and about 29,000 digital copies, "24M+ global impressions" by July 2026 (self-reported slide); free PDF offered at the talk. He argues the principles of inference engineering have "been pretty solidified" and repeat across model generations ([[2026-09-19 What's New in Inference Engineering]]).
+- Frames inference engineering as two disciplines: local (batch size 1, "get it working, then make it less dumb") and data center (batch size N, "get it working, then make it less slow"); his own work is the data-center side ([[2026-09-19 What's New in Inference Engineering]]). See [[Self-Hosted Inference]], [[Local Inference]].
+- Positions (July 2026): "training for inference" increasingly blurs the training-to-inference handoff; for H2 2026 focus on NVFP4 (QAT, calibration), PD disaggregation and KV movement, and models trained for inference ([[2026-09-19 What's New in Inference Engineering]]). See [[Speculative Decoding]], [[Quantization]].
+- Gave a talk at AI Engineer Miami (June 2026) arguing quantization "is not necessarily as evil as it sounds" (not ingested) ([[2026-09-19 What's New in Inference Engineering]]).
+- Listed first in the special thanks of the [[Anti-Slop Manifesto]] ([[2026-12-06 No AI Slop Manifesto]]).
+
+## Relationships
+
+- Works at [[Baseten]].

@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]"]
-related: ["[[Prompt Engineering]]", "[[Evaluation Engineering]]", "[[Codex]]", "[[OpenAI]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-05-03 Context Is the New Code]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[Claude Code]]", "[[Andrej Karpathy]]", "[[CJ Avilla]]", "[[Self-Improvement Loop]]", "[[Claude Managed Agents]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/evals/ai-engineer/2026-07-24-building-closed-loop-evals-for-a-multimodal-agent-at-scale-s]]", "[[raw/evals/ai-engineer/2026-10-25-how-to-write-your-first-ai-eval-sallyann-delucia-arize-ai]]", "[[raw/evals/ai-engineer/2026-09-26-how-we-built-an-agent-that-improves-itself-zubin-aysola-weig]]", "[[raw/evals/ai-engineer/2026-10-05-from-vibes-to-production-evaluating-and-shipping-ai-agents-t]]"]
+related: ["[[Prompt Engineering]]", "[[Evaluation Engineering]]", "[[Codex]]", "[[OpenAI]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-05-03 Context Is the New Code]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[Claude Code]]", "[[Andrej Karpathy]]", "[[CJ Avilla]]", "[[Self-Improvement Loop]]", "[[Claude Managed Agents]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[Uber]]", "[[Soumya Gupta]]", "[[2026-10-25 How to Write Your First AI Eval]]", "[[Arize AI]]", "[[2026-09-26 How We Built an Agent That Improves Itself]]", "[[Weights & Biases]]", "[[Zubin Aysola]]", "[[2026-10-05 From Vibes to Production]]", "[[Laurie Voss]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, ai-engineering, llm-agents]
+tags: [software-factories, ai-engineering, llm-agents, evals]
 aliases: [Prompt Optimization, GEPA, Hill Climb, Hill-Climb Skill]
 ---
 
@@ -29,6 +29,15 @@ Using an algorithm or a model to search for and rewrite prompts against a metric
 
 - Hill-climb skill ([[Anthropic]], October 2026): `/claude-api hill-climb` in [[Claude Code]] takes a prompt, asks what to optimize for (tokens, capability, a custom criterion) and "grind[s] until it gets like a really nice prompt"; [[CJ Avilla]] calls it [[Andrej Karpathy]]'s autoresearch "baked into a skill". It can be human-driven: it generates two outputs, you pick one, and it updates its prompt; for a charades game it built a recording tool to tune frames per second and the prompt ([[2026-10-16 Why One AI Agent Isn't Enough]]).
 
+- Production prompt optimizer ([[Uber]], July 2026): every agent in Uber Eats' photo pipeline is tuned by one loop. The target agent runs on unseen human-labeled samples; matched and mismatched predictions go to a Prompt Optimizer with two sub-agents, Reflect ("Diagnose disagreements", remove noise, find systemic issues) and Synthesize ("Rewrite framing & guidelines" in the agent config); the new version is benchmarked and registered in an agent config store if it passes ([[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]). Inference: a GEPA-style reflect-and-rewrite loop whose metric is agreement with human labels.
+
+- Optimizing the judge prompt ([[Arize AI]], October 2026): Arize's agent Alyx runs a user's eval in the playground, reads the results and explanations, updates the judge prompt and repeats; the workshop prompt asks it to "Suggest one change and re-run it", and the slide keeps the human in charge: "You still own the criteria" ([[2026-10-25 How to Write Your First AI Eval]]).
+
+- Agent hill-climbing against trace-derived tasks ([[Weights & Biases]], July 2026): ARIA reviews its own rollouts, drafts a regression task from a production trace and proposes a candidate variant; in the demo the candidate was "a tight little prompt that we injected into the system prompt or in one of the skills" and beat production 0.9960 to 0.9933 on that one task. [[Zubin Aysola]] says he "mostly prompt engineer[s] these days" instead of RL because frontier models are good enough at W&B's tasks, and defines variants in YAML so many run in parallel ([[2026-09-26 How We Built an Agent That Improves Itself]]). Unlike Uber's optimizer, the iterate and benchmark steps keep a human in the loop "today" (see [[Self-Improvement Loop]]).
+- Data-driven prompt rewriting ([[Laurie Voss]], [[Arize AI]], 2026): collect the actionability judge's explanation for every failing trace and ask Claude to "Find the RECURRING THEMES across these explanations and rewrite the two prompts ... Keep the changes faithful to the REQUIREMENTS - improve the product, not just the eval score"; rerun the agent with the new prompts as an experiment on the failure dataset. The demo went from all failures to average actionability 1 in one try, which he calls luck after many attempts ([[2026-10-05 From Vibes to Production]]).
+
+![[raw/assets/evals/ai-engineer/2026-10-05-from-vibes-to-production-evaluating-and-shipping-ai-agents-t/01-34-12.jpg]]
+
 ## Related Ideas
 
 - [[Prompt Engineering]]: optimization automates the edit step of the write-test-edit cycle ([[2026-11-30 Prompt Engineering Research]]).
@@ -37,3 +46,5 @@ Using an algorithm or a model to search for and rewrite prompts against a metric
 ## Open Questions
 
 - Do GEPA-style gains carry over to open-ended agent tasks without a clear metric? The research notes report results only on benchmark tasks with clear metrics ([[2026-11-30 Prompt Engineering Research]]).
+- Uber runs prompt optimization in production on a multimodal task but shows no before/after agreement numbers ([[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]), so it does not yet answer whether gains carry over outside benchmarks.
+- Optimizing on one task: W&B's demo picks the next hill-climb from a +0.0027 score delta on a single trace-derived task ([[2026-09-26 How We Built an Agent That Improves Itself]]); the talk does not show whether such edits hold across its 886 tasks.

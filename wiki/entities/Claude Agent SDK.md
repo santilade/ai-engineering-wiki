@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]"]
-related: ["[[Anthropic]]", "[[Claude Code]]", "[[Long-Running Agents]]", "[[Harness Engineering]]", "[[Context Compaction]]", "[[Loop Engineering]]", "[[OpenAI Agents SDK]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[2026-11-30 Loop Engineering Research]]", "[[2024-12-19 Building Effective Agents]]", "[[Thariq Shihipar]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Agent Skills]]", "[[Deterministic Agent Guardrails]]", "[[Multi-Agent Systems]]", "[[Agent Sandboxing]]", "[[Structured Outputs]]", "[[Prototyping]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Tool Engineering]]", "[[Code Mode]]", "[[Agent Verification]]", "[[Issue Triage]]", "[[2026-05-18 Build Agents That Run for Hours]]", "[[Claude Managed Agents]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]"]
+sources: ["[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/evals/ai-engineer/2026-10-05-from-vibes-to-production-evaluating-and-shipping-ai-agents-t]]"]
+related: ["[[Anthropic]]", "[[Claude Code]]", "[[Long-Running Agents]]", "[[Harness Engineering]]", "[[Context Compaction]]", "[[Loop Engineering]]", "[[OpenAI Agents SDK]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[2026-11-30 Loop Engineering Research]]", "[[2024-12-19 Building Effective Agents]]", "[[Thariq Shihipar]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Agent Skills]]", "[[Deterministic Agent Guardrails]]", "[[Multi-Agent Systems]]", "[[Agent Sandboxing]]", "[[Structured Outputs]]", "[[Prototyping]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Tool Engineering]]", "[[Code Mode]]", "[[Agent Verification]]", "[[Issue Triage]]", "[[2026-05-18 Build Agents That Run for Hours]]", "[[Claude Managed Agents]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[2026-10-05 From Vibes to Production]]", "[[Arize AI]]", "[[Agent Observability]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, agent-frameworks, llm-agents]
+tags: [software-factories, agent-frameworks, llm-agents, evals]
 aliases: [Claude Code SDK, Agent SDK]
 ---
 
@@ -42,6 +42,11 @@ The Claude Agent SDK is [[Anthropic]]'s general-purpose agent harness, with buil
 - Where it differs from [[Claude Code]] for long runs: the same harness, but the SDK can run in a cloud sandbox for long periods, while Claude Code "would just have to run on your machine"; prototype a harness in Claude Code, then build it on the SDK and deploy it ([[2026-05-18 Build Agents That Run for Hours]]). See [[Generator-Evaluator Loop]].
 
 - Place among Anthropic's APIs ([[Lance Martin]], June 2026): "basically a way to programmatically call Claude Code", Anthropic "giving you a harness" without deployment, grouped on the slide with Tool Runner; the Messages API has neither harness nor deployment, and [[Claude Managed Agents]] has both ([[2026-07-22 Claude for Long-Horizon Tasks]]).
+### Tracing and evaluating an SDK agent (Arize workshop, World's Fair 2026)
+
+- [[Laurie Voss]] ([[Arize AI]]) built a two-turn financial analyst on `ClaudeSDKClient` with `ClaudeAgentOptions(model="claude-haiku-4-5-20251001", allowed_tools=["WebSearch"], permission_mode="acceptEdits")`; the OpenInference instrumentor for the Claude Agent SDK emitted a span per LLM and tool call with no change to application code ([[2026-10-05 From Vibes to Production]]).
+- The SDK sent the research and write turns as separate traces, so he wrapped both in one OpenTelemetry span ([[2026-10-05 From Vibes to Production]]).
+- With edits accepted, 3 of 13 runs tried to save the report as a markdown file in a Colab notebook with no usable file system; the write failed silently and the answer said the report was saved. Voss calls this the "catch" in the tool and permission choices, found only by reading traces ([[2026-10-05 From Vibes to Production]]). See [[Agent Observability]].
 
 ## Relationships
 

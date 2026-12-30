@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]"]
-related: ["[[Anthropic]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Harness Engineering]]", "[[LangSmith]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Hamel Husain]]", "[[Agent Benchmarks]]", "[[Error Analysis]]", "[[2026-09-18 AI Evals FAQ]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[Shreya Shankar]]"]
+related: ["[[Anthropic]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Harness Engineering]]", "[[LangSmith]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Hamel Husain]]", "[[Agent Benchmarks]]", "[[Error Analysis]]", "[[2026-09-18 AI Evals FAQ]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[Shreya Shankar]]", "[[Agent Observability]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[Eval Datasets]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evals, agents, llm-as-judge]

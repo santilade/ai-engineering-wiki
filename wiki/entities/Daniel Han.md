@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]"]
-related: ["[[Unsloth]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Reward Hacking]]", "[[GPU Kernels]]", "[[Agent Benchmarks]]", "[[Quantization]]"]
+related: ["[[Unsloth]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Reward Hacking]]", "[[GPU Kernels]]", "[[Agent Benchmarks]]", "[[Quantization]]", "[[Speculative Decoding]]", "[[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, person]

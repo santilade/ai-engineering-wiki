@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo/00-20-18.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo/00-46-34.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo/00-51-54.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo/00-52-16.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo/01-00-48.jpg]]", "[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]", "[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]"]
-related: ["[[2026-05-04 Training an LLM From Scratch Locally]]", "[[Angelos Perivolaropoulos]]", "[[Post-Training]]", "[[Small Language Models]]", "[[Fine-Tuning]]", "[[Local Inference]]", "[[Andrej Karpathy]]", "[[2026-04-29 Training Frontier Small Models]]", "[[Open-Weight Models]]", "[[Gemma]]", "[[2026-04-27 Gemma 4 Deep Dive]]", "[[2026-07-13 Modern Post-Training Deep Dive]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo/00-20-18.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo/00-46-34.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo/00-51-54.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo/00-52-16.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo/01-00-48.jpg]]", "[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]", "[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/self-hosting/ai-engineer/2026-09-04-why-ai-agents-need-million-token-context-thomas-wolf-olive-s]]"]
+related: ["[[2026-05-04 Training an LLM From Scratch Locally]]", "[[Angelos Perivolaropoulos]]", "[[Post-Training]]", "[[Small Language Models]]", "[[Fine-Tuning]]", "[[Local Inference]]", "[[Andrej Karpathy]]", "[[2026-04-29 Training Frontier Small Models]]", "[[Open-Weight Models]]", "[[Gemma]]", "[[2026-04-27 Gemma 4 Deep Dive]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[Arcee AI]]", "[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[MiniMax]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, pretraining, training]
@@ -70,12 +70,26 @@ Source: repo slide in [[2026-05-04 Training an LLM From Scratch Locally]].
 
 - Mid-training sits between the stages; Prime Intellect's hosted full fine-tuning is aimed at "large-scale SFT or mid-training", where a LoRA adapter is not enough ([[2026-07-13 Modern Post-Training Deep Dive]]). See [[Fine-Tuning]].
 
+## Native multimodal pretraining
+
+[[MiniMax]] (June 2026) trains M3 on text, images and video from the first pretraining step instead of adding vision later ([[2026-09-04 Why AI Agents Need Million-Token Context]]):
+
+| Recipe | MiniMax's finding |
+|---|---|
+| Vision adapters after text pretraining (common) | hurts text performance; vision does not converge well because the model has already converged on text; does not scale with data |
+| Vision from partway through pretraining (continued pretraining) | "very recipe sensitive" (architecture, data mix, learning rate); conclusions do not transfer to a larger model |
+| Multimodal from step one | many labs see the model collapse after a few steps; MiniMax says it solved this |
+
+- How: work on the ViT, interleaved natural data that keeps images and videos in place instead of masking them out, cleaning and masking of the data, and "very good reward modeling" (self-reported, no details) ([[2026-09-04 Why AI Agents Need Million-Token Context]]).
+
 ## Examples
 
 - llm-from-scratch (github.com/angelos-p/llm-from-scratch): a ~10M character-level Shakespeare GPT, modelled on [[Andrej Karpathy]]'s nanoGPT ([[2026-05-04 Training an LLM From Scratch Locally]]).
 - Further reading listed there: microgpt, the build-nanogpt lecture, nanochat, Attention Is All You Need, the GPT-2 paper, TinyStories, Chinchilla ([[2026-05-04 Training an LLM From Scratch Locally]]).
 
 ![[raw/assets/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo/01-00-48.jpg]]
+
+- Frontier scale on a deadline: [[Arcee AI]] reoriented the company to pretrain a 400-billion-parameter model in six months with partners [[NVIDIA]] and [[Prime Intellect]], which "a lot of people said ... was impossible" (self-reported; no compute, token or cost figures given) ([[2026-08-07 Local Models Trust Control Optimization]]).
 
 ## Related Ideas
 
@@ -88,3 +102,4 @@ Source: repo slide in [[2026-05-04 Training an LLM From Scratch Locally]].
 - The wiki has two data points (a 10M toy and a vendor's 350M model) and nothing yet on mid-size pretraining costs, data mixtures or compute budgets.
 - Data rules differ: the speaker's V² vocabulary heuristic ([[2026-05-04 Training an LLM From Scratch Locally]]) versus Chinchilla-style token-per-parameter scaling and Liquid AI's overtraining past it ([[2026-04-29 Training Frontier Small Models]]). They measure different things and neither source compares them.
 - Whether pretraining across GPT-4, 4o and 5 really was "very similar" is the speaker's claim only.
+- MiniMax's native-multimodality recipe is described only at a high level: no ablation, collapse curve or data mix is given ([[2026-09-04 Why AI Agents Need Million-Token Context]]).

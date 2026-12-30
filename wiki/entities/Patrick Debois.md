@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-29
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-10-06-harness-engineering-how-to-build-a-software-factory-dru-knox]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a]]"]
-related: ["[[Tessl]]", "[[Concurrent Delivery]]", "[[Merge Queue]]", "[[Agent Conflict Resolution]]", "[[Software Factory]]", "[[Decision Log]]", "[[One-Way and Two-Way Doors]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Theory of Constraints]]", "[[Sandbox Persistence]]", "[[2026-07-13 From Fork to Fleet]]", "[[Dru Knox]]", "[[2026-10-06 Harness Engineering How to Build a Software Factory]]", "[[2026-05-03 Context Is the New Code]]", "[[Context Development Lifecycle]]", "[[Context Engineering]]", "[[Skill Evals]]", "[[Agentic Control Loops]]", "[[Agent Sandboxing]]", "[[Factory Metrics]]", "[[Context Graphs]]", "[[Worktree Isolation]]", "[[Issue Triage]]", "[[Code Review Agents]]", "[[Domain-Driven Design]]", "[[Agent Skills]]", "[[Feedback Loops]]", "[[Dark Factory]]", "[[Human-in-the-Loop]]", "[[Gardening Loops]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[Maggie Appleton]]", "[[GitHub Ace]]"]
+related: ["[[Tessl]]", "[[Concurrent Delivery]]", "[[Merge Queue]]", "[[Agent Conflict Resolution]]", "[[Software Factory]]", "[[Decision Log]]", "[[One-Way and Two-Way Doors]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Theory of Constraints]]", "[[Sandbox Persistence]]", "[[2026-07-13 From Fork to Fleet]]", "[[Dru Knox]]", "[[2026-10-06 Harness Engineering How to Build a Software Factory]]", "[[2026-05-03 Context Is the New Code]]", "[[Context Development Lifecycle]]", "[[Context Engineering]]", "[[Skill Evals]]", "[[Agentic Control Loops]]", "[[Agent Sandboxing]]", "[[Factory Metrics]]", "[[Context Graphs]]", "[[Worktree Isolation]]", "[[Issue Triage]]", "[[Code Review Agents]]", "[[Domain-Driven Design]]", "[[Agent Skills]]", "[[Feedback Loops]]", "[[Dark Factory]]", "[[Human-in-the-Loop]]", "[[Gardening Loops]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[Maggie Appleton]]", "[[GitHub Ace]]", "[[Databricks]]", "[[Eval Datasets]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, devops]

@@ -1,25 +1,26 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]"]
-related: ["[[Arize AI]]", "[[Product Engineer]]", "[[Theory of Constraints]]", "[[Code Review Agents]]", "[[Factory Metrics]]", "[[Evaluation Engineering]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Spec-Driven Development]]", "[[2026-09-30 The Death of the Code Review]]", "[[Agent Benchmarks]]", "[[Prompt Injection]]", "[[Sampled Review]]", "[[Answerability]]", "[[Taste]]", "[[Peter Steinberger]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[Greptile]]", "[[2026-09-11 Building Ambitious Software]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]", "[[raw/evals/ai-engineer/2026-10-05-from-vibes-to-production-evaluating-and-shipping-ai-agents-t]]"]
+related: ["[[Arize AI]]", "[[Product Engineer]]", "[[Theory of Constraints]]", "[[Code Review Agents]]", "[[Factory Metrics]]", "[[Evaluation Engineering]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Spec-Driven Development]]", "[[2026-09-30 The Death of the Code Review]]", "[[Agent Benchmarks]]", "[[Prompt Injection]]", "[[Sampled Review]]", "[[Answerability]]", "[[Taste]]", "[[Peter Steinberger]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[Greptile]]", "[[2026-09-11 Building Ambitious Software]]", "[[SallyAnn DeLucia]]", "[[2026-10-05 From Vibes to Production]]", "[[Claude Agent SDK]]", "[[LLM-as-Judge]]", "[[Error Analysis]]", "[[Eval Datasets]]", "[[Agent Observability]]", "[[Self-Improvement Loop]]", "[[Automatic Prompt Optimization]]", "[[Reward Hacking]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, people]
+tags: [software-factories, people, evals]
 aliases: [Laurie]
 ---
 
-Laurie Voss is head of developer relations at [[Arize AI]] and, "in a former life", co-founder of npm, Inc. He gave two AI Engineer talks on the review bottleneck. At the World's Fair (July 2026, posted September) he surveyed what the industry does about review and concluded that code review is being rebuilt as an engineered system, not killed ([[2026-09-30 The Death of the Code Review]]). At AI Engineer New York (October 2026) he argued that the bottleneck keeps moving until it stops at finding out what people need and defining what "good" means: the job of the [[Product Engineer]] ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+Laurie Voss is head of developer relations at [[Arize AI]] and, "in a former life", co-founder of npm, Inc. He gave two AI Engineer talks on the review bottleneck and a two-hour evals workshop ([[2026-10-05 From Vibes to Production]]). At the World's Fair (July 2026, posted September) he surveyed what the industry does about review and concluded that code review is being rebuilt as an engineered system, not killed ([[2026-09-30 The Death of the Code Review]]). At AI Engineer New York (October 2026) he argued that the bottleneck keeps moving until it stops at finding out what people need and defining what "good" means: the job of the [[Product Engineer]] ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
 
 ## Details
 
-### The two talks
+### Talks
 
 - "The Death of the Code Review" (World's Fair 2026): evidence talk. It covers the review bottleneck (+741% code, +30% shipped; the Cisco review limits), tests-pass vs mergeable (METR, FrontierCode), automated reviewers in production (GitHub Copilot, Cursor, CodeRabbit, Greptile, Graphite), the no-human-in-the-loop experiments (Carlini's C compiler, Bun's Zig-to-Rust port, OpenAI), prompt injection against reviewers, and production as the last reviewer ([[2026-09-30 The Death of the Code Review]]).
 - "The Rise of the Product Engineer" (New York, October 2026) reuses the opening numbers and the Dex Horthy quote, refers back to the earlier talk for the review argument, and moves on to careers and what is left for humans ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). Some figures differ between the talks (see Open Questions).
+- "From Vibes to Production: Evaluating and Shipping AI Agents That Work 101" (World's Fair 2026, posted October 2026): a two-hour hands-on Arize workshop. He traces a [[Claude Agent SDK]] financial analyst, reads and codes its traces, writes a code eval, built-in correctness and faithfulness judges and a custom actionability rubric, meta-evaluates the judge against human labels, and closes the loop with datasets, Claude-rewritten prompts and experiments ([[2026-10-05 From Vibes to Production]]).
 
 ### Positions
 
@@ -33,10 +34,17 @@ Laurie Voss is head of developer relations at [[Arize AI]] and, "in a former lif
 - Software development and programming "have become divorced in 2026"; within 10 years the profession will be bigger, pay about as well and be "mostly shaped like product engineering", after "ten ugly years" ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
 - The junior ladder is gone ("Code review was the apprenticeship, and we just automated it"); leaders must grow product engineers on purpose: juniors with customers on day one, writing specs and evals ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). See [[Product Engineer]].
 - What to do now: in July, "stop reviewing PRs" and build a review harness that codifies your definition of good, company context and domain knowledge ([[2026-09-30 The Death of the Code Review]]); in October, review only high blast radius code, delegate what is cheap to verify, put your best people's judgment into specs, rubrics and evals, and measure what ships, not what is written. Both talks end on "the last reviewer is production" ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]) ([[2026-09-30 The Death of the Code Review]]).
+### Positions on evals (workshop)
+
+- "Read your traces before you write evals", "the most important practice in this entire workshop"; criteria come from the failures you saw ([[2026-10-05 From Vibes to Production]]). See [[Error Analysis]].
+- One evaluator per dimension; no "god evaluator"; binary labels; reasoning before the score; labeled examples in the rubric, which he admits is "kind of controversial" ([[2026-10-05 From Vibes to Production]]). See [[LLM-as-Judge]].
+- "Your judge is a classifier": check it against human labels with a held-out split, prioritise recall, and use a bigger or other-lab judge against self-preference bias ([[2026-10-05 From Vibes to Production]]).
+- "Grade the outcome, not the path", since agents find valid approaches you did not anticipate ([[2026-10-05 From Vibes to Production]]).
+- Eval-driven development ("Write the eval first, then build the feature") and a production loop where online evals feed a coding agent that fixes failure themes, guarded by the requirements so it does not game the evals ([[2026-10-05 From Vibes to Production]]). See [[Self-Improvement Loop]] and [[Reward Hacking]].
 
 ## Relationships
 
-- Works at [[Arize AI]], which presented both talks.
+- Works at [[Arize AI]], which presented both talks; colleague of [[SallyAnn DeLucia]], head of product ([[2026-10-25 How to Write Your First AI Eval]]).
 - Quotes [[Dex Horthy]] ("I was wrong. Please, please read the code.") as evidence that taking humans out of review backfires ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]) ([[2026-09-30 The Death of the Code Review]]).
 
 ## Open Questions
@@ -44,3 +52,4 @@ Laurie Voss is head of developer relations at [[Arize AI]] and, "in a former lif
 - The maintainer-merge numbers differ: 88% vs 29% (FrontierCode hardest slice) in July; 80% vs 54% (spoken "from 87%") in October ([[2026-09-30 The Death of the Code Review]]) ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
 - Cisco study: three to four working days for a 10,000-line PR in July, "about a week" in October ([[2026-09-30 The Death of the Code Review]]) ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
 - "Stop reviewing PRs" (July) vs "review only high blast radius code" (October). Inference: the later talk narrows the earlier advice rather than reversing it; the July talk already keeps human checkpoints where the blast radius is large ([[2026-09-30 The Death of the Code Review]]).
+- His workshop cites human inter-rater reliability of "0.2-0.3 (Cohen's Kappa)" and annotators missing "up to 50% of defects due to fatigue" without naming studies ([[2026-10-05 From Vibes to Production]]).

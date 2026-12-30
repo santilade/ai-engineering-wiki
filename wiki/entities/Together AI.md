@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod/00-06-10.jpg]]"]
-related: ["[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[Revolut]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod/00-06-10.jpg]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten]]"]
+related: ["[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[Revolut]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Baseten]]", "[[FriendliAI]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, company]
@@ -19,9 +19,13 @@ Inference provider (together.ai) whose "Dedicated Model Inference" runs [[Revolu
 - Revolut's TTFT and RPS chart comes from Together's analytics API ("Together AI GET /v1/analytics/metrics, pulled 28 Aug 2026") ([[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]).
 - Prefill/decode (PD) disaggregation is listed as "new" on Together's dedicated inference in August 2026 ([[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]).
 
+- Named with Fireworks and Baseten as the providers through which open models already run enterprises, "the Linux layer" (July 2026 panel) ([[2026-08-07 Local Models Trust Control Optimization]]).
+
 ## Relationships
 
 - Hosting provider for [[Revolut]]'s [[Self-Hosted Inference]] of [[Open-Weight Models]] ([[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]).
+- Peer provider [[Baseten]] published its own serving numbers in July 2026 (DFlash speculative decoding) ([[2026-09-19 What's New in Inference Engineering]]).
+- [[FriendliAI]] is another open-model inference provider with dedicated endpoints and a BYOG option (Inference: a competitor) ([[2026-09-19 The Frontier AI Inference Cloud for Agents]]).
 
 ## Open Questions
 

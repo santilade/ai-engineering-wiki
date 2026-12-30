@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo/00-02-40.jpg]]"]
-related: ["[[NVIDIA]]", "[[EXO Labs]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Small Language Models]]", "[[Fine-Tuning]]", "[[Quantization]]", "[[Model Routing]]", "[[Continual Learning]]", "[[LLM-as-Judge]]", "[[Hermes Agent]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Andrej Karpathy]]", "[[Cursor]]", "[[Codex]]", "[[Fable]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]"]
+related: ["[[NVIDIA]]", "[[EXO Labs]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Small Language Models]]", "[[Fine-Tuning]]", "[[Quantization]]", "[[Model Routing]]", "[[Continual Learning]]", "[[LLM-as-Judge]]", "[[Hermes Agent]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Andrej Karpathy]]", "[[Cursor]]", "[[Codex]]", "[[Fable]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Speculative Decoding]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, local-inference, open-weight-models, small-language-models, nvidia, panel]
@@ -161,3 +161,4 @@ The capture has no slides: every frame was a camera shot of the panel, so all cl
 - Alex Cheema introduces himself as "creator of local.ai" [?] (02:40); the description lists only EXO Labs.
 - What ODS stands for and where it is published is not said.
 - Off-line tangent: the moderator's history of Silicon Valley as a tension between capitalists and hippies who shared software ideas freely (42:58); no substance for this line.
+- Partly resolved: the name DFlash is confirmed by Baseten's slides (a diffusion drafter for speculative decoding, in Baseten production by July 2026); its authorship (Modal with the SGLang team) is still unconfirmed ([[2026-09-19 What's New in Inference Engineering]]). See [[Speculative Decoding]].

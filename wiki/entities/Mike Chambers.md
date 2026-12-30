@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-09-14-harness-engineering-building-the-production-cage-for-powerfu]]"]
-related: ["[[2026-09-14 Building the Production Cage for Domain Agents]]", "[[Amazon Bedrock AgentCore]]", "[[Kiro]]", "[[Agentic AI Foundation]]", "[[Model Context Protocol]]", "[[Harness Engineering]]", "[[Philipp Schmid]]", "[[Memory Engineering]]", "[[Birgitta Böckeler]]", "[[2026-09-14 Agents Without Code]]"]
+related: ["[[2026-09-14 Building the Production Cage for Domain Agents]]", "[[Amazon Bedrock AgentCore]]", "[[Kiro]]", "[[Agentic AI Foundation]]", "[[Model Context Protocol]]", "[[Harness Engineering]]", "[[Philipp Schmid]]", "[[Memory Engineering]]", "[[Birgitta Böckeler]]", "[[2026-09-14 Agents Without Code]]", "[[Agent Observability]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, aws, people]

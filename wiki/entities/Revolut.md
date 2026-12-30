@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]"]
-related: ["[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[David Abitbol]]", "[[Together AI]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Quantization]]", "[[Factory Metrics]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]"]
+related: ["[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[David Abitbol]]", "[[Together AI]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Quantization]]", "[[Factory Metrics]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[Agent Observability]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, enterprise, case-study]

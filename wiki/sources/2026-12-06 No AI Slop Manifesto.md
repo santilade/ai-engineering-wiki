@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/no-ai-slop-manifesto]]"]
-related: ["[[Anti-Slop Manifesto]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Sampled Review]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[poteto]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[Factory Metrics]]", "[[Definition of Done]]"]
+related: ["[[Anti-Slop Manifesto]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Sampled Review]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[poteto]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[Factory Metrics]]", "[[Definition of Done]]", "[[Philip Kiely]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-slop, manifesto, human-oversight, code-review]
@@ -80,7 +80,7 @@ Stated goal of the resolutions: "to embrace our important human role in harnessi
 - [[Anti-Slop Manifesto]]: the wiki's entity page for this document.
 - [[Dex Horthy]]: the raw file names the site as theirs ([[raw/software-factories/web/no-ai-slop-manifesto]]).
 - [[poteto]]: Lauren Tan is in the special thanks ([[raw/software-factories/web/no-ai-slop-manifesto]]).
-- Special thanks for contributions, in plain text: Philip Kiely, Swyx, Lucas Meijer, Rebecca Bakels, Tejas Kumar, Natalie Serrino, Francisco Javier Arceo, Kent C. Dodds, Ankit Jain, Brandon Waselnuk, Mihail Eric, Justin McCarthy, Raz Berman Gold, Yacine Mahdid, Justin Poehnelt, Lauren Tan and Kyle Mistele ([[raw/software-factories/web/no-ai-slop-manifesto]]).
+- Special thanks for contributions ([[Philip Kiely]] linked, the rest in plain text): Philip Kiely, Swyx, Lucas Meijer, Rebecca Bakels, Tejas Kumar, Natalie Serrino, Francisco Javier Arceo, Kent C. Dodds, Ankit Jain, Brandon Waselnuk, Mihail Eric, Justin McCarthy, Raz Berman Gold, Yacine Mahdid, Justin Poehnelt, Lauren Tan and Kyle Mistele ([[raw/software-factories/web/no-ai-slop-manifesto]]).
 - Passing mentions: AIE Code Summit 2026, the Agile Manifesto, Jake Nations, Ghostty.
 
 ## Concepts

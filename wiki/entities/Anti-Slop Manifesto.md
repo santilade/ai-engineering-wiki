@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/factory-using-linters-to-direct-agents]]", "[[raw/software-factories/web/factory-eslint-plugin-readme]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]"]
-related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Sampled Review]]", "[[Code Review Agents]]", "[[SlopCodeBench]]", "[[12-Factor Factories]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[Deterministic Agent Guardrails]]", "[[poteto]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[Encode Lessons in Structure]]"]
+related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Sampled Review]]", "[[Code Review Agents]]", "[[SlopCodeBench]]", "[[12-Factor Factories]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[Deterministic Agent Guardrails]]", "[[poteto]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[Encode Lessons in Structure]]", "[[Philip Kiely]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-slop, human-oversight, code-review]
@@ -62,5 +62,5 @@ The Anti-Slop Manifesto is a statement of values and resolutions on work with AI
 ## Open Questions
 
 - The transcript garbles part of the list of signers ("I think AI") ([[2026-12-06 12-Factor Factories and the War on Slop]]).
-- Resolved: the published text is now in `raw/`; the garbled "Philipp" is Philip Kiely, first in the list of special thanks, which also names Lauren Tan ([[poteto]]) ([[2026-12-06 No AI Slop Manifesto]]).
+- Resolved: the published text is now in `raw/`; the garbled "Philipp" is [[Philip Kiely]], first in the list of special thanks, which also names Lauren Tan ([[poteto]]) ([[2026-12-06 No AI Slop Manifesto]]).
 - Tension: Factory's linters post makes "lint green" the definition of done; the manifesto says linters are "useful but not sufficient" ([[2025-09-05 Using Linters to Direct Agents]]; [[2026-12-06 No AI Slop Manifesto]]).
