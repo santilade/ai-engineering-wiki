@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
-related: ["[[poteto]]", "[[Cursor]]", "[[Dune Framework]]", "[[pstack]]", "[[Inner Loop and Outer Loop]]", "[[Dark Factory]]", "[[Deterministic Agent Guardrails]]", "[[Factory Metrics]]", "[[Gardening Loops]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[TLA+]]", "[[Organic Architecture]]", "[[Formal Verification]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Progressive Autonomy]]", "[[Software Factory]]", "[[Encode Lessons in Structure]]", "[[Helios vs Warp Factories]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Matt Palmer]]", "[[Bombadil]]", "[[Don't Automate a Bad Loop]]", "[[Feedback Loops]]"]
+sources: ["[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-13-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-15-48.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-16-24.jpg]]"]
+related: ["[[poteto]]", "[[Cursor]]", "[[Dune Framework]]", "[[pstack]]", "[[Inner Loop and Outer Loop]]", "[[Dark Factory]]", "[[Deterministic Agent Guardrails]]", "[[Factory Metrics]]", "[[Gardening Loops]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[TLA+]]", "[[Organic Architecture]]", "[[Formal Verification]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Progressive Autonomy]]", "[[Software Factory]]", "[[Encode Lessons in Structure]]", "[[Helios vs Warp Factories]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Matt Palmer]]", "[[Bombadil]]", "[[Don't Automate a Bad Loop]]", "[[Feedback Loops]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[SpaceX AI]]", "[[Orchestration Engineering]]", "[[Data Flywheel]]", "[[Prompt Caching]]", "[[Tool Engineering]]", "[[Harness Engineering]]", "[[Deterministic Agent Guardrails]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, outer-loop]
@@ -27,6 +27,17 @@ Grok Bot is a desktop agent product (an Electron client built on the [[Dune Fram
 - The video description links Grok Bot at x.ai/bot ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
 - poteto's post "Automate Anything with Grok Bot" covers observability and triggers ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
 
+### Harness (Jediah Katz, October 2026)
+
+- "Our autonomous colleague who gets work done for you", for all kinds of knowledge work, not just coding. The harness runs long-lived coordinator bots that orchestrate a fleet of worker agents, like a lawyer who owns strategy and farms tasks out to paralegals ([[2026-10-19 Is the Agent Harness Dead]]). See [[Orchestration Engineering]].
+- Unlike Cursor, which removed prompting and guardrails as models improved, the Grok Bot team is "putting back a lot of these things" for tasks models "have not nailed yet": website flows (slide decks, booking travel), communication, acting versus asking (for example emailing colleagues), and memories ([[2026-10-19 Is the Agent Harness Dead]]). See [[Data Flywheel]].
+- Efficiency work (September 2026): routing, caching, dynamic context and token efficiency gave on average 10% (up to 35%) more effective usage; Grok Bot became "3x faster", with time to reply down 65% at P50 and 72% at P90 ([[2026-10-19 Is the Agent Harness Dead]]). See [[Prompt Caching]].
+- Subscriptions primitive: one framework and one tool (`subscribe(trigger)`, `wake(event)`) for waking on email, Slack mentions, PR reviews, PagerDuty alerts or a schedule, handling permissions, routing, dedupe and noise filtering ([[2026-10-19 Is the Agent Harness Dead]]). See [[Tool Engineering]].
+- Shims: deterministic patches (for example a nudge, "Hey, user's waiting on you", when it is slow to reply) are tracked centrally and logged on every firing; a bot opens a PR to remove a shim once it stops firing ([[2026-10-19 Is the Agent Harness Dead]]). See [[Deterministic Agent Guardrails]].
+- Exposes less and less of its inner workings to users, because of Hyrum's law ([[2026-10-19 Is the Agent Harness Dead]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-15-48.jpg]]
+
 ### Codebase rules
 
 - Built on Dune and still an Electron app ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
@@ -42,6 +53,7 @@ Grok Bot is a desktop agent product (an Electron client built on the [[Dune Fram
 ## Relationships
 
 - Product of [[poteto]]'s team; built on [[Dune Framework]]; drives [[Cursor]] cloud agents and Projects; woken by [[pstack]]'s `/make-bot-ui`.
+- Built at [[SpaceX AI]], which acquired [[Cursor]]; [[Jediah Katz]] works on its harness ([[2026-10-19 Is the Agent Harness Dead]]).
 
 ## Open Questions
 
@@ -49,3 +61,4 @@ Grok Bot is a desktop agent product (an Electron client built on the [[Dune Fram
 - Relation to Cursor and employer: the talk says "SpaceX SI" (Inference: likely SpaceX AI); the Michelin report calls Cursor's parent "SpaceX AI"; the pstack README says "at Cursor"; webhooks go to `api2.cursor.sh` ([[2026-11-30 poteto Talk Turning Slop Into Gold]], [[2026-10-13 Michelin Kitchen Not Software Factory]], [[2026-11-26 pstack Repository Snapshot]]). No source states the relation directly.
 - The two connector lists differ (email, calendar, Slack, Linear, X, Plaid against Slack, Sentry, Datadog, PlanetScale); Inference: they may describe different setups or times ([[2026-10-13 Michelin Kitchen Not Software Factory]], [[2026-10-13 Modern AI Engineering Workbook]]).
 - The PR and revert numbers are self-reported, with no definition of "relative basis" ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- Employer, answered in part (2026-12-30): [[Jediah Katz]] calls Grok Bot "our" product at SpaceX, which acquired Cursor, and his slide reads "SpaceX Super Intelligence" ([[2026-10-19 Is the Agent Harness Dead]]). Inference: poteto's "SpaceX SI" was likely correct, short for Super Intelligence.

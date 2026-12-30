@@ -1,0 +1,57 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/software-factories/warp]]", "[[raw/assets/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a/00-16-40.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]"]
+related: ["[[Laurie Voss]]", "[[Theory of Constraints]]", "[[Spec-Driven Development]]", "[[Evaluation Engineering]]", "[[Software Factory]]", "[[poteto]]", "[[Zach Lloyd]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, careers]
+aliases: [Product Engineers, Product Engineering, Product-Minded Engineer, Forward Deployed Engineer, FDE, We Are All Product Engineers Now]
+---
+
+The product engineer, in [[Laurie Voss]]'s framing, is the engineering job left when agents do the programming: someone who "finds out what people need, defines 'good', and ships it", with agents doing the typing. He argues every engineering job is turning into this one, because deciding what good means is the bottleneck agents can't remove ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+
+## Explanation
+
+### Why this job is what's left
+
+- Agents made code nearly free, and the bottleneck moves on (review, then operations, then security) until it reaches what agents cannot do: finding out what people actually want and defining what it means to have solved it ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). See [[Theory of Constraints]].
+- That knowledge "isn't in the training data. It isn't in the weights": it is in the customer's head ("only the baker knows what the bakery needs"), comes out only by talking to them, and doesn't transfer between products ("There's no economy of scale in product decisions") ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- It is Fred Brooks's essential complexity, as opposed to the accidental complexity agents removed; and per Sean Grove (OpenAI), "whoever writes the spec ... is now the programmer" ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). See [[Spec-Driven Development]].
+- The job: "turning the sense of the problem into a spec of the problem, so that the agents can build it", and putting judgment into specs, rubrics and evals ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). See [[Evaluation Engineering]].
+
+### History and naming
+
+- The same job existed in the 1960s as the systems analyst, split from the 1980s into product manager and engineer, "two separate careers", and is "collapsing back into one job" ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- Andrew Ng (July 2025): managers proposed twice as many PMs as engineers; his answer is to blur the jobs, since an engineer who understands users and decides what to build "can execute incredibly quickly" ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- Gergely Orosz described the "product-minded engineer" in 2019 as a nice trait; Voss says it is now essential for every engineer, not a senior extra ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- Not the AI engineer (swyx, 2023: engineers building with models): the product engineer "is about what's left when the models do the building" and builds all software, not only AI ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- The market pays for it under many names: forward deployed engineer postings +800% in 9 months of 2025, ~1,000 postings across 462 companies, average total comp ~$240,000 (slide figures); also solutions, deployment, applied AI and implementation engineer ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a/00-16-40.jpg]]
+
+### The training gap
+
+- Juniors used to learn by implementing well-specified tickets and getting reviewed, which is now what agents do; "Code review was the apprenticeship, and we just automated it". The slide's chart (Brynjolfsson, Chandar & Chen 2025, ADP data) shows US developers aged 22–25 down 19% from peak since late 2022 while ages 35–49 rose ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- Nobody trains product engineers on purpose: Google's APM program takes ~50 people a year from ~12,000 applicants, and all such programs together about a thousand, against a need Voss puts at 10,000 a year ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- Grow them on purpose: juniors in front of customers on day one; they write the spec and the eval and the agent writes the code; review their spec and transcript, not just the diff. "A $240,000 forward deployed engineer is cheaper to grow than to buy." IBM is redesigning its entry-level role this way ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+
+## Examples
+
+- [[poteto]]'s diagram of where engineers go: language designer, library maintainer and framework author give more leverage, while "product engineer" and "consumer with taste" merge because "anyone can build" ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]). Inference: poteto treats product engineering as the part that merges with users, while Voss treats it as the part that stays human; both put it next to taste.
+- [[Zach Lloyd]] separates product engineering (putting work into the factory) from factory engineering (improving the factory) ([[2026-11-30 Warp Factories Talk]]). See [[Software Factory]].
+- In an earlier talk Lloyd says "you're building the thing that builds the product": everyone will "code less, but ... ship more", which suits engineers whose joy is shipping. For new graduates he stresses adaptability, critical thinking, learning speed and understanding systems and architecture, and says Warp looks for "really adaptable product focused thinkers". Human taste and product sense stay essential ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]). Inference: close to Voss's view that defining what is useful stays human.
+
+## Related Ideas
+
+- [[Theory of Constraints]]: the argument that the bottleneck ends here.
+- [[Spec-Driven Development]] and [[Evaluation Engineering]]: the artifacts the product engineer produces.
+- [[Software Factory]]: the machine the product engineer feeds.
+
+## Open Questions
+
+- Voss bets the bottleneck stays at defining "good" for ten years, but also says anything written down becomes trainable ("Whoever defines 'good' trains next year's models"); he flags the "everything but my job" trap himself ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- poteto sees product engineers merging with consumers who have taste, which could mean the job shrinks rather than grows; Voss predicts a bigger profession ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]; [[2026-12-11 Software Factories and Mindset with Lauren Tan]]).

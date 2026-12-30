@@ -165,11 +165,16 @@ def gap_fill_times(times: list[float], duration: float, max_gap: float) -> list[
 
 def grab_frame(src: str, t: float, out: Path, headers: dict | None = None) -> bool:
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"]
-    if headers and src.startswith("http"):
-        cmd += ["-headers", "".join(f"{k}: {v}\r\n" for k, v in headers.items())]
+    if src.startswith("http"):
+        cmd += ["-rw_timeout", "30000000"]  # 30 s without data: give up instead of hanging
+        if headers:
+            cmd += ["-headers", "".join(f"{k}: {v}\r\n" for k, v in headers.items())]
     cmd += [
         "-ss", f"{t:.2f}", "-i", src, "-frames:v", "1",
         "-vf", "scale=out_range=full,format=yuvj420p", "-q:v", "2", str(out),
     ]
-    res = subprocess.run(cmd, capture_output=True, text=True)
+    try:
+        res = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+    except subprocess.TimeoutExpired:
+        return False
     return res.returncode == 0 and out.exists() and out.stat().st_size > 0

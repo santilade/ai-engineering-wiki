@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/faros-ai-engineering-report-2026-acceleration-whiplash.pdf]]"]
-related: ["[[Factory Metrics]]", "[[Sampled Review]]", "[[Code Review Agents]]", "[[Human-in-the-Loop]]", "[[Dark Factory]]", "[[Software Factory]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Test-Driven Development]]", "[[Definition of Done]]", "[[Retrospective Loop]]", "[[Feedback Loops]]", "[[Encode Lessons in Structure]]", "[[One-Way and Two-Way Doors]]", "[[AI Slop]]", "[[Claude Code]]", "[[Cursor]]", "[[Dex Horthy]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]"]
+related: ["[[Factory Metrics]]", "[[Sampled Review]]", "[[Code Review Agents]]", "[[Human-in-the-Loop]]", "[[Dark Factory]]", "[[Software Factory]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Test-Driven Development]]", "[[Definition of Done]]", "[[Retrospective Loop]]", "[[Feedback Loops]]", "[[Encode Lessons in Structure]]", "[[One-Way and Two-Way Doors]]", "[[AI Slop]]", "[[Claude Code]]", "[[Cursor]]", "[[Dex Horthy]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, report, metrics, code-review, code-quality, ai-adoption]

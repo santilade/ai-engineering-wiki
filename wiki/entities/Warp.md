@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/warp]]"]
-related: ["[[Zach Lloyd]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Factory Metrics]]", "[[Claude Code]]", "[[Codex]]", "[[2026-11-30 Warp Factories Talk]]", "[[Assistance vs Automation]]", "[[Helios vs Warp Factories]]"]
+sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]"]
+related: ["[[Zach Lloyd]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Factory Metrics]]", "[[Claude Code]]", "[[Codex]]", "[[2026-11-30 Warp Factories Talk]]", "[[Assistance vs Automation]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, cloud-agents]
@@ -22,6 +22,16 @@ Warp is a company in the agentic development space, founded and led by [[Zach Ll
 - Engineers feed wilson through Slack, Linear and GitHub PR comments; all work lands in one place ([[2026-11-30 Warp Factories Talk]]).
 - wilson's 7-day dashboard in the demo: 310 PRs opened, 175 merged, 16.6 human interactions per PR, median kickoff to merge 13 hours, cost per PR $17.63 ([[2026-11-30 Warp Factories Talk]]). See [[Factory Metrics]].
 - Most larger enterprises Warp works with want "AI sovereignty": own data, own compute, own inference ([[2026-11-30 Warp Factories Talk]]).
+
+### Open source and the public factory (Sep 2026 talk)
+
+- Warp built closed for five years, then open-sourced its terminal "a couple months" before the World's Fair 2026 talk (posted 2026-09-27) ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
+- The stated main reason: to build a public factory. build.warp.dev shows every issue flowing through Warp's system, its state and which agents and contributors work on it, "a proto-factory done at scale" that is "not working perfectly, but it is working" ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
+- What made Warp decide was that a set of automations ("really a software factory") could absorb the usual pain of open source: noisy issues, sloppy PRs, code review and verification ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
+- Numbers over time: at the Sep 2026 talk, over 60,000 GitHub stars (slide: 62K), a couple hundred contributors and over 800,000 active developers ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]); in the later talk (on or before 2026-11-12), about 65,000 stars and almost a million active developers ([[2026-11-30 Warp Factories Talk]]).
+- Warp's own factory writes a product spec and a tech spec for hard issues; the factory primitives slide names product surfaces Terminal, Oz Web, Warp Drive and Warp Hosted Cloud ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
+- Published a starter repo, "Cloud Factory Demo": agent skills and GitHub Actions workflows that move work from an incoming issue to a verified change ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
+- Lloyd says Warp is "hiring more people than we've ever hired" ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 
 ## Relationships
 

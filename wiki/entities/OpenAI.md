@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]"]
-related: ["[[Codex]]", "[[OpenAI Agents SDK]]", "[[Harness Engineering]]", "[[Orchestration Engineering]]", "[[Graph Engineering]]", "[[Validation Engineering]]", "[[Evaluation Engineering]]", "[[Human-in-the-Loop]]", "[[Agent Benchmarks]]", "[[Multi-Agent Systems]]", "[[Anthropic]]", "[[Cognition]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Agentic AI Foundation]]", "[[Agent Instruction Files]]", "[[Automatic Prompt Optimization]]", "[[Worktree Isolation]]", "[[Sampled Review]]", "[[Progressive Disclosure]]", "[[Prompt Caching]]", "[[Context Engineering]]", "[[Factory Metrics]]", "[[Context Rot]]", "[[Structured Outputs]]", "[[Gardening Loops]]", "[[Encode Lessons in Structure]]", "[[2026-12-06 Why Software Factories Fail]]"]
+sources: ["[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]"]
+related: ["[[Codex]]", "[[OpenAI Agents SDK]]", "[[Harness Engineering]]", "[[Orchestration Engineering]]", "[[Graph Engineering]]", "[[Validation Engineering]]", "[[Evaluation Engineering]]", "[[Human-in-the-Loop]]", "[[Agent Benchmarks]]", "[[Multi-Agent Systems]]", "[[Anthropic]]", "[[Cognition]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Agentic AI Foundation]]", "[[Agent Instruction Files]]", "[[Automatic Prompt Optimization]]", "[[Worktree Isolation]]", "[[Sampled Review]]", "[[Progressive Disclosure]]", "[[Prompt Caching]]", "[[Context Engineering]]", "[[Factory Metrics]]", "[[Context Rot]]", "[[Structured Outputs]]", "[[Gardening Loops]]", "[[Encode Lessons in Structure]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-labs, llm-agents]
@@ -26,6 +26,7 @@ OpenAI is the AI company that makes [[Codex]] and the [[OpenAI Agents SDK]]. Its
   - agreed to acquire Promptfoo (2026-03-09);
   - its hosted Evals product shuts down on 2026-11-30.
 - OpenAI Swarm is named by [[Cognition]] as a library pushing multi-agent architectures ([[2025-06-12 Don't Build Multi-Agents]]) and by LangChain as an example of context isolation through multiple agents ([[2025-07-02 LangChain Context Engineering for Agents]]).
+- Cited by [[Laurie Voss]] (October 2026, slides): "Humans may review pull requests, but aren't required to" (OpenAI's review policy), and Sean Grove of OpenAI (AI Engineer World's Fair 2025): "Whoever writes the spec ... is now the programmer" ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
 
 ## Relationships
 

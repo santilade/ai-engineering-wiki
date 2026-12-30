@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]"]
-related: ["[[Tessl]]", "[[Concurrent Delivery]]", "[[Merge Queue]]", "[[Agent Conflict Resolution]]", "[[Software Factory]]", "[[Decision Log]]", "[[One-Way and Two-Way Doors]]", "[[2026-12-14 Multiplayer Software Factories]]"]
+related: ["[[Tessl]]", "[[Concurrent Delivery]]", "[[Merge Queue]]", "[[Agent Conflict Resolution]]", "[[Software Factory]]", "[[Decision Log]]", "[[One-Way and Two-Way Doors]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Theory of Constraints]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, devops]

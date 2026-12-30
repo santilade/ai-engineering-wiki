@@ -4,6 +4,7 @@ Usage (from the vault root):
   uv run --project tools/video2raw video2raw add URL --line software-factories [--mark 12:34=slide ...]
   uv run --project tools/video2raw video2raw prune raw/<line>/.../file.md 00-12-34 00-15-02
   uv run --project tools/video2raw video2raw watch URL      # watch and mark; marks go to marks/<video-id>.json
+  uv run --project tools/video2raw video2raw batch list.txt --line software-factories   # many videos, politely
 """
 
 from __future__ import annotations
@@ -11,6 +12,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import shutil
 import sys
 import tempfile
 from pathlib import Path
@@ -116,15 +118,21 @@ def cmd_add(a: argparse.Namespace) -> None:
 
     # frames
     kept: list[fr.Frame] = []
-    if not a.no_frames:
-        kept = capture_frames(video, marks, asset_dir, a)
-    log(f"frames kept: {len(kept)}")
+    asset_dir_existed = asset_dir.exists()
+    try:
+        if not a.no_frames:
+            kept = capture_frames(video, marks, asset_dir, a)
+        log(f"frames kept: {len(kept)}")
+        md = render(video, transcript, kept, marks, asset_rel, line)
+        md_path.parent.mkdir(parents=True, exist_ok=True)
+        md_path.write_text(md)
+    except BaseException:
+        # Failed half-way: remove frames this run wrote, so a retry starts clean.
+        if not md_path.exists() and not asset_dir_existed:
+            shutil.rmtree(asset_dir, ignore_errors=True)
+        raise
 
-    md = render(video, transcript, kept, marks, asset_rel, line)
-    md_path.parent.mkdir(parents=True, exist_ok=True)
-    md_path.write_text(md)
-
-    print(json.dumps({
+    result = {
         "source": str(md_path.relative_to(vault)),
         "frames_dir": asset_rel if kept else None,
         "frames": len(kept),
@@ -134,7 +142,9 @@ def cmd_add(a: argparse.Namespace) -> None:
         "channel": info.get("channel") or info.get("uploader"),
         "published": published,
         "duration_s": info.get("duration"),
-    }, indent=2))
+    }
+    print(json.dumps(result, indent=2))
+    return result
 
 
 def capture_frames(video, marks: list[Mark], asset_dir: Path, a: argparse.Namespace) -> list[fr.Frame]:
@@ -329,6 +339,20 @@ def main() -> None:
     sh.add_argument("--width", type=int, default=480, help="Tile width in px")
     sh.set_defaults(func=cmd_sheet)
 
+    b = sub.add_parser("batch", help="Capture many videos one at a time, with pauses and block back-off",
+                       description="Extra options after the list (e.g. --no-frames, --max-frames 40) are passed to each `add`.")
+    b.add_argument("list", help="Text file: one `URL [line]` per line; # comments allowed")
+    b.add_argument("--line", help="Default line for list entries without one")
+    b.add_argument("--vault", help="Vault root (default: search upward from cwd)")
+    b.add_argument("--state", help="State file (default: <list>.state.json)")
+    b.add_argument("--pause", type=float, default=90, help="Seconds to wait between videos, plus up to 50%% random jitter")
+    b.add_argument("--request-sleep", type=float, default=1.0, help="Seconds between yt-dlp requests within a video")
+    b.add_argument("--backoff", type=float, default=1800, help="Seconds to wait after a YouTube block (doubles each time)")
+    b.add_argument("--max-blocks", type=int, default=3, help="Stop after this many blocks in a row")
+    b.add_argument("--limit", type=int, help="Capture at most this many videos in this run")
+    b.add_argument("--skip-failed", action="store_true", help="Do not retry videos that failed in an earlier run")
+    b.set_defaults(func=None)
+
     w = sub.add_parser("watch", help="Watch a video in the browser and mark text, frames and notes")
     w.add_argument("url")
     w.add_argument("--vault", help="Vault root (default: search upward from cwd)")
@@ -336,5 +360,12 @@ def main() -> None:
     w.add_argument("--no-open", action="store_true", help="Do not open the browser")
     w.set_defaults(func=cmd_watch)
 
-    a = ap.parse_args()
+    a, extra = ap.parse_known_args()
+    if a.cmd == "batch":
+        from .batch import run_batch
+
+        a.passthrough = extra
+        sys.exit(run_batch(a, add, cmd_add, log))
+    if extra:
+        ap.error(f"unrecognized arguments: {' '.join(extra)}")
     a.func(a)

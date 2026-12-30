@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/warp]]"]
-related: ["[[Warp]]", "[[Zach Lloyd]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Evaluation Engineering]]", "[[Orchestration Engineering]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[Assistance vs Automation]]", "[[Claude Code]]", "[[Insight Helios]]", "[[Codex]]", "[[Issue Triage]]", "[[Agent Sandboxing]]", "[[Agent Benchmarks]]", "[[Factory Metrics]]", "[[LLM-as-Judge]]", "[[Encode Lessons in Structure]]", "[[Spec Frameworks Compared]]", "[[Helios vs Warp Factories]]"]
+related: ["[[Warp]]", "[[Zach Lloyd]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Evaluation Engineering]]", "[[Orchestration Engineering]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[Assistance vs Automation]]", "[[Claude Code]]", "[[Insight Helios]]", "[[Codex]]", "[[Issue Triage]]", "[[Agent Sandboxing]]", "[[Agent Benchmarks]]", "[[Factory Metrics]]", "[[LLM-as-Judge]]", "[[Encode Lessons in Structure]]", "[[Spec Frameworks Compared]]", "[[Helios vs Warp Factories]]", "[[Product Engineer]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, talk, cloud-agents, agent-evaluation, benchmarks, self-improvement]
@@ -13,6 +13,8 @@ aliases: [Warp Software Factories Talk]
 ---
 
 Talk by [[Zach Lloyd]], founder and CEO of [[Warp]], on an "infrastructure approach" to software factories, with a live demo of [[Warp Factories]] running Warp's own internal factory "wilson". Core claims: companies want to move from interactive prompting on laptops to automated development in a sandboxed cloud factory; the factory should be open, adaptable and defined in code; and it must be measured on the company's own data with scorers, self-improvement loops and private benchmarks ([[raw/software-factories/warp/transcript.txt]]).
+
+An earlier, different talk by the same speaker (AI Engineer World's Fair 2026, posted 2026-09-27) shares the factory loop slide and the factory engineering idea but focuses on open source, the factory floor stage by stage and skill loops; it has no demo. See [[2026-09-27 Software Engineering Is Becoming Factory Engineering]].
 
 ## Summary
 

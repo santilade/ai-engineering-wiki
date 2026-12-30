@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/web/anthropic-effective-context-engineering]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/web/karpathy-context-engineering-post]]", "[[raw/software-factories/web/openai-harness-engineering]]"]
-related: ["[[Context Engineering]]", "[[Context Failure Modes]]", "[[Context Compaction]]", "[[Retrieval-Augmented Generation]]", "[[Agent Instruction Files]]", "[[Simon Willison]]", "[[Hamel Husain]]", "[[Geoffrey Huntley]]", "[[Anthropic]]", "[[OpenAI]]", "[[Progressive Disclosure]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Memory Engineering Research]]", "[[2025-09-29 Effective Context Engineering for AI Agents]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2025-06-25 Karpathy Context Engineering Post]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Phase Boundaries]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/web/anthropic-effective-context-engineering]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/web/karpathy-context-engineering-post]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]"]
+related: ["[[Context Engineering]]", "[[Context Failure Modes]]", "[[Context Compaction]]", "[[Retrieval-Augmented Generation]]", "[[Agent Instruction Files]]", "[[Simon Willison]]", "[[Hamel Husain]]", "[[Geoffrey Huntley]]", "[[Anthropic]]", "[[OpenAI]]", "[[Progressive Disclosure]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Memory Engineering Research]]", "[[2025-09-29 Effective Context Engineering for AI Agents]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2025-06-25 Karpathy Context Engineering Post]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Phase Boundaries]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Matt Pocock]]", "[[Dex Horthy]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
@@ -22,6 +22,7 @@ The measured drop in LLM performance as input length grows, even on simple tasks
 - [[Anthropic]]: as tokens increase, recall from the window decreases, in all models. Suggested causes are n² pairwise attention, training data skewed to short sequences and position-encoding interpolation. The result is a gradient, not a cliff ([[2025-09-29 Effective Context Engineering for AI Agents]]).
 - LongMemEval: commercial assistants and long-context LLMs lose 30% accuracy on information spread across sustained interactions ([[2026-11-30 Memory Engineering Research]]).
 - The term came from a Hacker News comment. [[Simon Willison]] placed the decline around 100k tokens for Gemini 2.5, and a Gemini Pokémon agent began repeating past actions past ~100k tokens ([[2026-11-30 Context Engineering Research]]).
+- [[Matt Pocock]], after [[Dex Horthy]]: models have a "smart zone" early in the window and a "dumb zone" later, starting at "around 40%" or about 100K tokens regardless of window size; each added token adds attention relationships that grow quadratically. Of the 1M window: "They shipped a lot more dumb zone to you", fine for retrieval but "less good for coding" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Phase Boundaries]].
 
 ## Examples
 

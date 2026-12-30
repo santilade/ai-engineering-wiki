@@ -11,6 +11,7 @@ from pathlib import Path
 import yt_dlp
 
 PREFERRED_LANGS = ["en"]
+REQUEST_SLEEP = 0.0  # seconds between yt-dlp requests during extraction; batch mode sets this
 
 
 @dataclass
@@ -55,6 +56,8 @@ class Video:
 def _ydl(**opts) -> yt_dlp.YoutubeDL:
     # yt-dlp needs a JS runtime for YouTube; enable node as well as the default deno.
     base = {"quiet": True, "no_warnings": True, "noprogress": True, "js_runtimes": {"deno": {}, "node": {}}}
+    if REQUEST_SLEEP:
+        base["sleep_interval_requests"] = REQUEST_SLEEP
     base.update(opts)
     return yt_dlp.YoutubeDL(base)
 

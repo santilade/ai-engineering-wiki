@@ -23,6 +23,7 @@ uv run --project tools/video2raw video2raw add URL --line x --mark 12:34=slide -
 uv run --project tools/video2raw video2raw prune raw/<line>/<channel>/<file>.md 00-02-32 00-02-36
 uv run --project tools/video2raw video2raw watch URL      # watch and mark in the browser
 uv run --project tools/video2raw video2raw sheet raw/<line>/<channel>/<file>.md   # contact sheets for curation
+uv run --project tools/video2raw video2raw batch videos.txt --line software-factories   # many videos, one at a time
 uv run --project tools/video2raw video2raw add --help
 ```
 
@@ -32,6 +33,19 @@ Output:
 raw/<line>/<channel>/<published>-<title>.md            frontmatter (url, channel, dates, transcript source) + description + chapters + transcript
 raw/assets/<line>/<channel>/<published>-<title>/HH-MM-SS.jpg
 ```
+
+## Batch capture
+
+`video2raw batch LIST` captures many videos one at a time. The list has one `URL [line]` per line (`#` comments allowed); `--line` sets the default. Options after the list that `batch` does not know (for example `--no-frames`, `--max-frames 40`) are passed to every `add`.
+
+YouTube blocks bursts of requests ("Sign in to confirm you're not a bot"): 8 parallel metadata requests (about 60 videos a minute) triggered it on 2026-12-29. The batch stays far below that:
+
+- one video at a time, `--pause` 90 s plus up to 50% random jitter between videos, and `--request-sleep` 1 s between yt-dlp requests;
+- on a block: wait `--backoff` (30 min, doubling), retry the same video, and stop with exit code 2 after `--max-blocks` (3) blocks in a row, so a run never makes a block worse;
+- progress goes to `LIST.state.json` after every video (done, skipped, failed, blocked); rerunning the same command resumes, skips what is done and retries failures (`--skip-failed` to not retry);
+- `--limit N` caps how many videos one run captures.
+
+Expect about 3 minutes per video plus the pause: roughly 6–8 hours for 100 videos. A capture that fails half-way removes its partial frames so the retry starts clean. Batch only captures; frame curation and ingest still happen per video through `/video` steps 3–4.
 
 ## Watch UI
 

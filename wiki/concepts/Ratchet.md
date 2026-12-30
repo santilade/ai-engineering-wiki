@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/SNAPSHOT]]"]
-related: ["[[Constraint-Driven Development]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Harness Engineering]]", "[[Software Factory]]", "[[Addy Osmani Agent Skills]]", "[[Matt Pocock Skills]]", "[[Orca]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Reward Hacking]]", "[[2025-09-05 Using Linters to Direct Agents]]"]
+sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineer/2026-10-21-does-code-quality-still-matter-it-depends-on-this-max-kanat]]"]
+related: ["[[Constraint-Driven Development]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Harness Engineering]]", "[[Software Factory]]", "[[Addy Osmani Agent Skills]]", "[[Matt Pocock Skills]]", "[[Orca]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Reward Hacking]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-10-21 Does Code Quality Still Matter]]", "[[Disposable vs Durable Software]]", "[[Max Kanat-Alexander]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-verification, lint-rules]
@@ -46,8 +46,10 @@ A ratchet is a check or constraint that only gets stricter over time: it records
 - [[Encode Lessons in Structure]]: Inference: a ratchet lets a new rule land on a codebase that does not yet comply with it, so a lesson can become a check at once, without a large cleanup first.
 - [[Harness Engineering]]: Orca puts its ratchets in the single gate command of its harness ([[2026-11-30 Orca Repo]]).
 - Inference: a ratchet blocks one form of [[Reward Hacking]], where an agent loosens a check instead of fixing the code.
+- [[Disposable vs Durable Software]]: [[Max Kanat-Alexander]] advises maximum strictness from the start, because turning a linter on late in a million-line codebase means a 100,000-line change ([[2026-10-21 Does Code Quality Still Matter]]).
 
 ## Open Questions
 
 - The Orca source page does not say what Orca's ratchets measure or how they store the baseline.
 - Inference: the sources do not say how a ratchet handles a justified loosening (for example a deleted feature that changes a metric); `CONSTRAINTS.md` has an Exceptions section with owner and expiry, which may be the answer ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- Up front or ratchet? [[Max Kanat-Alexander]] says to turn strictness to maximum up front for everybody ([[2026-10-21 Does Code Quality Still Matter]]); the exception-list ratchet is how other sources reach strictness on a codebase that already has the debt ([[2026-11-27 Matt Pocock Skills Repository]]). Inference: these fit together (up front for new code, ratchet for old code) rather than conflict.

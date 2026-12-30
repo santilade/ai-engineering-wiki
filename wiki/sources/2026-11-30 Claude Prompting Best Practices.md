@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/anthropic-prompting-best-practices]]"]
-related: ["[[Anthropic]]", "[[Prompt Engineering]]", "[[Long-Running Agents]]", "[[Context Compaction]]", "[[Memory Engineering]]", "[[Agent Verification]]"]
+related: ["[[Anthropic]]", "[[Prompt Engineering]]", "[[Long-Running Agents]]", "[[Context Compaction]]", "[[Memory Engineering]]", "[[Agent Verification]]", "[[2026-11-12 Rethinking Claude Code Best Practices]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, prompt-engineering, long-running-agents]
@@ -47,3 +47,7 @@ Anthropic Claude Platform documentation page (no named author, no publication da
 - "Think of Claude as a brilliant but new employee who lacks context on your norms and workflows." ([[raw/software-factories/web/anthropic-prompting-best-practices]])
 - "Examples are one of the most reliable ways to steer Claude’s output format, tone, and structure." ([[raw/software-factories/web/anthropic-prompting-best-practices]])
 - "Git provides a log of what’s been done and checkpoints that can be restored." ([[raw/software-factories/web/anthropic-prompting-best-practices]])
+
+## Open Questions
+
+- A later Anthropic talk, [[2026-11-12 Rethinking Claude Code Best Practices]], says the early-2026 Claude Code practices (emphatic "IMPORTANT" lines, steering mid-session, "Think hard and be thorough.", "Keep going until it's done.") hold Claude 5.5-generation models back. It does not contradict this page's general principles (be clear, explain why, give examples), and this page itself says to re-check techniques per model. The clipping is undated, so which model generation it targets is unclear.

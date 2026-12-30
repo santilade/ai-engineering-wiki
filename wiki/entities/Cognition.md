@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]"]
-related: ["[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Anthropic]]", "[[LangChain]]", "[[OpenAI]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Agent Conflict Resolution]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]"]
+related: ["[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Anthropic]]", "[[LangChain]]", "[[OpenAI]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Agent Conflict Resolution]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[Agent Benchmarks]]"]
 supersedes: []
 superseded_by: ["[[2026-11-30 Orchestration Engineering Research#What changed in 2025-2026]]"]
 tags: [software-factories, ai-labs, coding-agents, multi-agent]
@@ -33,6 +33,10 @@ Cognition is the AI company that makes the autonomous coding agent Devin ([[2026
 - "Smart friend" escalation (a small primary model asks a stronger one) failed with SWE-1.5 as the primary model; SWE-1.6 narrowed but did not close the gap ([[2026-11-30 Orchestration Engineering Research]]).
 - A manager Devin spawns child Devins through an internal MCP; managers tend to over-prescribe and assume shared state ([[2026-11-30 Orchestration Engineering Research]]).
 - Devin Review finds about 2 bugs per PR, about 58% of them severe ([[2026-11-30 Orchestration Engineering Research]]).
+
+### Mergeability benchmark and SWE-2
+
+- Per [[Laurie Voss]] (October 2026), Cognition built a benchmark that asks not whether a PR passes the tests but whether the repo's maintainer would merge it; the pass rate falls to 54% from about 80% on tests. Cognition "defined 'mergeable', then shipped SWE-2, a model trained to score on it" (slide) ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). See [[Agent Benchmarks]].
 
 ## Relationships
 

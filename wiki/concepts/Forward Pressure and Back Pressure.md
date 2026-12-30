@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]"]
-related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[Dex Horthy]]", "[[12-Factor Factories]]", "[[Feedback Loops]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Formal Verification]]", "[[Loop Engineering]]", "[[Software Factory]]", "[[Issue Triage]]", "[[Geoffrey Huntley]]", "[[AI Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]"]
+sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]"]
+related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[Dex Horthy]]", "[[12-Factor Factories]]", "[[Feedback Loops]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Formal Verification]]", "[[Loop Engineering]]", "[[Software Factory]]", "[[Issue Triage]]", "[[Geoffrey Huntley]]", "[[AI Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-09-26 Fixing the PR Bottleneck]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, agent-verification, agent-loop]
@@ -33,6 +33,8 @@ Forward pressure is what makes work start in a software factory with no person t
 
 - The tactical question behind the hype about loops: how to start work automatically, and how to make sure that the easy problems are fixed and the result is as good as it can be autonomously when a person touches it ([[2026-12-06 12-Factor Factories and the War on Slop]]).
 - Inference: forward pressure with weak back pressure moves the queue to human review; this matches Matt Pocock's "accelerators without brakes make a slop cannon", recorded in [[AI Slop]].
+
+- [[Matt Pocock]] uses accelerators and brakes for the same pair: triggers started by agents or deterministic code accelerate the factory; brakes (automated checks, automated review, human review) "slow down" and "increase quality", and "counterintuitively" let you go faster. Without them, a "slop cannon" ([[2026-09-26 Fixing the PR Bottleneck]]). His brakes include the human review that Horthy's back pressure aims to come before.
 
 ## Related Ideas
 

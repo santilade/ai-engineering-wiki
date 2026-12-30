@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]"]
-related: ["[[Simon Willison]]", "[[Agents Rule of Two]]", "[[Prompt Injection]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Model Context Protocol]]", "[[Tool Poisoning]]", "[[Context Engineering]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[Context Failure Modes]]", "[[Tool Engineering]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]"]
+related: ["[[Simon Willison]]", "[[Agents Rule of Two]]", "[[Prompt Injection]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Model Context Protocol]]", "[[Tool Poisoning]]", "[[Context Engineering]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[Context Failure Modes]]", "[[Tool Engineering]]", "[[Thariq Shihipar]]", "[[2026-01-05 Claude Agent SDK Workshop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-security, harness-engineering]
@@ -26,6 +26,7 @@ The lethal trifecta is [[Simon Willison]]'s rule (2025-06-16) that an agent with
 - [[Model Context Protocol]] "encourages users to mix and match tools from different sources" (Willison), which can put all three legs in one agent ([[2026-11-30 Tool Engineering Research]]).
 - [[Context Engineering]] decides exposure: untrusted content placed in the same context window as private data is one of the context failure modes ([[2026-11-30 Context Engineering Research]]).
 - Meta's browsing-assistant configuration removes the private-data leg with a sandbox that holds no session data (see [[Agents Rule of Two]]) ([[2026-11-30 Harness Engineering Research]]).
+- [[Thariq Shihipar]] ([[Anthropic]]) paraphrases it (admitting he gets it "a little bit wrong") as: an attacker who takes over an agent still has to get the information back out, so sandboxing the network is a good defense ([[2026-01-05 Claude Agent SDK Workshop]]).
 
 ## Related Ideas
 

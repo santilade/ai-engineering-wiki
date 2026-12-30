@@ -1,15 +1,15 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]"]
-related: ["[[Matt Pocock Skills]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Context Rot]]", "[[Orchestration Engineering]]", "[[Grilling]]", "[[Prototyping]]", "[[Human-in-the-Loop]]", "[[One-Way and Two-Way Doors]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[Tracer Bullets]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]"]
+related: ["[[Matt Pocock Skills]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Context Rot]]", "[[Orchestration Engineering]]", "[[Grilling]]", "[[Prototyping]]", "[[Human-in-the-Loop]]", "[[One-Way and Two-Way Doors]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[Tracer Bullets]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Dex Horthy]]", "[[Matt Pocock]]", "[[Code Review Agents]]", "[[HumanLayer]]", "[[2026-09-26 Fixing the PR Bottleneck]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, context-engineering, coding-agents]
-aliases: [context hygiene, smart zone, clear vs compact vs handoff]
+aliases: [context hygiene, smart zone, clear vs compact vs handoff, dumb zone, smart zone and dumb zone]
 ---
 
 The decision points between phases of an agent session (for example grilling, implementation, QA) where the user chooses how to carry context forward: continue, clear, hand off, use a subagent, or compact ([[2026-11-27 Matt Pocock Skills Repository]]). The idea comes from [[Matt Pocock Skills]].
@@ -23,6 +23,12 @@ The decision points between phases of an agent session (for example grilling, im
   4. Subagent: the task can run AFK.
   5. `/compact` with an instruction: the default fallback, not the first thing to reach for.
 - Smart zone: about 150k tokens on state-of-the-art models, within which the model still reasons sharply ([[2026-11-27 Matt Pocock Skills Repository]]).
+- In April 2026 Pocock put the line at "around 40%", or "around 100K is kind of my new marker", whatever the window size; the diagram says LLMs have "a smart zone (the early part of the context window) and a dumb zone (the later part)". He credits the idea to [[Dex Horthy]] of [[HumanLayer]] and explains it by attention: each added token adds relationships "quadratically", like matches when a team joins a football league ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- The 1M-token window "shipped a lot more dumb zone": good for retrieval, "less good for coding" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- The second constraint: LLMs are "like the guy from Memento", so every session runs system prompt, exploration, implementation, testing; keep the always-loaded system prompt "tiny", and watch a token-count status line on every session ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- He prefers clearing to compacting, because the cleared state "is always the same every time" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Context Compaction]].
+- Review in a fresh context: a reviewer in the same session works in the dumb zone and is "dumber than the thing that actually implemented it" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Code Review Agents]].
+- Context budget per role (September 2026): an implementer's single window must hold exploration, file changes and debugging, so "implementation is overloaded" and coding standards make it "perform worse"; a reviewer in its own subagent has only light exploration, so review is "underloaded" and can carry the standards ([[2026-09-26 Fixing the PR Bottleneck]]). See [[Code Review Agents]].
 - Every move except Continue turns a primary source into a lossy secondary source; clearing a relevant context loses the why, and that cost cannot be undone ([[2026-11-27 Matt Pocock Skills Repository]]).
 - Decide only at a boundary; in the middle of a phase, continue or split work into subagents; compacting mid-phase loses the thread ([[2026-11-27 Matt Pocock Skills Repository]]).
 - `handoff` writes a document to the OS temp directory with "suggested skills", references existing artifacts, and redacts secrets; it buys portability, not compression ([[2026-11-27 Matt Pocock Skills Repository]]).
@@ -38,3 +44,7 @@ The decision points between phases of an agent session (for example grilling, im
 - [[Context Engineering]], [[Context Compaction]] and [[Context Rot]]: phase boundaries are a user-level rule for when to compact or clear. Inference: the smart zone is Pocock's practical answer to context rot.
 - [[Orchestration Engineering]]: the subagent option moves work out of the main context ([[2026-11-27 Matt Pocock Skills Repository]]).
 - [[One-Way and Two-Way Doors]]: Pocock treats losing the why as a one-way cost ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+## Open Questions
+
+- Smart zone size: about 100k tokens in the April 2026 workshop ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]), about 150k in the 2026-11-27 repository ([[2026-11-27 Matt Pocock Skills Repository]]). Inference: a revised estimate as models improved, which Pocock said he expected; not a contradiction between two current claims.

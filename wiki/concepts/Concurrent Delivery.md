@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-02-06.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-04-54.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-24-18.jpg]]"]
-related: ["[[Patrick Debois]]", "[[Tessl]]", "[[Software Factory]]", "[[Merge Queue]]", "[[Agent Conflict Resolution]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[Agent Sandboxing]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Human-in-the-Loop]]", "[[One-Way and Two-Way Doors]]", "[[Code Review Agents]]", "[[Agent Skills]]", "[[2026-12-14 Multiplayer Software Factories]]"]
+related: ["[[Patrick Debois]]", "[[Tessl]]", "[[Software Factory]]", "[[Merge Queue]]", "[[Agent Conflict Resolution]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[Agent Sandboxing]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Human-in-the-Loop]]", "[[One-Way and Two-Way Doors]]", "[[Code Review Agents]]", "[[Agent Skills]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Theory of Constraints]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, multi-agent, git, coding-agents]

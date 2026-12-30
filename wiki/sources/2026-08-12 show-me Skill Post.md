@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-06
-updated: 2026-12-21
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/humanlayer-show-me-skill]]"]
-related: ["[[Dex Horthy]]", "[[HumanLayer]]", "[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[Agent Skills]]", "[[Prototyping]]", "[[12-Factor Factories]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 anti-slop Oxlint Rules README]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[Multimodal Code Review]]"]
+related: ["[[Dex Horthy]]", "[[HumanLayer]]", "[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[Agent Skills]]", "[[Prototyping]]", "[[12-Factor Factories]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 anti-slop Oxlint Rules README]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[Multimodal Code Review]]", "[[2026-09-26 Fixing the PR Bottleneck]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, visual-communication, code-review, program-design]

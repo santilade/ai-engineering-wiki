@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]"]
-related: ["[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Bitter Lesson]]", "[[Software Factory]]", "[[Dark Factory]]", "[[StrongDM]]", "[[Matt Pocock Skills]]"]
+sources: ["[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]"]
+related: ["[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Bitter Lesson]]", "[[Software Factory]]", "[[Dark Factory]]", "[[StrongDM]]", "[[Matt Pocock Skills]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Harness Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]
@@ -23,3 +23,7 @@ Blogger (zmievsa.org, @zmievsa on X) who argues that AI workflows and software f
 ## Relationships
 
 - Applies the [[Bitter Lesson]] against the [[Software Factory]] approach ([[2026-10-26 The Bitter Lesson Ate Your AI Factory]]).
+
+## Open Questions
+
+- [[Jediah Katz]] (talk of 14 Oct 2026, before Zmiev's post) agrees that harnesses no longer add coding intelligence, but argues the harness is not dead: it opens new frontiers and owns infrastructure, trust and efficiency ([[2026-10-19 Is the Agent Harness Dead]]). Zmiev lists harness engineering as killed by Opus 5.5 ([[2026-10-26 The Bitter Lesson Ate Your AI Factory]]). See [[Harness Engineering]].

@@ -1,15 +1,15 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-04
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]"]
-related: ["[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[Addy Osmani Agent Skills]]", "[[Spec-Driven Development]]", "[[Ubiquitous Language]]", "[[Architecture Decision Records]]", "[[Wayfinding]]", "[[Issue Triage]]", "[[Constraint-Driven Development]]", "[[Agent Skills]]", "[[Phase Boundaries]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[Prototyping]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-04-23-software-fundamentals-matter-more-than-ever-matt-pocock]]"]
+related: ["[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[Addy Osmani Agent Skills]]", "[[Spec-Driven Development]]", "[[Ubiquitous Language]]", "[[Architecture Decision Records]]", "[[Wayfinding]]", "[[Issue Triage]]", "[[Constraint-Driven Development]]", "[[Agent Skills]]", "[[Phase Boundaries]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[Prototyping]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Human-in-the-Loop]]", "[[Claude Code]]", "[[2026-04-23 Software Fundamentals Matter More Than Ever]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, alignment]
-aliases: [grill-me, grill me, grill-with-docs, interview-me, design tree]
+aliases: [grill-me, grill me, grill-with-docs, interview-me, design tree, design concept, grill session]
 ---
 
 An interview loop in which the agent questions the user about a plan, one decision at a time and with a recommended answer for each, until both share the same understanding; only then does work start ([[2026-11-27 Matt Pocock Skills Repository]]). It is [[Matt Pocock]]'s best-known skill and the fix for misalignment ([[2026-10-13 Modern AI Engineering Workbook]]); [[Addy Osmani Agent Skills]] has a close equivalent called interview-me ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
@@ -26,6 +26,26 @@ An interview loop in which the agent questions the user about a plan, one decisi
 - `grill-me` is stateless and only one line delegating to `grilling`; `grill-with-docs` is stateful and also calls domain-modeling, so the glossary and [[Architecture Decision Records|ADRs]] are written inline; use grill-with-docs whenever a repo is present ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-10-13 Modern AI Engineering Workbook]]).
 - The word "grill" itself makes the agent interrogate you before building, drawing the precise words out of you or proposing them for confirmation ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
 - Out of scope by design: routing grilling through a native question tool (for example AskUserQuestion), because pickers push toward multiple-choice questions; and a hard cap on questions, even after one issue reported "Codex just asked me 200 questions" ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+### Pocock's grill-me in the April 2026 workshop
+
+- The skill text then: "Interview me relentlessly about every aspect of this plan until we reach a shared understanding. Walk down each branch of the decision tree resolving dependencies one by one. For each question provide your recommended answer. Ask the questions one at a time" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- Why: plan mode "would really eagerly try to produce a plan". What he wanted is Frederick P. Brooks's "design concept" (*The Design of Design*), the idea shared by everyone building something together: "I didn't need a plan, I needed to be on the same wavelength as the AI" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- "This is virtually how I start every piece of work with AI": clear context, `/grill-me` plus the brief; the agent explores the codebase in a subagent first ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- Sessions can reach 40, 80 or 100 questions, an hour of chat; the conversation itself becomes "an asset of the design concept" and feeds the PRD without clearing context. A meeting transcript with a domain expert can be fed in to grill the assumptions you missed ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- Who is in the room: for product questions you, the domain expert and the AI; for implementation questions you, a fellow developer and the AI; for crucial decisions many people, "like a kind of mob programming with AI" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- Planning has to stay human-in-the-loop; "someone just said okay, Ralph loop this. But ... I can't loop over this" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Human-in-the-Loop]].
+- Tune the skill if it asks too much (add stop points); he avoids [[Claude Code]]'s AskUserQuestion UI because it is "broken in a ton of different ways" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+
+### Pocock's grill-me in the April 2026 talk
+
+The short talk the day before the workshop covers the same ground; only the differences are listed here ([[2026-04-23 Software Fundamentals Matter More Than Ever]]).
+
+- Spoken text: "Walk down each branch of the design tree ... resolving dependencies between decisions one by one", with the design tree credited to Frederick P. Brooks too. The skill text on screen in the workshop says "decision tree" ([[2026-04-23 Software Fundamentals Matter More Than Ever]], [[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- The design concept "is not an asset, it's not something you can put in a markdown file, it is the invisible sort of theory of what you're building"; grilling "turns the AI into a kind of adversary" until you share it ([[2026-04-23 Software Fundamentals Matter More Than Ever]]).
+- 40, 60 and up to 100 questions; the repository holding the skill had "like 13,000 stars or something" ([[2026-04-23 Software Fundamentals Matter More Than Ever]]).
+- Output: a PRD, or for a small change issues straight away for the AFK agent ([[2026-04-23 Software Fundamentals Matter More Than Ever]]).
+- Against [[Claude Code]]'s plan mode, which "is extremely eager to create an asset" ([[2026-04-23 Software Fundamentals Matter More Than Ever]]).
 
 ### agent-skills' interview-me
 
@@ -56,4 +76,6 @@ An interview loop in which the agent questions the user about a plan, one decisi
 
 ## Open Questions
 
-- One question per message or a numbered round? agent-skills' comparison calls Pocock's grilling "the reference implementation" and interview-me "close in spirit", and describes grilling as "one question at a time" ([[2026-11-23 Addy Osmani Agent Skills Repo]]); the 2026-11-27 Pocock snapshot asks every frontier question in one numbered round ([[2026-11-27 Matt Pocock Skills Repository]]). Inference: the comparison may describe an earlier version of the skill.
+- One question per message or a numbered round? agent-skills' comparison calls Pocock's grilling "the reference implementation" and interview-me "close in spirit", and describes grilling as "one question at a time" ([[2026-11-23 Addy Osmani Agent Skills Repo]]); the 2026-11-27 Pocock snapshot asks every frontier question in one numbered round ([[2026-11-27 Matt Pocock Skills Repository]]). Inference: the comparison may describe an earlier version of the skill. The April 2026 workshop supports this: its grill-me text says "Ask the questions one at a time" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- Why no native question tool? The repository says pickers push toward multiple-choice questions ([[2026-11-27 Matt Pocock Skills Repository]]); in the workshop Pocock says the AskUserQuestion UI is broken ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). Different reasons, same choice.
+- "Design tree" or "decision tree"? Pocock says "design tree" in the 23 Apr 2026 talk ([[2026-04-23 Software Fundamentals Matter More Than Ever]]), the workshop's on-screen skill text the next day says "decision tree" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]), and the November 2026 skill maps the subject "as a design tree" ([[2026-11-27 Matt Pocock Skills Repository]]). Inference: the spoken version is a paraphrase; the alias "design tree" on this page is the later wording.

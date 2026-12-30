@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/web/anthropic-writing-effective-tools]]"]
-related: ["[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Grilling]]", "[[Wayfinding]]", "[[Phase Boundaries]]", "[[Spec-Driven Development]]", "[[Feedback Loops]]", "[[Addy Osmani Agent Skills]]", "[[Tool Engineering]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2025-09-11 Writing Effective Tools for Agents]]", "[[Spec Frameworks Compared]]", "[[12-Factor Factories]]", "[[2026-08-12 show-me Skill Post]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/web/anthropic-writing-effective-tools]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-21-does-code-quality-still-matter-it-depends-on-this-max-kanat]]"]
+related: ["[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Grilling]]", "[[Wayfinding]]", "[[Phase Boundaries]]", "[[Spec-Driven Development]]", "[[Feedback Loops]]", "[[Addy Osmani Agent Skills]]", "[[Tool Engineering]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2025-09-11 Writing Effective Tools for Agents]]", "[[Spec Frameworks Compared]]", "[[12-Factor Factories]]", "[[2026-08-12 show-me Skill Post]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Matt Pocock]]", "[[Multimodal Code Review]]", "[[Thariq Shihipar]]", "[[Claude Agent SDK]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Agent Instruction Files]]", "[[2026-10-21 Does Code Quality Still Matter]]", "[[Disposable vs Durable Software]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, software-design]
@@ -25,6 +25,8 @@ Throwaway code written to answer one design question by running something, inste
 - Prefer variants inside an existing page, because "an empty route hides design problems" ([[2026-11-27 Matt Pocock Skills Repository]]).
 - Capture: fold the validated decision into real code; commit the prototype to a throwaway branch off main as a primary source, with a pointer to it from the implementation issue ([[2026-11-27 Matt Pocock Skills Repository]]).
 - In the main flow the prototype is a detour from grilling, bridged by `/handoff` in both directions ([[2026-11-27 Matt Pocock Skills Repository]]).
+- In the April 2026 workshop this was a prompt, not yet a skill: for front end, "give me three prototypes ... that I can click between in a throwaway route", pick one, and feed the asset back into grilling. A prototype needs no PRD: "it's messy. It's supposed to give you feedback earlier" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- Why for front end: it "is really sensitive to human eyes"; with browser tools such as Playwright MCP the agent can look at screens but "it's not very good at that yet and it can't create a nice front end in a mature code base" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Multimodal Code Review]].
 
 ### pstack's prototype playbook
 
@@ -37,6 +39,7 @@ Throwaway code written to answer one design question by running something, inste
 - [[Wayfinding]] has a prototype ticket type, resolved with a human in the loop ([[2026-11-27 Matt Pocock Skills Repository]]).
 - Anthropic's tool-writing guide uses Claude Code to prototype agent tools before evaluating them ([[2025-09-11 Writing Effective Tools for Agents]]).
 - [[Addy Osmani Agent Skills]]' adoption guide lists skipping `/spec` for a prototype as a greenfield anti-pattern ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- Prototyping an agent, not a feature: [[Thariq Shihipar]]'s advice is to prototype the agent in [[Claude Code]] first (give it your API, scripts, libraries and a custom CLAUDE.md, watch and iterate) until you "have high conviction", then productionize with the [[Claude Agent SDK]]. "Your agent at the end should be simple, but simple is not the same as easy" ([[2026-01-05 Claude Agent SDK Workshop]]).
 
 ## Related Ideas
 
@@ -44,6 +47,7 @@ Throwaway code written to answer one design question by running something, inste
 - [[Grilling]]: Pocock's prototype answers a question that grilling cannot settle by talk ([[2026-11-27 Matt Pocock Skills Repository]]).
 - [[Feedback Loops]]: "surface the state after every action" gives fast feedback to the human ([[2026-10-13 Modern AI Engineering Workbook]]).
 - [[Phase Boundaries]]: the handoff around a prototype detour ([[2026-11-27 Matt Pocock Skills Repository]]).
+- [[Disposable vs Durable Software]]: a throwaway prototype is disposable software; [[Max Kanat-Alexander]] says code quality does not matter at that end of the spectrum, but the cheaper rigor is, the cheaper it is when something thought disposable must become durable ([[2026-10-21 Does Code Quality Still Matter]]).
 
 ## Open Questions
 

@@ -15,6 +15,10 @@ Arguments: `$ARGUMENTS` (when triggered from a message instead of `/video`, take
 - **Whisper**: if the user asks for Whisper or a better transcript, add `--whisper`.
 - **Marks**: the user's highlights, in any wording ("slide at 12:34", "quote 20:10", "note at 30:00: compare with X"). Convert each to `--mark TIME=slide`, `--mark TIME=quote` or `--mark "TIME=note:text"`. A marks JSON file goes to `--marks PATH`.
 
+## Many videos
+
+For more than a couple of videos, do not loop `add` yourself and never run captures in parallel (YouTube blocks bursts). Write the URLs to a list file and run `uv run --project tools/video2raw video2raw batch <list> --line <line>` in the background; it paces requests, backs off on blocks and resumes from its state file. Then curate and ingest each captured source (steps 3–4), one at a time, because ingests edit shared pages.
+
 ## Watch first (optional)
 
 If the user wants to watch and mark the video before it is captured ("let me watch it first", "open the player"), start the watch UI in the background:

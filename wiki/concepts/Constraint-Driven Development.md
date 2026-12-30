@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]"]
-related: ["[[Addy Osmani Agent Skills]]", "[[Deterministic Agent Guardrails]]", "[[Definition of Done]]", "[[Spec-Driven Development]]", "[[Test-Driven Development]]", "[[Agent Verification]]", "[[Grilling]]", "[[Reward Hacking]]", "[[Encode Lessons in Structure]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Ratchet]]"]
+sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/ai-engineer/2026-10-21-does-code-quality-still-matter-it-depends-on-this-max-kanat]]"]
+related: ["[[Addy Osmani Agent Skills]]", "[[Deterministic Agent Guardrails]]", "[[Definition of Done]]", "[[Spec-Driven Development]]", "[[Test-Driven Development]]", "[[Agent Verification]]", "[[Grilling]]", "[[Reward Hacking]]", "[[Encode Lessons in Structure]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Ratchet]]", "[[2026-10-21 Does Code Quality Still Matter]]", "[[Disposable vs Durable Software]]", "[[Max Kanat-Alexander]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, agent-verification]
@@ -42,3 +42,4 @@ Constraint-driven development writes a project's quality bar as a numeric, tool-
 - [[Spec-Driven Development]] and [[Test-Driven Development]]: what to build and proof that it works; constraint-driven development adds "good enough to ship" ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
 - Inference: the five weakening moves are the code-level form of [[Reward Hacking]], where an agent changes the test instead of the code.
 - Ratchet in adoption: each phase adds a gate that does not come off; "Ratcheting nothing" is an anti-pattern ([[2026-11-18 Agent Skills Philosophies and Tips]], [[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- [[Disposable vs Durable Software]]: [[Max Kanat-Alexander]]'s standardization ("it removes possibilities") and maximum strictness lower the cost of rigor; a numeric, tool-checked bar is one form of this ([[2026-10-21 Does Code Quality Still Matter]]).

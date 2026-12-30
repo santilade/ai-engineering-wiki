@@ -1,0 +1,70 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-10-21-does-code-quality-still-matter-it-depends-on-this-max-kanat]]"]
+related: ["[[2026-10-21 Does Code Quality Still Matter]]", "[[Max Kanat-Alexander]]", "[[AI Slop]]", "[[Prototyping]]", "[[Deep Modules]]", "[[Deterministic Agent Guardrails]]", "[[Feedback Loops]]", "[[Ratchet]]", "[[Constraint-Driven Development]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, code-quality, software-design]
+aliases: [Disposable Software, Durable Software, Disposability, Increasing Disposability, Cost of Rigor, Lowering the Cost of Rigor]
+---
+
+A framework from [[Max Kanat-Alexander]] for when code quality matters: software sits on a spectrum from disposable (low consequences, few dependents, near-zero cost to replace or maintain) to durable (lives for years, many dependents, high stakes, continuous maintenance), and engineering rigor should scale with where it sits. Code quality does not matter for disposable software and matters fully for durable software; AI makes disposable software far more common without making durable software go away ([[2026-10-21 Does Code Quality Still Matter]]).
+
+## Explanation
+
+### Why quality mattered in the first place
+
+- Code quality exists only to help people understand a system (its actual behavior) and execute on that understanding (change it correctly and safely); what matters most is understandable structure ([[2026-10-21 Does Code Quality Still Matter]]).
+- Every change risks introducing a problem and making the system harder to understand, and the second feeds the first in a cycle that compounds nonlinearly. Quality guards against that compounding risk; where it cannot arise, quality has nothing to protect ([[2026-10-21 Does Code Quality Still Matter]]).
+
+### The four factors
+
+| Factor | Disposable | Durable |
+|---|---|---|
+| Lifetime and cost of replacement | Replaceable in hours | Lives for years |
+| Dependencies (people and systems, change management) | A few, or many who don't care if it changes | Depended on by millions |
+| Consequences of failure | "If it doesn't work, I'll just make my own" | Major, potentially business-catastrophic |
+| Cost of maintenance | Unimportant or nearly free | Requires continuous maintenance |
+
+- All low is disposable, all high is durable; experienced engineers should err toward durable when estimating ([[2026-10-21 Does Code Quality Still Matter]]).
+- "In the future, we will apply engineering rigor to the degree of disposability of the software" ([[2026-10-21 Does Code Quality Still Matter]]).
+- Prediction: disposable software becomes "a hundred thousand times more common", while durable software stays the most important and grows in absolute amount, because AI tools also make durable software easier to build ([[2026-10-21 Does Code Quality Still Matter]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-10-21-does-code-quality-still-matter-it-depends-on-this-max-kanat/00-09-10.jpg]]
+
+### Move 1: make systems more disposable
+
+Kanat-Alexander calls this a new discipline of software engineering ([[2026-10-21 Does Code Quality Still Matter]]):
+
+- Isolation (no blast radius): environments with only your own data, no customer data or PII.
+- Independence (nothing depends on it): no inbound API calls from other production systems into that environment.
+- Redundancy: keep a clunky durable backup so people can vibe code their own front ends; their failures do not matter.
+- Limiting scope: software for one person or one event.
+
+### Move 2: lower the cost of rigor
+
+- The cheaper rigor is, the less the disposable/durable estimate matters, and the cheaper it is to be wrong about it when something disposable has to become durable ([[2026-10-21 Does Code Quality Still Matter]]).
+- His four examples: standardization (fewer languages, frameworks and protocols to make rigorous), in-workflow tooling (runs without anyone choosing to run it; fast, reliable, few false positives), easy testing (fast, deterministic tests by default; agents can now write in-memory fakes of services), and maximum strictness (all lint rules at maximum from the start) ([[2026-10-21 Does Code Quality Still Matter]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-10-21-does-code-quality-still-matter-it-depends-on-this-max-kanat/00-12-50.jpg]]
+
+## Examples
+
+- Disposable: your own calculator instead of the OS one; a party planner for one party, then thrown away ([[2026-10-21 Does Code Quality Still Matter]]).
+- Durable: large systems such as Chromium or 100 to 500 million line mainframe code bases, where every change risks a problem ([[2026-10-21 Does Code Quality Still Matter]]).
+
+## Related Ideas
+
+- [[AI Slop]]: [[Dex Horthy]]'s "Slop is a tool. Not all slop is bad" (vibe coding, prototypes, side projects) agrees with the disposable end ([[2026-12-06 12-Factor Factories and the War on Slop]]); [[Matt Pocock]]'s "bad code is the most expensive it's ever been" describes the durable end ([[2026-04-23 Software Fundamentals Matter More Than Ever]]). Inference: the framework reconciles the two by asking which kind of software is meant.
+- [[Prototyping]]: throwaway prototypes are disposable software by design; their rules (no tests, no polish) match the no-rigor end ([[2026-11-27 Matt Pocock Skills Repository]]).
+- [[Deep Modules]]: understandable structure is what durable software needs ([[2026-10-21 Does Code Quality Still Matter]]).
+- [[Deterministic Agent Guardrails]], [[Feedback Loops]], [[Constraint-Driven Development]] and [[Ratchet]]: ways to make rigor cheap ([[2026-10-21 Does Code Quality Still Matter]]).
+
+## Open Questions
+
+- Only one source so far. How does a team decide, and record, which systems are disposable? Kanat-Alexander gives the factors but no procedure.
+- Inference: an agent's own code inside a durable codebase is not disposable even if it was cheap to write; the factors are about the system, not the cost of writing the code.

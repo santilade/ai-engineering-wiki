@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]"]
-related: ["[[Stanislav Zmiev]]", "[[Bitter Lesson]]", "[[Software Factory]]", "[[Dark Factory]]", "[[Harness Engineering]]", "[[Spec-Driven Development]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Prompt Engineering]]", "[[Test-Driven Development]]", "[[Agent Skills]]", "[[Grilling]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[Codex]]", "[[Model Context Protocol]]", "[[StrongDM]]", "[[Kiro]]", "[[Geoffrey Huntley]]", "[[Graph Engineering]]"]
+sources: ["[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]"]
+related: ["[[Stanislav Zmiev]]", "[[Bitter Lesson]]", "[[Software Factory]]", "[[Dark Factory]]", "[[Harness Engineering]]", "[[Spec-Driven Development]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Prompt Engineering]]", "[[Test-Driven Development]]", "[[Agent Skills]]", "[[Grilling]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[Codex]]", "[[Model Context Protocol]]", "[[StrongDM]]", "[[Kiro]]", "[[Geoffrey Huntley]]", "[[Graph Engineering]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Data Flywheel]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, bitter-lesson, opinion, agents]
@@ -73,3 +73,4 @@ Opinion post by Stanislav Zmiev (2026-10-26) arguing that every AI workflow (pro
 - "Killed by a model" dates are the author's judgment; the graph's search-share curves are the only data series.
 - It contradicts most software-factories sources, which treat harness engineering, SDD, loops and factories as current practice. See Open Questions on [[Software Factory]], [[Harness Engineering]] and the other concept pages.
 - Inference: the post's own exceptions (requirements gathering via grilling, "many skills and guardrails are still relevant", local models) leave open how much harness remains useful on frontier models.
+- [[Jediah Katz]]'s talk partly agrees: harness choice barely moved coding scores in two studies, which supports this post's DeepSWE point, but he argues the harness still matters for new task domains, infrastructure, trust and cost per task ([[2026-10-19 Is the Agent Harness Dead]]). Both positions are kept on [[Harness Engineering]].

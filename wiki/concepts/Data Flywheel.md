@@ -1,0 +1,41 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-10-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-06-00.jpg]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]"]
+related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Harness Engineering]]", "[[Bitter Lesson]]", "[[Philipp Schmid]]", "[[Grok Bot]]", "[[Stanislav Zmiev]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Evaluation Engineering]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Software Factory]]", "[[Deterministic Agent Guardrails]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, agent-harness, bitter-lesson]
+aliases: [Harness Data Flywheel, The Model Eats the Harness]
+---
+
+[[Jediah Katz]]'s name for the cycle in which an agent harness makes itself obsolete: the harness brings new tasks within reach, users do those tasks with agents, the data reaches the labs, the model learns the skill natively, and the harness deletes the scaffolding it no longer needs. Then the harness opens the next frontier and the cycle starts again ([[2026-10-19 Is the Agent Harness Dead]]).
+
+## Explanation
+
+- The cycle on the slide "The model eats the harness. The harness opens the next frontier.": harness unlocks capabilities → agents take on new tasks → tasks become training data → model absorbs the ability → harness deletes the scaffolding ([[2026-10-19 Is the Agent Harness Dead]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-10-30.jpg]]
+
+- It explains why "a fancy harness ... no longer adds coding intelligence": codebase exploration, persistent long work and running tests to check work were patched in by harnesses and are now native to models ([[2026-10-19 Is the Agent Harness Dead]]).
+- It also explains why the harness is not dead: when coding is commoditized, the harness unlocks new tasks (knowledge work in [[Grok Bot]], the non-coding parts of software engineering, the [[Software Factory]]) and the flywheel turns again ([[2026-10-19 Is the Agent Harness Dead]]).
+- Katz says the flywheel is speeding up: "the product is once again moving faster than the model", so harnesses get messier before they are cleaned up, and should be "designed to be deleted" ([[2026-10-19 Is the Agent Harness Dead]]).
+
+## Examples
+
+- Cursor removed its small apply-edit model and its coding instructions once frontier models could do the work; Grok Bot adds new prompting and guardrails for tasks models "have not nailed yet" ([[2026-10-19 Is the Agent Harness Dead]]).
+- Grok Bot logs every firing of its shims (deterministic patches for model behaviour); a bot opens a PR to remove a shim once it stops firing, which is the "harness deletes the scaffolding" step automated ([[2026-10-19 Is the Agent Harness Dead]]). See [[Deterministic Agent Guardrails]].
+
+## Related Ideas
+
+- [[Bitter Lesson]]: the flywheel is a mechanism for it in coding agents, with the harness as both the thing eaten and the thing that feeds the model new tasks ([[2026-10-19 Is the Agent Harness Dead]], [[2026-10-26 The Bitter Lesson Ate Your AI Factory]]).
+- [[Philipp Schmid]]'s "the harness is the dataset" (captured trajectories are the competitive edge) and "build to delete" make the same two points from the builder's side ([[2026-11-30 Harness Engineering Research]]). Inference: Katz's flywheel links them, since the trajectories are what lets the model absorb the harness.
+- Not the same as the "evaluation flywheel" OpenAI promotes, which cycles evals and fixes ([[2026-11-30 Evaluation Engineering Research]]). See [[Evaluation Engineering]].
+- [[Harness Engineering]]: the flywheel separates the harness parts that decay (coding steering) from those Katz says models cannot absorb (infrastructure, trust and security, efficiency) ([[2026-10-19 Is the Agent Harness Dead]]).
+
+## Open Questions
+
+- The flywheel assumes usage data reaches the labs and becomes training data; the talk gives no evidence of how this happens or for which providers.

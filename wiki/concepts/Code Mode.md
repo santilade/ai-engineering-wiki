@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]"]
-related: ["[[Tool Engineering]]", "[[Model Context Protocol]]", "[[Tool Search]]", "[[Agent Skills]]", "[[Agent Sandboxing]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Anthropic]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[Progressive Disclosure]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]"]
+related: ["[[Tool Engineering]]", "[[Model Context Protocol]]", "[[Tool Search]]", "[[Agent Skills]]", "[[Agent Sandboxing]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Anthropic]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[Progressive Disclosure]]", "[[Bash Is All You Need]]", "[[Thariq Shihipar]]", "[[Claude Agent SDK]]", "[[2026-01-05 Claude Agent SDK Workshop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, tool-engineering, context-engineering, mcp]
@@ -22,6 +22,7 @@ Code mode lets the model write code that calls tools, instead of emitting one JS
 - When to use it: big data sets where only aggregates matter, 3+ dependent calls, parallel work over many items. When not: one quick lookup, or when the model must reason over every intermediate result ([[2026-11-30 Tool Engineering Research]]).
 - Side benefits: an MCP client can tokenize PII so the model never sees raw values; saved working code plus a `SKILL.md` becomes a reusable skill; agents can write intermediate results to files and resume later ([[2026-11-30 Tool Engineering Research]]).
 - Cost: agent-written code needs a secure sandbox, resource limits and monitoring ([[2026-11-30 Tool Engineering Research]]).
+- [[Thariq Shihipar]] calls bash "the first code mode": it stores tool results in files, generates and calls scripts, and composes `grep` and `tail`; "bash is ostensibly a code gen tool" ([[2026-01-05 Claude Agent SDK Workshop]]). See [[Bash Is All You Need]].
 
 ## Examples
 
@@ -29,6 +30,7 @@ Code mode lets the model write code that calls tools, instead of emitting one JS
 - Programmatic Tool Calling: average tokens on complex research tasks fell from 43,588 to 27,297 (37% less); GIA benchmark accuracy rose from 46.5% to 51.2% (vendor test) ([[2026-11-30 Tool Engineering Research]]).
 - An independent AIMultiple test found 78.5% fewer input tokens with GPT-4.1 and the same success rate ([[2026-11-30 Tool Engineering Research]]).
 - Routing a 2-hour meeting transcript through the model twice can add about 50,000 tokens; code mode avoids passing raw data through the model ([[2026-11-30 Tool Engineering Research]]).
+- Ride-share spending from email: a search tool returns 100 emails to read; a Gmail search script piped to `grep` and summed gives a checkable total ([[2026-01-05 Claude Agent SDK Workshop]]).
 
 ## Related Ideas
 
@@ -36,6 +38,7 @@ Code mode lets the model write code that calls tools, instead of emitting one JS
 - [[Agent Sandboxing]]: code mode without a sandbox is listed as a failure mode ([[2026-11-30 Tool Engineering Research]]).
 - [[Memory Engineering]]: code mode lets agents keep intermediate results in files ([[2026-11-30 Tool Engineering Research]]).
 - [[Agent Skills]]: working code saved with a `SKILL.md` becomes a skill ([[2026-11-30 Tool Engineering Research]]).
+- [[Bash Is All You Need]]: the same composability argument made for bash ([[2026-01-05 Claude Agent SDK Workshop]]).
 
 ## Open Questions
 

@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]"]
-related: ["[[Matt Pocock Skills]]", "[[poteto]]", "[[Addy Osmani]]", "[[Grilling]]", "[[Ubiquitous Language]]", "[[Deep Modules]]", "[[Wayfinding]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[Ralph Loop]]", "[[Encode Lessons in Structure]]", "[[Retrospective Loop]]", "[[Spec-Driven Development]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Superpowers]]", "[[pstack]]", "[[Spec Kit]]", "[[Andrej Karpathy]]", "[[Agent Instruction Files]]", "[[Domain-Driven Design]]", "[[Agent Skills]]", "[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Progressive Disclosure]]", "[[LLM Wiki]]", "[[Progressive Autonomy]]", "[[Context Engineering]]", "[[Spec Frameworks Compared]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-08-12 show-me Skill Post]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]", "[[raw/software-factories/ai-engineer/2026-04-23-software-fundamentals-matter-more-than-ever-matt-pocock]]"]
+related: ["[[Matt Pocock Skills]]", "[[poteto]]", "[[Addy Osmani]]", "[[Grilling]]", "[[Ubiquitous Language]]", "[[Deep Modules]]", "[[Wayfinding]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[Ralph Loop]]", "[[Encode Lessons in Structure]]", "[[Retrospective Loop]]", "[[Spec-Driven Development]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Superpowers]]", "[[pstack]]", "[[Spec Kit]]", "[[Andrej Karpathy]]", "[[Agent Instruction Files]]", "[[Domain-Driven Design]]", "[[Agent Skills]]", "[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Progressive Disclosure]]", "[[LLM Wiki]]", "[[Progressive Autonomy]]", "[[Context Engineering]]", "[[Spec Frameworks Compared]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-08-12 show-me Skill Post]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Sandcastle]]", "[[Tracer Bullets]]", "[[Test-Driven Development]]", "[[Feedback Loops]]", "[[Phase Boundaries]]", "[[Human-in-the-Loop]]", "[[Code Review Agents]]", "[[Claude Code]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[2026-09-26 Fixing the PR Bottleneck]]", "[[Multimodal Code Review]]", "[[AI Slop]]", "[[2026-04-23 Software Fundamentals Matter More Than Ever]]", "[[Theory of Constraints]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, person]
@@ -21,7 +21,7 @@ TypeScript educator (Total TypeScript, AI Hero) and author of the [[Matt Pocock 
 - Has a drama degree, teaches TypeScript (Total TypeScript), maintains a popular skills library, is filming a software-factory course, and earlier hosted Uncle Bob ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
 - Runs the AI Hero site and newsletter (aihero.dev); the README claims about 60,000 newsletter subscribers ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-10-13 Modern AI Engineering Workbook]]).
 - The README credits *The Pragmatic Programmer* (Thomas and Hunt), *Domain-Driven Design* (Eric Evans), *A Philosophy of Software Design* (John Ousterhout) and *Extreme Programming Explained* (Kent Beck) ([[2026-11-27 Matt Pocock Skills Repository]]); the talk also names The Pragmatic Programmer and DDD as the lineage ([[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]).
-- Also authors Sandcastle, a deterministic loop for AFK agent work, which the implement-spec docs recommend over agent orchestration for truly AFK work ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Also authors [[Sandcastle]], a deterministic loop for AFK agent work, which the implement-spec docs recommend over agent orchestration for truly AFK work ([[2026-11-27 Matt Pocock Skills Repository]]). He built it in about a week before April 2026 ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
 
 ### Positions
 
@@ -29,10 +29,45 @@ TypeScript educator (Total TypeScript, AI Hero) and author of the [[Matt Pocock 
 - Personal rule for the repo: a behaviour that composes from existing skills does not get a new skill; the repo takes no new-skill contributions ([[2026-11-27 Matt Pocock Skills Repository]]).
 - Uses GitHub, which is why GitHub is the first-class issue tracker in the skills ([[2026-11-27 Matt Pocock Skills Repository]]).
 - Names four failure modes and routes each to a skill: misalignment to [[Grilling]], verbosity to a glossary ([[Ubiquitous Language]]), broken code to types, tests and `/diagnosing-bugs`, ball of mud to `/improve-codebase-architecture` ([[2026-10-13 Modern AI Engineering Workbook]]).
-- AI Engineer talk (reported 26 Sep 2026): a factory is a system where agents and deterministic code start the work; it needs three brakes (cheap automated checks, an AI reviewer that commits fixes, human review for high-stakes changes); "stop the slop" first; PRs faster than humans can review make a "slop cannon" ([[2026-10-13 Modern AI Engineering Workbook]]).
+- AI Engineer talk (reported 26 Sep 2026): a factory is a system where agents and deterministic code start the work; it needs three brakes (cheap automated checks, an AI reviewer that commits fixes, human review for high-stakes changes); "stop the slop" first; PRs faster than humans can review make a "slop cannon" ([[2026-10-13 Modern AI Engineering Workbook]]). The primary recording is now ingested; see the section below ([[2026-09-26 Fixing the PR Bottleneck]]).
 - Ran the cohort "Software Factories for Real Engineers" (9 to 20 Nov 2026), with an Environment plus Process layer and a Strategic layer ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Ralph tips: iteration caps of 5 to 10 for small tasks and 30 to 50 for larger ones; a Docker sandbox ([[2026-10-13 Modern AI Engineering Workbook]]); see [[Ralph Loop]].
 - Cautions against auto-updating memory loops, and says thousand-ticket claims come from AI labs or companies with unlimited tokens ([[2026-10-13 Modern AI Engineering Workbook]]).
+
+### In the AI Engineer Europe talk (April 2026)
+
+"It Ain't Broke: Why Software Fundamentals Matter More Than Ever", posted 23 Apr 2026, an 18-minute talk the day before the workshop below. It overlaps the workshop (specs to code, design concept, gray boxes); what it adds ([[2026-04-23 Software Fundamentals Matter More Than Ever]]):
+
+- Thesis: "code is not cheap. In fact, bad code is the most expensive it's ever been", because AI does well only in a codebase that is easy to change; so "software fundamentals matter more than ever" ([[2026-04-23 Software Fundamentals Matter More Than Ever]]). See [[Spec-Driven Development]] and [[AI Slop]].
+- Built as failure modes, each fixed by a book and a skill: the AI didn't do what I wanted ([[Grilling|grill-me]], Brooks's design concept); too verbose ([[Ubiquitous Language]], from DDD); it doesn't work and does too much at once ([[Feedback Loops]], "outrunning your headlights", [[Test-Driven Development|TDD]]); a shallow codebase the AI cannot explore ([[Deep Modules]], `improve-codebase-architecture`); your brain can't keep up (design the interface, delegate the implementation) ([[2026-04-23 Software Fundamentals Matter More Than Ever]]). The later README keeps four of these failure modes ([[2026-11-27 Matt Pocock Skills Repository]]).
+- AI is "a kind of tactical programmer"; the human must think "on the strategic level" ([[2026-04-23 Software Fundamentals Matter More Than Ever]]). See [[Human-in-the-Loop]].
+- Was then teaching a course he calls "[Claude] Code for Real Engineers" (Inference: title misheard in the captions), and was new to DDD ("still kind of on the edge of exploring") ([[2026-04-23 Software Fundamentals Matter More Than Ever]]).
+
+### In the AI Engineer Europe workshop (April 2026)
+
+With the talk above, the earliest Pocock source in the wiki; skill names and some numbers differ from the later repository ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+
+- Thesis: "software engineering fundamentals, the stuff that's really crucial to working with humans, also works super well with AI"; the two constraints to design around are the smart and dumb zone (credited to [[Dex Horthy]]) and the agent's Memento-like forgetting ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Phase Boundaries]].
+- Workflow: idea, optional research and prototype, PRD as "destination document", a Kanban board of [[Tracer Bullets|tracer-bullet]] issues with blocking relationships, AFK implementation in a loop, then human QA and code review; "the day shift for the human", "the night shift" for the AI ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Human-in-the-Loop]].
+- Against "specs to code": "I tried this. I really tried it. And it sucks", because "the code is your battleground"; he keeps a module map in mind through planning and implementation ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Spec-Driven Development]] and [[Deep Modules]].
+- Does not read his PRDs (they only test the model's summarizing), deletes them after implementation to avoid "doc rot", and rarely uses CLAUDE.md ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- Own your planning stack: with no clear winner among Spec Kit, OpenSpec or Taskmaster, "you need to own as much of your planning stack as you possibly can" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- TDD is "absolutely essential"; feedback-loop quality "is the ceiling" on agent output ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Test-Driven Development]] and [[Feedback Loops]].
+- Manual QA is where he imposes taste; without a human touch "you just end up with slop" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- Uses Sonnet to implement and Opus to review; pushes coding standards to the reviewer and lets the implementer pull them ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Code Review Agents]].
+- On [[Claude Code]]: "democracy is the worst way to run a country apart from all the other ways ... That's how I feel about Claude Code" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- Main advice: read the old books (*The Pragmatic Programmer*, Brooks's *The Design of Design*, Ousterhout, Fowler), "an absolute gold mine if you want to throw that into prompts" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+
+### In the AI Engineer Paris talk (September 2026)
+
+"Fixing the PR Bottleneck", posted 26 Sep 2026: make human review faster by raising quality before the PR reaches a person ([[2026-09-26 Fixing the PR Bottleneck]]).
+
+- Three brakes in layers: automated checks, automated review, human review; without them, factory triggers make a "slop cannon"; "code is the environment your agent operates in" ([[2026-09-26 Fixing the PR Bottleneck]]). See [[Software Factory]] and [[AI Slop]].
+- "Checks can lie": tautological, structure-sensitive and cannot-fail tests ("Opus 5 got addicted to these"), fixed by designing deeper modules ([[2026-09-26 Fixing the PR Bottleneck]]). See [[Test-Driven Development#Checks that lie]] and [[Deep Modules]].
+- "Don't put coding standards in your implementer agent": implementation is overloaded, review is underloaded; standards go in `CODING_STANDARDS.md` for the reviewer, not AGENTS.md ([[2026-09-26 Fixing the PR Bottleneck]]). In April he still let the implementer pull standards ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Code Review Agents]].
+- "Don't outsource automated review. Build your own", and "the reviewer should commit" fixes rather than comment ([[2026-09-26 Fixing the PR Bottleneck]]).
+- Review depth by door type and blast radius; PR summaries in pseudocode, after [[Dex Horthy]]'s `show-me`; "you're reviewing the system that creates" the code, through `retro` ([[2026-09-26 Fixing the PR Bottleneck]]). See [[One-Way and Two-Way Doors]], [[Multimodal Code Review]], [[Retrospective Loop]].
+- Refactoring now belongs to the review's context window ("essentially a red-green-refactor approach" across two agents) ([[2026-09-26 Fixing the PR Bottleneck]]).
 
 ### In the conversation with poteto
 
@@ -48,7 +83,8 @@ TypeScript educator (Total TypeScript, AI Hero) and author of the [[Matt Pocock 
 
 ## Relationships
 
-- Author of [[Matt Pocock Skills]] ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Author of [[Matt Pocock Skills]] ([[2026-11-27 Matt Pocock Skills Repository]]) and [[Sandcastle]] ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- Credits [[Dex Horthy]] of [[HumanLayer]] with the smart zone and dumb zone ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
 - Conversation partner of [[poteto]] in the source of the [[Michelin Kitchen]] idea ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
 - Compared with [[Addy Osmani]] and poteto in a skill-pack talk ([[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]).
 - The workbook says Pocock's factory definition is closer to the kitchen than to the dark factory ([[2026-10-13 Modern AI Engineering Workbook]]); see [[Software Factory]].

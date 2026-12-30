@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/horthy-why-software-factories-fail]]", "[[raw/software-factories/web/aie-why-software-factories-fail-talk]]"]
-related: ["[[Dex Horthy]]", "[[HumanLayer]]", "[[StrongDM]]", "[[Dark Factory]]", "[[Software Factory]]", "[[Harness Engineering]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Geoffrey Huntley]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[Reward Hacking]]", "[[LLM-as-Judge]]", "[[Code Review Agents]]", "[[Tool Engineering]]", "[[Tracer Bullets]]", "[[Spec-Driven Development]]", "[[Human-in-the-Loop]]", "[[Sampled Review]]", "[[Bitter Lesson]]", "[[Context Compaction]]", "[[Forward Pressure and Back Pressure]]", "[[12-Factor Factories]]", "[[SlopCodeBench]]", "[[Claude Code]]", "[[Anthropic]]", "[[OpenAI]]", "[[Codex]]", "[[Cognition]]", "[[Simon Willison]]", "[[Matt Pocock]]", "[[Addy Osmani]]", "[[Stripe Minions]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[2026-08-12 show-me Skill Post]]", "[[Factory Metrics]]"]
+related: ["[[Dex Horthy]]", "[[HumanLayer]]", "[[StrongDM]]", "[[Dark Factory]]", "[[Software Factory]]", "[[Harness Engineering]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Geoffrey Huntley]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[Reward Hacking]]", "[[LLM-as-Judge]]", "[[Code Review Agents]]", "[[Tool Engineering]]", "[[Tracer Bullets]]", "[[Spec-Driven Development]]", "[[Human-in-the-Loop]]", "[[Sampled Review]]", "[[Bitter Lesson]]", "[[Context Compaction]]", "[[Forward Pressure and Back Pressure]]", "[[12-Factor Factories]]", "[[SlopCodeBench]]", "[[Claude Code]]", "[[Anthropic]]", "[[OpenAI]]", "[[Codex]]", "[[Cognition]]", "[[Simon Willison]]", "[[Matt Pocock]]", "[[Addy Osmani]]", "[[Stripe Minions]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[2026-08-12 show-me Skill Post]]", "[[Factory Metrics]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[Theory of Constraints]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, essay, talk, dark-factory, code-review, benchmarks, reinforcement-learning, ai-slop]

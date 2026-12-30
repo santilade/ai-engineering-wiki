@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/insight-helios]]"]
-related: ["[[Warp]]", "[[Zach Lloyd]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Factory Metrics]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Orchestration Engineering]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[Assistance vs Automation]]", "[[Agent Sandboxing]]", "[[Claude Code]]", "[[Codex]]", "[[Insight Helios]]", "[[Model Context Protocol]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-23 Insight Helios Demo]]", "[[Issue Triage]]", "[[Agent Benchmarks]]", "[[Encode Lessons in Structure]]", "[[Spec Frameworks Compared]]", "[[Helios vs Warp Factories]]"]
+sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/insight-helios]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]"]
+related: ["[[Warp]]", "[[Zach Lloyd]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Factory Metrics]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Orchestration Engineering]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[Assistance vs Automation]]", "[[Agent Sandboxing]]", "[[Claude Code]]", "[[Codex]]", "[[Insight Helios]]", "[[Model Context Protocol]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-23 Insight Helios Demo]]", "[[Issue Triage]]", "[[Agent Benchmarks]]", "[[Encode Lessons in Structure]]", "[[Spec Frameworks Compared]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, cloud-agents, evals, multi-agent]
@@ -43,6 +43,12 @@ Warp Factories is [[Warp]]'s commercial platform for building cloud software fac
 - Self-improvement: agents aggregate scorer failures, find patterns and propose changes to the factory definition as PRs; 13 of 51 changes were approved (25%). Example: "Read matching repository skills before implementing", backed by 37 failed runs ([[2026-11-30 Warp Factories Talk]]). See [[Self-Improvement Loop]].
 - Private benchmarks: any past run can be added to a suite. WarpBench 0.1 holds 29 tasks distilled from real wilson runs; one run scored gpt-5.6-sol 0.95 correctness and glm 5.3 flash 0.93 at about a third of the cost. Correctness is graded by LLM-as-judge; human grading is not built yet ([[2026-11-30 Warp Factories Talk]]). See [[Factory Benchmarks]].
 
+### Earlier view: factory primitives (Sep 2026)
+
+- In the World's Fair talk (posted 2026-09-27), before the Warp Factories name appears in the wiki's sources, Lloyd shows "The factory primitives": entry points (Terminal, Oz Web, Integrations, CLI/API/SDK, Mobile); an Agent Control Plane (agent configuration: skills, model/harness, environments, tools/MCP, permissions, memory; orchestration: smart agent routing, rules; administration: cost controls, governance, billing, user management, evals); Agent Execution (Warp-hosted cloud or self-hosted infra; harnesses Warp Agent, Claude Code, Codex; orchestrator, validator and builder agents); and an Agent Data Plane (artifacts, Warp Drive, skills, memory, knowledge bases, rules) ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
+- Inference: this four-part view is an earlier form of the seven-layer factories stack shown later; Factories-as-Code, Inference and Improvement become their own layers there ([[2026-11-30 Warp Factories Talk]]).
+- The same talk argues most organizations should buy rather than build this infrastructure, since a factory that scales needs "a lot of stuff" ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
+
 ## Relationships
 
 - Made by [[Warp]], presented by [[Zach Lloyd]].
@@ -50,6 +56,7 @@ Warp Factories is [[Warp]]'s commercial platform for building cloud software fac
 
 ## Open Questions
 
+- Warp open-sourced its terminal to run a public factory ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]), but Warp Factories itself is not open source ([[2026-11-30 Warp Factories Talk]]). The open-source starter repo uses Warp's agent platform but says it is optional ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 - The dashboard numbers come from Warp's own platform in a vendor demo; they are not independent measurements ([[2026-11-30 Warp Factories Talk]]).
 - How people review self-improvement proposals, and whether approved changes are measured afterwards, is not shown ([[2026-11-30 Warp Factories Talk]]).
 - The foreman's configured model ("gpt-6.1-sol (high)") differs from the benchmark's best result; the talk does not explain why ([[2026-11-30 Warp Factories Talk]]).

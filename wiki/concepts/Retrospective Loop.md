@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
-related: ["[[Self-Improvement Loop]]", "[[Encode Lessons in Structure]]", "[[Trust Ladder]]", "[[Deterministic Agent Guardrails]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[Agent Instruction Files]]", "[[Code Review Agents]]", "[[Error Analysis]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[Gardening Loops]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Superpowers]]", "[[Shopify River]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Matt Pocock]]", "[[12-Factor Factories]]", "[[2026-12-06 Faros AI Engineering Report 2026]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]"]
+related: ["[[Self-Improvement Loop]]", "[[Encode Lessons in Structure]]", "[[Trust Ladder]]", "[[Deterministic Agent Guardrails]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[Agent Instruction Files]]", "[[Code Review Agents]]", "[[Error Analysis]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[Gardening Loops]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Superpowers]]", "[[Shopify River]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Matt Pocock]]", "[[12-Factor Factories]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-09-26 Fixing the PR Bottleneck]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, harness-engineering]
@@ -30,6 +30,7 @@ Reading past agent sessions for moments of correction, classifying each lesson, 
 - `retro` suggests environment changes, not code changes, in categories: navigation, automated checks, coding standards, global AGENTS.md, tool economy, no-ops, information access; presented most severe first ([[2026-11-27 Matt Pocock Skills Repository]]).
 - It loads `writing-for-agents` on every run for that skill's definitions (no-op, good skill); it runs in the session it looks back on, before clearing; after a bug fix it asks what would have prevented the bug ([[2026-11-27 Matt Pocock Skills Repository]]).
 - It only proposes; nothing changes until the user picks a candidate ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Pocock's talk (September 2026) introduces `retro` as the way to "make your human review matter": "you're not just reviewing the code, you're reviewing the system that creates it", and "you never want to write the same comment twice". Input can be one agent session, a PR plus its session, or "all of the PRs that we've done over the last week, all of the reviews"; it suggests automated checks and coding-standards updates, and also checks navigation pointers (could an AGENTS.md pointer help?), tool economy (more token-efficient tools) and bloat (bloated steering files or skills). By doing human review "you're making the quality of the next human review higher" ([[2026-09-26 Fixing the PR Bottleneck]]).
 - `chief-of-staff` runs retro on about one in five subagent sessions, failures first, and acts on the findings itself ([[2026-11-27 Matt Pocock Skills Repository]]).
 - Software-factory retro task: triggered by a merged PR (throttled to one in ten), it reads the PR, ticket, reviews and run logs and proposes changes to the factory's own instructions as a PR ([[2026-11-27 Matt Pocock Skills Repository]]).
 
@@ -55,4 +56,5 @@ Reading past agent sessions for moments of correction, classifying each lesson, 
 
 ## Open Questions
 
+- What `retro` reads: the talk says one session, a PR plus its session, or a week of PRs and reviews ([[2026-09-26 Fixing the PR Bottleneck]]); the 2026-11-27 snapshot says it runs in the session it looks back on, before clearing ([[2026-11-27 Matt Pocock Skills Repository]]). The talk names "bloat", which the snapshot's category list does not (Inference: it may fall under no-ops).
 - Who applies the lesson: Pocock's `retro` and pstack's `/reflect` only propose, while `chief-of-staff` acts on findings itself ([[2026-11-27 Matt Pocock Skills Repository]]; [[2026-11-26 pstack Repository Snapshot]]).

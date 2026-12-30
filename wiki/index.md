@@ -35,21 +35,31 @@ Catalog of every wiki page, grouped by folder.
 - [[2026-11-23 Addy Osmani Agent Skills Repo]]: Markdown snapshot of https://github.com/addyosmani/agent-skills at commit `e997ac5` (2026-11-23), copied on 2026-11-28.
 - [[2026-11-23 Insight Helios Demo]]: Intake notes on Insight Helios, the internal software factory prototype of Insight (www.insight.com), from a demo on 2026-11-23.
 - [[2026-11-18 Agent Skills Philosophies and Tips]]: A long explainer of Addy Osmani's agent-skills repository at commit `8c99fa3` (2026-11-18): its core philosophies, its three-layer structure (skills, personas, commands), the...
+- [[2026-11-12 Rethinking Claude Code Best Practices]]: Talk by Lydia Hallie (Anthropic, AI Engineer) on Claude Code with Claude 5.5-generation models: the human's loop jobs (steer, approve, say no, check, start) move to the model, the harness and the environment; minimal CLAUDE.md, auto mode plus deny rules, sandbox and cloud sessions, verification points and exit-2 hooks, CI and risk-based PR review, and an orchestrator session (Fable judges, Opus 5.5 works).
 - [[2026-11-12 Slop Is Moving Up the Stack]]: Blog post by Gabriel Orlanski, published 2026-11-12.
 - [[2026-11-03 AI Engineering Disciplines Deck]]: The vault owner's 13-slide teaching deck "The many disciplines of AI engineering: How to make LLM agents reliable, layer by layer" (file dated 2026-11-03).
 - [[2026-10-26 The Bitter Lesson Ate Your AI Factory]]: Opinion post by Stanislav Zmiev (2026-10-26) arguing that each new frontier model makes AI workflows (prompt engineering, SDD, Ralph loops, harness engineering, software and dark factories) useless, per Sutton's bitter lesson.
+- [[2026-10-24 AI Writes the Code So What's Left for Engineers]]: Talk by Laurie Voss (Arize AI, AI Engineer New York, Oct 2026): agents made code nearly free, so the bottleneck moves from code to review, ops and security and stops at defining "good"; the product engineer, the collapse of junior hiring, and measure what ships.
+- [[2026-10-21 Does Code Quality Still Matter]]: Talk by Max Kanat-Alexander (Capital One; AI Engineer New York, October 2026): code quality exists only for understanding and safely changing a system; it does not matter for disposable software and does for durable software; make systems more disposable and make rigor cheap (standardization, in-workflow tooling, easy testing, maximum strictness).
+- [[2026-10-19 Is the Agent Harness Dead]]: Talk by Jediah Katz (SpaceX AI, ex-Cursor; AI Engineer New York, October 2026): fancy harnesses no longer add coding intelligence because of a data flywheel, but the harness opens new frontiers (Grok Bot) and owns infrastructure, trust and efficiency.
 - [[2026-10-15 SlopCodeBench Update October 2026]]: Post by Dex Horthy with contributions from Gabe Orlanski, dated 2026-10-15, in the HumanLayer repository `advanced-context-engineering-for-coding-agents`. It reports the first full run (36 problems, 196 checkpoints) of the frontie.
 - [[2026-10-13 Michelin Kitchen Not Software Factory]]: The vault owner's visual report (dated 2026-10-13) on a podcast conversation between host Matt Pocock and guest poteto (Lauren Tan) about how poteto ships about 2,500...
 - [[2026-10-13 Modern AI Engineering Workbook]]: The vault owner's research workbook (one tab of a larger document, dated 13 Oct 2026) that compiles Matt Pocock Skills, poteto's pstack, the eleven AI Engineering Disciplines...
 - [[2026-09-30 LibraryDesignBench Paper and Launch Post]]: Paper "Can Agents Design Libraries for Agents?" (arXiv 2609.36730, v1 dated 29 Sep 2026) by Gabriel Orlanski and six co-authors, with its launch blog post (2026-09-30) and the benchmark site ldbench.com.
+- [[2026-09-27 Software Engineering Is Becoming Factory Engineering]]: Zach Lloyd (Warp) at AI Engineer World's Fair 2026 (posted 2026-09-27): software engineering is becoming factory engineering; why Warp open-sourced to run a public factory (build.warp.dev), a stage-by-stage factory floor, factory primitives (control, execution and data planes), inner/outer skill loops, and Q&A on build vs buy, new grads and taste. An earlier, different talk from 2026-11-30 Warp Factories Talk.
+- [[2026-09-26 Fixing the PR Bottleneck]]: Matt Pocock's AI Engineer Paris 2026 talk (posted 2026-09-26): fix the PR bottleneck with three brakes (automated checks that do not lie, an automated reviewer that holds the coding standards and commits fixes, human review sized by door type and blast radius) plus `pr` and `retro` skills.
 - [[2026-09-18 AI Evals FAQ]]: FAQ by Hamel Husain and Shreya Shankar ("AI Evals: Everything You Need to Know", published 2026-09-18, modified 2026-09-21) on product evals: start with error analysis, prefer...
 - [[2026-08-12 show-me Skill Post]]: Blog post by Dex Horthy on the HumanLayer blog, dated 2026-08-12.
 - [[2026-07-18 Inside the Software Factory]]: Article by Factory, dated 2026-07-18, "Inside the software factory, from task to review".
 - [[2026-06-15 Factory 2.0]]: Company announcement by Matan Grinberg and Eno Reyes of Factory, dated 2026-06-15: "Factory 2.0: From coding agents to software factories".
+- [[2026-05-17 Harnesses in AI a Deep Dive]]: Tejas Kumar (IBM) at AI Engineer Europe 2026 defines the agent harness as everything around the model that grounds it in reality, then harnesses a GPT-3.5 Turbo browser agent (guardrails, context trimming, retry loop, deterministic verify step, harness-side login) without changing the prompt.
+- [[2026-04-24 Full Walkthrough Workflow for AI Coding]]: Hands-on workshop by Matt Pocock (AI Engineer Europe): grill the idea, write a PRD as destination, slice it into a Kanban board of tracer-bullet issues, run an AFK Ralph-style loop with TDD, then QA by hand; smart/dumb zone, deep modules as gray boxes, push vs pull standards, and Sandcastle for parallel loops.
+- [[2026-04-23 Software Fundamentals Matter More Than Ever]]: Short talk by Matt Pocock (AI Engineer Europe, the day before his workshop): code is not cheap; failure modes of AI coding fixed with old books and skills (grill-me, ubiquitous language, TDD, deep modules, design the interface and delegate the implementation).
 - [[2026-03-25 SlopCodeBench Paper]]: Research paper "SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks" by Gabriel Orlanski and nine co-authors (arXiv 2603.24755, first version 2026-03-25), with the landing page of the benchmark .
 - [[2026-02-11 OpenAI Harness Engineering]]: OpenAI engineering post (Ryan Lopopolo, 2026-02-11) on a five-month experiment where Codex wrote an internal beta product with zero manually written lines; the team's work...
 - [[2026-02-05 My AI Adoption Journey]]: Personal blog post by Mitchell Hashimoto (2026-02-05) describing six steps of adopting AI coding agents, from dropping the chatbot to "harness engineering" and always having an...
 - [[2026-01-09 Demystifying Evals for AI Agents]]: Anthropic engineering post (Mikaela Grace, Jeremy Hadfield, Rodrigo Olivares, Jiri De Jonghe, 2026-01-09) on automated evals for agents during development: vocabulary, grader...
+- [[2026-01-05 Claude Agent SDK Workshop]]: Hands-on workshop by Thariq Shihipar (Anthropic, AI Engineer) on the Claude Agent SDK: built on Claude Code, bash and the file system over bespoke tools, gather context / take action / verify work, designing agentic search, hooks and subagents, then a Pokémon agent prototyped in Claude Code.
 - [[2025-11-26 Effective Harnesses for Long-Running Agents]]: Anthropic engineering post (Justin Young, 2025-11-26) on making a coding agent progress across many context windows: an initializer agent sets up a feature list, progress log,...
 - [[2025-09-29 Effective Context Engineering for AI Agents]]: Anthropic Applied AI post (Prithvi Rajasekaran, Ethan Dixon, Carly Ryan, Jeremy Hadfield, 2025-09-29) that frames context engineering as the successor to prompt engineering,...
 - [[2025-09-11 Writing Effective Tools for Agents]]: Anthropic engineering post (Ken Aizawa, 2025-09-11) on building tools for agents: prototype, evaluate with agents, let Claude Code improve the tools from transcripts, and...
@@ -70,11 +80,12 @@ Catalog of every wiki page, grouped by folder.
 - [[Andrej Karpathy]]: AI researcher who wrote the "LLM Wiki" idea file and helped popularize "context engineering" over "prompt engineering" in June 2025 (2026-11-28 LLM Wiki Pattern; 2025-06-25...
 - [[Anthropic]]: Anthropic is the AI company behind Claude and its products claude.ai, Claude Code and Claude Cowork, and the Claude Agent SDK.
 - [[Anti-Slop Manifesto]]: Statement of values and resolutions on work with AI (slopmanifesto.com), announced by Dex Horthy; defines slop by effort asymmetry.
+- [[Arize AI]]: Laurie Voss's company; in his talk, evals on production behaviour graded by a model ("the last reviewer is production").
 - [[Benny]]: Benny is a dormant automation pack inside pstack: two Cursor automations that triage Slack issue reports and then reproduce, and optionally draft-fix, confirmed bugs with real...
 - [[Birgitta Böckeler]]: Birgitta Böckeler is a Thoughtworks technologist who wrote "Harness engineering for coding agent users" on martinfowler.com (2026-04-02), the source of the guides-and-sensors...
 - [[Bombadil]]: Bombadil is a library from Antithesis for property-based testing of user interfaces, driving the UI with random clicks, typing and keyboard shortcuts.
 - [[Cindy Sridharan]]: Cindy Sridharan (@copyconstruct) is an engineer whose chart of testing techniques poteto used to argue that verification is what makes agent-written code trustworthy.
-- [[Claude Agent SDK]]: The Claude Agent SDK is Anthropic's general-purpose agent harness, with built-in context management such as compaction.
+- [[Claude Agent SDK]]: Anthropic's general-purpose agent harness (formerly Claude Code SDK), built on Claude Code, with compaction, subagents, hooks and skills; opinionated toward bash and the file system.
 - [[Claude Code]]: Claude Code is Anthropic's agentic coding tool (CLI, desktop, IDE and web).
 - [[Codex]]: Codex is OpenAI's coding agent, as a CLI and as a cloud service, with a documented turn-based agent loop, automatic compaction, three sandbox modes, subagents and a code reviewer.
 - [[Cognition]]: Cognition is the AI company that makes the autonomous coding agent Devin.
@@ -89,17 +100,22 @@ Catalog of every wiki page, grouped by folder.
 - [[Hamel Husain]]: Hamel Husain is an AI evals practitioner who co-wrote, with Shreya Shankar, the FAQ "AI Evals: Everything You Need to Know" (published 2026-09-18 on hamel.dev).
 - [[Hermes Agent]]: Hermes Agent is an agent with a CLI and a per-profile gateway process.
 - [[HumanLayer]]: Company co-founded by Dex Horthy, "the multiplayer coding agent workspace"; source of frequent intentional compaction; now part of Factory.
+- [[IBM]]: Tejas Kumar's employer; trains models and builds harnesses; OpenRAG, its open-source enterprise RAG distribution on OpenSearch, Langflow and Docling.
 - [[Insight Helios]]: Insight Helios is the internal software factory prototype of Insight (www.insight.com): a web app where named role agents help people write a project's Product Brief, PRD and...
+- [[Jediah Katz]]: Agent-harness engineer at SpaceX AI, formerly Cursor's longest-tenured harness engineer; argues the coding harness was eaten by models but the agent harness lives on.
 - [[Kiro]]: AWS agentic IDE with spec features, named in the wiki only by other projects.
 - [[LangChain]]: LangChain is a company and open-source framework for LLM applications.
 - [[LangChain Deep Agents]]: LangChain Deep Agents is LangChain's agent harness: planning, a filesystem, subagents through a `task` tool and detailed prompts.
 - [[LangGraph]]: LangGraph is LangChain's graph-based framework and runtime for agents and workflows: a StateGraph of nodes and edges over typed state, with checkpointers for persistence and...
 - [[LangSmith]]: LangSmith is LangChain's tracing, observability and evaluation platform.
+- [[Laurie Voss]]: Head of developer relations at Arize AI and npm co-founder; argues the bottleneck moves until only defining "good" is left, the job of the product engineer.
 - [[Letta]]: Agent-memory company and framework in the MemGPT lineage, known for memory blocks, sleep-time agents and its own memory benchmarks.
+- [[Lydia Hallie]]: Anthropic Member of Technical Staff in developer relations for Claude Code; argues that each in-the-loop best practice has moved to the model, the harness or the environment.
 - [[Manus]]: General-purpose AI agent product.
 - [[Matt Palmer]]: Matt Palmer (@mattyp) is a video creator and engineer who hosts streams with poteto on Grok Bot and agentic coding, and speaks for Grok Build.
 - [[Matt Pocock]]: TypeScript educator (Total TypeScript, AI Hero) and author of the Matt Pocock Skills repository ("Skills For Real Engineers"), a set of small composable agent skills grounded...
 - [[Matt Pocock Skills]]: Matt Pocock's open agent-skill set, shipped as a Claude Code plugin and through skills.sh: small composable skills aimed at four failure modes (misalignment, verbosity, broken...
+- [[Max Kanat-Alexander]]: Principal Software Engineer at Capital One; argues code quality matters for durable, not disposable, software and that the bigger lever is lowering the cost of rigor.
 - [[METR]]: METR is an AI evaluation organization.
 - [[Microsoft Agent Framework]]: Microsoft Agent Framework is Microsoft's agent framework.
 - [[Mitchell Hashimoto]]: Mitchell Hashimoto is a software engineer (Ghostty) whose post "My AI Adoption Journey" (2026-02-05) describes six steps of adopting coding agents and uses the name "harness...
@@ -116,10 +132,12 @@ Catalog of every wiki page, grouped by folder.
 - [[pstack]]: pstack is poteto's open-source (MIT) agent plugin for Cursor, also installable in Claude Code: skills, one-rule principle skills, playbooks, two subagents and a dormant...
 - [[qmd]]: Local, on-device search engine for markdown files by tobi (https://github.com/tobi/qmd), recommended for an LLM Wiki that outgrows its index file.
 - [[repo-walkthrough]]: Agent skill in GoogleCloudPlatform/devrel-demos that turns code, a diff, a PR or a repository into an interactive architecture website and an optional narrated video.
+- [[Sandcastle]]: Matt Pocock's TypeScript library for AFK agent loops: worktree plus Docker sandbox per run, with planner, implementer, reviewer and merger agents in a deterministic loop.
 - [[Shopify River]]: Shopify's Slack-invoked coding agent.
 - [[Shreya Shankar]]: Shreya Shankar co-wrote, with Hamel Husain, the FAQ "AI Evals: Everything You Need to Know" (published 2026-09-18 on hamel.dev), which covers product evals.
 - [[Simon Willison]]: Simon Willison is a developer and blogger whose posts shape much of the vocabulary on LLM agents: the Lethal Trifecta, the definition of an agent as tools in a loop, and...
 - [[SlopCodeBench]]: Benchmark of how well a model evolves a codebase over checkpoints and how much slop it writes; with LibraryUseBench and LibraryDesignBench.
+- [[SpaceX AI]]: SpaceX's AI organisation ("SpaceX Super Intelligence" on a slide) that acquired Cursor and builds Grok Bot; employer of Jediah Katz and poteto.
 - [[Spec Kit]]: GitHub's Spec-Driven Development toolkit (`github/spec-kit`).
 - [[Spotify Honk]]: Spotify's background coding agent for fleet-wide migrations.
 - [[Stanislav Zmiev]]: Blogger who argues that AI workflows and software factories are made obsolete by each new frontier model.
@@ -127,7 +145,9 @@ Catalog of every wiki page, grouped by folder.
 - [[Stripe Minions]]: Stripe's one-shot, end-to-end coding agents, started from Slack.
 - [[StrongDM]]: Company whose software factory charter (Justin McCarthy, 6 Feb 2026) gave "software factory" its software meaning: specs and scenarios drive agents, no human writes code and no...
 - [[Superpowers]]: Skill pack and development method by Jesse Vincent (obra), built around one strict loop (brainstorm, plan, execute, review) and subagent-driven development.
+- [[Tejas Kumar]]: IBM AI developer advocate; harnesses talk at AI Engineer Europe 2026 (harness as grounding in reality; dynamic on-the-fly harnesses predicted for 2027).
 - [[Tessl]]: Company that offers the Tessl Factory and runs an internal factory; employer of Patrick Debois.
+- [[Thariq Shihipar]]: Anthropic engineer on the Claude Agent SDK who argues that bash and the file system beat bespoke tools and that agents should gather their own context and verify wherever rules allow.
 - [[TLA+]]: TLA+ is a specification language with a model checker (TLC) that explores every reachable state of a model.
 - [[TypeSafe AI]]: TypeSafe AI is the AI company whose logo is on the slides of the talk "I Love You So Jev Much" by Diego Almeida.
 - [[Warp]]: Warp is a company in the agentic development space, founded and led by Zach Lloyd.
@@ -143,6 +163,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Agent Sandboxing]]: Agent sandboxing runs an agent inside filesystem and network isolation, so its actions cannot reach beyond an allowed scope, whatever the model decides.
 - [[Agent Skills]]: Agent Skills are folders with a `SKILL.md` file (a name, a description and instructions) plus optional scripts and reference files, which an agent loads only when a task needs...
 - [[Agent Verification]]: Agent verification is a coding agent proving that its own change works, with evidence from the real artifact (test and build output, a run of the app, screenshots, traces)...
+- [[Agentic Search]]: The agent finds its own context with tools it knows (grep, SQL, scripts) instead of receiving retrieved chunks; designing that search interface is a core agent-design problem.
 - [[Agents Rule of Two]]: The Agents Rule of Two is Meta AI's rule (2025-10-31) that one agent session should have at most two of three properties: [A] it processes untrusted input, [B] it can access...
 - [[AI Engineering Disciplines]]: A layered map of eleven "X engineering" disciplines (prompt, context, tools, memory, loop, harness, validation, graph, orchestration, ontology, evaluation).
 - [[AI Slop]]: AI slop is low-quality agent output, in code or prose, that looks plausible but adds noise, workarounds or AI tells.
@@ -150,6 +171,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Architecture Decision Records]]: Short, durable records of hard-to-reverse decisions and the reasons for them, kept in the repo so that later humans and agents do not reopen settled choices without cause.
 - [[Assistance vs Automation]]: The split between AI that helps a human who stays in the loop (assistance) and AI that does work unattended and so must be reliable (automation).
 - [[Automatic Prompt Optimization]]: Using an algorithm or a model to search for and rewrite prompts against a metric, instead of writing them by hand.
+- [[Bash Is All You Need]]: Anthropic's opinion that a general bash tool plus a file system beats a growing set of bespoke tools; bash as the first code mode, with a tools vs bash vs code generation trade-off.
 - [[Bitter Lesson]]: Sutton's observation that scaled general methods beat encoded human knowledge; used to argue that agent workflows and harnesses lose value as models improve.
 - [[Build the Lever]]: Build the lever means splitting each workflow into mechanical parts, which become a scripted, rerunnable tool, and judgement parts, which stay with the model.
 - [[Code Mode]]: Code mode lets the model write code that calls tools, instead of emitting one JSON tool call per step.
@@ -162,11 +184,13 @@ Catalog of every wiki page, grouped by folder.
 - [[Context Graphs]]: A context graph is a proposed "system of record for decisions": agents in a workflow record why each choice was made, as decision traces, at the moment they decide.
 - [[Context Rot]]: The measured drop in LLM performance as input length grows, even on simple tasks and even when the needed fact is in the context.
 - [[Dark Factory]]: A dark factory is a software factory that runs "with the lights off": nobody writes or reads the code, and automated validation replaces human review.
+- [[Data Flywheel]]: Jediah Katz's cycle in which the harness unlocks new tasks, usage becomes training data, the model absorbs the skill and the harness deletes its scaffolding, then opens the next frontier.
 - [[Decision Log]]: An append-only log of the decisions an agent makes during a run, each with its reason and a pointer to evidence, so a human can audit unattended work afterward.
 - [[Deep Modules]]: Modules that hide a lot of behaviour behind a small interface at a clean seam, so that the interface is also the test surface (John Ousterhout's idea).
 - [[Definition of Done]]: A Definition of Done (DoD) is a fixed, project-wide checklist that every change must clear, separate from the acceptance criteria of one task.
 - [[Delta Specs]]: Specs written as a diff against current behavior (added, modified, removed, renamed requirements) instead of a full rewrite, then merged into the main spec when the change is done.
 - [[Deterministic Agent Guardrails]]: Deterministic agent guardrails are code-enforced checks and limits around an agent (lint rules, types, dependency rules, hooks, deny rules, CI gates, proxies) that hold...
+- [[Disposable vs Durable Software]]: Kanat-Alexander's framework: four factors (consequences, dependencies, cost of replacement, cost of maintenance) place software on a spectrum, and engineering rigor scales with it; increase disposability or lower the cost of rigor.
 - [[Doing the Right Task]]: Diego Almeida's "bitterest lesson": the choice of training task matters more than algorithms, compute or data.
 - [[Domain-Driven Design]]: Domain-Driven Design (DDD) is a software design method built on a domain model and one shared language per bounded context (Eric Evans) (2026-11-27 Matt Pocock Skills...
 - [[Don't Automate a Bad Loop]]: poteto's rule to make an agent loop high-trust before automating it; a software factory is just an automated trigger on top of that loop ("a trigger in a loop").
@@ -208,6 +232,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Orchestration Engineering]]: Orchestration engineering decides how many agents run, which agent controls them, what each one sees and how their results merge (2026-11-03 AI Engineering Disciplines Deck;...
 - [[Organic Architecture]]: poteto's view that agent-written code now arrives as a continuous, organic stream, so the codebase and its constraints are the foundations new code grows around, and the...
 - [[Phase Boundaries]]: The decision points between phases of an agent session (for example grilling, implementation, QA) where the user chooses how to carry context forward: continue, clear, hand...
+- [[Product Engineer]]: The job left when agents program: find out what people need, define "good", ship with agents (Laurie Voss); the systems analyst again, forward deployed engineers, and how to grow juniors into it.
 - [[Progressive Autonomy]]: Granting agents more unattended autonomy step by step, each step earned by safeguards that let the agent work without a human checking.
 - [[Progressive Disclosure]]: Giving an agent a small entry point (names, short descriptions, a table of contents, file paths) and letting it load the full content of a tool, skill or document only when the...
 - [[Prompt Caching]]: Laying out prompts and context so that each request reuses the cached prefix of the previous one, which cuts cost and latency.
@@ -230,6 +255,7 @@ Catalog of every wiki page, grouped by folder.
 - [[Spec-Driven Development]]: A way of working where the human and the agent first agree on the desired behavior in a written spec, then plan and implement against it, and check the result against the spec.
 - [[Structured Outputs]]: Structured outputs are provider-side constrained decoding that makes a model's response or tool call match a JSON schema.
 - [[Test-Driven Development]]: Test-driven development (TDD) means writing a failing test before the code that makes it pass.
+- [[Theory of Constraints]]: Goldratt's idea that fixing a bottleneck only moves it, applied to agent coding: code, then review, then ops and security; Voss, Horthy, Debois and Pocock.
 - [[Tool Engineering]]: Tool engineering is the design of the functions an agent can call: their names, descriptions, input schemas, outputs and error messages.
 - [[Tool Poisoning]]: Tool poisoning hides malicious instructions in tool descriptions, schemas or outputs that the model reads but the user does not see.
 - [[Tool Search]]: Tool search keeps most tool definitions out of the context window and lets the model search for and load a tool only when it needs it.

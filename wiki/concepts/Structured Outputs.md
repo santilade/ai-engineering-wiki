@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/web/anthropic-writing-effective-tools]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]"]
-related: ["[[Validation Engineering]]", "[[Tool Engineering]]", "[[Agent Verification]]", "[[Anthropic]]", "[[OpenAI]]", "[[LangGraph]]", "[[2025-09-11 Writing Effective Tools for Agents]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[Smart Software]]"]
+sources: ["[[raw/software-factories/web/anthropic-writing-effective-tools]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]"]
+related: ["[[Validation Engineering]]", "[[Tool Engineering]]", "[[Agent Verification]]", "[[Anthropic]]", "[[OpenAI]]", "[[LangGraph]]", "[[2025-09-11 Writing Effective Tools for Agents]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[Smart Software]]", "[[Claude Agent SDK]]", "[[2026-01-05 Claude Agent SDK Workshop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, validation, tools]
@@ -27,6 +27,7 @@ Structured outputs are provider-side constrained decoding that makes a model's r
 ## Examples
 
 - The deck's invoice `{ "vendor": "Acme", "total": 1250, "due": "2026-13-40" }` passes the schema check; a rule check must catch the invalid date ([[2026-11-03 AI Engineering Disciplines Deck]]). Under constrained decoding the same value still passes, because date validity is not a schema constraint ([[2026-11-30 Validation Engineering Research]]).
+- The [[Claude Agent SDK]] added structured outputs (late 2025) for workflow-style agents, such as a triage bot whose free-flowing middle steps end in structured output ([[2026-01-05 Claude Agent SDK Workshop]]).
 
 ## Related Ideas
 

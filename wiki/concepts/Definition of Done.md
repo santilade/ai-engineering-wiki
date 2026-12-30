@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/web/factory-using-linters-to-direct-agents]]", "[[raw/software-factories/web/factory-eslint-plugin-readme]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]"]
-related: ["[[Addy Osmani Agent Skills]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Constraint-Driven Development]]", "[[Anti-Rationalization Tables]]", "[[Loop Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Long-Running Agents]]", "[[OpenSpec]]", "[[pstack]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-12-06 No AI Slop Manifesto]]"]
+sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/web/factory-using-linters-to-direct-agents]]", "[[raw/software-factories/web/factory-eslint-plugin-readme]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-11-12-rethinking-claude-code-best-practices-lydia-hallie-anthropic]]"]
+related: ["[[Addy Osmani Agent Skills]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Constraint-Driven Development]]", "[[Anti-Rationalization Tables]]", "[[Loop Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Long-Running Agents]]", "[[OpenSpec]]", "[[pstack]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Matt Pocock Skills]]", "[[2026-11-12 Rethinking Claude Code Best Practices]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, agent-verification]
@@ -31,6 +31,9 @@ A Definition of Done (DoD) is a fixed, project-wide checklist that every change 
 - pstack's overnight contract needs a finish condition: "a duration is not a finish condition"; a vague finish condition and reporting success off a green build are named pitfalls ([[2026-11-26 pstack Repository Snapshot]]).
 - OpenSpec reviewers check the delta specs to ask whether "done" is defined correctly, before reading the code diff ([[2026-11-29 OpenSpec Repo]]).
 - Factory: "lint green" as the definition of done and the merge gate ([[2025-09-05 Using Linters to Direct Agents]]). The manifesto says linters are "useful but not sufficient" ([[2026-12-06 No AI Slop Manifesto]]).
+- Pocock's PRD (April 2026) has a section of things out of scope, "very important for giving a definition of done"; it also records what was decided against during grilling ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Matt Pocock Skills]].
+
+- [[Lydia Hallie]]'s prompt pattern: "It's done when the auth tests pass and nobody gets logged out" (what done is), "Split it into tasks, each with its own test" (a test per task), "Show me the test output". Because prompting is no guarantee, `TaskCompleted` and `Stop` hooks run the tests, and they must exit 2 to block completion ([[2026-11-12 Rethinking Claude Code Best Practices]]).
 
 ## Related Ideas
 

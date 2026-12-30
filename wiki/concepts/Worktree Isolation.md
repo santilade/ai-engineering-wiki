@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]"]
-related: ["[[Orca]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Agent Sandboxing]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Superpowers]]", "[[OpenAI]]", "[[Claude Code]]", "[[Agent Verification]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Merge Queue]]"]
+sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-11-12-rethinking-claude-code-best-practices-lydia-hallie-anthropic]]"]
+related: ["[[Orca]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Agent Sandboxing]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Superpowers]]", "[[OpenAI]]", "[[Claude Code]]", "[[Agent Verification]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Merge Queue]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Sandcastle]]", "[[2026-11-12 Rethinking Claude Code Best Practices]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, llm-agents, git, multi-agent]
@@ -32,6 +32,9 @@ Worktree isolation runs each agent task in its own git worktree: a separate on-d
 - [[OpenAI]]'s harness-engineering team boots the app per git worktree, with an ephemeral per-worktree observability stack so the agent can reproduce bugs and validate fixes ([[2026-02-11 OpenAI Harness Engineering]]).
 - [[Claude Code]] auto memory is per repository and shared across worktrees ([[2026-11-30 Memory Engineering Research]]).
 - The Modern AI Engineering Workbook puts fresh-context implementation with worktree isolation in week 3 of building a skills repo, before any swarm ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[Sandcastle]]: each run creates a worktree, sandboxes it in a Docker container and runs a prompt; the worktree's branch is merged later by a merger agent ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+
+- Cloud sessions as an alternative: each [[Claude Code]] cloud session has its own machine, so parallel sessions do not share a folder "and we don't really have to think about [worktrees] too much ourselves anymore" ([[Lydia Hallie]]) ([[2026-11-12 Rethinking Claude Code Best Practices]]).
 
 ## Related Ideas
 

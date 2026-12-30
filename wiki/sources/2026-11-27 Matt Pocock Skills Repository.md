@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]"]
-related: ["[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[Agent Skills]]", "[[Grilling]]", "[[Ubiquitous Language]]", "[[Architecture Decision Records]]", "[[Deep Modules]]", "[[Tracer Bullets]]", "[[Test-Driven Development]]", "[[Spec-Driven Development]]", "[[Software Factory]]", "[[Context Engineering]]", "[[Phase Boundaries]]", "[[Retrospective Loop]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Code Review Agents]]", "[[One-Way and Two-Way Doors]]", "[[Wayfinding]]", "[[Feedback Loops]]", "[[Prototyping]]", "[[Issue Triage]]", "[[Orchestration Engineering]]", "[[Progressive Autonomy]]", "[[LLM Wiki]]", "[[Human-in-the-Loop]]", "[[Agent Verification]]", "[[LangSmith]]", "[[Spec Kit]]", "[[Cursor]]", "[[Codex]]", "[[Agent Instruction Files]]", "[[Domain-Driven Design]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[Factory as Code]]", "[[Progressive Disclosure]]", "[[AI Slop]]", "[[Self-Improvement Loop]]", "[[Prompt Engineering]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Ratchet]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[2026-08-12 show-me Skill Post]]"]
+related: ["[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[Agent Skills]]", "[[Grilling]]", "[[Ubiquitous Language]]", "[[Architecture Decision Records]]", "[[Deep Modules]]", "[[Tracer Bullets]]", "[[Test-Driven Development]]", "[[Spec-Driven Development]]", "[[Software Factory]]", "[[Context Engineering]]", "[[Phase Boundaries]]", "[[Retrospective Loop]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Code Review Agents]]", "[[One-Way and Two-Way Doors]]", "[[Wayfinding]]", "[[Feedback Loops]]", "[[Prototyping]]", "[[Issue Triage]]", "[[Orchestration Engineering]]", "[[Progressive Autonomy]]", "[[LLM Wiki]]", "[[Human-in-the-Loop]]", "[[Agent Verification]]", "[[LangSmith]]", "[[Spec Kit]]", "[[Cursor]]", "[[Codex]]", "[[Agent Instruction Files]]", "[[Domain-Driven Design]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[Factory as Code]]", "[[Progressive Disclosure]]", "[[AI Slop]]", "[[Self-Improvement Loop]]", "[[Prompt Engineering]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Ratchet]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[2026-08-12 show-me Skill Post]]", "[[Sandcastle]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[2026-09-26 Fixing the PR Bottleneck]]", "[[2026-04-23 Software Fundamentals Matter More Than Ever]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, claude-code, repo-snapshot, domain-driven-design, tdd, code-review]
@@ -159,7 +159,7 @@ Snapshot of [[Matt Pocock]]'s public agent-skills repository (`mattpocock/skills
 - [[Matt Pocock]]: author and maintainer.
 - [[Matt Pocock Skills]]: the repository itself.
 - [[Claude Code]]: primary harness; plugin in `claude-plugins-official`; Codex, Copilot, Gemini CLI and skills.sh agents are also supported.
-- Passing mentions: Codex, GitHub Copilot, Gemini CLI, skills.sh, Dex Horthy and HumanLayer (`show-me` credit), Sandcastle (Pocock's deterministic AFK loop), Eric Evans, John Ousterhout, Kent Beck, Michael Feathers (seam), Martin Fowler (smells), GSD, BMAD, Spec-Kit.
+- Passing mentions: Codex, GitHub Copilot, Gemini CLI, skills.sh, Dex Horthy and HumanLayer (`show-me` credit), [[Sandcastle]] (Pocock's deterministic AFK loop), Eric Evans, John Ousterhout, Kent Beck, Michael Feathers (seam), Martin Fowler (smells), GSD, BMAD, Spec-Kit.
 
 ## Concepts
 

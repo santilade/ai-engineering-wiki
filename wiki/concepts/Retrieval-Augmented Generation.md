@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]", "[[raw/software-factories/web/anthropic-effective-context-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/web/anthropic-multi-agent-research-system]]", "[[raw/software-factories/web/karpathy-context-engineering-post]]"]
-related: ["[[Context Engineering]]", "[[LLM Wiki]]", "[[qmd]]", "[[Progressive Disclosure]]", "[[Tool Search]]", "[[Context Rot]]", "[[Context Failure Modes]]", "[[Ontology Engineering]]", "[[Claude Code]]", "[[Andrej Karpathy]]", "[[Anthropic]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2024-12-19 Building Effective Agents]]", "[[2025-09-29 Effective Context Engineering for AI Agents]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2025-06-25 Karpathy Context Engineering Post]]", "[[Semantic Layer]]", "[[Tool Engineering]]"]
+sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]", "[[raw/software-factories/web/anthropic-effective-context-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/web/anthropic-multi-agent-research-system]]", "[[raw/software-factories/web/karpathy-context-engineering-post]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm]]", "[[raw/assets/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm/00-18-24.jpg]]"]
+related: ["[[Context Engineering]]", "[[LLM Wiki]]", "[[qmd]]", "[[Progressive Disclosure]]", "[[Tool Search]]", "[[Context Rot]]", "[[Context Failure Modes]]", "[[Ontology Engineering]]", "[[Claude Code]]", "[[Andrej Karpathy]]", "[[Anthropic]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2024-12-19 Building Effective Agents]]", "[[2025-09-29 Effective Context Engineering for AI Agents]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2025-06-25 Karpathy Context Engineering Post]]", "[[Semantic Layer]]", "[[Tool Engineering]]", "[[Agentic Search]]", "[[Thariq Shihipar]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[IBM]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, llm-wiki, ai-engineering, llm-agents]
@@ -29,12 +29,15 @@ Retrieving relevant documents, chunks or tool definitions at query time and inse
 - Anthropic's multi-agent research system contrasts its adaptive multi-step search with static RAG ([[2025-06-13 How We Built Our Multi-Agent Research System]]).
 - RAG over tool descriptions: RAG-MCP (Gan and Sun, May 2025) cut prompt tokens by over 50% and raised tool selection accuracy from 13.62% to 43.13% on an MCP stress test. It is the academic version of [[Tool Search]] ([[2026-11-30 Tool Engineering Research]]).
 - GraphRAG: vanilla RAG beats GraphRAG on single-hop detail questions, GraphRAG wins on multi-hop questions, and hybrid routing gave consistent gains (Han et al., KDD '26). GraphRAG-Bench (ICLR 2026) found GraphRAG "frequently underperforms vanilla RAG on many real-world tasks" ([[2026-11-30 Ontology Engineering Research]]).
+- [[Thariq Shihipar]] ([[Anthropic]], late 2025): semantic search is "more brittle", needs indexing, and "the model's not trained on semantic search" as it is on grep; customers with 50M+ line codebases use good CLAUDE.md files and start in the right directory instead ([[2026-01-05 Claude Agent SDK Workshop]]). See [[Agentic Search]].
+- [[IBM]]'s OpenRAG, an open-source RAG distribution on OpenSearch, Langflow and Docling, is deployed in enterprises over Teams calls, PDFs and invoices; [[Tejas Kumar]] says "it has a hell of a harness that provides enterprise-level security" for questions over siloed data ([[2026-05-17 Harnesses in AI a Deep Dive]]).
 
 ## Related Ideas
 
 - [[LLM Wiki]]: framed as an alternative that compiles knowledge once into linked pages instead of re-deriving it per query. An `index.md` catalog works without embedding RAG up to about 100 sources and hundreds of pages; [[qmd]] adds hybrid search once the index is not enough ([[2026-11-28 LLM Wiki Pattern]]).
 - [[Progressive Disclosure]]: just-in-time loading by the agent itself, instead of retrieval before the call ([[2025-09-29 Effective Context Engineering for AI Agents]]).
 - [[Context Rot]]: Chroma's data that longer input degrades quality even when the fact is present supports retrieval over long context ([[2026-11-30 Context Engineering Research]]).
+- [[Agentic Search]]: the pull-based alternative, where the agent searches with grep, SQL or scripts ([[2026-01-05 Claude Agent SDK Workshop]]).
 
 ## Open Questions
 

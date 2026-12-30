@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]"]
-related: ["[[Birgitta Böckeler]]", "[[Harness Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Encode Lessons in Structure]]", "[[LLM-as-Judge]]", "[[Code Review Agents]]", "[[2026-11-30 Harness Engineering Research]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm]]"]
+related: ["[[Birgitta Böckeler]]", "[[Harness Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Encode Lessons in Structure]]", "[[LLM-as-Judge]]", "[[Code Review Agents]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-05-17 Harnesses in AI a Deep Dive]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering]
@@ -27,6 +27,7 @@ Guides and sensors is [[Birgitta Böckeler]]'s model of the steering harness ("H
 
 - Guide: an AGENTS.md convention or a codemod. Sensor: a lint rule or a test run after each edit ([[2026-11-30 Harness Engineering Research]]).
 - LangChain's harness changes include a pre-completion checklist, a self-verification loop and loop detection ([[2026-11-30 Harness Engineering Research]]). Inference: the checklist works as a guide; the verification loop and loop detection work as sensors.
+- [[Tejas Kumar]]'s demo harness: a deterministic `verifySuccessfulUpvote` reads the agent's tool-call trace after each attempt and fails the run when the agent claims an upvote it never made; a retry loop runs it up to `maxAttempts` times ([[2026-05-17 Harnesses in AI a Deep Dive]]). Inference: this is a computational sensor; the harness-injected message "Authentication completed by harness ... Navigate back to" works as a guide fed back into the loop.
 
 ## Related Ideas
 

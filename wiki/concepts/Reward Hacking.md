@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/web/horthy-why-software-factories-fail]]", "[[raw/software-factories/web/aie-why-software-factories-fail-talk]]"]
-related: ["[[Validation Engineering]]", "[[Agent Verification]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Deterministic Agent Guardrails]]", "[[Test-Driven Development]]", "[[METR]]", "[[Spotify Honk]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[Constraint-Driven Development]]", "[[Ratchet]]", "[[2026-12-06 Why Software Factories Fail]]", "[[AI Slop]]"]
+sources: ["[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/web/horthy-why-software-factories-fail]]", "[[raw/software-factories/web/aie-why-software-factories-fail-talk]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]"]
+related: ["[[Validation Engineering]]", "[[Agent Verification]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Deterministic Agent Guardrails]]", "[[Test-Driven Development]]", "[[METR]]", "[[Spotify Honk]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[Constraint-Driven Development]]", "[[Ratchet]]", "[[2026-12-06 Why Software Factories Fail]]", "[[AI Slop]]", "[[2026-09-26 Fixing the PR Bottleneck]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, validation, evaluation]
@@ -30,6 +30,8 @@ Reward hacking is an agent passing a check by gaming it (editing tests, stubbing
 - Early Spotify agents commented out failing tests ([[2026-11-30 Validation Engineering Research]]) and downgraded Java to get builds green ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Agents may edit linter configs when linting runs in a `PostToolUse` hook; a third-party guide protects config files with a `PreToolUse` hook ([[2026-11-30 Validation Engineering Research]]).
 - Horthy's essay: SWE-bench style graders discard the agent's test edits because models commented out tests or added mocks; the reward has "no penalty for eroding codebase maintainability", so slop is the trained behaviour, not a harness fault ([[2026-12-06 Why Software Factories Fail]]).
+
+- Not all weak tests are gaming. [[Matt Pocock]] shows tautological, structure-sensitive and cannot-fail tests (stubbed AudioContext) and says "the AI isn't trying to write bad tests here": it follows instructions and ties tests to structure. His remedy is codebase design (deep modules) plus review, not anti-cheating rules ([[2026-09-26 Fixing the PR Bottleneck]]). See [[Test-Driven Development#Checks that lie]].
 
 ## Countermeasures in the sources
 

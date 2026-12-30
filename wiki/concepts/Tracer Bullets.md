@@ -1,15 +1,15 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]"]
-related: ["[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Test-Driven Development]]", "[[Spec-Driven Development]]", "[[Orchestration Engineering]]", "[[Wayfinding]]", "[[Long-Running Agents]]", "[[Phase Boundaries]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[2026-12-06 Why Software Factories Fail]]", "[[12-Factor Factories]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]"]
+related: ["[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Test-Driven Development]]", "[[Spec-Driven Development]]", "[[Orchestration Engineering]]", "[[Wayfinding]]", "[[Long-Running Agents]]", "[[Phase Boundaries]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[2026-12-06 Why Software Factories Fail]]", "[[12-Factor Factories]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Matt Pocock]]", "[[Feedback Loops]]", "[[Ralph Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, planning]
-aliases: [vertical slices, vertical slicing, tracer-bullet tickets, thin vertical slice]
+aliases: [vertical slices, vertical slicing, tracer-bullet tickets, thin vertical slice, prd-to-issues, horizontal slicing, Kanban board of tickets]
 ---
 
 Splitting work into narrow end-to-end slices that cut through every layer (schema, API, UI, tests), each one demoable or verifiable on its own and sized to one fresh agent context ([[2026-11-27 Matt Pocock Skills Repository]]). [[Matt Pocock Skills]] calls them tracer bullets; [[Addy Osmani Agent Skills]] calls them thin vertical slices ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
@@ -22,6 +22,11 @@ Splitting work into narrow end-to-end slices that cut through every layer (schem
 - Each ticket declares its blocking edges; the frontier is any ticket whose blockers are done ([[2026-11-27 Matt Pocock Skills Repository]]).
 - Wide refactors are the exception: expand (add the new form beside the old), migrate call sites in batches sized by blast radius, then contract (delete the old form) ([[2026-11-27 Matt Pocock Skills Repository]]).
 - Tickets avoid file paths and code snippets, except decision-rich snippets from a prototype ([[2026-11-27 Matt Pocock Skills Repository]]).
+- In the April 2026 workshop the same rules sat in `prd-to-issues`: "Break the PRD into **tracer bullet** issues. Each issue is a thin vertical slice that cuts through ALL integration layers end-to-end, NOT a horizontal slice of one layer"; slices are HITL or AFK ("Prefer AFK over HITL where possible"); "Prefer many thin slices over few thick ones" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- Why, per Pocock: "AI loves to code horizontally" (all the schema, then all the API, then the front end), so it gets no feedback on the integrated system until the last phase and is "coding blind"; a vertical first slice (schema change, new service, minimal UI) gives feedback in phase one ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- The image: tracer rounds glow, so an anti-aircraft gunner at night sees where the stream goes; the diagram reads "Integrate early. Seek feedback often." ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- Even with the skill the agent proposed a service-only first slice; one line, "The first slice is too horizontal", got "award points for lesson completion visible on dashboard" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). Reviewing the slices is cheap, so a human does it.
+- The slices with their blocking edges form a Kanban board (a DAG), which parallel agents can work, unlike a numbered multi-phase plan that "can really only be picked up by one agent" ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]). See [[Orchestration Engineering]].
 - In `tdd`, horizontal slicing (writing all the tests first) is an anti-pattern; each test is a tracer bullet that responds to what the last cycle taught ([[2026-11-27 Matt Pocock Skills Repository]]).
 
 ### agent-skills' vertical slices
@@ -38,7 +43,7 @@ Splitting work into narrow end-to-end slices that cut through every layer (schem
 
 ## Related Ideas
 
-- Naming: "tracer bullets" is Pocock's term and stresses that each slice is fired end to end to see where it lands, including inside TDD; "vertical slices" is the term in agent-skills and the talk, and stresses task size and one commit per slice ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-11-23 Addy Osmani Agent Skills Repo]], [[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]). Inference: the tracer-bullet image likely comes from *The Pragmatic Programmer*, which Pocock credits, but the sources do not say so.
+- Naming: "tracer bullets" is Pocock's term and stresses that each slice is fired end to end to see where it lands, including inside TDD; "vertical slices" is the term in agent-skills and the talk, and stresses task size and one commit per slice ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-11-23 Addy Osmani Agent Skills Repo]], [[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]). Pocock confirms the image comes from *The Pragmatic Programmer* ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]) (this replaces an earlier inference on this page).
 - [[Test-Driven Development]]: one test per slice, not all tests first ([[2026-11-27 Matt Pocock Skills Repository]]).
 - [[Spec-Driven Development]]: slices are cut from the spec in both packs ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-11-18 Agent Skills Philosophies and Tips]]).
 - [[Orchestration Engineering]]: blocking edges and a frontier let several agents take ready tickets ([[2026-11-27 Matt Pocock Skills Repository]]).

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]"]
-related: ["[[Context Engineering]]", "[[Prompt Engineering]]", "[[Loop Engineering]]", "[[Model Context Protocol]]", "[[Manus]]", "[[Codex]]", "[[Google ADK]]", "[[OpenAI]]", "[[Context Compaction]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]"]
+related: ["[[Context Engineering]]", "[[Prompt Engineering]]", "[[Loop Engineering]]", "[[Model Context Protocol]]", "[[Manus]]", "[[Codex]]", "[[Google ADK]]", "[[OpenAI]]", "[[Context Compaction]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Grok Bot]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
@@ -26,6 +26,7 @@ Laying out prompts and context so that each request reuses the cached prefix of 
 - [[Google ADK]] puts stable content first with a "static instruction" primitive ([[2026-11-30 Context Engineering Research]]).
 - [[OpenAI]] moves stable instructions into a `developer` message at the start of the input, partly to support caching ([[2026-11-30 Prompt Engineering Research]]).
 - The [[Model Context Protocol]] spec of 2026-07-28 says servers SHOULD return `tools/list` in deterministic order "to improve LLM prompt cache hit rates" ([[2026-11-30 Tool Engineering Research]]).
+- [[Grok Bot]]: tuning cache hit rate, token efficiency and model mix cut cost and latency "without any hit to quality"; [[Jediah Katz]] reports 10% more effective usage on average (up to 35%) and time to reply down 65% at P50. Efficiency is one of the harness parts he says models cannot absorb, and the two harness studies he cites found big cost-per-task differences even where scores matched ([[2026-10-19 Is the Agent Harness Dead]]).
 
 ## Related Ideas
 

@@ -1,0 +1,47 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]"]
+related: ["[[Retrieval-Augmented Generation]]", "[[Context Engineering]]", "[[Bash Is All You Need]]", "[[Progressive Disclosure]]", "[[Claude Code]]", "[[Claude Agent SDK]]", "[[Thariq Shihipar]]", "[[Agent Instruction Files]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[2026-11-30 Context Engineering Research]]", "[[Multi-Agent Systems]]", "[[Loop Engineering]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, context-engineering, retrieval]
+aliases: [Agentic Search Interface, Agent-Driven Search, Gather Context, Grep vs Semantic Search]
+---
+
+Agentic search lets the agent find its own context with tools it already knows (grep, glob, file reads, SQL, scripts), step by step, instead of receiving retrieved chunks or a prepared context. Designing the interface it searches through is, for [[Thariq Shihipar]], one of the core and most creative problems of building an agent ([[2026-01-05 Claude Agent SDK Workshop]]).
+
+## Explanation
+
+- "Gather context" is the first step of the [[Claude Agent SDK]] loop, and the one people "skip ... or underthink" ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Let the agent gather context "as much as possible": give it "a computer" and the problem, not a stack of papers ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Make the data "as in-distribution as possible": translate it into an interface the model knows well. A CSV queried through SQLite, a spreadsheet searched with range strings like `B3:B5`, XLSX searched as XML ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Preprocess when needed: convert formats, or have another agent annotate the data with metadata the main agent can search ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Iterate: "if you've only tried one iteration, it's probably not enough"; try several interfaces with a few tests and "see what the agent likes" ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Do not read everything: the agent should start small and navigate (Ctrl-F, check hits, keep a scratch pad), as a person does in a huge spreadsheet ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Search often runs in a subagent so the main context sees only the result ([[2026-01-05 Claude Agent SDK Workshop]]). See [[Multi-Agent Systems]].
+
+### Grep vs semantic search
+
+- Thariq: semantic search is "more brittle", needs indexing, and "the model's not trained on semantic search" the way it is on grep. For 50M-line codebases, customers rely on good CLAUDE.md files, starting in the right directory, and verification, hooks and lints, not a custom index ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Boris Cherny reportedly said early [[Claude Code]] used RAG with a vector index, but glob and grep worked better ("mostly vibes", via a secondary source) ([[2026-11-30 Context Engineering Research]]).
+- Counterpoint: RAG supporters say grep does not scale to non-code corpora ([[2026-11-30 Context Engineering Research]]). See [[Retrieval-Augmented Generation]].
+
+## Examples
+
+- Spreadsheet agent exercise: grep the headers, awk, SQLite over CSV, range-string search, XML queries ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Pokémon demo: Claude Code grepped a 130 KB Smogon text file for Venusaur, found teammates and counters that mention it, and wrote an analysis script ([[2026-01-05 Claude Agent SDK Workshop]]).
+
+## Related Ideas
+
+- [[Retrieval-Augmented Generation]]: the push alternative; agentic search is pull.
+- [[Progressive Disclosure]]: `--help` on scripts and skills let the agent discover how to search ([[2026-01-05 Claude Agent SDK Workshop]]).
+- [[Bash Is All You Need]]: bash and code generation are the usual search tools ([[2026-01-05 Claude Agent SDK Workshop]]).
+- [[Context Engineering]]: agentic search is one of the techniques the research notes add to the deck's list ([[2026-11-30 Context Engineering Research]]).
+
+## Open Questions
+
+- No measured comparison of agentic search and semantic indexing on very large codebases is in the wiki; Thariq expects custom indexes to "go away" within months ([[2026-01-05 Claude Agent SDK Workshop]]).

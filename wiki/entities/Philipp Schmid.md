@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]"]
-related: ["[[Harness Engineering]]", "[[Tool Engineering]]", "[[Manus]]", "[[Andrej Karpathy]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]"]
+related: ["[[Harness Engineering]]", "[[Tool Engineering]]", "[[Manus]]", "[[Andrej Karpathy]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Data Flywheel]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
@@ -24,6 +24,7 @@ Author of "The importance of Agent Harness in 2026" (2026-01-05), a piece on [[H
 ## Relationships
 
 - The CPU and RAM half of the analogy matches the one credited to [[Andrej Karpathy]] (LLM = CPU, context window = RAM) ([[2025-07-02 LangChain Context Engineering for Agents]]). Inference: Schmid extends it with the harness as operating system.
+- [[Jediah Katz]] makes the same "build to delete" point: "Harnesses will be designed to be deleted", and his [[Data Flywheel]] (harness tasks become training data, so the model absorbs the harness) is close to Schmid's "the harness is the dataset" ([[2026-10-19 Is the Agent Harness Dead]]).
 
 ## Open Questions
 

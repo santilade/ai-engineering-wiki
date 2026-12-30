@@ -1,18 +1,18 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]"]
-related: ["[[Anthropic]]", "[[Claude Code]]", "[[Long-Running Agents]]", "[[Harness Engineering]]", "[[Context Compaction]]", "[[Loop Engineering]]", "[[OpenAI Agents SDK]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[2026-11-30 Loop Engineering Research]]", "[[2024-12-19 Building Effective Agents]]"]
+sources: ["[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/web/anthropic-building-effective-agents]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]"]
+related: ["[[Anthropic]]", "[[Claude Code]]", "[[Long-Running Agents]]", "[[Harness Engineering]]", "[[Context Compaction]]", "[[Loop Engineering]]", "[[OpenAI Agents SDK]]", "[[2025-11-26 Effective Harnesses for Long-Running Agents]]", "[[2026-11-30 Loop Engineering Research]]", "[[2024-12-19 Building Effective Agents]]", "[[Thariq Shihipar]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Agent Skills]]", "[[Deterministic Agent Guardrails]]", "[[Multi-Agent Systems]]", "[[Agent Sandboxing]]", "[[Structured Outputs]]", "[[Prototyping]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Tool Engineering]]", "[[Code Mode]]", "[[Agent Verification]]", "[[Issue Triage]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-frameworks, llm-agents]
-aliases: []
+aliases: [Claude Code SDK, Agent SDK]
 ---
 
-The Claude Agent SDK is [[Anthropic]]'s general-purpose agent harness, with built-in context management such as compaction ([[2025-11-26 Effective Harnesses for Long-Running Agents]]).
+The Claude Agent SDK is [[Anthropic]]'s general-purpose agent harness, with built-in context management such as compaction ([[2025-11-26 Effective Harnesses for Long-Running Agents]]). It was formerly called the Claude Code SDK and is built on top of [[Claude Code]]; Anthropic presents it as an opinionated stack whose main opinion is that bash and the file system beat bespoke tools ([[2026-01-05 Claude Agent SDK Workshop]]).
 
 ## Details
 
@@ -20,8 +20,25 @@ The Claude Agent SDK is [[Anthropic]]'s general-purpose agent harness, with buil
 - Compaction alone was not enough for long work: Opus 4.5 looping across windows with only the prompt "build a clone of claude.ai" fell short of a production-quality app ([[2025-11-26 Effective Harnesses for Long-Running Agents]]). Anthropic's answer was an initializer agent plus a coding agent that work across many context windows on top of the SDK ([[2025-11-26 Effective Harnesses for Long-Running Agents]]).
 - The fetched version of "Building Effective Agents" lists it among agent frameworks, next to the advice to start with LLM APIs directly and understand the code under any framework ([[2024-12-19 Building Effective Agents]]).
 
+### Design and opinions (Thariq Shihipar's workshop)
+
+- Built on [[Claude Code]] because "we kept rebuilding the same parts over and over again" when building agents at Anthropic; as Claude Code improves, SDK users "get those wins out of the gate" ([[2026-01-05 Claude Agent SDK Workshop]]).
+- The harness it packages: tools (MCP, custom, file system), prompts (core agent, custom, workflows), a file system (process files, JIT code, outputs), skills over all three, and enhancements (subagents, web search, research mode, auto compacting, hooks, memory), on Haiku, Sonnet or Opus. "Focus on your unique value" is the slide's advice to builders ([[2026-01-05 Claude Agent SDK Workshop]]).
+- "Quite opinionated": the main opinion is that "the bash tool is the most powerful agent tool" (see [[Bash Is All You Need]]); lessons from deploying Claude Code, such as tool-use errors and compacting, are baked in ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Both agents and workflows run on it; workflows end in [[Structured Outputs]], which the SDK had just added. Anthropic's GitHub and Slack automations, including an issue-triage bot, run on it ([[2026-01-05 Claude Agent SDK Workshop]]).
+- The loop it is designed around: gather context, take action, verify work; it ships to-do tools the agent maintains and checks off ([[2026-01-05 Claude Agent SDK Workshop]]). See [[Loop Engineering]].
+- Subagents are "a great primitive in the agent SDK"; asking for parallel subagents works, and Anthropic solved the bash race conditions this causes ([[2026-01-05 Claude Agent SDK Workshop]]). See [[Multi-Agent Systems]].
+- Hooks fire as events and are registered in the SDK, for deterministic verification or inserting context ([[2026-01-05 Claude Agent SDK Workshop]]). See [[Deterministic Agent Guardrails]].
+- Skills need bash and a file system, so the SDK is "basically the only way to really use skills to their full extent right now"; Claude Code's plugin marketplace also works with it ([[2026-01-05 Claude Agent SDK Workshop]]). See [[Agent Skills]].
+- Every agent needs a container or a local machine with a file system and bash. Ship it as a local app or as a sandbox per user at a provider (Cloudflare's example: start a sandbox, run `bun agent.ts`) ([[2026-01-05 Claude Agent SDK Workshop]]). See [[Agent Sandboxing]].
+- A minimal agent is about 50 lines: `query()` from `@anthropic-ai/claude-agent-sdk` with a model, working directory, prompt and hooks ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Recommended path: prototype the agent in Claude Code with scripts, libraries and a custom CLAUDE.md, then productionize with the SDK ([[2026-01-05 Claude Agent SDK Workshop]]). See [[Prototyping]].
+- Thariq calls the agent SDKs "the React of agent frameworks": the sandbox container is annoying, "but it just works" ([[2026-01-05 Claude Agent SDK Workshop]]).
+
 ## Relationships
 
 - Made by [[Anthropic]] ([[2025-11-26 Effective Harnesses for Long-Running Agents]]).
 - Loop choice: keep one context and compact it (Codex, Claude Agent SDK) vs restart with fresh context each cycle and keep state in files and git (Ralph, Cursor) ([[2026-11-30 Loop Engineering Research]]). See [[Loop Engineering]] and [[Context Compaction]].
 - Base for the [[Long-Running Agents]] harness pattern ([[2025-11-26 Effective Harnesses for Long-Running Agents]]).
+- [[Thariq Shihipar]] works on it and gave the full workshop on it ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Built on [[Claude Code]] ([[2026-01-05 Claude Agent SDK Workshop]]).

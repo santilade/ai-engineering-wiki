@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-21
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]", "[[raw/software-factories/web/faros-ai-engineering-report-2026-acceleration-whiplash.pdf]]", "[[raw/software-factories/yk-sugi/transcript.txt]]"]
-related: ["[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Encode Lessons in Structure]]", "[[Factory Metrics]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[poteto]]", "[[pstack]]", "[[StrongDM]]", "[[Steve Yegge]]", "[[OpenAI]]", "[[Codex]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Harness Engineering]]", "[[Gardening Loops]]", "[[Helios vs Warp Factories]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[Anti-Slop Manifesto]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[Multimodal Code Review]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]", "[[raw/software-factories/web/faros-ai-engineering-report-2026-acceleration-whiplash.pdf]]", "[[raw/software-factories/yk-sugi/transcript.txt]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]"]
+related: ["[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Encode Lessons in Structure]]", "[[Factory Metrics]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[poteto]]", "[[pstack]]", "[[StrongDM]]", "[[Steve Yegge]]", "[[OpenAI]]", "[[Codex]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Stripe Minions]]", "[[Spotify Honk]]", "[[Harness Engineering]]", "[[Gardening Loops]]", "[[Helios vs Warp Factories]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[Anti-Slop Manifesto]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[Multimodal Code Review]]", "[[2026-09-26 Fixing the PR Bottleneck]]", "[[Theory of Constraints]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-review]
@@ -21,6 +21,8 @@ Agents merge their own work behind an independent verifier, and a human reviews 
 - Correction: revert or modify, and add the missing lint rule; fix the kitchen, not the cook. The first night of autopilot was frightening; poteto now "sleeps better" ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
 - It depends on verifiability: where verification is weak, the human gate stays ([[2026-10-13 Michelin Kitchen Not Software Factory]]). Tan: domains not verifiable programmatically (medical, legal, financial) still need humans ([[2026-10-13 Modern AI Engineering Workbook]]).
 - poteto's talk: code review "has now really shrunk into looking at verification artifacts instead" (videos, screenshots, diagrams, formal verification) ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+
+- [[Matt Pocock]] keeps a human gate but sets its depth by merge danger: a two-way door with a localized blast radius gets "a little" review, every one-way door gets a full one; the aim is to make human review "as painless, as simple, and as kind of optional as we need it to" ([[2026-09-26 Fixing the PR Bottleneck]]). Inference: this is pre-merge triage by risk, a step short of sampling after merge.
 
 ### Who self-merges
 
