@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]"]
-related: ["[[Software Factory]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Trust Ladder]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Gardening Loops]]", "[[poteto]]", "[[Matt Pocock]]", "[[pstack]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Don't Automate a Bad Loop]]", "[[Software Atelier]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Answerability]]", "[[Taste]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]"]
+related: ["[[Software Factory]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Trust Ladder]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Gardening Loops]]", "[[poteto]]", "[[Matt Pocock]]", "[[pstack]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Don't Automate a Bad Loop]]", "[[Software Atelier]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Answerability]]", "[[Taste]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Software Orchestra]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents]
@@ -43,6 +43,7 @@ aliases: [Michelin Kitchen Metaphor]
 - [[Progressive Autonomy]] is the career path through the kitchen (home cook to restaurant chain); [[Trust Ladder]] orders where to fix the kitchen.
 - [[Sampled Review]] is "tasting"; [[Orchestration Engineering]] covers the sous chef and executive chef roles; [[Inner Loop and Outer Loop]] covers the orders arriving at the pass.
 - [[Software Atelier]]: [[Armin Ronacher]]'s workshop metaphor (November 2026) makes a similar case against volume without craft, from one engineer's point of view: learn the workshop before building the factory ([[2026-11-22 Build the Workshop Before the Software Factory]]).
+- [[Software Orchestra]]: [[Charlie Holtz]]'s metaphor (June 2026) also rejects the factory, with a human conductor of people and agents who zooms in on details only when needed ([[2026-09-27 Orchestras Not Factories]]).
 
 ## Open Questions
 

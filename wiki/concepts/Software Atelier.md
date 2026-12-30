@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-00-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-07-58.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-15-00.jpg]]"]
-related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Software Factory]]", "[[Michelin Kitchen]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Theory of Constraints]]", "[[Disposable vs Durable Software]]", "[[Reward Hacking]]", "[[Formal Verification]]", "[[Inner Loop and Outer Loop]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-00-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-07-58.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-15-00.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]"]
+related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Software Factory]]", "[[Michelin Kitchen]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Theory of Constraints]]", "[[Disposable vs Durable Software]]", "[[Reward Hacking]]", "[[Formal Verification]]", "[[Inner Loop and Outer Loop]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Software Orchestra]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-quality, coding-agents]
@@ -44,6 +44,7 @@ aliases: [Workshop Before the Factory, Atelier, The Software Atelier, Software W
 - [[Software Factory]]: the "buy-hard" critique (a factory before a product is a distraction) makes a similar sequencing point ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
 - [[Inner Loop and Outer Loop]]: Inference: "workshop before factory" matches the advice to fix the inner loop before automating the outer one.
 - [[AI Slop]]: the atelier defines itself against "mass-produced slop" ([[2026-11-22 Build the Workshop Before the Software Factory]]).
+- [[Software Orchestra]]: [[Charlie Holtz]] (June 2026) likewise wants software that feels "human and crafted", but pictures a conductor of a team of humans and agents rather than one maker in a workshop ([[2026-09-27 Orchestras Not Factories]]).
 
 ## Open Questions
 

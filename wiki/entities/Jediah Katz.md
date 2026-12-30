@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-01-08.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-13-30.jpg]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/poteto/transcript.txt]]"]
-related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[SpaceX AI]]", "[[Cursor]]", "[[Grok Bot]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Context Engineering]]", "[[Progressive Disclosure]]", "[[Prompt Caching]]", "[[poteto]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-08-10 How Codex Works]]", "[[Agent Sandboxing]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-01-08.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-13-30.jpg]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/ai-engineer/2026-12-07-i-deleted-90-of-my-harness-and-it-got-better-philipp-schmid]]"]
+related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[SpaceX AI]]", "[[Cursor]]", "[[Grok Bot]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Context Engineering]]", "[[Progressive Disclosure]]", "[[Prompt Caching]]", "[[poteto]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-08-10 How Codex Works]]", "[[Agent Sandboxing]]", "[[2026-12-07 I Deleted 90 Percent of My Harness]]", "[[Token Efficiency]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, agent-harness]
@@ -30,3 +30,4 @@ Jediah Katz is an agent-harness engineer at [[SpaceX AI]] (slide: "Agent Harness
 ## Open Questions
 
 - The colleague's name is heard as "Stefan"; the joint post is not linked or ingested.
+- [[Philipp Schmid]] (November 2026) tests Katz's bash-only thought experiment: his bash-only harness scored highest on 350+ tasks, though plain bash only was also the most expensive harness per task ([[2026-12-07 I Deleted 90 Percent of My Harness]]). See [[Harness Engineering#Open Questions]].

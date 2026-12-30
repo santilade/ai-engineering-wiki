@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-04-32.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-16-36.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-19-12.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob]]"]
-related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Michael Patterson]]", "[[Agent Sandboxing]]", "[[Lethal Trifecta]]", "[[Deterministic Agent Guardrails]]", "[[Shadow AI]]", "[[2026-10-12 Sandboxes Aren't Optional]]", "[[OpenHands]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-04-32.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-16-36.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-19-12.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]"]
+related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Michael Patterson]]", "[[Agent Sandboxing]]", "[[Lethal Trifecta]]", "[[Deterministic Agent Guardrails]]", "[[Shadow AI]]", "[[2026-10-12 Sandboxes Aren't Optional]]", "[[OpenHands]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Model Gateway]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-security, companies]
@@ -32,3 +32,4 @@ Coder is a company that sells self-hosted remote development environments, which
 ## Open Questions
 
 - The talk gives no measurements of how well the model proxy strips injections or how the agent firewall decides which commands are "blessed" ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
+- [[Uber]] runs the model-proxy idea as an internal [[Model Gateway]] for 100M+ requests a day, with PII redaction and five guard models held under 100 ms ([[2026-08-21 Building Blocks for Uber's Software Factory]]); Coder gives no latency or volume figures.

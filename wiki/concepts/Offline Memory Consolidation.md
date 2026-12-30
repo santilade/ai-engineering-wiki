@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]"]
-related: ["[[Memory Engineering]]", "[[Letta]]", "[[Loop Engineering]]", "[[LLM Wiki]]", "[[Anthropic]]", "[[Self-Improvement Loop]]", "[[2026-11-30 Memory Engineering Research]]", "[[Inner Loop and Outer Loop]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]"]
+related: ["[[Memory Engineering]]", "[[Letta]]", "[[Loop Engineering]]", "[[LLM Wiki]]", "[[Anthropic]]", "[[Self-Improvement Loop]]", "[[2026-11-30 Memory Engineering Research]]", "[[Inner Loop and Outer Loop]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Continual Learning]]", "[[Oracle]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
@@ -27,6 +27,9 @@ A second, offline process that reviews an agent's logs and memory between tasks 
 - Over 128 dreaming sessions, wiki-only accuracy rose from 13% to 48% ([[2026-11-30 Memory Engineering Research]]).
 - On Letta's FrontierMemory benchmark the top score was Letta Dream at 73.3%; this is Letta's own benchmark ([[2026-11-30 Memory Engineering Research]]).
 - [[Nick Nisi]] (April 2026) plans to add memory pruning to [[Case Harness|Case]] "like that auto dream thing that Claude is now doing where it can kind of prune its memory over time" ([[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]). Inference: this is the Claude Code form of Anthropic's dreaming.
+
+- Scheduled promotion ([[Ignacio Martinez]], [[Oracle]], 2026): a scratchpad on the filesystem holds short-term working memory and "a scheduled pipeline promotes what is worth keeping into long-term memory in tables"; the semantic-layer catalog is likewise refreshed on a schedule so it tracks drift ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]). Inference: this is consolidation as a batch job rather than an agent that reviews its own logs.
+- Workflow promotion: a long successful workflow is distilled into an improved SKILL.md and the old version retired ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]). See [[Continual Learning]].
 
 ## Related Ideas
 

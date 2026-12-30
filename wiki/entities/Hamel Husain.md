@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/software-factories/web/hamel-ai-evals-faq]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]"]
-related: ["[[Evaluation Engineering]]", "[[Error Analysis]]", "[[LLM-as-Judge]]", "[[Graph Engineering]]", "[[Validation Engineering]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[Context Rot]]", "[[Shreya Shankar]]"]
+related: ["[[Evaluation Engineering]]", "[[Error Analysis]]", "[[LLM-as-Judge]]", "[[Graph Engineering]]", "[[Validation Engineering]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[Context Rot]]", "[[Shreya Shankar]]", "[[Peter Steinberger]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evaluation, people]
@@ -20,7 +20,7 @@ Hamel Husain is an AI evals practitioner who co-wrote, with [[Shreya Shankar]], 
 - Positions in the FAQ: start with [[Error Analysis]], not infrastructure; prefer binary pass/fail over Likert scales; build one [[LLM-as-Judge|judge]] per failure type; separate CI evals from online monitoring and guardrails from evaluators ([[2026-09-18 AI Evals FAQ]]).
 - With Shreya Shankar, distinguishes model benchmarks from product evals and advises against writing evals before seeing failures, except for known constraints ([[2026-09-18 AI Evals FAQ]]) ([[2026-11-30 Evaluation Engineering Research]]).
 - The authors call the FAQ's content sharp opinions, not universal truths ([[2026-09-18 AI Evals FAQ]]).
-- On 2026-07-18, about 4.5 hours after Peter Steinberger asked "Are we still talking loops or did we shift to graphs yet?", Hamel Husain published the X Article "Loop Engineering Is Dead. Enter Graph Engineering." ([[2026-11-30 Graph Engineering Research]]).
+- On 2026-07-18, about 4.5 hours after [[Peter Steinberger]] asked "Are we still talking loops or did we shift to graphs yet?", Hamel Husain published the X Article "Loop Engineering Is Dead. Enter Graph Engineering." ([[2026-11-30 Graph Engineering Research]]).
 
 ## Relationships
 

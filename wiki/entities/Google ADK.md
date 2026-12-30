@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]"]
-related: ["[[Graph Engineering]]", "[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Memory Engineering]]", "[[Loop Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Anthropic]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[Multi-Agent Systems]]", "[[Prompt Caching]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]"]
+related: ["[[Graph Engineering]]", "[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Memory Engineering]]", "[[Loop Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Anthropic]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[Multi-Agent Systems]]", "[[Prompt Caching]]", "[[2026-09-14 Agents Without Code]]", "[[Philipp Schmid]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-frameworks, agent-workflows, context-engineering]
@@ -30,6 +30,10 @@ Google ADK (Agent Development Kit) is Google's open agent framework. Its context
 - 2.0 offers graph, dynamic (code loops and branches) and collaborative (coordinator plus subagents) workflows ([[2026-11-30 Graph Engineering Research]]; [[2026-11-30 Orchestration Engineering Research]]).
 - The team's position: "Developers shouldn't have to choose between flexibility and predictability"; an LLM as router is "slow, costly, and variable"; "the workflow runtime lacks the pathways" to run unauthorized actions ([[2026-11-30 Graph Engineering Research]]).
 - Internal demo (gemini-3.5-flash, mock APIs): a workflow used 2,265 tokens per run vs 5,152 for a plain LLM agent, and 5.7 s vs 7.2 s latency; Google calls the numbers illustrative ([[2026-11-30 Graph Engineering Research]]).
+
+### As a framework layer (Schmid)
+
+- In [[Philipp Schmid]]'s three-version demo (July 2026) ADK is version two: an `Agent(model="gemini-3.5-flash", name="pr_reviewer", instruction=..., tools=[read_pr_diff, post_comment])` whose class maps model outputs to Python functions, generates JSON tool schemas from docstrings and handles loops, retries and backoff. The agent file and JSON schemas disappear, but "we still own the Python plumbing": a function per tool, code changes for new rules, and hosting the runtime ([[2026-09-14 Agents Without Code]]).
 
 ## Relationships
 

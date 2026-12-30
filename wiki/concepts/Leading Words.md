@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-06-29-building-great-agent-skills-the-missing-manual]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
-related: ["[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[Agent Skills]]", "[[Prompt Engineering]]", "[[Context Engineering]]", "[[Tracer Bullets]]", "[[Grilling]]", "[[2026-06-29 Building Great Agent Skills The Missing Manual]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-06-29-building-great-agent-skills-the-missing-manual]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-10-06-cooking-with-codex-charlie-guo-gabriel-chua-openai]]"]
+related: ["[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[Agent Skills]]", "[[Prompt Engineering]]", "[[Context Engineering]]", "[[Tracer Bullets]]", "[[Grilling]]", "[[2026-06-29 Building Great Agent Skills The Missing Manual]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-06 Cooking with Codex]]", "[[Gabriel Chua]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, prompt-engineering]
@@ -40,3 +40,4 @@ A leading word is a short term that already carries a lot of meaning from the mo
 ## Open Questions
 
 - No source in the wiki measures the effect; the evidence is practitioners reading reasoning traces. A with/without run (see [[Skill Evals]]) would test it.
+- [[Gabriel Chua]] ([[OpenAI]], June 2026) says the "magic phrase" kind of prompt engineering is over for reasoning models and that clear instructions and context matter instead ([[2026-10-06 Cooking with Codex]]). Whether leading words count as magic phrases or as clear, compressed context is not settled by either source. See [[Prompt Engineering#Open Questions]].

@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]"]
-related: ["[[LangGraph]]", "[[LangSmith]]", "[[LangChain Deep Agents]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Orchestration Engineering]]", "[[Graph Engineering]]", "[[Evaluation Engineering]]", "[[Multi-Agent Systems]]", "[[Cognition]]", "[[OpenAI Agents SDK]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[Durable Execution]]", "[[Context Compaction]]", "[[Context Failure Modes]]"]
+sources: ["[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]"]
+related: ["[[LangGraph]]", "[[LangSmith]]", "[[LangChain Deep Agents]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Orchestration Engineering]]", "[[Graph Engineering]]", "[[Evaluation Engineering]]", "[[Multi-Agent Systems]]", "[[Cognition]]", "[[OpenAI Agents SDK]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[Durable Execution]]", "[[Context Compaction]]", "[[Context Failure Modes]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Oracle]]", "[[2026-09-14 Agents Without Code]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-frameworks, llm-agents]
@@ -25,6 +25,10 @@ LangChain is a company and open-source framework for LLM applications. It publis
 - Deep Agents (July 2025) packages planning, a filesystem, subagents through a `task` tool ("context quarantine") and detailed prompts ([[2026-11-30 Orchestration Engineering Research]]).
 - State of Agent Engineering survey (1,300+ respondents, November-December 2025): 89% use observability, 52% use evals ([[2026-11-30 Evaluation Engineering Research]]).
 - In a vendor comparison it argues Temporal's determinism forces workarounds for non-deterministic LLM behavior; Temporal answers that only orchestration code must be deterministic ([[2026-11-30 Graph Engineering Research]]).
+
+- LangChain OracleDB integration (`OracleVS`) inserts into, searches and retrieves from Oracle's in-database vector store; used in [[Oracle]]'s 2026 agent-harness workshop ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+
+- Re-architected Open Deep Research three times in a year, one of [[Philipp Schmid]]'s bitter-lesson examples (slide, July 2026) ([[2026-09-14 Agents Without Code]]).
 
 ## Relationships
 

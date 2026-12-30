@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]"]
-related: ["[[Ontology Engineering]]", "[[Memory Engineering]]", "[[Decision Log]]", "[[poteto]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Architecture Decision Records]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Patrick Debois]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-09-56.jpg]]"]
+related: ["[[Ontology Engineering]]", "[[Memory Engineering]]", "[[Decision Log]]", "[[poteto]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Architecture Decision Records]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Patrick Debois]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[Token Efficiency]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ontology, memory, knowledge-graphs]
@@ -22,6 +22,13 @@ A context graph is a proposed "system of record for decisions": agents in a work
 - Failure mode: "Persistence is never the hard part; fidelity is." Without curation the graph becomes a log "where everything is stored and nothing is maintained", and agents learn from outdated precedents ([[2026-11-30 Ontology Engineering Research]]).
 - [[poteto]] finds terms like "company brain" or "context graph" overcomplicated ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
 
+## Examples
+
+- [[Uber]]'s context graph (June 2026) is the entity-grounding kind: one graph of "how Uber runs" with 150+ node and edge types and 40M+ nodes and edges (engineers, teams, services, repositories, code changes, feature flags, API endpoints, design docs, incidents, on-call, experiments, pipelines, datasets), fed from the asset registry, code review, issue tracker, planning, incident management, feature flags and CI/CD. It replaces crawling 20 to 30 systems, each with its own skill or MCP, which "burns tokens", adds latency and makes outcomes unpredictable. Planning, ownership, on-call RCA, data analysis and security use cases plug into it ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
+- Uber's example question "What % of Mobility trips in India use Cash?": both runs answered correctly; with the graph 44 s, $0.38 and 8 tool calls, without it 627 s, $2.75 and 94 tool calls (93 of them bash calls exploring) ([[2026-08-21 Building Blocks for Uber's Software Factory]]). See [[Token Efficiency]].
+
+![[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-09-56.jpg]]
+
 ## Related Ideas
 
 - [[Ontology Engineering]]: entity grounding is the ontology half of a context graph ([[2026-11-30 Ontology Engineering Research]]).
@@ -33,3 +40,5 @@ A context graph is a proposed "system of record for decisions": agents in a work
 
 - New category (Foundation Capital) or convergence of older tools (Forrester) ([[2026-11-30 Ontology Engineering Research]])?
 - How to keep fidelity without manual curation ([[2026-11-30 Ontology Engineering Research]])?
+- Two meanings of the term: Foundation Capital's context graph records decision traces ([[2026-11-30 Ontology Engineering Research]]); [[Uber]]'s is an organization-wide entity and relationship graph (who owns what, what depends on what) with no decision traces shown ([[2026-08-21 Building Blocks for Uber's Software Factory]]). Inference: Uber's graph is Forrester's entity-grounding layer on its own, which Forrester says is "weak without" the decision layer.
+- [[poteto]] calls "context graph" overcomplicated ([[2026-10-13 Michelin Kitchen Not Software Factory]]); Uber reports it cut one query from 94 tool calls to 8 ([[2026-08-21 Building Blocks for Uber's Software Factory]]). Uber's comparison is one example, and the agent without the graph explored with bash, so it does not test a well-documented codebase against a graph.

@@ -1,15 +1,15 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]"]
-related: ["[[Ontology Engineering]]", "[[Context Engineering]]", "[[Validation Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Domain-Driven Design]]", "[[2026-11-30 Ontology Engineering Research]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-36-20.jpg]]"]
+related: ["[[Ontology Engineering]]", "[[Context Engineering]]", "[[Validation Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Domain-Driven Design]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Ignacio Martinez]]", "[[Memory Engineering]]", "[[Harness Engineering]]", "[[Oracle]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ontology, data, text-to-sql]
-aliases: [Semantic Model, Metrics Layer, Semantic Layers]
+aliases: [Semantic Model, Metrics Layer, Semantic Layers, Umwelt, The Unsaid]
 ---
 
 A semantic layer is a modeled layer of datasets, keys, relationships, fields and metrics that an LLM queries instead of writing raw SQL ([[2026-11-30 Ontology Engineering Research]]). It is one of four artifacts that carry an ontology for agents, and 2023-2026 benchmarks show it still beats raw text-to-SQL, though most of that evidence is vendor-run ([[2026-11-30 Ontology Engineering Research]]).
@@ -20,6 +20,11 @@ A semantic layer is a modeled layer of datasets, keys, relationships, fields and
 - A small hand-written semantic document also works: 4 KB of semantic-layer text in the prompt raised accuracy by 17-23 points on three frontier models ([[2026-11-30 Ontology Engineering Research]]).
 - Limit: a semantic layer answers only what has been modeled; out-of-scope questions return errors ([[2026-11-30 Ontology Engineering Research]]).
 - Standardization: Snowflake, Salesforce, dbt Labs, RelationalAI and others announced the Open Semantic Interchange on 2025-09-23; dbt Labs open-sourced MetricFlow under Apache 2.0 as a reference implementation; the v0.1 spec went live on 2026-01-27; the project entered the Apache Incubator as "Apache Ossie" on 2026-07-10 ([[2026-11-30 Ontology Engineering Research]]). Tableau says the spec lets engineers "embed synonyms and instructions directly into the code" for AI ([[2026-11-30 Ontology Engineering Research]]).
+
+- As a harness layer ([[Ignacio Martinez]], [[Oracle]], 2026): layer 5 of his seven, "teach the agent what your schema means". Slide definition: "A machine-readable description of what your data means: comments, annotations, trusted joins, business views and real workload, scanned into a searchable catalog so the agent reasons about your schema instead of guessing column names", kept fresh on a schedule to track drift (34:28) ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+- Umwelt: after the biologist Jakob von Uexküll, every organism perceives reality only through its own lens; "the semantic layer is essentially the agent's Umwelt" (35:22). What it must hold is "the unsaid": tribal and institutional knowledge (how data is modeled, how queries run, what metadata means) that colleagues never spell out. "The hard part is not remembering the conversation. It is everything the conversation assumes." (36:20) ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-36-20.jpg]]
 
 ## Examples
 
@@ -38,3 +43,4 @@ A semantic layer is a modeled layer of datasets, keys, relationships, fields and
 
 - Will better models make the semantic layer unnecessary? Raw text-to-SQL roughly doubled from 2023 to 2026, but the semantic layer still led on accuracy-critical questions ([[2026-11-30 Ontology Engineering Research]]).
 - Most evidence is vendor-run (data.world, dbt Labs); only one independent study confirms the gain ([[2026-11-30 Ontology Engineering Research]]).
+- Scope: the research notes define the semantic layer as a modeled metrics layer the LLM queries instead of writing SQL ([[2026-11-30 Ontology Engineering Research]]); [[Ignacio Martinez]] uses it for a broader searchable catalog of schema meaning and organisational knowledge that the agent reads, not a query engine ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).

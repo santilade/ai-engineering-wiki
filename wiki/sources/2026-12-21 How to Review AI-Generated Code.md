@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/yk-sugi/transcript.txt]]", "[[raw/assets/software-factories/yk-sugi/01-scope-triage-200k-line-pr.png]]", "[[raw/assets/software-factories/yk-sugi/02-small-prs-vs-autonomous-loops.png]]", "[[raw/assets/software-factories/yk-sugi/03-slicing-the-watermelon.png]]", "[[raw/assets/software-factories/yk-sugi/04-pr-1567-files-changed.png]]", "[[raw/assets/software-factories/yk-sugi/05-gemini-one-shot-review-summary.png]]", "[[raw/assets/software-factories/yk-sugi/06-gemini-inline-review-comment.png]]", "[[raw/assets/software-factories/yk-sugi/07-interactive-review-file-summaries.png]]", "[[raw/assets/software-factories/yk-sugi/08-interactive-review-ranking-answer.png]]", "[[raw/assets/software-factories/yk-sugi/09-testing-md-suites.png]]", "[[raw/assets/software-factories/yk-sugi/10-testing-md-ui-e2e-suite.png]]", "[[raw/assets/software-factories/yk-sugi/11-repo-walkthrough-overview.png]]", "[[raw/assets/software-factories/yk-sugi/12-repo-walkthrough-layer-step.png]]", "[[raw/assets/software-factories/yk-sugi/13-automated-visual-qa-concept.png]]", "[[raw/assets/software-factories/yk-sugi/14-visual-qa-parallel-recording.png]]", "[[raw/assets/software-factories/yk-sugi/15-visual-qa-six-critics.png]]", "[[raw/assets/software-factories/yk-sugi/16-visual-qa-merged-bug-reports.png]]", "[[raw/assets/software-factories/yk-sugi/17-visual-qa-fix-1-top-bar-covers-score.png]]", "[[raw/assets/software-factories/yk-sugi/18-visual-qa-fix-2-dock-covers-radar.png]]", "[[raw/assets/software-factories/yk-sugi/19-visual-qa-fix-3-top-bar-blocks-text.png]]", "[[raw/assets/software-factories/yk-sugi/20-hydrogen-vs-flash-ui-bugs.png]]", "[[raw/assets/software-factories/yk-sugi/21-audio-review-site.png]]", "[[raw/assets/software-factories/yk-sugi/22-slice-from-different-angles.png]]", "[[raw/assets/software-factories/yk-sugi/23-match-verification-to-application.png]]", "[[raw/assets/software-factories/yk-sugi/24-speaker-name-card.png]]", "[[raw/assets/software-factories/yk-sugi/25-audio-review-site-summary.png]]"]
-related: ["[[YK Sugi]]", "[[repo-walkthrough]]", "[[Multimodal Code Review]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Multi-Agent Systems]]", "[[Agent Skills]]"]
+related: ["[[YK Sugi]]", "[[repo-walkthrough]]", "[[Multimodal Code Review]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Multi-Agent Systems]]", "[[Agent Skills]]", "[[Gemini]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-review, verification, visual-communication, agent-skills]

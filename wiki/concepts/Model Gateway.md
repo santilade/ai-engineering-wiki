@@ -1,0 +1,56 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-03-24.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-05-28.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]"]
+related: ["[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[Model Context Protocol]]", "[[Model Routing]]", "[[Prompt Caching]]", "[[Deterministic Agent Guardrails]]", "[[Lethal Trifecta]]", "[[Coder]]", "[[Michael Patterson]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Shadow AI]]", "[[Factory Metrics]]", "[[Token Efficiency]]", "[[Software Factory]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, agent-infrastructure, agent-security, enterprise]
+aliases: [AI Gateway, LLM Gateway, Model Proxy, MCP Gateway, LLM Proxy]
+---
+
+A model gateway is a single internal endpoint that every model call in an organization goes through, so that identity, data redaction, safety checks, caching, routing and cost attribution happen once, centrally, instead of in every app and harness. [[Uber]] runs one for 100M+ requests a day and puts an MCP gateway for tools beside it ([[2026-08-21 Building Blocks for Uber's Software Factory]]); [[Coder]] sells the same idea for agent security as a "model proxy" ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
+
+## Explanation
+
+### What it solves
+
+- Uber's three problems: PII reaching third-party LLMs because "every app team rolls their own redaction — or skips it entirely"; safety checks that add seconds when a full moderation model runs on every request; and spend scattered across providers, teams and projects without central metering ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
+- Coder's framing: an "intermediary layer between agents and LLM APIs that inspects, filters, and controls all AI reasoning"; it logs everything, can strip injections, and removes sensitive data such as a card number pasted into a prompt before it leaves for the provider ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]). See [[Lethal Trifecta]].
+
+### Layers (Uber's design)
+
+- Callers: internal use cases (agent harnesses, managed agents) and user-facing AI products all use one OpenAI- and Anthropic-compatible endpoint; an engineer sets a project ID on the vanilla client and needs "zero app-side config" ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
+- Middlewares, in order: identity (SPIFFE/SPIRE), data anonymizer (20+ PII types), AI Guard (five specialized safety and policy models), LLM cache, smart router. The whole guardrail chain is held under 100 ms, which is the design constraint: guardrails must be cheap enough to run on every request ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
+- Management: project catalog, per-caller and per-user attribution (real time and in the data lake), spend tiers. Observability: audit log, session traces (fed into benchmarking and self-improvement work), cost reconciliation ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
+- Providers behind it: OpenAI, Anthropic, Google and open-source models, hosted by Uber or vendors ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-03-24.jpg]]
+
+### The MCP gateway
+
+- The same pattern for tools: one entry point for every MCP server, with auth, discovery, schema, routing and execution, rate limits, observability, a proxy MCP, a registry and a playground. A crawler turns internal APIs into MCP servers; SaaS MCPs are hosted centrally with token exchange, so engineers have "one common way to install any MCPs" ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
+- Because every call passes through one place, the gateway is also where the token cost of tools is cut: Omni MCP, CLI projection and a code mode skill gave more than 40% fleet-wide savings ([[2026-08-21 Building Blocks for Uber's Software Factory]]). See [[Model Context Protocol#Context cost and fixes]], [[Code Mode]].
+
+![[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-05-28.jpg]]
+
+## Examples
+
+- Uber: 800+ active projects, 100M+ model requests a day through the model gateway; 1,000+ MCP tools behind the MCP gateway ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
+- Coder: the model proxy is one of three guardrails, with cloud development environments and an agent firewall; no measurements of how well it strips injections are given ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
+
+## Related Ideas
+
+- [[Model Routing]]: Uber's smart router sits in the gateway, so "Engineers choose the task, not the model. Model routing is the platform's job" ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
+- [[Prompt Caching]] and [[Token Efficiency]]: the gateway caches responses and tracks cost per project.
+- [[Deterministic Agent Guardrails]]: a gateway enforces policy outside the model, like a hook or an agent firewall.
+- [[Shadow AI]]: Inference: a gateway that is the easy path ("set the project ID") is one answer to teams calling vendors directly.
+- [[Factory Metrics]]: per-project attribution is the raw data for cost per PR, which the wiki notes few organizations publish.
+
+## Open Questions
+
+- Neither source reports how often redaction or the guard models miss, or how the 100 ms budget is split across middlewares.
+- How a gateway interacts with prompt caching at the provider (a cache in the gateway versus provider-side caching) is not discussed.

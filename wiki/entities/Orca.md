@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/stablyai-orca]]"]
-related: ["[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[OpenCode]]", "[[Hermes Agent]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Agent Skills]]", "[[Progressive Disclosure]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Agent Verification]]", "[[Test-Driven Development]]", "[[Inner Loop and Outer Loop]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[2026-11-30 Orca Repo]]", "[[Context Engineering]]", "[[Human-in-the-Loop]]", "[[Ratchet]]", "[[Helios vs Warp Factories]]", "[[Skill Libraries Compared]]"]
+sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]"]
+related: ["[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[OpenCode]]", "[[Hermes Agent]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Agent Skills]]", "[[Progressive Disclosure]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Agent Verification]]", "[[Test-Driven Development]]", "[[Inner Loop and Outer Loop]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[2026-11-30 Orca Repo]]", "[[Context Engineering]]", "[[Human-in-the-Loop]]", "[[Ratchet]]", "[[Helios vs Warp Factories]]", "[[Skill Libraries Compared]]", "[[Computer Use]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Conductor]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, worktrees, multi-agent]
@@ -61,6 +61,7 @@ Orca is an open-source (MIT) desktop "agent IDE" from the stablyai GitHub organi
 - Runs [[Claude Code]], [[Codex]], [[Cursor]] CLI, [[OpenCode]] and [[Hermes Agent]] as interchangeable agents.
 - Illustrates [[Worktree Isolation]], [[Orchestration Engineering]] and [[Multi-Agent Systems]] at the desktop level.
 - Its "tests are the exception" default runs against [[Test-Driven Development]] (Inference: it relies on run-time proof instead).
+- Inference: [[Conductor]] is a comparable desktop app for parallel coding agents, also built on git worktrees until it moved tasks to cloud sandboxes in June 2026 ([[2026-09-27 Orchestras Not Factories]]).
 
 ## Open Questions
 

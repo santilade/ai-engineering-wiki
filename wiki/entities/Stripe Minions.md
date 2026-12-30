@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[Factory Metrics]]", "[[Inner Loop and Outer Loop]]", "[[Build the Lever]]", "[[Loop Engineering]]", "[[Sampled Review]]", "[[Software Factory]]", "[[Spotify Honk]]", "[[Shopify River]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Helios vs Warp Factories]]", "[[2026-12-06 Why Software Factories Fail]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]"]
+related: ["[[Factory Metrics]]", "[[Inner Loop and Outer Loop]]", "[[Build the Lever]]", "[[Loop Engineering]]", "[[Sampled Review]]", "[[Software Factory]]", "[[Spotify Honk]]", "[[Shopify River]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Helios vs Warp Factories]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents]
@@ -32,3 +32,4 @@ Stripe's one-shot, end-to-end coding agents, started from Slack. They produce 1,
 ## Open Questions
 
 - The primary Stripe posts were not opened; all facts here are relayed ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Name collision: [[Uber]]'s cloud coding agent is called Minion (singular) and is unrelated ([[2026-08-21 Building Blocks for Uber's Software Factory]]).

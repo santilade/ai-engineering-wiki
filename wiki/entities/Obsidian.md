@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/llm-wiki-pattern-notes]]"]
-related: ["[[LLM Wiki]]", "[[qmd]]", "[[2026-11-28 LLM Wiki Pattern]]"]
+sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/software-factories/ai-engineer/2026-10-06-cooking-with-codex-charlie-guo-gabriel-chua-openai]]"]
+related: ["[[LLM Wiki]]", "[[qmd]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[Memory Engineering]]", "[[2026-10-06 Cooking with Codex]]", "[[Charlie Guo]]"]
 supersedes: []
 superseded_by: []
-tags: [llm-wiki, knowledge-management, tools]
+tags: [llm-wiki, knowledge-management, tools, software-factories]
 aliases: []
 ---
 
@@ -20,8 +20,10 @@ Markdown note app used as the viewer for an [[LLM Wiki]]. In Karpathy's analogy,
 - The Web Clipper turns web articles into markdown files for the raw sources folder ([[2026-11-28 LLM Wiki Pattern]]).
 - Setting the attachment folder to `raw/assets/` stores images locally next to the sources ([[2026-11-28 LLM Wiki Pattern]]).
 - The Dataview plugin queries YAML frontmatter, and Marp makes slides from markdown ([[2026-11-28 LLM Wiki Pattern]]).
+- [[Jason Liu]] ([[OpenAI]]) still uses Obsidian alongside his agent-maintained personal monorepo vault "because I still want to sort of like keep track of everything", and connects it to [[Codex]] as a plugin ([[2026-07-24 Setting Yourself Up for Success]]).
 
 ## Relationships
 
 - [[qmd]] adds search over the same markdown files once the wiki outgrows its index ([[2026-11-28 LLM Wiki Pattern]]).
 - This vault is opened in Obsidian. Inference from the vault's own setup.
+- [[Charlie Guo]] ([[OpenAI]], June 2026) runs a [[Codex]] heartbeat that reads Slack, email and Linear and keeps daily notes and workstream notes in a local Obsidian vault current, so he can ask what changed since he last checked in ([[2026-10-06 Cooking with Codex]]).

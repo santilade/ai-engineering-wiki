@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/anthropic-writing-effective-tools]]"]
-related: ["[[Anthropic]]", "[[Tool Engineering]]", "[[Model Context Protocol]]", "[[Claude Code]]", "[[Evaluation Engineering]]", "[[Loop Engineering]]", "[[Prototyping]]", "[[Agent Benchmarks]]", "[[Structured Outputs]]", "[[Error Analysis]]"]
+related: ["[[Anthropic]]", "[[Tool Engineering]]", "[[Model Context Protocol]]", "[[Claude Code]]", "[[Evaluation Engineering]]", "[[Loop Engineering]]", "[[Prototyping]]", "[[Agent Benchmarks]]", "[[Structured Outputs]]", "[[Error Analysis]]", "[[Token Efficiency]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, tool-design, mcp, evals]

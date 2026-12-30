@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]"]
-related: ["[[Retrieval-Augmented Generation]]", "[[Context Engineering]]", "[[Bash Is All You Need]]", "[[Progressive Disclosure]]", "[[Claude Code]]", "[[Claude Agent SDK]]", "[[Thariq Shihipar]]", "[[Agent Instruction Files]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[2026-11-30 Context Engineering Research]]", "[[Multi-Agent Systems]]", "[[Loop Engineering]]", "[[2026-07-06 Field Guide to Fable]]", "[[Capability Overhang]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]"]
+related: ["[[Retrieval-Augmented Generation]]", "[[Context Engineering]]", "[[Bash Is All You Need]]", "[[Progressive Disclosure]]", "[[Claude Code]]", "[[Claude Agent SDK]]", "[[Thariq Shihipar]]", "[[Agent Instruction Files]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[2026-11-30 Context Engineering Research]]", "[[Multi-Agent Systems]]", "[[Loop Engineering]]", "[[2026-07-06 Field Guide to Fable]]", "[[Capability Overhang]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, context-engineering, retrieval]
@@ -30,6 +30,8 @@ Agentic search lets the agent find its own context with tools it already knows (
 - Boris Cherny reportedly said early [[Claude Code]] used RAG with a vector index, but glob and grep worked better ("mostly vibes", via a secondary source) ([[2026-11-30 Context Engineering Research]]).
 - Counterpoint: RAG supporters say grep does not scale to non-code corpora ([[2026-11-30 Context Engineering Research]]). See [[Retrieval-Augmented Generation]].
 
+- Counterpoint from the database side: [[Ignacio Martinez]] ([[Oracle]], 2026) says files offer only regular-expression matching, while a database gives vector and hybrid search over the same data, and he keeps tools and skills in HNSW indexes ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+
 ## Examples
 
 - Spreadsheet agent exercise: grep the headers, awk, SQLite over CSV, range-string search, XML queries ([[2026-01-05 Claude Agent SDK Workshop]]).
@@ -46,3 +48,4 @@ Agentic search lets the agent find its own context with tools it already knows (
 ## Open Questions
 
 - No measured comparison of agentic search and semantic indexing on very large codebases is in the wiki; Thariq expects custom indexes to "go away" within months ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Grep or vector search for agent memory? [[Thariq Shihipar]] prefers grep because the model is trained on it ([[2026-01-05 Claude Agent SDK Workshop]]); [[Ignacio Martinez]] treats grep-only files as a limitation and puts hybrid search in the database ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]). Both agree files "match the model's instincts".

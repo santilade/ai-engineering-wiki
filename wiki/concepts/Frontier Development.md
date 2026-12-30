@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-01-40.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-05-48.jpg]]"]
-related: ["[[2026-08-28 From AI-Assisted to AI-Native]]", "[[Clare Liguori]]", "[[Kiro]]", "[[Agent Instruction Files]]", "[[Context Engineering]]", "[[Tool Engineering]]", "[[Human-in-the-Loop]]", "[[Long-Running Agents]]", "[[Spec-Driven Development]]", "[[Feedback Loops]]", "[[Theory of Constraints]]", "[[One-Way and Two-Way Doors]]", "[[Factory Metrics]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-01-40.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-05-48.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]"]
+related: ["[[2026-08-28 From AI-Assisted to AI-Native]]", "[[Clare Liguori]]", "[[Kiro]]", "[[Agent Instruction Files]]", "[[Context Engineering]]", "[[Tool Engineering]]", "[[Human-in-the-Loop]]", "[[Long-Running Agents]]", "[[Spec-Driven Development]]", "[[Feedback Loops]]", "[[Theory of Constraints]]", "[[One-Way and Two-Way Doors]]", "[[Factory Metrics]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Charlie Holtz]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-adoption, organizational-change]
@@ -49,6 +49,7 @@ Amazon's internal name, as presented by [[Clare Liguori]] (June 2026), for the e
 
 - [[Factory Metrics]]: Amazon's numbers next to other published ones; like most, they are self-reported throughput without quality data ([[2026-08-28 From AI-Assisted to AI-Native]]).
 - Inference: the three behaviours describe an individual engineer working towards a [[Software Factory]]-like setup (many agents, little intervention), but Liguori frames it as habits of a team, not as a factory.
+- [[Charlie Holtz]] (June 2026) uses "frontier" for tools rather than team practice: stay near it (try new tools the day they ship, or be "three to six months behind"), but not at it, where you spend all your time on your workflow ([[2026-09-27 Orchestras Not Factories]]).
 
 ## Open Questions
 

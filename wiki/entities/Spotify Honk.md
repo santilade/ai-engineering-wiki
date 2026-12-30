@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]"]
-related: ["[[Factory Metrics]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[LLM-as-Judge]]", "[[Deterministic Agent Guardrails]]", "[[Reward Hacking]]", "[[Evaluation Engineering]]", "[[Sampled Review]]", "[[Software Factory]]", "[[Stripe Minions]]", "[[Shopify River]]", "[[Claude Code]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Code Review Agents]]", "[[Helios vs Warp Factories]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]"]
+related: ["[[Factory Metrics]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[LLM-as-Judge]]", "[[Deterministic Agent Guardrails]]", "[[Reward Hacking]]", "[[Evaluation Engineering]]", "[[Sampled Review]]", "[[Software Factory]]", "[[Stripe Minions]]", "[[Shopify River]]", "[[Claude Code]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Code Review Agents]]", "[[Helios vs Warp Factories]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]"]
 supersedes: []
 superseded_by: ["[[2026-11-30 Validation Engineering Research#Failure modes and anti-patterns]]"]
 tags: [software-factories, coding-agents, validation]
@@ -33,6 +33,8 @@ Spotify's background coding agent for fleet-wide migrations. It is a public case
 - Its unevaluated judge is a cautionary case for [[LLM-as-Judge]] and [[Evaluation Engineering]] ([[2026-11-30 Evaluation Engineering Research]]).
 - Its test-commenting agents are an instance of [[Reward Hacking]] ([[2026-11-30 Validation Engineering Research]]).
 - Listed with [[Stripe Minions]] and [[Shopify River]] among teams that keep pre-merge human review ([[Factory Metrics]]; [[2026-10-13 Modern AI Engineering Workbook]]).
+
+- [[Uber]] (June 2026) reports 250+ automated migrations covering 9 million lines, the same migration-heavy work, next to feature work through its Minion agent ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
 
 ## Open Questions
 

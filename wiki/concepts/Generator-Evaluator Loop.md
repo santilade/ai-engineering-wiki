@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]", "[[raw/assets/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours/00-36-12.jpg]]"]
-related: ["[[2026-05-18 Build Agents That Run for Hours]]", "[[Ash Prabaker]]", "[[Anthropic]]", "[[Long-Running Agents]]", "[[Multi-Agent Systems]]", "[[LLM-as-Judge]]", "[[Agent Verification]]", "[[Taste]]", "[[AI Slop]]", "[[Harness Engineering]]", "[[Ralph Loop]]", "[[Definition of Done]]", "[[Factory Missions]]", "[[Claude Code]]", "[[Error Analysis]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]", "[[raw/assets/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours/00-36-12.jpg]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]"]
+related: ["[[2026-05-18 Build Agents That Run for Hours]]", "[[Ash Prabaker]]", "[[Anthropic]]", "[[Long-Running Agents]]", "[[Multi-Agent Systems]]", "[[LLM-as-Judge]]", "[[Agent Verification]]", "[[Taste]]", "[[AI Slop]]", "[[Harness Engineering]]", "[[Ralph Loop]]", "[[Definition of Done]]", "[[Factory Missions]]", "[[Claude Code]]", "[[Error Analysis]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Agentic Control Loops]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, long-running-agents, harness-engineering, multi-agent, evaluation]
@@ -51,6 +51,7 @@ A harness pattern in which one agent builds and a separate agent, with its own c
 - [[Ralph Loop]]: Prabaker says contracts are what Ralph lacked: a fixed `plan.md` with "nobody on the other side ... arguing" ([[2026-05-18 Build Agents That Run for Hours]]).
 - [[Error Analysis]]: the evaluator was tuned by reading traces by hand ([[2026-05-18 Build Agents That Run for Hours]]).
 - [[Claude Code]]: custom sub-agents with a harsh system prompt, Playwright MCP and skills for rubrics are the do-it-yourself parts ([[2026-05-18 Build Agents That Run for Hours]]).
+- [[Agentic Control Loops]]: [[Kyle Mistele]] (July 2026) separates the sensor that measures the codebase from the actuator agent that changes it, and prefers deterministic sensors and controllers ("I don't think you should ever send an agent to do deterministic code's job") ([[2026-07-25 Loop Engineering from First Principles]]). Inference: the sensor plays the evaluator across runs, while a human reviews each PR.
 
 ## Open Questions
 

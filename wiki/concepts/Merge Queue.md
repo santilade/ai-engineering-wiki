@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-38.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-11-40.jpg]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]"]
-related: ["[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Software Factory]]", "[[Steve Yegge]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]"]
+related: ["[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Software Factory]]", "[[Steve Yegge]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Uber]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, git, ci, multi-agent]

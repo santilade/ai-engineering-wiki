@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-00-48.jpg]]"]
-related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Coder]]", "[[Lethal Trifecta]]", "[[Shadow AI]]", "[[Agent Sandboxing]]"]
+related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Coder]]", "[[Lethal Trifecta]]", "[[Shadow AI]]", "[[Agent Sandboxing]]", "[[Model Gateway]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-security, people]

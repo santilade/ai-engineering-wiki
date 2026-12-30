@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]"]
-related: ["[[Andrej Karpathy]]", "[[Retrieval-Augmented Generation]]", "[[Obsidian]]", "[[qmd]]", "[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[Agent Instruction Files]]", "[[Context Engineering]]", "[[Progressive Disclosure]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Memory Engineering Research]]"]
+sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]"]
+related: ["[[Andrej Karpathy]]", "[[Retrieval-Augmented Generation]]", "[[Obsidian]]", "[[qmd]]", "[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[Agent Instruction Files]]", "[[Context Engineering]]", "[[Progressive Disclosure]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [llm-wiki, knowledge-management, llm, software-factories]
@@ -50,12 +50,15 @@ A pattern from [[Andrej Karpathy]] in which an LLM agent builds and maintains a 
 - Anthropic's memory research counts linked wikis as "memory representations". On a ~350,000-file corpus, wiki plus search reached 61% of graded criteria vs 53% for search alone, saving ~20,000 tokens per question; on legal multi-document questions the wiki scored 87% vs 73% for search, with no clear gain on single-document tasks ([[2026-11-30 Memory Engineering Research]]).
 - Failure modes from the same research: several agents writing to one page lose facts (one writer per page fixed this), and one wiki grew to 1.77x its source corpus with unlinked pages ([[2026-11-30 Memory Engineering Research]]).
 - Inference: this vault follows the pattern (a CLAUDE.md schema, `raw/`, `wiki/`, `index.md`, `log.md`).
+- Inference: [[Jason Liu]]'s personal monorepo is a close cousin: an agent maintains project and people pages from email, Slack and meetings, the vault is a git repo reviewed by diff, and he keeps [[Obsidian]] for viewing; he mentions an optional automation to "garden" the vault ([[2026-07-24 Setting Yourself Up for Success]]).
 
 ## Related Ideas
 
 - [[Memory Engineering]]: an LLM Wiki is long-term memory with curated representations on top of the raw sources ([[2026-11-30 Memory Engineering Research]]).
 - [[Offline Memory Consolidation]]: over 128 "dreaming" sessions, Anthropic's wiki-only accuracy rose from 13% to 48% ([[2026-11-30 Memory Engineering Research]]). Inference: lint is the human-triggered version of this maintenance pass.
 - [[Context Engineering]]: the index acts as a short entry point the agent reads before opening pages, a form of [[Progressive Disclosure]]. Inference.
+
+- Files versus databases: [[Ignacio Martinez]] argues files lack transactions, hybrid search and backups and suggests files only for what the agent sees and a database for what persists ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]). Inference: an LLM Wiki avoids the transaction problem with a single writer, and gets history from git rather than database backups.
 
 ## Open Questions
 

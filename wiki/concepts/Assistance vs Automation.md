@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/insight-helios]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]"]
-related: ["[[Warp]]", "[[Smart Software]]", "[[Doing the Right Task]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[AI Slop]]", "[[Diego Almeida]]", "[[TypeSafe AI]]", "[[Insight Helios]]", "[[Warp Factories]]", "[[Claude Code]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-23 Insight Helios Demo]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]"]
+sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/insight-helios]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]"]
+related: ["[[Warp]]", "[[Smart Software]]", "[[Doing the Right Task]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[AI Slop]]", "[[Diego Almeida]]", "[[TypeSafe AI]]", "[[Insight Helios]]", "[[Warp Factories]]", "[[Claude Code]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-23 Insight Helios Demo]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Alexander Embiricos]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, reliability]
@@ -29,6 +29,8 @@ The split between AI that helps a human who stays in the loop (assistance) and A
 - Warp: most companies are at "interactive prompting" (Claude Code or Codex on laptops) and want "automated development"; interactive local agents bottleneck on a person per agent, are hard to cost-control, can act as the signed-in user if compromised, and cannot be audited ([[2026-11-30 Warp Factories Talk]]).
 - [[Insight Helios]] deliberately keeps coding as AI assistance on the developer's laptop, not unattended cloud loops ([[2026-11-23 Insight Helios Demo]]).
 - Lloyd's "evolution of agentic development" (Sep 2026): Chat → AI Autocomplete → Interactive Agents ("today") → Automated Agents, with the move to automation expected within six months to a year ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
+
+- [[Alexander Embiricos]] ([[OpenAI]], July 2026): "the goal is squarely not to automate engineers"; Codex should "maximally empower" them, with chat for delegation and a hands-on UI to dig in ([[2026-07-09 The Golden Age of AI Engineering]]).
 
 ## Related Ideas
 

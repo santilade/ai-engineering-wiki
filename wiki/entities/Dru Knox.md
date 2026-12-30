@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-06-harness-engineering-how-to-build-a-software-factory-dru-knox]]", "[[raw/assets/software-factories/ai-engineer/2026-10-06-harness-engineering-how-to-build-a-software-factory-dru-knox/00-00-14.jpg]]"]
-related: ["[[Tessl]]", "[[Patrick Debois]]", "[[Harness Engineering]]", "[[Software Factory]]", "[[Inner Loop and Outer Loop]]", "[[Factory Metrics]]", "[[2026-10-06 Harness Engineering How to Build a Software Factory]]", "[[Loop Engineering]]", "[[Agent Readiness]]", "[[Gardening Loops]]", "[[Self-Improvement Loop]]", "[[Agent Skills]]", "[[Feedback Loops]]", "[[Guides and Sensors]]", "[[Code Review Agents]]"]
+related: ["[[Tessl]]", "[[Patrick Debois]]", "[[Harness Engineering]]", "[[Software Factory]]", "[[Inner Loop and Outer Loop]]", "[[Factory Metrics]]", "[[2026-10-06 Harness Engineering How to Build a Software Factory]]", "[[Loop Engineering]]", "[[Agent Readiness]]", "[[Gardening Loops]]", "[[Self-Improvement Loop]]", "[[Agent Skills]]", "[[Feedback Loops]]", "[[Guides and Sensors]]", "[[Code Review Agents]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]

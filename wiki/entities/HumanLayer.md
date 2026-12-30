@@ -4,8 +4,8 @@ created: 2026-12-06
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/horthy-why-software-factories-fail]]", "[[raw/software-factories/web/aie-why-software-factories-fail-talk]]", "[[raw/software-factories/web/humanlayer-show-me-skill]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]", "[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]"]
-related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[Factory AI]]", "[[Context Compaction]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-08-12 show-me Skill Post]]", "[[Dark Factory]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Phase Boundaries]]", "[[Matt Pocock]]", "[[2026-09-26 Fixing the PR Bottleneck]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]"]
+sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/horthy-why-software-factories-fail]]", "[[raw/software-factories/web/aie-why-software-factories-fail-talk]]", "[[raw/software-factories/web/humanlayer-show-me-skill]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]", "[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]"]
+related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[Factory AI]]", "[[Context Compaction]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-08-12 show-me Skill Post]]", "[[Dark Factory]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Phase Boundaries]]", "[[Matt Pocock]]", "[[2026-09-26 Fixing the PR Bottleneck]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Kyle Mistele]]", "[[Agentic Control Loops]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, context-engineering]
@@ -24,11 +24,14 @@ HumanLayer is the company that [[Dex Horthy]] co-founded and led as CEO, describ
 - Publishes the `show-me` skill in `humanlayer/skills` ([[2026-08-12 show-me Skill Post]]).
 - [[Matt Pocock]] names the HumanLayer skills repo as the home of `show-me`, the model for his PR summaries (September 2026) ([[2026-09-26 Fixing the PR Bottleneck]]).
 - [[Laurie Voss]] (October 2026) cites the HumanLayer reversal on reading code ("I was wrong. Please, please read the code.", [[Dex Horthy]]) as evidence that taking humans out of review backfires ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- [[Kyle Mistele]], a co-founder, presented HumanLayer's loop practice at World's Fair (July 2026): a daily GitHub Actions loop migrates the oRPC API to Effect one procedure at a time, with an ast-grep sensor, hand-written golden patterns, a versioned feedback file, `/iterate` PR comments and at most one open PR per loop; the actuator step runs `npx @humanlayer/cli@latest codelayer`. HumanLayer was hiring in San Francisco and pitching to teams on mission-critical systems (([[2026-07-25 Loop Engineering from First Principles]])). See [[Agentic Control Loops]].
+- Publishes the `design-control-loop` skill in `humanlayer/skills` ([[2026-07-25 Loop Engineering from First Principles]]).
 
 ## Relationships
 
 - [[Dex Horthy]]: co-founder and former CEO.
 - [[Factory AI]]: the company it is now part of.
+- [[Kyle Mistele]]: co-founder ([[2026-07-25 Loop Engineering from First Principles]]).
 
 ## Open Questions
 

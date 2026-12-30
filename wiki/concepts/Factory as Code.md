@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]"]
-related: ["[[Software Factory]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Factory Metrics]]", "[[Agent Instruction Files]]", "[[Warp Factories]]", "[[Warp]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]"]
+sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]"]
+related: ["[[Software Factory]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Factory Metrics]]", "[[Agent Instruction Files]]", "[[Warp Factories]]", "[[Warp]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[2026-09-14 Agents Without Code]]", "[[Philipp Schmid]]", "[[Agent Skills]]", "[[Memory Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, infrastructure-as-code]
@@ -24,6 +24,10 @@ Defining a software factory's agents, workflows, skills, MCP servers, runners, s
 - Warp's internal factory "wilson" lives in `warpdotdev/factory-dev`, folder `v1/`: `agents/` (code-review, design, foreman, implementation, spec, triage, each with an `agent.md`), `automations/`, `benchmarks/`, `runners/`, `scorers/`, `skills/`, `webhooks/` and `factory.yaml` ([[2026-11-30 Warp Factories Talk]]).
 - `factory.yaml` declares `schemaVersion: v1alpha1`, `name: wilson`, GitHub factory config checks, about 11 repositories, and `benchmarkRepoSubstitutions` that map a source repo to a benchmark copy ([[2026-11-30 Warp Factories Talk]]).
 - The web UI marks configuration "Managed in GitHub. Configuration is read-only here." A bot commits changes, for example "Restore Wilson's one-pass adversarial review limit" ([[2026-11-30 Warp Factories Talk]]).
+
+- At agent scale ([[Philipp Schmid]], July 2026, slide "Agents Are Just Files"): `my-agent/` holds `agent.yaml` (environment configs), `AGENTS.md` (persona and rules), `memory/learnings.md` (patterns learnt from execution) and `skills/<name>/SKILL.md`, "simplifying deployment and lifecycle management using standard filesystems" ([[2026-09-14 Agents Without Code]]). Inference: the same idea as Warp's factory repo, one level down: the agent rather than the factory is the versioned folder.
+
+![[raw/assets/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt/00-17-04.jpg]]
 
 ## Related Ideas
 

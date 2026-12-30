@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-08-10-how-codex-works-dominik-kundel-openai]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]"]
-related: ["[[2026-08-10 How Codex Works]]", "[[OpenAI]]", "[[Codex]]", "[[Dominik Kundel]]", "[[Tool Search]]", "[[Context Compaction]]", "[[Prompt Caching]]", "[[Code Mode]]", "[[Harness Engineering]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-08-10-how-codex-works-dominik-kundel-openai]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]"]
+related: ["[[2026-08-10 How Codex Works]]", "[[OpenAI]]", "[[Codex]]", "[[Dominik Kundel]]", "[[Tool Search]]", "[[Context Compaction]]", "[[Prompt Caching]]", "[[Code Mode]]", "[[Harness Engineering]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-09-14 Agents Without Code]]", "[[Gemini]]", "[[Antigravity]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Romain Huet]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-harness, openai, llm-agents]
@@ -24,9 +24,13 @@ The Responses API is [[OpenAI]]'s inference API for agents, released in 2025 as 
 - Compaction: server-side `context_management` with `compact_threshold`, and a stateless `/responses/compact` endpoint that returns an encrypted compaction item ([[2026-11-30 Context Engineering Research]]); Kundel says the server-side auto-compaction (end of 2025) is trained into the models ([[2026-08-10 How Codex Works]]). See [[Context Compaction]].
 - `previous_response_id` carries reasoning between tool calls; OpenAI reports Tau-Bench Retail rising from 73.9% to 78.2% with it ([[2026-11-30 Prompt Engineering Research]]).
 
+- [[Romain Huet]] (July 2026): the Codex app uses the same models through the same API developers get, and when Codex needs a capability OpenAI builds it into the API first; compaction for long-running tasks is his example ([[2026-07-09 The Golden Age of AI Engineering]]).
+
 ## Relationships
 
 - Made by [[OpenAI]]; used by [[Codex]], whose UI side speaks the separate app-server protocol ([[2026-08-10 How Codex Works]]).
+
+- Inference: Google's Gemini Interactions API (July 2026: typed steps instead of turns, server-side state, hosted agents with sandboxes) is the closest counterpart in this wiki ([[2026-09-14 Agents Without Code]]). See [[Gemini]].
 
 ## Open Questions
 

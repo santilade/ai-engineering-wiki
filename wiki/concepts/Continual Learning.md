@@ -1,0 +1,48 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-39-34.jpg]]", "[[raw/software-factories/web/factory-2-0-from-coding-agents-to-software-factories]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]"]
+related: ["[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Memory Engineering]]", "[[Self-Improvement Loop]]", "[[Agent Skills]]", "[[Offline Memory Consolidation]]", "[[Retrieval-Augmented Generation]]", "[[Context Engineering]]", "[[Ignacio Martinez]]", "[[2026-06-15 Factory 2.0]]", "[[Data Flywheel]]", "[[Harness Engineering]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, continual-learning, agent-memory, llm-agents]
+aliases: [Skill Promotion, Workflow Promotion, Parametric Memory, Non-Parametric Memory, Representational Memory]
+---
+
+Continual learning is an agent getting better over time from what it has done. Because the model's weights are frozen in almost every deployment, [[Ignacio Martinez]] splits it by where the new knowledge lives: in the weights, in learned representations, or in the context the model reads; most practical agent work happens in the last ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+
+## Explanation
+
+- "How does a frozen model get better? The model's weights never change at runtime. Yet the agent improves. The trick is to choose where new knowledge lives: in the weights, in the representations, or in the context the model reads." (slide, 38:46) ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+- Three branches (slide "Continual learning branches three ways", 39:34) ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]):
+  - **Weight space, parametric memory**: knowledge in the model's parameters (fine-tuning, LoRA/PEFT, instruction tuning, RLHF). Changes the model and generalises, but risks catastrophic forgetting and is expensive.
+  - **Latent space, representational memory**: knowledge in learned representations (embedding training, contrastive learning, alignment, latent memory). Changes how information is represented and improves retrieval and similarity, but adds no facts directly.
+  - **Context or token space, non-parametric memory**: knowledge outside the model, injected as tokens (RAG, memory systems, in-context learning, tool outputs). No weight updates, added immediately, easy to audit, bounded by the window and by retrieval.
+- Summary formula (slide, 39:40): continual learning = parametric memory (weights) + representational memory (latents) + non-parametric memory (tokens and retrieval). "Our agent lives in the third column" ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+- Martinez picks the context space because it is the least expensive and "the most achievable and the most realistic way to change the model behavior over time" (39:11) ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-39-34.jpg]]
+
+### Skill promotion
+
+- A workflow that cost hours is stored, then promoted "through a distillation process" into a better SKILL.md than the original, and the old version is retired. Skills become customized to your tone and preferences (a favourite library, a database engine with fewer bugs) ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+- Mechanism in the workshop's skillbox: an LLM distils the workflow into SKILL.md, the skill is SHA-256 hashed and embedded into a table with an HNSW index, and "promoting a workflow retires it from recall so the agent never sees both"; the skill appears on the next relevant turn without a redeploy ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]). See [[Agent Skills]].
+- Why promote into a skill rather than leave it in retrieval: skills load into the system prompt, which frontier models rank above user messages and retrieved content, so "Put durable, must-follow knowledge in skills (system layer); keep volatile data in retrieval (lower layer)" (slide, 41:02) ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+
+## Examples
+
+- [[Factory AI|Factory]] lists "continual learning and self-improvement" as one of three requirements of a software factory, with every lifecycle stage instrumented ([[2026-06-15 Factory 2.0]]).
+
+## Related Ideas
+
+- [[Memory Engineering]]: the non-parametric branch is what that page covers; the survey "Memory in the Age of AI Agents" also counts parametric and latent forms, which Anthropic excludes ([[2026-11-30 Memory Engineering Research]]).
+- [[Self-Improvement Loop]]: loops that edit skills or prompts from scored failures are context-space continual learning. Inference.
+- [[Offline Memory Consolidation]]: a scheduled pass that promotes or fixes memories is the same idea applied to notes rather than skills. Inference.
+- [[Data Flywheel]]: the weight-space branch at lab scale, where agent usage becomes training data ([[2026-10-19 Is the Agent Harness Dead]]).
+
+## Open Questions
+
+- Martinez's three-branch taxonomy is from one vendor talk; whether representational memory (embedding training) belongs under "learning" for an agent, rather than retrieval engineering, is not argued ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).

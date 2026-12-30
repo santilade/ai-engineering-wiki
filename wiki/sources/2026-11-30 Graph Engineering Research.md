@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]"]
-related: ["[[Graph Engineering]]", "[[AI Engineering Disciplines]]", "[[Loop Engineering]]", "[[Durable Execution]]", "[[Orchestration Engineering]]", "[[Human-in-the-Loop]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Google ADK]]", "[[Claude Code]]", "[[OpenAI]]", "[[Hamel Husain]]", "[[LangChain]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[OpenAI Agents SDK]]", "[[Model Context Protocol]]", "[[A2A Protocol]]", "[[Prompt Injection]]", "[[Code Review Agents]]", "[[Agent Benchmarks]]", "[[Long-Running Agents]]", "[[LLM-as-Judge]]", "[[Bitter Lesson]]", "[[Dex Horthy]]"]
+related: ["[[Graph Engineering]]", "[[AI Engineering Disciplines]]", "[[Loop Engineering]]", "[[Durable Execution]]", "[[Orchestration Engineering]]", "[[Human-in-the-Loop]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Google ADK]]", "[[Claude Code]]", "[[OpenAI]]", "[[Hamel Husain]]", "[[LangChain]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[OpenAI Agents SDK]]", "[[Model Context Protocol]]", "[[A2A Protocol]]", "[[Prompt Injection]]", "[[Code Review Agents]]", "[[Agent Benchmarks]]", "[[Long-Running Agents]]", "[[LLM-as-Judge]]", "[[Bitter Lesson]]", "[[Dex Horthy]]", "[[Peter Steinberger]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering-disciplines, graph-engineering, workflows, research-notes]
@@ -18,7 +18,7 @@ Research notes compiled by Claude from web sources on 2026-11-30 for discipline 
 
 - [[Graph Engineering]] designs the order of steps and the paths between them. Nodes are steps (LLM calls, agents, tools, code, humans); edges are transitions with conditions, branches, parallel paths and stops. Google's ADK 2.0 team: a workflow is a directed graph where "nodes can be tools, LLM agents, or code" and edges define routing ([Why we built ADK 2.0](https://developers.googleblog.com/why-we-built-adk-20/), 2026-07-01) ([[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]).
 - No canonical definition exists. SmartScope's fact-check gives a working definition: agents, code, tools, humans and evaluators are nodes; edges and shared state govern "dependencies, branching, parallelism, retries, termination, and permissions" ([SmartScope](https://smartscope.blog/en/blog/graph-engineering-loop-engineering-logic-review/)) ([[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]).
-- Origin of the term: on 2026-07-18 Peter Steinberger posted "Are we still talking loops or did we shift to graphs yet?"; about 4.5 hours later [[Hamel Husain]] published an X Article titled "Loop Engineering Is Dead. Enter Graph Engineering." Louis-François Bouchard says it was "mostly a meme about coining terms" that quickly became a "discipline" ([[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]).
+- Origin of the term: on 2026-07-18 [[Peter Steinberger]] posted "Are we still talking loops or did we shift to graphs yet?"; about 4.5 hours later [[Hamel Husain]] published an X Article titled "Loop Engineering Is Dead. Enter Graph Engineering." Louis-François Bouchard says it was "mostly a meme about coining terms" that quickly became a "discipline" ([[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]).
 - A 35-author survey (Feng et al., August 2026, [arXiv 2608.21156](https://arxiv.org/abs/2608.21156)) puts graph engineering at the end of a sequence: prompt, context, harness, loop, then graph engineering, defined as building "explicit, dynamic, evolving graph structures representing tasks, agents, and system states" ([[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]).
 - Scope boundary with orchestration: the survey and hype pieces often use "graph engineering" to mean multi-agent coordination; vendor docs use "workflow" or "graph" for step order and "orchestration" for the agent team. The deck follows the vendor split ([[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]).
 

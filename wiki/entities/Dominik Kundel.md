@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-08-10-how-codex-works-dominik-kundel-openai]]", "[[raw/software-factories/ai-engineer/2026-10-09-building-on-the-codex-harness-dominik-kundel-openai]]"]
-related: ["[[2026-08-10 How Codex Works]]", "[[OpenAI]]", "[[Codex]]", "[[Responses API]]", "[[Harness Engineering]]", "[[Agent Permissions]]", "[[Claude Code]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-08-10-how-codex-works-dominik-kundel-openai]]", "[[raw/software-factories/ai-engineer/2026-10-09-building-on-the-codex-harness-dominik-kundel-openai]]", "[[raw/software-factories/ai-engineer/2026-10-06-cooking-with-codex-charlie-guo-gabriel-chua-openai]]"]
+related: ["[[2026-08-10 How Codex Works]]", "[[OpenAI]]", "[[Codex]]", "[[Responses API]]", "[[Harness Engineering]]", "[[Agent Permissions]]", "[[Claude Code]]", "[[Jason Liu]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Romain Huet]]", "[[2026-10-06 Cooking with Codex]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, agent-harness, openai]
@@ -24,3 +24,4 @@ Dominik Kundel works on [[Codex]] at [[OpenAI]] (developer experience, per the d
 ## Relationships
 
 - A second talk, "Building on the Codex Harness" (posted 9 October 2026), is captured at [[raw/software-factories/ai-engineer/2026-10-09-building-on-the-codex-harness-dominik-kundel-openai]] but not yet ingested. Its description names him as working in OpenAI's Codex developer experience team and covers the app server in depth (JSON-RPC, more than 120 client messages, developer instructions, deferred dynamic tools, the Doom demo). Inference: it is probably the app-server talk he mentions giving the day before "How Codex Works".
+- Inference: the "Dom" named in [[Charlie Guo]] and [[Gabriel Chua]]'s June 2026 workshop (asked to review PRs, giving sessions on building on and behind the Codex harness) is Kundel; their app-server slide is the same diagram as his ([[2026-10-06 Cooking with Codex]]).

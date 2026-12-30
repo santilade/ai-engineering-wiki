@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-10-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-06-00.jpg]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]"]
-related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Harness Engineering]]", "[[Bitter Lesson]]", "[[Philipp Schmid]]", "[[Grok Bot]]", "[[Stanislav Zmiev]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Evaluation Engineering]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Software Factory]]", "[[Deterministic Agent Guardrails]]", "[[2026-07-06 Field Guide to Fable]]", "[[Capability Overhang]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-10-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-06-00.jpg]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-12-07-i-deleted-90-of-my-harness-and-it-got-better-philipp-schmid]]"]
+related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Harness Engineering]]", "[[Bitter Lesson]]", "[[Philipp Schmid]]", "[[Grok Bot]]", "[[Stanislav Zmiev]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Evaluation Engineering]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Software Factory]]", "[[Deterministic Agent Guardrails]]", "[[2026-07-06 Field Guide to Fable]]", "[[Capability Overhang]]", "[[2026-12-07 I Deleted 90 Percent of My Harness]]", "[[Continual Learning]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-harness, bitter-lesson]
@@ -28,6 +28,7 @@ aliases: [Harness Data Flywheel, The Model Eats the Harness]
 
 - Cursor removed its small apply-edit model and its coding instructions once frontier models could do the work; Grok Bot adds new prompting and guardrails for tasks models "have not nailed yet" ([[2026-10-19 Is the Agent Harness Dead]]).
 - Grok Bot logs every firing of its shims (deterministic patches for model behaviour); a bot opens a PR to remove a shim once it stops firing, which is the "harness deletes the scaffolding" step automated ([[2026-10-19 Is the Agent Harness Dead]]). See [[Deterministic Agent Guardrails]].
+- [[Philipp Schmid]] (Google DeepMind) describes the lab side: in post-training the model gets a task, tools, a sandbox and a verifier, and "no one tells the model which tool to pick. What reaches the reward gets reinforced". Two paths to the same reward (10 turns of file tools or 2 turns of bash) both pass, but the bash path uses about a tenth of the tokens ([[2026-12-07 I Deleted 90 Percent of My Harness]]).
 
 ## Related Ideas
 

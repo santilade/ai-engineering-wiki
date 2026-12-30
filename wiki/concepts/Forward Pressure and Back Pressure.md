@@ -4,8 +4,8 @@ created: 2026-12-06
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]"]
-related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[Dex Horthy]]", "[[12-Factor Factories]]", "[[Feedback Loops]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Formal Verification]]", "[[Loop Engineering]]", "[[Software Factory]]", "[[Issue Triage]]", "[[Geoffrey Huntley]]", "[[AI Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-09-26 Fixing the PR Bottleneck]]"]
+sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]"]
+related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[Dex Horthy]]", "[[12-Factor Factories]]", "[[Feedback Loops]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Formal Verification]]", "[[Loop Engineering]]", "[[Software Factory]]", "[[Issue Triage]]", "[[Geoffrey Huntley]]", "[[AI Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-09-26 Fixing the PR Bottleneck]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Agentic Control Loops]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, agent-verification, agent-loop]
@@ -43,3 +43,4 @@ Forward pressure is what makes work start in a software factory with no person t
 - [[Loop Engineering]]: the "loops" frame that this one refines.
 - [[Issue Triage]]: Inference: triage is where forward pressure enters a factory.
 - [[12-Factor Factories]]: this is practice 1.
+- [[Agentic Control Loops]]: [[Kyle Mistele]], Horthy's HumanLayer co-founder, frames the same machinery as control loops (July 2026) ([[2026-07-25 Loop Engineering from First Principles]]). Inference: his schedule is forward pressure; his sensor, CI gate and one-open-PR rule are back pressure.
