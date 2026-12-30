@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/horthy-why-software-factories-fail]]", "[[raw/software-factories/web/aie-why-software-factories-fail-talk]]", "[[raw/software-factories/web/dmmulroy-anti-slop-readme]]"]
-related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[Factory AI]]", "[[SlopCodeBench]]", "[[Anti-Slop Manifesto]]", "[[Forward Pressure and Back Pressure]]", "[[Software Factory]]", "[[AI Slop]]", "[[Spec-Driven Development]]", "[[One-Way and Two-Way Doors]]", "[[Agent Verification]]", "[[Deterministic Agent Guardrails]]", "[[Self-Improvement Loop]]", "[[Retrospective Loop]]", "[[Decision Log]]", "[[Prototyping]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-08-12 show-me Skill Post]]", "[[2026-12-06 anti-slop Oxlint Rules README]]", "[[Tracer Bullets]]"]
+related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[Factory AI]]", "[[SlopCodeBench]]", "[[Anti-Slop Manifesto]]", "[[Forward Pressure and Back Pressure]]", "[[Software Factory]]", "[[AI Slop]]", "[[Spec-Driven Development]]", "[[One-Way and Two-Way Doors]]", "[[Agent Verification]]", "[[Deterministic Agent Guardrails]]", "[[Self-Improvement Loop]]", "[[Retrospective Loop]]", "[[Decision Log]]", "[[Prototyping]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-08-12 show-me Skill Post]]", "[[2026-12-06 anti-slop Oxlint Rules README]]", "[[Tracer Bullets]]", "[[Notion]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, ai-slop]

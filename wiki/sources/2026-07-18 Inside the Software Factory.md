@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/factory-inside-the-software-factory]]"]
-related: ["[[Factory AI]]", "[[Software Factory]]", "[[Agent Verification]]", "[[Encode Lessons in Structure]]", "[[Feedback Loops]]", "[[Factory Metrics]]", "[[Agent Sandboxing]]", "[[Human-in-the-Loop]]", "[[Decision Log]]", "[[Multi-Agent Systems]]", "[[2026-06-15 Factory 2.0]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]"]
+related: ["[[Factory AI]]", "[[Software Factory]]", "[[Agent Verification]]", "[[Encode Lessons in Structure]]", "[[Feedback Loops]]", "[[Factory Metrics]]", "[[Agent Sandboxing]]", "[[Human-in-the-Loop]]", "[[Decision Log]]", "[[Multi-Agent Systems]]", "[[2026-06-15 Factory 2.0]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[Factory Missions]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-verification, deployment, vendor-article, history]

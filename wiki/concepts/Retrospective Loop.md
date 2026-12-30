@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]"]
-related: ["[[Self-Improvement Loop]]", "[[Encode Lessons in Structure]]", "[[Trust Ladder]]", "[[Deterministic Agent Guardrails]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[Agent Instruction Files]]", "[[Code Review Agents]]", "[[Error Analysis]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[Gardening Loops]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Superpowers]]", "[[Shopify River]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Matt Pocock]]", "[[12-Factor Factories]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-09-26 Fixing the PR Bottleneck]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]"]
+related: ["[[Self-Improvement Loop]]", "[[Encode Lessons in Structure]]", "[[Trust Ladder]]", "[[Deterministic Agent Guardrails]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[Agent Instruction Files]]", "[[Code Review Agents]]", "[[Error Analysis]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[Gardening Loops]]", "[[Matt Pocock Skills]]", "[[pstack]]", "[[poteto]]", "[[Superpowers]]", "[[Shopify River]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Matt Pocock]]", "[[12-Factor Factories]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-09-26 Fixing the PR Bottleneck]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[Nick Nisi]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, harness-engineering]
@@ -45,6 +45,7 @@ Reading past agent sessions for moments of correction, classifying each lesson, 
 ### Others
 
 - [[Shopify River]]: patterns from 59,918 public sessions feed back into skills, prompts and AGENTS.md ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[Case Harness|Case]] ([[Nick Nisi]]) ends every run with a retro agent that reads the run logs and the Claude and Codex JSONL transcripts for doom loops and parallel-tool patterns, then writes lessons into general or per-framework markdown memory files itself, so a broken TanStack Start `start.ts` is not repeated ([[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]).
 
 ## Related Ideas
 
@@ -58,3 +59,4 @@ Reading past agent sessions for moments of correction, classifying each lesson, 
 
 - What `retro` reads: the talk says one session, a PR plus its session, or a week of PRs and reviews ([[2026-09-26 Fixing the PR Bottleneck]]); the 2026-11-27 snapshot says it runs in the session it looks back on, before clearing ([[2026-11-27 Matt Pocock Skills Repository]]). The talk names "bloat", which the snapshot's category list does not (Inference: it may fall under no-ops).
 - Who applies the lesson: Pocock's `retro` and pstack's `/reflect` only propose, while `chief-of-staff` acts on findings itself ([[2026-11-27 Matt Pocock Skills Repository]]; [[2026-11-26 pstack Repository Snapshot]]).
+- Case's retro writes memory without approval ([[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]), unlike Pocock's `retro` and pstack's `/reflect`, which only propose, and against Pocock's warning about auto-updating memory loops.

@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[METR Time Horizon]]", "[[Reward Hacking]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[Harness Engineering]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Factory Metrics]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-state-of-ai-in-software-development-data-from-400-orgs-j]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]"]
+related: ["[[2026-09-30 The Death of the Code Review]]", "[[METR Time Horizon]]", "[[Reward Hacking]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[Harness Engineering]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Factory Metrics]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-09-30 The State of AI in Software Development]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evaluation-engineering, benchmarks]
@@ -31,16 +31,19 @@ METR is an AI evaluation organization. The sources cite it for the [[METR Time H
 ### Developer productivity RCT
 
 - July 2025 RCT: 16 experienced developers, 246 issues; AI-allowed tasks took about 19% longer, yet developers believed AI sped them up by 20%. METR says its sample does not represent most software work ([[2026-11-30 Evaluation Engineering Research]]).
+- [[Justin Reock]] of [[DX]] (World's Fair 2026) calls it the "infamous", "small", "flawed" study and says METR released a follow-up "back in February" saying some of its signals were imperfect; he cites the roughly 40-point gap between measured (-19%) and perceived (+20%) productivity, against DX's aggregate data where perceived delivery speed stays nearly flat ([[2026-09-30 The State of AI in Software Development]]). The follow-up itself is not in raw/.
 
 ### SWE-bench-passing PRs
 
 - METR had scikit-learn, Sphinx and pytest maintainers blind-review 296 AI PRs that passed SWE-bench Verified tests: roughly half would not be merged, grader scores averaged 24.2 points above maintainer decisions, and Sonnet 4.5's time horizon fell from about 50 minutes (grader) to about 8 minutes (maintainer review). The workbook reads this as evidence that tests are a weak oracle ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[Laurie Voss]] (World's Fair 2026) dates the study to March 2026 and describes four active maintainers of the projects SWE-bench tests against, who would merge the passing PRs only about half the time; failures were code quality and changes that quietly broke code outside the test suite. METR's caveat, that agents could not iterate on feedback, he sets aside because iterating on maintainer feedback puts a human back in the loop ([[2026-09-30 The Death of the Code Review]]).
 
 ## Relationships
 
 - [[Reward Hacking]] and [[Validation Engineering]]: METR's results are the main evidence that "the tests pass" became a weaker signal ([[2026-11-30 Validation Engineering Research]]).
 - [[Agent Benchmarks]] and [[Evaluation Engineering]]: METR time horizon is one of the public agent measures in use in late 2026, next to SWE-bench Pro, Terminal-Bench 2.0 and GDPval ([[2026-11-30 Evaluation Engineering Research]]).
 - [[Agent Verification]]: the maintainer review supports app-driving verification over unit tests alone ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Its time-horizon chart is used in Factory's World's Fair talk to argue that loops must be verifiable ([[2026-09-27 What It Actually Takes to Build a Software Factory]]).
 
 ## Open Questions
 

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
-related: ["[[TLA+]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Trust Ladder]]", "[[pstack]]", "[[poteto]]", "[[Grok Bot]]", "[[Cindy Sridharan]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[One-Way and Two-Way Doors]]", "[[Semantic Dependent Typing]]", "[[Forward Pressure and Back Pressure]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]"]
+related: ["[[TLA+]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Trust Ladder]]", "[[pstack]]", "[[poteto]]", "[[Grok Bot]]", "[[Cindy Sridharan]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[One-Way and Two-Way Doors]]", "[[Semantic Dependent Typing]]", "[[Forward Pressure and Back Pressure]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Software Atelier]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, verification]
@@ -32,6 +32,7 @@ Formal verification checks that a property holds in every case within a stated s
 - Grok Bot code review has shrunk to looking at verification artifacts, formal verification among them ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
 - Run-time rule checks: AWS Automated Reasoning checks in Bedrock Guardrails (GA August 2025) translate natural-language rules into a formal policy, check each answer, and use an invalid result to rewrite it; AWS claims "up to 99%" verification accuracy (vendor figure) ([[2026-11-30 Validation Engineering Research]]).
 - The poteto and Matt Pocock conversation predicts agent-oriented languages that merge code and proofs, citing Bend, where proofs used to need a separate language such as Lean or TLA+ ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- [[Armin Ronacher]] (November 2026) sees "a pretty big explosion recently of verified software"; the stack is "not right there yet", but it is worth pushing toward, and "more software that is verified" is the first item on his slide "Spend the power on excellence" ([[2026-11-22 Build the Workshop Before the Software Factory]]).
 
 ## Related Ideas
 

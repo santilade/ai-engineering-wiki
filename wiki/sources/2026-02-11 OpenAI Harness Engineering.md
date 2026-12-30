@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/openai-harness-engineering]]"]
-related: ["[[OpenAI]]", "[[Codex]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[Progressive Disclosure]]", "[[Encode Lessons in Structure]]", "[[Gardening Loops]]", "[[Deterministic Agent Guardrails]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[AI Slop]]", "[[Context Engineering]]", "[[Context Rot]]", "[[Long-Running Agents]]", "[[Feedback Loops]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-12-06 Why Software Factories Fail]]"]
+related: ["[[2026-09-30 The Death of the Code Review]]", "[[OpenAI]]", "[[Codex]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[Progressive Disclosure]]", "[[Encode Lessons in Structure]]", "[[Gardening Loops]]", "[[Deterministic Agent Guardrails]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[AI Slop]]", "[[Context Engineering]]", "[[Context Rot]]", "[[Long-Running Agents]]", "[[Feedback Loops]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, codex, agent-legibility]
@@ -59,3 +59,4 @@ OpenAI engineering post (Ryan Lopopolo, 2026-02-11) on a five-month experiment w
 ## Open Questions
 
 - How architectural coherence evolves over years, where human judgment adds most leverage, and how the system changes as models improve ([[raw/software-factories/web/openai-harness-engineering]]).
+- Cited by [[Nick Nisi]] (April 2026) as the model for his harness [[Case Harness|Case]]; he recalls Lopopolo saying the team "would never work on the code itself", only the harness ([[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]).

@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]"]
-related: ["[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Anthropic]]", "[[LangChain]]", "[[OpenAI]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Agent Conflict Resolution]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[Agent Benchmarks]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]"]
+related: ["[[2026-09-30 The Death of the Code Review]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Anthropic]]", "[[LangChain]]", "[[OpenAI]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Agent Conflict Resolution]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[Agent Benchmarks]]"]
 supersedes: []
 superseded_by: ["[[2026-11-30 Orchestration Engineering Research#What changed in 2025-2026]]"]
 tags: [software-factories, ai-labs, coding-agents, multi-agent]
@@ -37,6 +37,7 @@ Cognition is the AI company that makes the autonomous coding agent Devin ([[2026
 ### Mergeability benchmark and SWE-2
 
 - Per [[Laurie Voss]] (October 2026), Cognition built a benchmark that asks not whether a PR passes the tests but whether the repo's maintainer would merge it; the pass rate falls to 54% from about 80% on tests. Cognition "defined 'mergeable', then shipped SWE-2, a model trained to score on it" (slide) ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). See [[Agent Benchmarks]].
+- Voss's earlier talk (July 2026) names it FrontierCode, launched June 2026: more than 20 maintainers, 150 tasks from their own repositories (each over 40 hours of expert work), graded on behavioural correctness, regression safety, scope discipline, test quality and maintainability. Fable 5: 88% on SWE-bench Pro, 29% on FrontierCode's hardest slice; GPT-5.5 under 6% ([[2026-09-30 The Death of the Code Review]]). Horthy's essay also lists Frontier Code among newer benchmarks ([[2026-12-06 Why Software Factories Fail]]).
 
 ## Relationships
 
@@ -46,3 +47,4 @@ Cognition is the AI company that makes the autonomous coding agent Devin ([[2026
 ## Open Questions
 
 - Its own position changed between 2025 ("only results in fragile systems") and 2026 (works when writes stay single-threaded) ([[2025-06-12 Don't Build Multi-Agents]]; [[2026-11-30 Orchestration Engineering Research]]). The 2025 post already expected the principles to change as cross-agent context passing improves ([[2025-06-12 Don't Build Multi-Agents]]).
+- FrontierCode figures differ between Voss's talks: 88% vs 29% (hardest slice) in July ([[2026-09-30 The Death of the Code Review]]), 80% vs 54% in October ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).

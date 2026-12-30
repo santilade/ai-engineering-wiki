@@ -1,0 +1,33 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-12-04.jpg]]"]
+related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Michael Patterson]]", "[[Coder]]", "[[Lethal Trifecta]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, agent-security, enterprise-adoption]
+aliases: [Shadow AI Usage, Unauthorized AI]
+---
+
+Shadow AI is unauthorized, decentralized use of AI tools at work: developers whose company has not approved agents put personal subscriptions on their laptops anyway, so the enterprise neither sees nor controls what the agents do ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
+
+## Explanation
+
+- Named by analogy with shadow IT (bringing your own VMs or technology to get work done). People do it "because they do get tangible benefits from using AI" ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
+- Why it is dangerous: once an agent runs on a laptop under a personal subscription, "the enterprise doesn't know what's happening", and agents can do a lot of damage fast; a laptop agent also has all three legs of the [[Lethal Trifecta]] ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
+- [[Michael Patterson]] ([[Coder]]) heard a newer term, "ninja AI" [?], for shadow AI at scale: many agents across an organization doing many things nobody knows about until much is broken ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
+- His remedy is to remove the reasons for it: agents "cannot get in the door without" CISO and security-architect approval, platform and DevOps buy-in, and real developer use cases; without those, "AI will still get used by developers - they will just resort to shadow AI" (slide). Sanctioned, isolated environments then give the company visibility ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]). See [[Agent Sandboxing]].
+
+![[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-12-04.jpg]]
+
+## Related Ideas
+
+- [[Lethal Trifecta]]: the risk shadow AI puts on unmanaged laptops ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
+- [[Agent Permissions]]: scoped credentials and observability are what sanctioned setups add ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
+
+## Open Questions
+
+- "ninja AI" may be misheard; no slide shows the term ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).

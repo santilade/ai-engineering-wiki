@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/factory-using-linters-to-direct-agents]]", "[[raw/software-factories/web/factory-eslint-plugin-readme]]"]
-related: ["[[Factory AI]]", "[[Deterministic Agent Guardrails]]", "[[Agent Instruction Files]]", "[[Encode Lessons in Structure]]", "[[Feedback Loops]]", "[[Definition of Done]]", "[[Architecture Decision Records]]", "[[Forward Pressure and Back Pressure]]", "[[Ratchet]]", "[[AI Slop]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-12-06 anti-slop Oxlint Rules README]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[Anti-Slop Manifesto]]"]
+related: ["[[Factory AI]]", "[[Deterministic Agent Guardrails]]", "[[Agent Instruction Files]]", "[[Encode Lessons in Structure]]", "[[Feedback Loops]]", "[[Definition of Done]]", "[[Architecture Decision Records]]", "[[Forward Pressure and Back Pressure]]", "[[Ratchet]]", "[[AI Slop]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-12-06 anti-slop Oxlint Rules README]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[Anti-Slop Manifesto]]", "[[Agent Readiness]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, linters, guardrails, agent-instructions, code-quality, typescript]

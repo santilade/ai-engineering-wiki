@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[Software Factory]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Trust Ladder]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Gardening Loops]]", "[[poteto]]", "[[Matt Pocock]]", "[[pstack]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Don't Automate a Bad Loop]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]"]
+related: ["[[Software Factory]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Trust Ladder]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Gardening Loops]]", "[[poteto]]", "[[Matt Pocock]]", "[[pstack]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Don't Automate a Bad Loop]]", "[[Software Atelier]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents]
@@ -42,6 +42,7 @@ aliases: [Michelin Kitchen Metaphor]
 - [[Software Factory]] and [[Dark Factory]] are the metaphors it argues against; the workbook says all three answer one question: who is responsible for what leaves the system. Pocock's factory definition is closer to the kitchen than to the dark factory ([[2026-10-13 Modern AI Engineering Workbook]]).
 - [[Progressive Autonomy]] is the career path through the kitchen (home cook to restaurant chain); [[Trust Ladder]] orders where to fix the kitchen.
 - [[Sampled Review]] is "tasting"; [[Orchestration Engineering]] covers the sous chef and executive chef roles; [[Inner Loop and Outer Loop]] covers the orders arriving at the pass.
+- [[Software Atelier]]: [[Armin Ronacher]]'s workshop metaphor (November 2026) makes a similar case against volume without craft, from one engineer's point of view: learn the workshop before building the factory ([[2026-11-22 Build the Workshop Before the Software Factory]]).
 
 ## Open Questions
 

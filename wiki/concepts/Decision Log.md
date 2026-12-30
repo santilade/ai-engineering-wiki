@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-18-00.jpg]]"]
-related: ["[[Architecture Decision Records]]", "[[pstack]]", "[[poteto]]", "[[Progressive Autonomy]]", "[[Code Review Agents]]", "[[Harness Engineering]]", "[[Context Graphs]]", "[[Agent Verification]]", "[[Matt Pocock Skills]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[12-Factor Factories]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Concurrent Delivery]]", "[[Patrick Debois]]"]
+sources: ["[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/web/openai-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-18-00.jpg]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]"]
+related: ["[[Architecture Decision Records]]", "[[pstack]]", "[[poteto]]", "[[Progressive Autonomy]]", "[[Code Review Agents]]", "[[Harness Engineering]]", "[[Context Graphs]]", "[[Agent Verification]]", "[[Matt Pocock Skills]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-02-11 OpenAI Harness Engineering]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[12-Factor Factories]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Concurrent Delivery]]", "[[Patrick Debois]]", "[[2026-07-06 Field Guide to Fable]]", "[[Finding Your Unknowns]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, auditability, coding-agents]
@@ -37,6 +37,7 @@ An append-only log of the decisions an agent makes during a run, each with its r
 
 - pstack's Hillclimb playbook logs one row per attempt in `decision.tsv`, with hypothesis, before, after, delta, tests and verdict ([[2026-11-26 pstack Repository Snapshot]]).
 - OpenAI's Codex team checks in execution plans with progress and decision logs as part of repository knowledge ([[2026-02-11 OpenAI Harness Engineering]]).
+- Implementation notes ([[Thariq Shihipar]], July 2026): "Keep an implementation-notes.md file. If you hit an edge case that forces you to deviate from the plan, pick the conservative option, log it under 'Deviations,' and keep going." The log shows where and why a run left the plan ([[2026-07-06 Field Guide to Fable]]). See [[Finding Your Unknowns]].
 
 ## Related Ideas
 

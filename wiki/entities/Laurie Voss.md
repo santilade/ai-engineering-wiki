@@ -2,31 +2,45 @@
 type: entity
 created: 2026-12-30
 updated: 2026-12-30
-confidence: medium
+confidence: high
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]"]
-related: ["[[Arize AI]]", "[[Product Engineer]]", "[[Theory of Constraints]]", "[[Code Review Agents]]", "[[Factory Metrics]]", "[[Evaluation Engineering]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Spec-Driven Development]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]"]
+related: ["[[Arize AI]]", "[[Product Engineer]]", "[[Theory of Constraints]]", "[[Code Review Agents]]", "[[Factory Metrics]]", "[[Evaluation Engineering]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Spec-Driven Development]]", "[[2026-09-30 The Death of the Code Review]]", "[[Agent Benchmarks]]", "[[Prompt Injection]]", "[[Sampled Review]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]
 aliases: [Laurie]
 ---
 
-Laurie Voss is head of developer relations at [[Arize AI]] and, "in a former life", co-founder of npm, Inc. In an AI Engineer New York talk (October 2026) he argues that agents made code nearly free, so the bottleneck keeps moving until it stops at finding out what people need and defining what "good" means: the job of the [[Product Engineer]] ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+Laurie Voss is head of developer relations at [[Arize AI]] and, "in a former life", co-founder of npm, Inc. He gave two AI Engineer talks on the review bottleneck. At the World's Fair (July 2026, posted September) he surveyed what the industry does about review and concluded that code review is being rebuilt as an engineered system, not killed ([[2026-09-30 The Death of the Code Review]]). At AI Engineer New York (October 2026) he argued that the bottleneck keeps moving until it stops at finding out what people need and defining what "good" means: the job of the [[Product Engineer]] ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
 
 ## Details
+
+### The two talks
+
+- "The Death of the Code Review" (World's Fair 2026): evidence talk. It covers the review bottleneck (+741% code, +30% shipped; the Cisco review limits), tests-pass vs mergeable (METR, FrontierCode), automated reviewers in production (GitHub Copilot, Cursor, CodeRabbit, Greptile, Graphite), the no-human-in-the-loop experiments (Carlini's C compiler, Bun's Zig-to-Rust port, OpenAI), prompt injection against reviewers, and production as the last reviewer ([[2026-09-30 The Death of the Code Review]]).
+- "The Rise of the Product Engineer" (New York, October 2026) reuses the opening numbers and the Dex Horthy quote, refers back to the earlier talk for the review argument, and moves on to careers and what is left for humans ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). Some figures differ between the talks (see Open Questions).
 
 ### Positions
 
 - The bottleneck moved from writing code to code review and will keep moving (operations, then security) until it reaches something agents can't do; that is what is left for humans. He gives review about 12 months of real progress and operations, scaling and security 5 to 10 years ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). See [[Theory of Constraints]].
-- AI reviewers are worth running but not reliable alone: four reviewers on the same PRs flagged no line in common, so "you're never going to run just one of them" ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). See [[Code Review Agents]].
-- What agents lack is "the sense of what good means", which lives in the heads of maintainers and customers and doesn't transfer between products; once someone writes it down, models can train on it and the bottleneck moves again ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- "Review harder" fails: reviewers burn out, and the Cisco study's limits make a 10,000-line agent PR three to four working days of real review ([[2026-09-30 The Death of the Code Review]]).
+- Passing tests is not mergeable: maintainers would merge about half of SWE-bench-passing PRs, and Fable 5 scores 88% on SWE-bench Pro vs 29% on FrontierCode's hardest slice ([[2026-09-30 The Death of the Code Review]]). See [[Agent Benchmarks]].
+- AI reviewers are worth running but not reliable alone: four reviewers on the same PRs flagged no line in common, so "you're never going to run just one of them" ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). False positives "kill a reviewer", hence multi-pass review and default suspicion; all vendors optimise for human acceptance, so "humans still need to review the reviews" ([[2026-09-30 The Death of the Code Review]]). See [[Code Review Agents]].
+- Taking the human out moves review rather than deleting it: Carlini's compiler still had "a human on the loop" (the test harness), Bun's port passed its tests with 13,044 unchecked `unsafe` blocks, and OpenAI rebuilt review "as a system, and that system is built by humans" ([[2026-09-30 The Death of the Code Review]]). See [[Human-in-the-Loop]].
+- What agents lack is "the sense of what good means", which lives in the heads of maintainers and customers and doesn't transfer between products; once someone writes it down, models can train on it and the bottleneck moves again ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). The earlier talk puts it as "Whoever writes the definition of good writes next year's models" ([[2026-09-30 The Death of the Code Review]]).
+- Automated reviewers are easier to fool than humans (88% vs 35% in a March 2026 study) ([[2026-09-30 The Death of the Code Review]]). See [[Prompt Injection]].
 - Software development and programming "have become divorced in 2026"; within 10 years the profession will be bigger, pay about as well and be "mostly shaped like product engineering", after "ten ugly years" ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
 - The junior ladder is gone ("Code review was the apprenticeship, and we just automated it"); leaders must grow product engineers on purpose: juniors with customers on day one, writing specs and evals ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]). See [[Product Engineer]].
-- What to do now: review only high blast radius code, delegate what is cheap to verify, put your best people's judgment into specs, rubrics and evals, and measure what ships, not what is written; "the last reviewer is production" ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
-- He gave an earlier AI Engineer talk, "The Death of the Code Review", on why human review can't keep up ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- What to do now: in July, "stop reviewing PRs" and build a review harness that codifies your definition of good, company context and domain knowledge ([[2026-09-30 The Death of the Code Review]]); in October, review only high blast radius code, delegate what is cheap to verify, put your best people's judgment into specs, rubrics and evals, and measure what ships, not what is written. Both talks end on "the last reviewer is production" ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]) ([[2026-09-30 The Death of the Code Review]]).
 
 ## Relationships
 
-- Works at [[Arize AI]], which presented the talk.
-- Quotes [[Dex Horthy]] ("I was wrong. Please, please read the code.") as evidence that taking humans out of review backfires ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- Works at [[Arize AI]], which presented both talks.
+- Quotes [[Dex Horthy]] ("I was wrong. Please, please read the code.") as evidence that taking humans out of review backfires ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]) ([[2026-09-30 The Death of the Code Review]]).
+
+## Open Questions
+
+- The maintainer-merge numbers differ: 88% vs 29% (FrontierCode hardest slice) in July; 80% vs 54% (spoken "from 87%") in October ([[2026-09-30 The Death of the Code Review]]) ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- Cisco study: three to four working days for a 10,000-line PR in July, "about a week" in October ([[2026-09-30 The Death of the Code Review]]) ([[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
+- "Stop reviewing PRs" (July) vs "review only high blast radius code" (October). Inference: the later talk narrows the earlier advice rather than reversing it; the July talk already keeps human checkpoints where the blast radius is large ([[2026-09-30 The Death of the Code Review]]).

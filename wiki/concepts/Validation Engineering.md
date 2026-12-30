@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/web/hamel-ai-evals-faq]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]"]
-related: ["[[AI Engineering Disciplines]]", "[[Evaluation Engineering]]", "[[Agent Verification]]", "[[Structured Outputs]]", "[[LLM-as-Judge]]", "[[Code Review Agents]]", "[[Reward Hacking]]", "[[Formal Verification]]", "[[Deterministic Agent Guardrails]]", "[[Human-in-the-Loop]]", "[[Loop Engineering]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[Orchestration Engineering]]", "[[Ontology Engineering]]", "[[OpenAI Agents SDK]]", "[[Spotify Honk]]", "[[Claude Code]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[METR]]", "[[OpenAI]]", "[[Hamel Husain]]", "[[Cindy Sridharan]]", "[[Anthropic]]", "[[Semantic Layer]]", "[[Graph Engineering]]", "[[Guides and Sensors]]", "[[Feedback Loops]]", "[[Shreya Shankar]]"]
+sources: ["[[raw/software-factories/web/hamel-ai-evals-faq]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-05-06-the-multi-agent-architecture-that-actually-ships-luke-alvoei]]"]
+related: ["[[AI Engineering Disciplines]]", "[[Evaluation Engineering]]", "[[Agent Verification]]", "[[Structured Outputs]]", "[[LLM-as-Judge]]", "[[Code Review Agents]]", "[[Reward Hacking]]", "[[Formal Verification]]", "[[Deterministic Agent Guardrails]]", "[[Human-in-the-Loop]]", "[[Loop Engineering]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[Orchestration Engineering]]", "[[Ontology Engineering]]", "[[OpenAI Agents SDK]]", "[[Spotify Honk]]", "[[Claude Code]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Validation Engineering Research]]", "[[METR]]", "[[OpenAI]]", "[[Hamel Husain]]", "[[Cindy Sridharan]]", "[[Anthropic]]", "[[Semantic Layer]]", "[[Graph Engineering]]", "[[Guides and Sensors]]", "[[Feedback Loops]]", "[[Shreya Shankar]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[Factory Missions]]", "[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering-disciplines, validation, guardrails]
@@ -67,6 +67,8 @@ Validation engineering is discipline 07 of the [[AI Engineering Disciplines]]: a
 
 - The deck's invoice extraction `{ "vendor": "Acme", "total": 1250, "due": "2026-13-40" }`: schema check passes; rule check (invalid due date) fails; cross-check (total equals sum of line items); judge model ("Is this a real invoice?"); on failure retry with the error in the prompt, then send to a person ([[2026-11-03 AI Engineering Disciplines Deck]]).
 - Spotify Honk's judge got the diff and the original prompt and looked for over-ambitious changes; it vetoed about 25% of sessions and agents course-corrected about half the time (December 2025) ([[2026-11-30 Validation Engineering Research]]).
+- Factory's validation contract and its two validators (white-box scrutiny, black-box user testing), "neither validator wrote the code it's judging" ([[Factory Missions]]; [[2026-09-27 What It Actually Takes to Build a Software Factory]]).
+- Factory's earlier description (May 2026) calls the validators "adversarial by design" because "neither validator has seen the code before", and adds structured handoffs (commands run with exit codes, work left undone, procedures followed) checked at milestone boundaries ([[2026-05-06 The Multi-Agent Architecture That Actually Ships]]).
 
 ## Related Ideas
 

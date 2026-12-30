@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]"]
-related: ["[[Graph Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Claude Code]]", "[[Loop Engineering]]", "[[Long-Running Agents]]", "[[Memory Engineering]]", "[[Human-in-the-Loop]]", "[[Model Context Protocol]]", "[[LangChain]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]"]
+related: ["[[Graph Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Claude Code]]", "[[Loop Engineering]]", "[[Long-Running Agents]]", "[[Memory Engineering]]", "[[Human-in-the-Loop]]", "[[Model Context Protocol]]", "[[LangChain]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, graph-engineering, agent-runtime]
@@ -28,6 +28,7 @@ Durable execution saves an agent run's state at each node or step, so a crash re
 - [[Microsoft Agent Framework]] 1.0 (2026-04-03) runs workflows in "supersteps" with a sync barrier and checkpoints at superstep boundaries ([[2026-11-30 Graph Engineering Research]]).
 - [[Claude Code]] dynamic workflows save progress, so a stopped job resumes ([[2026-11-30 Graph Engineering Research]]).
 - The [[Model Context Protocol]] Tasks feature (experimental in the 2025-11-25 spec, later an extension) supports long-running "call now, fetch later" tool calls ([[2026-11-30 Tool Engineering Research]]) ([[2026-11-30 Orchestration Engineering Research]]).
+- Earendil ([[Armin Ronacher]], November 2026) argues for durable agents, and durable agents that create durable workflows when they orchestrate themselves: start, stop, suspend and bring back. Two reasons: agents running "on thousands of issues overnight" must restart themselves, where a two-minute task could be babysat; and cost, since cheaper flex-priced inference may leave minutes with no token, so the agent and its sandbox should be suspended rather than kept running ([[2026-11-22 Build the Workshop Before the Software Factory]]).
 
 ## Related Ideas
 

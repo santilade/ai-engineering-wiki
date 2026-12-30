@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]"]
-related: ["[[Lethal Trifecta]]", "[[Prompt Injection]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[2026-11-30 Harness Engineering Research]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]"]
+related: ["[[Lethal Trifecta]]", "[[Prompt Injection]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-security, harness-engineering]
@@ -35,3 +35,4 @@ The Agents Rule of Two is Meta AI's rule (2025-10-31) that one agent session sho
 ## Open Questions
 
 - Is it enough? Willison calls it the best practical advice available (2025-11-02). Meta says it does not cover hallucination, excessive privilege or a user who blindly confirms a warning. Critics (Ken Huang) say it does not stop one compromised agent from affecting a connected system ([[2026-11-30 Harness Engineering Research]]).
+- Stricter view: [[Michael Patterson]] ([[Coder]], July 2026) says allowing two of the three trifecta legs "is not acceptable in the enterprise (but manageable in less secure contexts)", against the Rule of Two's allowance of any two per session ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]). His legs are the trifecta's (no "change state"), so the two rules are not directly comparable.

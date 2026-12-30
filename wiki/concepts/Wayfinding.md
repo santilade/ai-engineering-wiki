@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]"]
-related: ["[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[Grilling]]", "[[Spec-Driven Development]]", "[[Human-in-the-Loop]]", "[[Issue Triage]]", "[[Prototyping]]", "[[Tracer Bullets]]", "[[pstack]]", "[[Long-Running Agents]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[Spec Frameworks Compared]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]"]
+related: ["[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[Grilling]]", "[[Spec-Driven Development]]", "[[Human-in-the-Loop]]", "[[Issue Triage]]", "[[Prototyping]]", "[[Tracer Bullets]]", "[[pstack]]", "[[Long-Running Agents]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[Spec Frameworks Compared]]", "[[2026-07-06 Field Guide to Fable]]", "[[Finding Your Unknowns]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, planning, coding-agents]
@@ -37,6 +37,7 @@ Planning an effort too big for one session as a shared map of decision tickets o
 - [[Tracer Bullets]]: both size work to one session and track blockers with a frontier; tracer-bullet tickets build, wayfinder tickets decide ([[2026-11-27 Matt Pocock Skills Repository]]).
 - [[Issue Triage]]: both live on the issue tracker; triage handles incoming issues, wayfinding handles a self-started large effort ([[2026-11-27 Matt Pocock Skills Repository]]).
 - [[Long-Running Agents]]: agent-skills' comparison says the in-progress wayfinder moves Pocock's pack toward multi-session orchestration through issue trackers ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- [[Finding Your Unknowns]]: [[Thariq Shihipar]] frames planning as matching "the map and the territory", with unknowns as unspecified decision points found by blind spot passes, prototypes and interviews ([[2026-07-06 Field Guide to Fable]]). Inference: wayfinding is the multi-session, issue-tracker form of the same work.
 
 ## Open Questions
 

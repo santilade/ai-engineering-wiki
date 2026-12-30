@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-10-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-06-00.jpg]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]"]
-related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Harness Engineering]]", "[[Bitter Lesson]]", "[[Philipp Schmid]]", "[[Grok Bot]]", "[[Stanislav Zmiev]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Evaluation Engineering]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Software Factory]]", "[[Deterministic Agent Guardrails]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-10-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-06-00.jpg]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]"]
+related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Harness Engineering]]", "[[Bitter Lesson]]", "[[Philipp Schmid]]", "[[Grok Bot]]", "[[Stanislav Zmiev]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Evaluation Engineering]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Software Factory]]", "[[Deterministic Agent Guardrails]]", "[[2026-07-06 Field Guide to Fable]]", "[[Capability Overhang]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-harness, bitter-lesson]
@@ -35,6 +35,7 @@ aliases: [Harness Data Flywheel, The Model Eats the Harness]
 - [[Philipp Schmid]]'s "the harness is the dataset" (captured trajectories are the competitive edge) and "build to delete" make the same two points from the builder's side ([[2026-11-30 Harness Engineering Research]]). Inference: Katz's flywheel links them, since the trajectories are what lets the model absorb the harness.
 - Not the same as the "evaluation flywheel" OpenAI promotes, which cycles evals and fixes ([[2026-11-30 Evaluation Engineering Research]]). See [[Evaluation Engineering]].
 - [[Harness Engineering]]: the flywheel separates the harness parts that decay (coding steering) from those Katz says models cannot absorb (infrastructure, trust and security, efficiency) ([[2026-10-19 Is the Agent Harness Dead]]).
+- [[Capability Overhang]]: the reverse case, where the model is ahead of its harness and the work is to find what it can now reach ([[2026-07-06 Field Guide to Fable]]). Inference: Katz's flywheel and Shihipar's overhang describe the two directions of the same gap.
 
 ## Open Questions
 

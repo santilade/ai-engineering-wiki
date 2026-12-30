@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[METR]]", "[[Loop Engineering]]", "[[Long-Running Agents]]", "[[Harness Engineering]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Agent Verification]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]"]
+related: ["[[METR]]", "[[Loop Engineering]]", "[[Long-Running Agents]]", "[[Harness Engineering]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Agent Verification]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evaluation-engineering, loop-engineering, benchmarks]
@@ -24,6 +24,7 @@ The METR time horizon is the length of task, measured in human working time, tha
 ## Examples
 
 - In METR's blind maintainer review of SWE-bench-passing PRs, Sonnet 4.5's time horizon fell from about 50 minutes (by the test grader) to about 8 minutes (by maintainer review) ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[Tereza Tížková]] ([[Factory AI|Factory]], Sep 2026) calls the METR chart "the scary chart": task length doubles about every 7 months "but only at 50% reliability", so long runs are not yet reliable in production and need verifiable loops ([[2026-09-27 What It Actually Takes to Build a Software Factory]]).
 
 ## Related Ideas
 

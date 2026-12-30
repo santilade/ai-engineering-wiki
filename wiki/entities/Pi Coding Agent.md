@@ -1,0 +1,33 @@
+---
+type: entity
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-03-52.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]"]
+related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Harness Engineering]]", "[[Bash Is All You Need]]", "[[Code Mode]]", "[[Bitter Lesson]]", "[[Codex]]", "[[Claude Code]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[Nick Nisi]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, coding-agents, agent-harness]
+aliases: [Pi, Pi coding agent, Pi harness]
+---
+
+Pi is a coding agent (harness) built by Earendil, whose CTO is [[Armin Ronacher]]. It started from the position that "bash is everything that you have to run", and its core tools have not changed in a year ([[2026-11-22 Build the Workshop Before the Software Factory]]).
+
+## Details
+
+- Core harness unchanged from December 2025 to November 2026: "It still has the same tools today as it did in December last year." The tools named on Ronacher's chart are a read tool, an edit tool, a write tool and bash, with Codemode added during the Opus 5.5 period ([[2026-11-22 Build the Workshop Before the Software Factory]]).
+- Ronacher's sessions show the same harness used very differently by model: GPT models lean on the read and edit tools, Opus 5.5 mostly on bash (`sed`, `cat`, `grep`, `rg`) ([[2026-11-22 Build the Workshop Before the Software Factory]]). See [[Bash Is All You Need]].
+
+![[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-03-52.jpg]]
+
+- Plugins extend it; a Pi autoresearch plugin that drove an agent toward a goal such as performance became unnecessary with frontier models ([[2026-11-22 Build the Workshop Before the Software Factory]]).
+- Code mode (tool calls routed through JavaScript next to bash) is available in Pi ([[2026-11-22 Build the Workshop Before the Software Factory]]). See [[Code Mode]].
+- Pi was one of three harnesses (with Codex and Claude Code) in the UC Berkeley study shown by [[Jediah Katz]], where harness choice barely moved SWE-Bench-Lite scores ([[2026-10-19 Is the Agent Harness Dead]]).
+- [[Orca]] lists Pi among its preconfigured CLI agents ([[2026-11-30 Orca Repo]]).
+- [[Nick Nisi]] built [[Case Harness|Case]] on Pi, with a TypeScript state machine driving five agents, so step order is controlled outside "the Pi or Claude deciding" ([[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]).
+
+## Relationships
+
+- Built by Earendil; [[Armin Ronacher]] is CTO ([[2026-11-22 Build the Workshop Before the Software Factory]]).
+- Compared with [[Codex]] and [[Claude Code]] in the Berkeley harness study ([[2026-10-19 Is the Agent Harness Dead]]).

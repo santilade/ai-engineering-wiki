@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]"]
-related: ["[[Context Engineering]]", "[[Context Rot]]", "[[Context Compaction]]", "[[Prompt Engineering]]", "[[Manus]]", "[[Lethal Trifecta]]", "[[LangChain]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Retrieval-Augmented Generation]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]"]
+related: ["[[Context Engineering]]", "[[Context Rot]]", "[[Context Compaction]]", "[[Prompt Engineering]]", "[[Manus]]", "[[Lethal Trifecta]]", "[[LangChain]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Retrieval-Augmented Generation]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
@@ -35,6 +35,7 @@ Later additions:
 
 - Contradictory prompt rules, a form of clash, cost GPT-5 reasoning tokens and lower quality ([[2026-11-30 Prompt Engineering Research]]).
 - Tool confusion in numbers: DeepSeek-v3 tool selection nearly always failed above 100 tools, and Llama 3.1 8B failed with 46 tools but succeeded with 19 ([[2026-11-30 Context Engineering Research]]).
+- Factory's list of context bloat from tools: every MCP tool schema in every prompt, attention dilution, wrong tool picks between similar tools, and a window that "fills faster -> loss of evidence" through compaction; enterprises use hundreds of tools (Figma, Notion, Gmail, Drive, Slack) ([[2026-09-27 What It Actually Takes to Build a Software Factory]]).
 
 ## Related Ideas
 

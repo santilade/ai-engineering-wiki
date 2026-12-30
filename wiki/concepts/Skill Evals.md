@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
-related: ["[[Agent Skills]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Addy Osmani Agent Skills]]", "[[pstack]]", "[[Superpowers]]", "[[Claude Code]]", "[[Anti-Rationalization Tables]]", "[[Retrospective Loop]]", "[[Factory Benchmarks]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Code Review Agents]]", "[[Test-Driven Development]]", "[[Skill Libraries Compared]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Trust Ladder]]"]
+sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/assets/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n/00-09-48.jpg]]"]
+related: ["[[Agent Skills]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Addy Osmani Agent Skills]]", "[[pstack]]", "[[Superpowers]]", "[[Claude Code]]", "[[Anti-Rationalization Tables]]", "[[Retrospective Loop]]", "[[Factory Benchmarks]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Code Review Agents]]", "[[Test-Driven Development]]", "[[Skill Libraries Compared]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Trust Ladder]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Nick Nisi]]", "[[WorkOS]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, evaluation-engineering, skill-evals]
@@ -48,6 +48,9 @@ Skill evals test whether an [[Agent Skills|agent skill]] triggers on the right p
 - Findings in Addy Osmani's repo: invocation is stochastic; the model skips skills when it thinks it can do the job itself, especially with pasted code; describing what the skill adds did not help, but clauses such as "even when pasted inline" and "may look obvious/quick" did; longer clauses can hurt routing elsewhere; descriptions can shape replies without invocation; the router changes across CLI versions, so pin the model and record the CLI version ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
 - Measured gains (claude-opus-5-5): review 7/27 to 21/27 and 3/12 to 12/12; TDD 6/24 to 19/24, then 1/12 on CLI 2.1.312, then 6/6 with a new clause; simplify 0/9 to 8/9; debugging 0/3 to 9/9; adjacent must-not-fire cases stayed at 0 ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
 - Claude Code plugin evals compare with and without the plugin; each "fires" case has a "stays quiet" partner; a skill-fired grader is excluded from the score ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- [[Nick Nisi]] ([[WorkOS]]): with-and-without runs showed one docs-generated skill dropping a task from 97% to 77% correct; "I only knew about that because I was measuring it." He used a Claude evals skill that runs both arms and renders an HTML side-by-side report (probably skill-creator; not named). His slide rule: "A/B test it. Run with and without. If you can't show a delta, you might be adding noise." ([[2026-05-30 How I Deleted 95 Percent of My Agent Skills]])
+
+![[raw/assets/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n/00-09-48.jpg]]
 
 ## Related Ideas
 

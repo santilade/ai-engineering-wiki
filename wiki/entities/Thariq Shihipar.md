@@ -4,15 +4,15 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-11-12-rethinking-claude-code-best-practices-lydia-hallie-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]"]
-related: ["[[Anthropic]]", "[[Claude Agent SDK]]", "[[Claude Code]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Loop Engineering]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Agent Skills]]", "[[Harness Engineering]]", "[[Tool Engineering]]", "[[Code Mode]]", "[[Context Compaction]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Lethal Trifecta]]", "[[Multi-Agent Systems]]", "[[Agent Verification]]", "[[Progressive Disclosure]]", "[[Deterministic Agent Guardrails]]", "[[One-Way and Two-Way Doors]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Agent Instruction Files]]", "[[Prototyping]]", "[[Code Review Agents]]", "[[Bitter Lesson]]", "[[Error Analysis]]", "[[Lydia Hallie]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-11-12-rethinking-claude-code-best-practices-lydia-hallie-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]"]
+related: ["[[Anthropic]]", "[[Claude Agent SDK]]", "[[Claude Code]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Loop Engineering]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Agent Skills]]", "[[Harness Engineering]]", "[[Tool Engineering]]", "[[Code Mode]]", "[[Context Compaction]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Lethal Trifecta]]", "[[Multi-Agent Systems]]", "[[Agent Verification]]", "[[Progressive Disclosure]]", "[[Deterministic Agent Guardrails]]", "[[One-Way and Two-Way Doors]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Agent Instruction Files]]", "[[Prototyping]]", "[[Code Review Agents]]", "[[Bitter Lesson]]", "[[Error Analysis]]", "[[Lydia Hallie]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[2026-07-06 Field Guide to Fable]]", "[[Fable]]", "[[Capability Overhang]]", "[[Finding Your Unknowns]]", "[[Grilling]]", "[[Decision Log]]", "[[Code Explainers]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, anthropic]
 aliases: [Thariq, trq212, "@trq212"]
 ---
 
-Thariq Shihipar works at [[Anthropic]] on the [[Claude Agent SDK]] and teaches the "Anthropic way to build agents": bash and the file system over bespoke tools, agents that gather their own context, and verification wherever rules allow ([[2026-01-05 Claude Agent SDK Workshop]]).
+Thariq Shihipar is a member of technical staff at [[Anthropic]] who works on [[Claude Code]] and the [[Claude Agent SDK]] ([[2026-07-06 Field Guide to Fable]]). He teaches the "Anthropic way to build agents": bash and the file system over bespoke tools, agents that gather their own context, and verification wherever rules allow ([[2026-01-05 Claude Agent SDK Workshop]]).
 
 ## Details
 
@@ -22,6 +22,9 @@ Thariq Shihipar works at [[Anthropic]] on the [[Claude Agent SDK]] and teaches t
 - Working habits he describes: he rewrites his agent code about every six months, clears Claude Code's context instead of compacting ("I've ... almost never done a compact"), no longer types git commands himself, saves every tool result to a file and returns the path, and prototypes in Bun ([[2026-01-05 Claude Agent SDK Workshop]]).
 - Tweets "mostly about Agent SDK stuff" as trq212 on X (x.com/trq212) ([[2026-01-05 Claude Agent SDK Workshop]]).
 - [[Jediah Katz]] cites him as one of the voices saying the harness was dead: Thariq talked about killing much of [[Claude Code]]'s system prompt ([[2026-10-19 Is the Agent Harness Dead]]). The original post is not ingested.
+- Gave "A Field Guide to Fable" at the AI Engineer World's Fair (posted 2026-07-06) on the day [[Fable]] began rolling out: [[Capability Overhang]] ("Claude gets smarter in spiky ways"), [[Finding Your Unknowns]] (the map is not the territory; blind spot passes, interviews, references, implementation notes, quizzes), the grief of no longer coding by hand, and "being unreasonable" ("Good, fast, cheap. Now it's pick three") ([[2026-07-06 Field Guide to Fable]]).
+- In that talk he reports that Claude Code removed 80% of its system prompt for the newest models, and that he built AskUserQuestion when he joined Claude Code. This is the source behind [[Jediah Katz]]'s later mention ([[2026-07-06 Field Guide to Fable]]).
+- He ran a roughly 30-person YC startup (about 12 engineers) from 2019 to 2024 before Anthropic ([[2026-07-06 Field Guide to Fable]]).
 
 ## Relationships
 
@@ -31,4 +34,4 @@ Thariq Shihipar works at [[Anthropic]] on the [[Claude Agent SDK]] and teaches t
 
 ## Open Questions
 
-- His exact title and team are not stated in the talk.
+- His exact title and team are not stated in the workshop; the July 2026 talk's lower third gives "Member of Technical Staff, Anthropic" and he says he works on Claude Code ([[2026-07-06 Field Guide to Fable]]).

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/jev]]"]
-related: ["[[Warp]]", "[[Factory Metrics]]", "[[Agent Benchmarks]]", "[[Diego Almeida]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Skill Evals]]", "[[Self-Improvement Loop]]", "[[Factory as Code]]", "[[Software Factory]]", "[[Warp Factories]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]"]
+related: ["[[Warp]]", "[[Factory Metrics]]", "[[Agent Benchmarks]]", "[[Diego Almeida]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Skill Evals]]", "[[Self-Improvement Loop]]", "[[Factory as Code]]", "[[Software Factory]]", "[[Warp Factories]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[Model Routing]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evals, benchmarks]

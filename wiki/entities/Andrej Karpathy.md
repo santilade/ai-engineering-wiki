@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/web/karpathy-context-engineering-post]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]"]
-related: ["[[LLM Wiki]]", "[[Context Engineering]]", "[[Prompt Engineering]]", "[[Loop Engineering]]", "[[Dark Factory]]", "[[Software Factory]]", "[[Philipp Schmid]]", "[[Matt Pocock]]", "[[poteto]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2025-06-25 Karpathy Context Engineering Post]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Harness Engineering Research]]", "[[Retrieval-Augmented Generation]]"]
+sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/web/karpathy-context-engineering-post]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]"]
+related: ["[[2026-09-30 The Death of the Code Review]]", "[[LLM Wiki]]", "[[Context Engineering]]", "[[Prompt Engineering]]", "[[Loop Engineering]]", "[[Dark Factory]]", "[[Software Factory]]", "[[Philipp Schmid]]", "[[Matt Pocock]]", "[[poteto]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2025-06-25 Karpathy Context Engineering Post]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Harness Engineering Research]]", "[[Retrieval-Augmented Generation]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, llm-wiki, ai-engineering, llm-agents]
@@ -35,6 +35,7 @@ AI researcher who wrote the "LLM Wiki" idea file and helped popularize "context 
 - Agentic engineering (8 to 10 February 2026): agents write the code 99% of the time, but as a learnable craft ([[2026-10-13 Modern AI Engineering Workbook]]).
 - [[Matt Pocock]] contrasts Karpathy's original vibe coding, where code "almost stops existing", with [[poteto]]'s setup, where code and environment are everything ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
 - Cited for "auto-research", built on the hill-climbing idea: an agent improving against a rubric or score in a loop ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
+- [[Laurie Voss]] (July 2026) cites him, "one of OpenAI's founding engineers", for arguing that you should take yourself out of the loop because the human holds the system back; Voss's talk tests that claim against review data ([[2026-09-30 The Death of the Code Review]]). See [[Loop Engineering]].
 
 ## Relationships
 

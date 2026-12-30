@@ -1,0 +1,44 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]"]
+related: ["[[2026-07-06 Field Guide to Fable]]", "[[Thariq Shihipar]]", "[[Fable]]", "[[Harness Engineering]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Prompt Engineering]]", "[[Bitter Lesson]]", "[[Data Flywheel]]", "[[Finding Your Unknowns]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, model-capabilities, harness-engineering]
+aliases: [Unhobbling, Unhobbling Claude, Spiky Capabilities, Claude Gets Smarter in Spiky Ways]
+---
+
+Capability overhang is the gap between what a model can do and what the harness, tools and prompts around it let it reach. [[Thariq Shihipar]] ([[Anthropic]]) says models get smarter "in spiky ways", so each new model leaves abilities to discover; "unhobbling" is the work of finding and unleashing them ([[2026-07-06 Field Guide to Fable]]).
+
+## Explanation
+
+- "Models are grown, not designed": no one targets a benchmark score; capabilities emerge from data, feedback and compute and are found by use. "What contains them is us — the harness we put them in, and the way we prompt them", so the harness is "a function of our understanding of Claude" ([[2026-07-06 Field Guide to Fable]]).
+- The test case: a chat model, asked which Pokémon names end in "aw", says none, although it knows every name; [[Claude Code]] answers (Croconaw, Drednaw) by fetching the full list and filtering with a script. The ability was there; a code execution tool made it reachable ([[2026-07-06 Field Guide to Fable]]).
+- With each model, part of the job is "figuring out this capability overhang. What is now possible?" Shihipar calls it "closer to a biology than a physics": empirical, with an intuition to build ([[2026-07-06 Field Guide to Fable]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic/00-04-28.jpg]]
+
+## Examples
+
+All from [[2026-07-06 Field Guide to Fable]]:
+
+- Agents: chat "has to be given context"; Claude Code is "given arms to execute" and builds and searches its own context (see [[Agentic Search]]); Claude Tag "acts proactively", waking itself to work in multiplayer settings.
+- System prompts: small with many examples (Sonnet 3.5 new), then large with many examples and tools, then for the newest class smaller, with tool search and no examples; Claude Code cut 80% of its system prompt.
+- AskUserQuestion: Opus 4 "could call it", Opus 4.5 "could interview you", Opus 4.8 and [[Fable]] "could build the interview" as an HTML report.
+- Output: Markdown first for the model itself, then for the user (plan mode), now in-depth HTML reports.
+
+## Related Ideas
+
+- [[Harness Engineering]]: the overhang is what a better harness unlocks; Shihipar's removal of system prompt is the same move [[Jediah Katz]] describes as models absorbing what harnesses patched ([[2026-10-19 Is the Agent Harness Dead]]).
+- [[Data Flywheel]]: Katz's loop has the harness open a frontier and the model then absorb it ([[2026-10-19 Is the Agent Harness Dead]]). Inference: capability overhang is the other direction, a model ahead of its harness.
+- [[Bitter Lesson]]: both say general model gains outrun hand-built scaffolding (Inference).
+- [[Bash Is All You Need]]: the Pokémon example is a bash-and-script answer ([[2026-07-06 Field Guide to Fable]]).
+- [[Finding Your Unknowns]]: Shihipar's next step, "you also need to unhobble yourself" ([[2026-07-06 Field Guide to Fable]]).
+
+## Open Questions
+
+- Only one source names the concept in the wiki; the term is used informally, with no measurement of how large an overhang is.

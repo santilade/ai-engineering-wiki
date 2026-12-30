@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]"]
-related: ["[[Retrieval-Augmented Generation]]", "[[Context Engineering]]", "[[Bash Is All You Need]]", "[[Progressive Disclosure]]", "[[Claude Code]]", "[[Claude Agent SDK]]", "[[Thariq Shihipar]]", "[[Agent Instruction Files]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[2026-11-30 Context Engineering Research]]", "[[Multi-Agent Systems]]", "[[Loop Engineering]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]"]
+related: ["[[Retrieval-Augmented Generation]]", "[[Context Engineering]]", "[[Bash Is All You Need]]", "[[Progressive Disclosure]]", "[[Claude Code]]", "[[Claude Agent SDK]]", "[[Thariq Shihipar]]", "[[Agent Instruction Files]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[2026-11-30 Context Engineering Research]]", "[[Multi-Agent Systems]]", "[[Loop Engineering]]", "[[2026-07-06 Field Guide to Fable]]", "[[Capability Overhang]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, context-engineering, retrieval]
@@ -34,6 +34,7 @@ Agentic search lets the agent find its own context with tools it already knows (
 
 - Spreadsheet agent exercise: grep the headers, awk, SQLite over CSV, range-string search, XML queries ([[2026-01-05 Claude Agent SDK Workshop]]).
 - Pokémon demo: Claude Code grepped a 130 KB Smogon text file for Venusaur, found teammates and counters that mention it, and wrote an analysis script ([[2026-01-05 Claude Agent SDK Workshop]]).
+- [[Thariq Shihipar]]'s "evolution of agents" slide (July 2026): chat "has to be given context", where one might have expected a 100-million-token window to hold the codebase; Claude Code is "given arms to execute" and "can build and search its own context", the insight behind Claude Code ([[2026-07-06 Field Guide to Fable]]).
 
 ## Related Ideas
 

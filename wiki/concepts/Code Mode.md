@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]"]
-related: ["[[Tool Engineering]]", "[[Model Context Protocol]]", "[[Tool Search]]", "[[Agent Skills]]", "[[Agent Sandboxing]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Anthropic]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[Progressive Disclosure]]", "[[Bash Is All You Need]]", "[[Thariq Shihipar]]", "[[Claude Agent SDK]]", "[[2026-01-05 Claude Agent SDK Workshop]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-16-50.jpg]]"]
+related: ["[[Tool Engineering]]", "[[Model Context Protocol]]", "[[Tool Search]]", "[[Agent Skills]]", "[[Agent Sandboxing]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Anthropic]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[Progressive Disclosure]]", "[[Bash Is All You Need]]", "[[Thariq Shihipar]]", "[[Claude Agent SDK]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Pi Coding Agent]]", "[[Codex]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, tool-engineering, context-engineering, mcp]
@@ -23,6 +23,10 @@ Code mode lets the model write code that calls tools, instead of emitting one JS
 - Side benefits: an MCP client can tokenize PII so the model never sees raw values; saved working code plus a `SKILL.md` becomes a reusable skill; agents can write intermediate results to files and resume later ([[2026-11-30 Tool Engineering Research]]).
 - Cost: agent-written code needs a secure sandbox, resource limits and monitoring ([[2026-11-30 Tool Engineering Research]]).
 - [[Thariq Shihipar]] calls bash "the first code mode": it stores tool results in files, generates and calls scripts, and composes `grep` and `tail`; "bash is ostensibly a code gen tool" ([[2026-01-05 Claude Agent SDK Workshop]]). See [[Bash Is All You Need]].
+- [[Armin Ronacher]] (November 2026) credits the idea to Cloudflare: instead of putting thousands of tools into the context, give the agent JavaScript next to bash and route its tool calls through JavaScript so they can be orchestrated. It went "from a curiosity ... to something that is fundamentally shockingly useful"; [[Codex]] already does it, and the [[Pi Coding Agent]] and many other harnesses can ([[2026-11-22 Build the Workshop Before the Software Factory]]).
+- His slide "Codemode: expressiveness in the tool call": "Bash composes programs, not the harness's own tools"; "Loops and concurrency without going through the context"; "Runs on the harness side, state lives in the transcript". The driver is demand to orchestrate sub-agents and to call models that are not LLMs ([[2026-11-22 Build the Workshop Before the Software Factory]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-16-50.jpg]]
 
 ## Examples
 
@@ -31,6 +35,8 @@ Code mode lets the model write code that calls tools, instead of emitting one JS
 - An independent AIMultiple test found 78.5% fewer input tokens with GPT-4.1 and the same success rate ([[2026-11-30 Tool Engineering Research]]).
 - Routing a 2-hour meeting transcript through the model twice can add about 50,000 tokens; code mode avoids passing raw data through the model ([[2026-11-30 Tool Engineering Research]]).
 - Ride-share spending from email: a search tool returns 100 emails to read; a Gmail search script piped to `grep` and summed gives a checkable total ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Classifier models in a workflow: for 3,000 incoming customer support requests, the agent writes an on-demand workflow in code mode whose every `if` (hand to an agent, or ask the customer for more) goes through a cheap, fast classifier model, which needs no warm KV cache; thousands of issues are processed in little time where they used to take hours ([[2026-11-22 Build the Workshop Before the Software Factory]]).
+- In Ronacher's Pi data, codemode calls show up only in the Opus 5.5 sessions, because the feature was added then ([[2026-11-22 Build the Workshop Before the Software Factory]]).
 
 ## Related Ideas
 

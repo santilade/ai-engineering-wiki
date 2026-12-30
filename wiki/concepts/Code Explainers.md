@@ -1,0 +1,51 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion]]", "[[raw/assets/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion/00-08-22.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion/00-11-20.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion/00-11-26.jpg]]", "[[raw/software-factories/web/humanlayer-show-me-skill]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]"]
+related: ["[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Geoffrey Litt]]", "[[Notion]]", "[[Cognitive Debt]]", "[[Microworlds]]", "[[Multimodal Code Review]]", "[[Human-in-the-Loop]]", "[[2026-08-12 show-me Skill Post]]", "[[repo-walkthrough]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[2026-07-06 Field Guide to Fable]]", "[[Thariq Shihipar]]", "[[Finding Your Unknowns]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, code-review, agent-skills, visual-communication, cognitive-debt]
+aliases: [Code Explainer, Explainer Docs, explain-diff, /explain-diff, Literate Code Diffs, Literate Code Diff, Code Quizzes]
+---
+
+A code explainer is a document an agent writes about a change it made, designed to teach the human how the change works rather than only to show the diff. [[Geoffrey Litt]]'s `/explain-diff` skill is the fullest example in the wiki: background, intuition, interactive figures, a literate code diff and a closing quiz ([[2026-07-10 Understanding Is the New Bottleneck]]).
+
+## Explanation
+
+- Starting question: the naive explanation is the diff; "if you sent a team away for a year to come up with a personalized curriculum just to explain this one code change to you, what would that look like?" (06:56) ([[2026-07-10 Understanding Is the New Bottleneck]]).
+- Litt's `/explain-diff` output, in order (08:00–11:20, slides) ([[2026-07-10 Understanding Is the New Bottleneck]]):
+  1. **Background**: how the system works (engine, coordinate system, subsystems) before what changed; skipped or personalized when the reader already knows it.
+  2. **Intuition before details**: the goal and essence of the change with examples, "like a well-written commit message, a little deeper".
+  3. **Interactive figures** where they help: a simulation to drag things around in. "Used tastefully", otherwise "it can just be a crutch" and "kind of slop".
+  4. **Literate code diff**: the code in prose, in a reading order, with an explanation before each file.
+  5. **Quiz**: five medium-difficulty multiple-choice questions with explanations of each answer.
+- The quiz is the check against fooling yourself, after Andy Matuschak's "books don't work" and the spaced-repetition quizzes of Quantum Country ([[2026-07-10 Understanding Is the New Bottleneck]]). Litt's rule: no team review request until he passes it. "A quiz is a speed regulator": the work moves at the speed of understanding, not only of correctness (11:10–11:26) ([[2026-07-10 Understanding Is the New Bottleneck]]).
+- Output format: HTML or markdown; Litt puts them in [[Notion]] so the team can comment, and the published skill has an HTML and a Notion version ([[2026-07-10 Understanding Is the New Bottleneck]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion/00-08-22.jpg]]
+
+![[raw/assets/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion/00-11-26.jpg]]
+
+## Examples
+
+- `/explain-diff` on a change that moved a Zen-garden game from top-down to isometric: the doc explains the Phaser engine and coordinate system, then "Trick 1: The Squashed Ellipse", an interactive rock-dragging figure showing depth layers, the literate diff and a quiz (07:30–11:20) ([[2026-07-10 Understanding Is the New Bottleneck]]).
+- [[Dex Horthy]]'s `show-me` skill makes agents answer in compact visual forms, including HTML explainers, and credits [[Matt Pocock]]'s `/teach` skill "for the html explainers" ([[2026-08-12 show-me Skill Post]]).
+- [[repo-walkthrough]] turns a diff or repository into an interactive architecture tour and narrated video ([[2026-12-21 How to Review AI-Generated Code]]).
+- [[Armin Ronacher]] has the agent produce a short executive summary and a typeset HTML page explaining what it did, before verification ([[2026-11-22 Build the Workshop Before the Software Factory]]).
+- [[Thariq Shihipar]] ([[Anthropic]], July 2026) uses the same pattern: "Give me a HTML report on the changes for me to read and understand with context, intuition, what was done, etc. and a quiz at the bottom on the changes that I must pass", so he can represent the work when opening or merging a PR and stay "really in the loop" ([[2026-07-06 Field Guide to Fable]]).
+
+## Related Ideas
+
+- [[Multimodal Code Review]]: reviewing a change through formats other than the text diff; explainers are one such format aimed at the author's own understanding.
+- [[Cognitive Debt]]: explainers and quizzes are Litt's main tool against it ([[2026-07-10 Understanding Is the New Bottleneck]]).
+- [[Microworlds]]: the next step when a document is not enough, an agent-built tool to live in ([[2026-07-10 Understanding Is the New Bottleneck]]).
+- [[Human-in-the-Loop]]: the quiz is a self-imposed gate before human review ([[2026-07-10 Understanding Is the New Bottleneck]]).
+
+## Open Questions
+
+- Litt gives no measure of time cost or of how often the quiz catches gaps beyond "it really is shocking the number of times this has caught me" ([[2026-07-10 Understanding Is the New Bottleneck]]).
+- Inference: an agent that writes both the change and the quiz could write a quiz that misses what it got wrong; the talk does not discuss quiz quality.

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/web/factory-2-0-from-coding-agents-to-software-factories]]"]
-related: ["[[Trust Ladder]]", "[[Software Factory]]", "[[Dark Factory]]", "[[Michelin Kitchen]]", "[[Sampled Review]]", "[[One-Way and Two-Way Doors]]", "[[Agent Verification]]", "[[Human-in-the-Loop]]", "[[Inner Loop and Outer Loop]]", "[[Long-Running Agents]]", "[[Decision Log]]", "[[poteto]]", "[[Matt Pocock]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Grok Bot]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Helios vs Warp Factories]]", "[[2026-06-15 Factory 2.0]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Don't Automate a Bad Loop]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/web/factory-2-0-from-coding-agents-to-software-factories]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]"]
+related: ["[[Trust Ladder]]", "[[Software Factory]]", "[[Dark Factory]]", "[[Michelin Kitchen]]", "[[Sampled Review]]", "[[One-Way and Two-Way Doors]]", "[[Agent Verification]]", "[[Human-in-the-Loop]]", "[[Inner Loop and Outer Loop]]", "[[Long-Running Agents]]", "[[Decision Log]]", "[[poteto]]", "[[Matt Pocock]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Grok Bot]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Helios vs Warp Factories]]", "[[2026-06-15 Factory 2.0]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Don't Automate a Bad Loop]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[Agent Readiness]]", "[[Factory Missions]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, autonomy]
@@ -40,6 +40,7 @@ Granting agents more unattended autonomy step by step, each step earned by safeg
 ### Factory's spectrum
 
 - "No organization starts with a fully autonomous software factory". Steps: skills and simple Droids, Automations, Droid Computers, Missions; the choice depends on the human guidance needed, data sensitivity and agent readiness ([[2026-06-15 Factory 2.0]]).
+- Factory's measure of readiness is its [[Agent Readiness]] check (eight codebase areas); the top of the spectrum, [[Factory Missions]], ran up to 16 days in production by Sep 2026 ([[2026-09-27 What It Actually Takes to Build a Software Factory]]).
 
 ## Related Ideas
 

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[Loop Engineering]]", "[[LangChain Deep Agents]]", "[[Harness Engineering]]", "[[Inner Loop and Outer Loop]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Ralph Loop]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]"]
+related: ["[[Loop Engineering]]", "[[LangChain Deep Agents]]", "[[Harness Engineering]]", "[[Inner Loop and Outer Loop]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Ralph Loop]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, loop-engineering, agent-loop]
@@ -26,6 +26,7 @@ A doom loop is an agent stuck repeating the same edit or the same failing tool c
 
 - Deck: stop the "make the tests pass" loop when the same error appears two times in sequence, or after 5 cycles ([[2026-11-03 AI Engineering Disciplines Deck]]).
 - Steve Kinney reported a summariser that cost $437 after listing one directory 14,000 times ([[2026-10-13 Modern AI Engineering Workbook]]). Inference: this is a doom loop that no detector caught.
+- Detection after the run: [[Case Harness|Case]]'s retro agent reads session transcripts and flags the same tool call made three times in a row with nothing changed, "getting in a doom loop", then writes a hint into memory for the next run ([[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]).
 
 ## Related Ideas
 

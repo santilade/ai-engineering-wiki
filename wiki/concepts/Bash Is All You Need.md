@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]"]
-related: ["[[Thariq Shihipar]]", "[[Claude Agent SDK]]", "[[Claude Code]]", "[[Anthropic]]", "[[Code Mode]]", "[[Tool Engineering]]", "[[Agentic Search]]", "[[Progressive Disclosure]]", "[[Agent Skills]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Harness Engineering]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-03-52.jpg]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]"]
+related: ["[[Thariq Shihipar]]", "[[Claude Agent SDK]]", "[[Claude Code]]", "[[Anthropic]]", "[[Code Mode]]", "[[Tool Engineering]]", "[[Agentic Search]]", "[[Progressive Disclosure]]", "[[Agent Skills]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Harness Engineering]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Pi Coding Agent]]", "[[2026-07-06 Field Guide to Fable]]", "[[Capability Overhang]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, tool-engineering, agent-harness, anthropic]
@@ -40,6 +40,10 @@ The opinion, central to the [[Claude Agent SDK]], that a general bash tool plus 
 - Earnings call: find every mention of "quarterly results" with FFmpeg slicing and `jq` analysis ([[2026-01-05 Claude Agent SDK Workshop]]).
 - Custom scripts: put them in the file system, mention them in the system prompt, give each a `--help` so the agent discovers subcommands progressively. See [[Progressive Disclosure]] ([[2026-01-05 Claude Agent SDK Workshop]]).
 - Pokémon demo: Claude Code wrote a script over the PokéAPI that checked 200+ Pokémon, where the tools-only agent made one call per Pokémon ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Measured tool mix, same harness ([[Armin Ronacher]]'s [[Pi Coding Agent]] sessions, March to November 2026): GPT-5.3 Codex, GPT-5.5 and GPT-5.6 spend 30 to 38% of calls on the read tool and 12 to 15% on the edit tool; Opus 5.5 spends 6% on the read tool and 43% on `sed`, `cat`, `grep` and `rg` through bash, plus 16% `python`/`node`, 8% `git` and 18% other bash. Pi started from "bash is everything that you have to run", "and this is still largely what we believe" ([[2026-11-22 Build the Workshop Before the Software Factory]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-03-52.jpg]]
+- A chat model says no Pokémon name ends in "aw"; Claude Code "fetches every Pokémon and writes a script to filter for 'aw'" and finds Croconaw and Drednaw. [[Thariq Shihipar]] uses it as his example of [[Capability Overhang]] ([[2026-07-06 Field Guide to Fable]]).
 
 ## Related Ideas
 

@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/yk-sugi/transcript.txt]]", "[[raw/assets/software-factories/yk-sugi/04-pr-1567-files-changed.png]]", "[[raw/assets/software-factories/yk-sugi/07-interactive-review-file-summaries.png]]", "[[raw/assets/software-factories/yk-sugi/08-interactive-review-ranking-answer.png]]", "[[raw/assets/software-factories/yk-sugi/09-testing-md-suites.png]]", "[[raw/assets/software-factories/yk-sugi/10-testing-md-ui-e2e-suite.png]]", "[[raw/assets/software-factories/yk-sugi/11-repo-walkthrough-overview.png]]", "[[raw/assets/software-factories/yk-sugi/12-repo-walkthrough-layer-step.png]]", "[[raw/assets/software-factories/yk-sugi/25-audio-review-site-summary.png]]"]
-related: ["[[YK Sugi]]", "[[Multimodal Code Review]]", "[[Agent Skills]]", "[[2026-12-21 How to Review AI-Generated Code]]"]
+related: ["[[YK Sugi]]", "[[Multimodal Code Review]]", "[[Agent Skills]]", "[[2026-12-21 How to Review AI-Generated Code]]", "[[Code Explainers]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, code-review, visual-communication]
