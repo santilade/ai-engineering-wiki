@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]"]
-related: ["[[Memory Engineering]]", "[[AI Engineering Disciplines]]", "[[Offline Memory Consolidation]]", "[[Letta]]", "[[Claude Code]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Google ADK]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Prompt Injection]]", "[[Simon Willison]]", "[[Prompt Engineering]]", "[[Tool Engineering]]", "[[Loop Engineering]]", "[[Harness Engineering]]", "[[OpenAI Agents SDK]]", "[[Anthropic]]", "[[Worktree Isolation]]", "[[Progressive Disclosure]]", "[[LLM Wiki]]", "[[Agent Benchmarks]]", "[[Inner Loop and Outer Loop]]", "[[Context Rot]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]"]
+related: ["[[Memory Engineering]]", "[[AI Engineering Disciplines]]", "[[Offline Memory Consolidation]]", "[[Letta]]", "[[Claude Code]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Google ADK]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Prompt Injection]]", "[[Simon Willison]]", "[[Prompt Engineering]]", "[[Tool Engineering]]", "[[Loop Engineering]]", "[[Harness Engineering]]", "[[OpenAI Agents SDK]]", "[[Anthropic]]", "[[Worktree Isolation]]", "[[Progressive Disclosure]]", "[[LLM Wiki]]", "[[Agent Benchmarks]]", "[[Inner Loop and Outer Loop]]", "[[Context Rot]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Lance Martin]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, memory-engineering, agent-memory, ai-engineering-disciplines, research-notes]

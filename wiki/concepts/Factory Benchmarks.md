@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/jev]]"]
-related: ["[[Warp]]", "[[Factory Metrics]]", "[[Agent Benchmarks]]", "[[Diego Almeida]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Skill Evals]]", "[[Self-Improvement Loop]]", "[[Factory as Code]]", "[[Software Factory]]", "[[Warp Factories]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[Model Routing]]"]
+sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineer/2026-09-27-building-self-improving-agent-software-factories-suraj-gupta]]", "[[raw/software-factories/ai-engineer/2026-11-20-engineer-your-coding-agents-like-any-other-system-zach-lloyd]]"]
+related: ["[[Warp]]", "[[Factory Metrics]]", "[[Agent Benchmarks]]", "[[Diego Almeida]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Skill Evals]]", "[[Self-Improvement Loop]]", "[[Factory as Code]]", "[[Software Factory]]", "[[Warp Factories]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[Model Routing]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[2026-11-20 Engineer Your Coding Agents Like Any Other System]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evals, benchmarks]
@@ -30,6 +30,11 @@ Benchmarks built from a team's own past agent runs or tasks, replayed while one 
 - WarpBench 0.1: 29 synthesized, self-contained implementation tasks distilled from real wilson runs (10 easy, 9 medium, 5 hard, 5 extra-hard) ([[2026-11-30 Warp Factories Talk]]).
 - One run (286 of 290 completed, $2,136.39, 3h 46m) scored correctness: gpt-5.6-sol (high) 0.95; glm 5.3 flash 0.93 at $1.99 per trial (cheapest, most efficient); grok 4.6 (high, the default) 0.92; claude opus 5 (high) 0.91; gemini 3.7 flash 0.89. In the talk: the cheap model was 93% correct at about $2, the top model 95% at about three times the cost ([[2026-11-30 Warp Factories Talk]]).
 - `benchmarkRepoSubstitutions` in `factory.yaml` maps a source repo to a benchmark copy, so replays do not touch the real repo ([[2026-11-30 Warp Factories Talk]]).
+
+- Eval sidecar ([[Warp]], [[Suraj Gupta]], July 2026): Warp samples requests, runs them best-of-k across models in Oz and scores outcomes to update its routing policy; next it plans customer-facing evals that compare, say, Haiku, GLM and Opus on "a specific class of issues" in your own workflows rather than "some ... generic benchmark that someone posted online" ([[2026-09-27 Building Self-Improving Agent Software Factories]]). See [[Model Routing]].
+
+- Warp's recipe ([[Zach Lloyd]], Code Summit, Nov 2026, slide "How we improved our own factory"): (1) performance baseline, (2) focused scorers for areas suspected to be suboptimal, (3) benchmark orchestration patterns (subagents vs worker/foreman vs solo agent), (4) benchmark models, (5) custom model routers from the findings, (6) feed results into the factory code, (7) "Profited" ([[2026-11-20 Engineer Your Coding Agents Like Any Other System]]).
+- Benchmarks test more than models: "if I got rid of these skills, does my factory perform better or worse?". A/B testing the factory is part of the "factory engineer toolbelt" ([[2026-11-20 Engineer Your Coding Agents Like Any Other System]]). See [[Skill Evals]].
 
 ## Related Ideas
 

@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]"]
-related: ["[[2026-07-06 Field Guide to Fable]]", "[[Thariq Shihipar]]", "[[Fable]]", "[[Harness Engineering]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Prompt Engineering]]", "[[Bitter Lesson]]", "[[Data Flywheel]]", "[[Finding Your Unknowns]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Peter Steinberger]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]"]
+related: ["[[2026-07-06 Field Guide to Fable]]", "[[Thariq Shihipar]]", "[[Fable]]", "[[Harness Engineering]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Prompt Engineering]]", "[[Bitter Lesson]]", "[[Data Flywheel]]", "[[Finding Your Unknowns]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Peter Steinberger]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Claude Tag]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, model-capabilities, harness-engineering]
@@ -31,6 +31,7 @@ All from [[2026-07-06 Field Guide to Fable]]:
 - AskUserQuestion: Opus 4 "could call it", Opus 4.5 "could interview you", Opus 4.8 and [[Fable]] "could build the interview" as an HTML report.
 - Output: Markdown first for the model itself, then for the user (plan mode), now in-depth HTML reports.
 
+- [[Lance Martin]] ([[Anthropic]], June 2026): Claude is a light source and products are windows; as the model's task horizon grows, "the window that you need to actually kind of see the light of the model kind of shifts", from autocomplete and chat to synchronous coding agents to async agents and org-level harnesses such as [[Claude Tag]] ([[2026-07-22 Claude for Long-Horizon Tasks]]).
 - [[Peter Steinberger]] ([[OpenAI]], July 2026): "Models are advancing faster than the harnesses and organizations around them"; the next problem is designing those, including an agent that designs its own loop ([[2026-07-09 The Golden Age of AI Engineering]]). Inference: the same overhang, seen from the organization rather than one harness.
 
 ## Related Ideas

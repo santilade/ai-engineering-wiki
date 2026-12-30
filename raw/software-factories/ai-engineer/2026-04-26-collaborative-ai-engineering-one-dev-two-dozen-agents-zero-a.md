@@ -1,0 +1,269 @@
+---
+title: "Collaborative AI Engineering: One Dev, Two Dozen Agents, Zero Alignment — Maggie Appleton, GitHub"
+url: https://www.youtube.com/watch?v=ClWD8OEYgp8
+channel: "AI Engineer"
+channel_url: https://www.youtube.com/channel/UCLKPca3kwwd-B59HNr-_lvA
+published: 2026-04-26
+captured: 2026-12-30
+duration: 17:42
+language: en
+transcript_source: auto-captions
+frames: 24
+frames_dir: raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a
+marks: 0
+line: software-factories
+generator: video2raw
+---
+
+## Description
+
+> Agentic engineering so far has been a solo story: one developer and a dozen agents moving at warp speed. But speed without thoughtful planning and team alignment is just wasting tokens. When everyone on a team is directing agents alone in their personal CLI tools with no shared context, you get duplicate work, conflicting changes, poorly-designed solutions, surprise features nobody else agreed to build, and everyone pulling in different directions.
+>
+> Serious software still requires serious collaboration. You need multiple perspectives and types of expertise to build great things. We need agentic environments where people can plan together, think critically together, and share the same context. In this talk I'll demo how we've tackled these design problems in Ace, a multiplayer agent environment from GitHub Next that uses real-time collaboration, proactive agents, and sandboxed micro VMs for rapid prototyping and exploration.
+>
+> Speaker info:
+> - https://x.com/Mappletons
+>
+> ---
+>
+> Watch along with the corrected transcript, summary, timestamps and resources on this talk's official AIE page:
+> https://ai.engineer/talks/ClWD8OEYgp8-one-developer-two-dozen-agents-zero-alignment-why-we-need-collaborative-ai-engineering
+>
+> Join our upcoming AI Engineer conferences (see https://ai.engineer landing page):
+>
+> - AIEi Shanghai, November 5–6 — the first for meeting top Chinese labs and engineers
+> - AIE CODE in SF, November 10–12 — the top AI Coding conference returns
+> - AIEi Sydney, December 7–8 — the first AIEi run alongside NeurIPS 2026 in Sydney
+>
+> ---
+
+## Chapters
+
+- 00:00 The problem with agentic tools
+- 01:03 Software as a team sport
+- 02:34 Broken coordination tools
+- 05:36 Reimagining the development loop
+- 06:46 Introducing ACE
+- 11:02 Multiplayer coding workflows
+- 13:07 Maintaining social context
+- 14:44 Reclaiming time for quality
+
+> [!info] Auto-generated captions: expect mis-heard words and names. Read for meaning, quote carefully.
+
+## Transcript
+
+### 00:00 The problem with agentic tools
+
+**[00:07](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=7s)** [music]
+
+**[00:14](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=14s)** >> Okay, we all good? Right. Uh so yes, this talk uh is called uh one developer, two dozen agents, zero alignment. Uh this is the case for why we need collaborative AI engineering. So first, a very quick intro. I'm Maggie, I work uh at GitHub as a staff research engineer.
+
+**[00:30](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=30s)** Uh at least that's my title. I'm actually a designer back when that was like a separate thing to engineer.
+
+**[00:34](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=34s)** Um and next is the Labs team within GitHub. So we work on kind of more experimental, risky bets than the rest of the organization. We like to call it the Department of Around and Find Out. Um and like everyone else, we are of course trying to shape new developer agentic tools. So, I think this is what many people think peak developer productivity looks like right now, right? This is like a wall of terminal-based coding agents all running in parallel on one person's machine.
+
+### 01:03 Software as a team sport
+
+**[01:03](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=63s)** I like to call this the one man, two dozen Clods theory of the future. Uh so the promise
+
+**[01:08](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=68s)** that we're given here is that one person with a fleet of agents will do the work of an entire team of developers. The
+
+**[01:16](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=76s)** main problem with this stream is it assumes that software is made by one person. All of these tools are single-player
+
+**[01:22](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=82s)** interfaces and they focus on scaling up the work of the individual. But there is limited value in scaling up one individual. Because software is not made by one person in a vacuum. It is a team sport and everyone building it needs to agree on what they're building and why. Believing individual productivity leads to great software is nine
+
+**[01:42](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=102s)** maybe nine women make a baby in one month logic. Uh more individual output doesn't solve problems that require communication and coordination. It makes them worse.
+
+**[01:53](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=113s)** An implementation is rapidly becoming a solved problem, right? Probably everyone here believes that. Uh writing code is now fast, it's getting cheaper, and quality is going up and to the right. The hard question is no longer how to build it, it's should we build it? Agreeing on what to build is the new bottleneck. So everyone on your team needs to be involved in asking, are we making the right thing? Are we spending our energy in the right place and how do we have the most impact?
+
+**[02:20](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=140s)** When production is cheap, opportunity cost becomes the real cost. You can't build everything and whatever you pick comes at the cost of everything else. Anyone who ships software on a team
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-02-32.jpg]]
+
+**[02:32](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=152s)** knows that this isn't a new problem.
+
+### 02:34 Broken coordination tools
+
+**[02:34](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=154s)** Um alignment has always been a bottleneck, but agents have made the cost of not being aligned as a team much, much higher. What makes it worse
+
+**[02:44](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=164s)** is that all our coordination tools are still from another era. So GitHub, Slack, Jira, Linear, and the like are as they currently stand are not designed for the agentic development world. We are funneling masses of agentic outputs into platforms that were built for an outdated way of building software. Um here I know like I work at GitHub, so that might sound heretical for me to say. Um but I promise it's not controversial. There are very few people internally who believe that the PR and the issue are the future of software development and there are lots of us inside the machine trying to explore what comes next.
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-03-18.jpg]]
+
+**[03:18](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=198s)** So this is how the development process used to look, right? We had a planning phase, a building phase, and a review phase. And we had all of these touchpoints of alignment along the way. And it was slow enough that we had time for conversations in Slack and Zoom meetings, comments on issues and draft PRs so you could discuss the details. And everyone could give their two cents and get advice from expertise across your team and seniors and catch mistakes uh and course correct if things were going wrong.
+
+**[03:44](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=224s)** But by the time the code is reviewed and merged, the whole team had seen the work right happening and they were roughly on the same page. But that implementation window has now collapsed. And because implementation is no longer as expensive and time-consuming,
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-03-58.jpg]]
+
+**[03:58](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=238s)** we think we don't need to plan as much. So most of those early touchpoints actually disappear. And we know the review time for generated code is actually increased. So that creates more points of alignment, but they're actually on the wrong side of the implementation.
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-04-14.jpg]]
+
+**[04:14](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=254s)** The time between logging an issue and an agent opening a PR is now a couple of minutes. The code is so cheap that we don't properly stop to think before we prompt it. Unhelpfully, most coding agents also have this local plan mode that is completely unshared with other people. So you're not even your team on whether the plan it made is good before you ship it, if you even read it. And so we lose even more alignment points. This leaves the weight of all that alignment to sit on the pull request.
+
+**[04:43](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=283s)** All those checkpoints now come after the implementation at the end of the process when it's too late. And it's never what PRs were really designed to do in the first place, so they perform poorly at it. None of our current
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-04-54.jpg]]
+
+**[04:54](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=294s)** tools give teams a shared space to discuss plans, gather the right context, and work with agents as a collective. We're all experiencing the repercussions of this. Going fast without
+
+**[05:06](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=306s)** good alignment leads to wasted work. So this is like features no one asked for and that don't actually solve real problems. And receiving critical feedback after you finish something that ends up meaning you have to toss the whole thing out. And also coordination debts. This is when you get really hairy merge conflicts because agents will touch in the same files or developers even doing duplicated work because they both picked up a thing and tried to finish it in one day. Um or as we all know, we all have giant stacks of PRs to review
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-05-32.jpg]]
+
+**[05:32](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=332s)** that nobody has any context for and don't even know what's in them. So,
+
+### 05:36 Reimagining the development loop
+
+**[05:36](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=336s)** how do we solve this?
+
+**[05:38](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=338s)** We need tools that help everyone on the team align before the agents start working, not after. That alignment needs to happen constantly alongside the implementation. Planning and building are no longer separate phases, they are now a cycle. The tools of the future need to bring planning, context gathering, and decision-making, and development underneath one roof.
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-06-00.jpg]]
+
+**[06:01](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=361s)** This is especially true because most of the context that you need for alignment and to build the right thing is not in the code base. It's in people's heads. The business context and the financial resources determine what the correct thing to build is, the political dynamics of who's in charge and who gets to make decisions, the product vision from leaders, the user
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-06-20.jpg]]
+
+**[06:20](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=380s)** research insight from designers, and the organization's history and what you've built before. These all matter immensely when you're deciding what the right thing for your team to build is. And the agents can never discover this context on their own. You need a way to get humans to share it early and naturally without adding process and overhead. So all of this has been very
+
+**[06:42](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=402s)** clear to us on the next team. Um and we've been building a new research prototype
+
+### 06:46 Introducing ACE
+
+**[06:46](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=406s)** that explores how we might solve some of these problems. It's called ACE, stands for Agent Collaboration
+
+**[06:52](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=412s)** Environment. Uh it's not a primetime product yet. So like if it looks pretty rough around the edges, it's because it is. Um we're about to go into technical preview and we're going to use it to test it with a few thousand people. Um then we're going to learn how people collaborate in it and iterate from there. So here we are
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-07-08.jpg]]
+
+**[07:08](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=428s)** in ACE. It probably looks pretty familiar. We're not reinventing any more wheels than we have to. Uh it looks a bit like Slack, GitHub, Copilot, and a bunch of cloud computers had a baby. So we have our sessions list here on the left and sessions are where you do work, right? It's a multiplayer chat, it's
+
+**[07:24](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=444s)** like a Slack channel. I have team teammates in here and I can talk to them about the work we're doing, but I also have my coding agents in here. Each session is more than a chat channel though. It is also backed by
+
+**[07:36](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=456s)** a micro VM. So a sandboxed computer in the cloud on its own Git branch. The changes we make in
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-07-42.jpg]]
+
+**[07:42](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=462s)** each session are isolated, so we can work on parallel tasks and instantly switch between them. If I want to tap one of my teammates on the shoulder and get their thoughts on a feature I'm building, nobody has to stash their Git changes and like pull down a new branch or like wrestle with local work trees. I just jump into their session and I see what they're doing in a click. And this includes their entire prompting history with the agent, so I have the context about how they got to the current outputs.
+
+**[08:07](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=487s)** Just like a local machine, I can run terminal commands in this session. Here I'm going to run bun install and bun dev to get my current project running. I'm going to see in a minute uh my live preview in the browser
+
+**[08:18](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=498s)** on the side is going to pop up when I open the port. Um the demo project we have here is a calm version of Hacker News, so it only shows you top three stories from the last uh top stories from the last three months, which is a bit more chill than every day.
+
+**[08:30](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=510s)** Um and I'm going to ask the agent to change the color theme to purple here and you'll see in a second it instantly appears in my preview. Right, it's just running the code. Uh and the agent has also made an automatic commit for me with a nice commit message and I can
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-08-42.jpg]]
+
+**[08:42](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=522s)** open the diffs and see the diffs, all kind of standard things you would expect from code agents.
+
+**[08:47](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=527s)** So let's say we want to do some real work. Uh I have my teammates here in this session with me. Uh and I'm going to ask ACE to add some additional color themes to my app. We're going
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-08-56.jpg]]
+
+**[08:56](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=536s)** to um pick which model we want to use and obviously it's Opus 4.6. And then ACE is going to get started.
+
+**[09:02](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=542s)** Um we also have this handy summary block in the top right-hand corner. Uh this keeps me up to date with the latest changes in this session, whether they're from me or someone else, which means I can switch between lots of people's sessions that are running in parallel and always stay oriented about what's happening so that you don't get overwhelmed with the amount of noise and activity. But the more important thing is I want to talk to my teammates, right? I want to discuss what changes we're making. So I can ask them what they think of the current changes.
+
+**[09:28](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=568s)** They can spin up the dev server themselves because remember we're all working on the same computer in the cloud. This is
+
+**[09:34](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=574s)** no problem. We can all see the same preview. We can all write terminal commands and see the shared outputs. No one is going to say
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-09-40.jpg]]
+
+**[09:40](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=580s)** this doesn't work on my machine. So my teammates, Nate and Dawn, they're jumping in here. They've taken some screenshots. They're suggesting some alternative features, asking questions.
+
+**[09:50](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=590s)** And now what we're about to see is that Nate is going to
+
+**[09:54](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=594s)** ask the ACE agent to make changes in a minute. Where is Nate? There's Nate. So, he said Ace let's add a teal theme, too. Um so,
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-10-04.jpg]]
+
+**[10:04](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=604s)** I actually kicked off this session, but Nate is now prompting the agent. So, this is truly multiplayer. Both of us are sharing this
+
+**[10:10](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=610s)** coding session. Uh the agent can also read our whole conversation. That is all input
+
+**[10:14](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=614s)** to the prompt. So, we can talk about things up ahead and just say at Ace, do it. They'll go
+
+**[10:18](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=618s)** do it. This kind of accessible Slack-like interface means that um access to a coding agent is um brings everyone in who's creating software. So, not just developers, but designers and PMs and customer support people can all be in the same conversation seeing what's happening in real time as a feature gets built. Because if you're thinking, you know, like why wouldn't we just use Slack for this? I think it's because Slack is never going to become a fully featured software development tool unless they sincerely pivot from their current business.
+
+**[10:46](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=646s)** Um so, it's never going to have the right primitives and I really doubt it's going to add them. You know, diffs and terminal commands and that sort of thing is not Slack's business. Um we wanted Ace because it's explicitly designed for software development, but it's much more welcoming to other team members than your terminal.
+
+### 11:02 Multiplayer coding workflows
+
+**[11:02](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=662s)** Anyway, we're back to shipping our changes here. We like how this looks, so we're going to create a PR. Um because eventually all this code does have to go back to GitHub, right? So, we create this PR from directly inside Ace. Uh we give it a minute and it's going to show us the preview of the PR. And then we can click a link
+
+**[11:18](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=678s)** that goes to it over here. In a second, Edon's going to click. There we
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-11-22.jpg]]
+
+**[11:22](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=682s)** go. So, there's our PR. All works, right? This is backwards compatible. It has a link back to the Ace session within the description. Like people don't all have to be in Ace to use this. You could have a few members of your team in Ace and the rest stay on whatever else they're using.
+
+**[11:35](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=695s)** And sometimes, you know, you still need to touch code. Like I do a lot of front end and agents are at CSS. They never do what I want. So, we can of course open our project in VS Code here um and we have real-time multiplayer editing because
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-11-48.jpg]]
+
+**[11:48](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=708s)** again, this is just a micro VM cloud computer. Everyone's on the same computer. I can close my laptop on this and work can continue. Um my session doesn't die. My teammates can keep prompting Ace um and making progress. We don't have a mobile interface yet, but we're building it. But this micro VM architecture means that that will work seamlessly. Like I don't have to use my phone to somehow SSH into a terminal on my computer. Computer doesn't need to be alive and I don't need to go buy a Mac Mini to keep things available.
+
+**[12:14](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=734s)** I just talk to my always-on agent in the cloud. For bigger, more complex features, you'll of course want your agent to write a plan. That's a very
+
+**[12:22](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=742s)** standard workflow at this point. So, here we're chatting about adding uh variable time frames to our Hacker News clone app. And then I've gone ahead and asked Ace to make a plan, which he's going to do quite quickly. And so, we can go open that plan, right? And here we all are in our plan. I can see my teammates'
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-12-40.jpg]]
+
+**[12:40](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=760s)** cursors. We can collaboratively edit it together. We can decide if we like this plan, if it's any good at all, if it achieves our intent. Um
+
+**[12:48](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=768s)** my teammate Nate here is making suggestions about maybe using a drop-down for the interface instead of a segmented control. And then Edon's come in and updated the requirements so the agent knows to do that. Uh and once we're all happy with the details, we go back to the chat and we can just say at Ace, do this. And it knows what the context is.
+
+### 13:07 Maintaining social context
+
+**[13:07](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=787s)** So,
+
+**[13:08](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=788s)** I'm now going to jump over to our dashboard in Ace. Uh a lot of the planning and discussion that would otherwise happen in Slack or GitHub or Linear is now happening in our Ace sessions. So, we have a lot of access to rich context on what work is underway and can helpfully summarize it for you. So, here it's Monday morning and I've been trying to remember what I left unfinished last Friday. And Ace is prompting
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-13-30.jpg]]
+
+**[13:30](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=810s)** me to keep working on some React hooks I was making as part of a big refactor, which is helpful since I have very crappy human memory after a long weekend. And from here I can start a new session or in this pick back up section, I
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-13-42.jpg]]
+
+**[13:42](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=822s)** can one click I can open the session to keep going on my unmerged PR. I can also see a list of my recently completed PRs and issues to stroke my ego and make me feel productive.
+
+**[13:52](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=832s)** And on the right here we have a team whole section. So, this summarizes what my co-workers have been up to for the last couple of days. I can see Nate has been shipping a lobby channel and
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-14-02.jpg]]
+
+**[14:02](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=842s)** David has been fixing access token issues. Um there's also a raw
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-14-06.jpg]]
+
+**[14:06](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=846s)** feed of recent issues and PRs on this repo, but I personally find the summary much more helpful. Um one of the biggest challenges of agentic development is that the speed and volume of work makes it really hard to keep up with what your co-workers are doing. They are now shipping five features a day instead of half of one. This dashboard is our first pass at trying to make agents proactive and bringing that social context to you. If all your conversations around the code are available to agents, it gives them access to a social information fabric where they can help get you oriented every morning and stay aligned with your team.
+
+**[14:39](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=879s)** They could notify you about decisions being made or pull you into a conversation where someone
+
+### 14:44 Reclaiming time for quality
+
+**[14:44](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=884s)** is about to extend a feature that you originally built. So, this is no longer a bunch of solo disconnected terminal instances on individual computers. This becomes a living, intelligent environment where everyone shares the same workspace and context. So, all of this is actually about reclaiming
+
+**[15:02](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=902s)** time, right? Before coding agents came along, none of us had enough time and energy to make our products the way we wanted to. I guarantee
+
+**[15:10](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=910s)** everyone in this room has shipped software they're not proud of. Maybe you didn't have enough time to do user research or consider design details or think through the implications of your architecture choices. Um not because you didn't want to, but because there simply wasn't enough time because implementation took up so much of that time and effort.
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-15-28.jpg]]
+
+**[15:28](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=928s)** But we've been gifted a lot of that time back. We have an opportunity to not just go faster and build a giant pile of the same crappy software, but instead to make much better software through much more rigorous critical thinking and better alignment in the planning stage. By doing more exploration, more research, and thinking through problems more deeply than we could have before. Agents allow us to scale up ourselves and our teams in a way that if done right, should lead to better quality software.
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-16-00.jpg]]
+
+**[16:01](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=961s)** I think many people are now realizing that in a world of fast, cheap software, quality becomes the new differentiator. The bar is being set much higher and craftsmanship is what set you will will will set you apart from vibe-coded slop. Um but craft still costs time and energy. It's not free. And in order to buy the time and energy you need for it, you need to do fewer things better, which requires lots of strong alignment. There are also more distractions
+
+![[raw/assets/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a/00-16-28.jpg]]
+
+**[16:28](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=988s)** than ever. It's very easy to prompt your way to the wrong thing or to add lots of unnecessarily unhelpful features to your product. I think the dream for me is that we end up with tools, whether it's Ace or others, that create environments where teams can think rigorously together about hard problems. Uh agentic tools should help us do higher quality work, get aligned faster, and build a few exceptional things rather than a thousand crappy ones.
+
+**[16:55](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=1015s)** Thank you very much for listening. Um >> [applause]
+
+**[17:03](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=1023s)** >> Uh if you do want early access to Ace, we should have it out within a couple months at the very latest. Uh this QR code will take you to a form where you put in your GitHub username and then it will give you early access as soon as it comes out. Um you can read more about the GitHub Next team and their research on githubnext.com and all my work and writing is on maggieappleton.com and I'll have the slides and notes for this up there in a day or two. Thanks.
+
+**[17:35](https://www.youtube.com/watch?v=ClWD8OEYgp8&t=1055s)** >> [music] [music]

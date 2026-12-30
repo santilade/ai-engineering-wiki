@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-39-34.jpg]]", "[[raw/software-factories/web/factory-2-0-from-coding-agents-to-software-factories]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]"]
-related: ["[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Memory Engineering]]", "[[Self-Improvement Loop]]", "[[Agent Skills]]", "[[Offline Memory Consolidation]]", "[[Retrieval-Augmented Generation]]", "[[Context Engineering]]", "[[Ignacio Martinez]]", "[[2026-06-15 Factory 2.0]]", "[[Data Flywheel]]", "[[Harness Engineering]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-39-34.jpg]]", "[[raw/software-factories/web/factory-2-0-from-coding-agents-to-software-factories]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]"]
+related: ["[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Memory Engineering]]", "[[Self-Improvement Loop]]", "[[Agent Skills]]", "[[Offline Memory Consolidation]]", "[[Retrieval-Augmented Generation]]", "[[Context Engineering]]", "[[Ignacio Martinez]]", "[[2026-06-15 Factory 2.0]]", "[[Data Flywheel]]", "[[Harness Engineering]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, continual-learning, agent-memory, llm-agents]
@@ -34,6 +34,7 @@ Continual learning is an agent getting better over time from what it has done. B
 
 ## Examples
 
+- Continual Learning Bench ([[Lance Martin]], [[Anthropic]], June 2026): an open-source benchmark; on its sequential SQL question-answering task, with memory writes between questions, a memory store raised [[Fable]] 5 from 0.555 to 0.839 and Opus 4.7 from 0.383 to 0.700 but Sonnet 4.6 only from 0.330 to 0.364. Martin reads it as models getting "natively better" at in-band memory writing, with offline dreaming to fix bad writes ([[2026-07-22 Claude for Long-Horizon Tasks]]). See [[Memory Engineering]] and [[Offline Memory Consolidation]]. Inference: context-space continual learning in Martinez's terms.
 - [[Factory AI|Factory]] lists "continual learning and self-improvement" as one of three requirements of a software factory, with every lifecycle stage instrumented ([[2026-06-15 Factory 2.0]]).
 
 ## Related Ideas

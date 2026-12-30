@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-09-30-the-state-of-ai-in-software-development-data-from-400-orgs-j]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]"]
-related: ["[[Justin Reock]]", "[[2026-09-30 The State of AI in Software Development]]", "[[Factory Metrics]]", "[[Agent Readiness]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-12-06 Faros AI Engineering Report 2026]]"]
+related: ["[[Justin Reock]]", "[[2026-09-30 The State of AI in Software Development]]", "[[Factory Metrics]]", "[[Agent Readiness]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-11-08 What AI Coding Leaders Do Differently]]", "[[McKinsey]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, metrics, developer-experience]
@@ -43,3 +43,4 @@ DX (getdx.com) sells a developer-experience and engineering-productivity data pl
 
 - Vendor interest: DX sells the measurement it recommends, as Faros does ([[2026-09-30 The State of AI in Software Development]]).
 - How DX's +7.7% median and "nobody hit 2x" fit Factory's +108.5% top quartile citing DX is unclear; see [[2026-09-30 The State of AI in Software Development#Open Questions]].
+- [[McKinsey]]'s survey claim that the top 20 to 25% of companies see about 2x end to end (October 2026) sits against DX's "nobody hit 2x" on PR throughput ([[2026-11-08 What AI Coding Leaders Do Differently]]); see [[Factory Metrics#Open Questions]].

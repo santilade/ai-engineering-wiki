@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]"]
-related: ["[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Geoffrey Litt]]", "[[Code Explainers]]", "[[Microworlds]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[AI Slop]]", "[[2026-07-06 Field Guide to Fable]]", "[[Finding Your Unknowns]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Answerability]]", "[[Long-Running Agents]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]", "[[raw/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a]]"]
+related: ["[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Geoffrey Litt]]", "[[Code Explainers]]", "[[Microworlds]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[AI Slop]]", "[[2026-07-06 Field Guide to Fable]]", "[[Finding Your Unknowns]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Answerability]]", "[[Long-Running Agents]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[GitHub Ace]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, human-oversight, cognitive-debt]
@@ -33,6 +33,7 @@ Ways to pay it down or avoid it:
 - [[Armin Ronacher]] moderates his speed "to still work within [his] understanding" and has agents write a summary and an HTML page of what they did ([[2026-11-22 Build the Workshop Before the Software Factory]]).
 
 - Osmani's rule "Explain it or don't ship it. You cannot answer for what you cannot understand": someone must understand the work well enough to defend it, without typing or reading every line ([[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]). See [[Answerability]].
+- Keeping up with the team ([[Maggie Appleton]], April 2026): co-workers "are now shipping five features a day instead of half of one", so following their work is "one of the biggest challenges of agentic development". [[GitHub Ace]]'s answer is agent-written summaries: a per-session summary block and a "Team pulse" of each co-worker's recent work ([[2026-04-26 Collaborative AI Engineering]]). Inference: a team-level form of the debt, about colleagues' changes rather than one's own code.
 
 ## Related Ideas
 

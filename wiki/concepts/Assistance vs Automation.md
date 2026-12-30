@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/insight-helios]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]"]
-related: ["[[Warp]]", "[[Smart Software]]", "[[Doing the Right Task]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[AI Slop]]", "[[Diego Almeida]]", "[[TypeSafe AI]]", "[[Insight Helios]]", "[[Warp Factories]]", "[[Claude Code]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-23 Insight Helios Demo]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Alexander Embiricos]]", "[[2026-10-18 Stop Telling Agents How]]", "[[OpenProse]]"]
+sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/insight-helios]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]", "[[raw/software-factories/ai-engineer/2026-11-20-engineer-your-coding-agents-like-any-other-system-zach-lloyd]]"]
+related: ["[[Warp]]", "[[Smart Software]]", "[[Doing the Right Task]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[AI Slop]]", "[[Diego Almeida]]", "[[TypeSafe AI]]", "[[Insight Helios]]", "[[Warp Factories]]", "[[Claude Code]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-23 Insight Helios Demo]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Alexander Embiricos]]", "[[2026-10-18 Stop Telling Agents How]]", "[[OpenProse]]", "[[2026-11-20 Engineer Your Coding Agents Like Any Other System]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, reliability]
@@ -32,6 +32,8 @@ The split between AI that helps a human who stays in the loop (assistance) and A
 
 - [[Alexander Embiricos]] ([[OpenAI]], July 2026): "the goal is squarely not to automate engineers"; Codex should "maximally empower" them, with chat for delegation and a hands-on UI to dig in ([[2026-07-09 The Golden Age of AI Engineering]]).
 - [[OpenProse]] (October 2026): "Event-driven · not chat". In chat "the work stops when you stop"; with events a job runs its saved contract and "nobody has to be watching". The team says chat suits one-off and exploratory work, and its contracts suit work that must be frequent, reliable, repeatable and auditable; models RLHF-trained "to be convincing chat partners" are not the best AI for workflows without a human conversation ([[2026-10-18 Stop Telling Agents How]]).
+
+- [[Zach Lloyd]] (Code Summit, Nov 2026) gives three reasons to move off local interactive agents: "Automation increases throughput" ("you cannot automate if every agent needs to be interactively prompted"), "Centralization for measuring and improving quality and cost", and "Security and governance in the cloud". His slide crosses out "Prompt your agents." and "Manage your agents." and keeps "Engineer your agents." ([[2026-11-20 Engineer Your Coding Agents Like Any Other System]]).
 
 ## Related Ideas
 

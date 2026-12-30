@@ -4,12 +4,12 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]"]
-related: ["[[Context Engineering]]", "[[Context Rot]]", "[[Context Compaction]]", "[[Prompt Engineering]]", "[[Manus]]", "[[Lethal Trifecta]]", "[[LangChain]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Retrieval-Augmented Generation]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-05-18 Build Agents That Run for Hours]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]"]
+related: ["[[Context Engineering]]", "[[Context Rot]]", "[[Context Compaction]]", "[[Prompt Engineering]]", "[[Manus]]", "[[Lethal Trifecta]]", "[[LangChain]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Retrieval-Augmented Generation]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-05-18 Build Agents That Run for Hours]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[CJ Avilla]]", "[[Multi-Agent Systems]]", "[[Generator-Evaluator Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
-aliases: [Context Poisoning, Context Distraction, Context Confusion, Context Clash, Context Collapse, Context Anxiety]
+aliases: [Context Poisoning, Context Distraction, Context Confusion, Context Clash, Context Collapse, Context Anxiety, Agentic Laziness, Goal Drift]
 ---
 
 Named ways a long context makes an agent fail. Drew Breunig's four (poisoning, distraction, confusion, clash) are the common base, and later writers added context collapse, brevity bias and self-imitation ([[2026-11-30 Context Engineering Research]]; [[2025-07-02 LangChain Context Engineering for Agents]]).
@@ -32,11 +32,17 @@ Later additions:
 - Context anxiety ([[Anthropic]] Applied AI, May 2026): near the end of its window the model "gets kind of nervous" and hurries to finish what it is doing. Anthropic reset context between sessions to work around it and dropped the resets once Opus 4.6 no longer showed it; the talk's slide calls it "largely gone" with Opus 4.5, while the speaker attributes "really bad context anxiety" to Opus 4.5 ([[2026-05-18 Build Agents That Run for Hours]]). Anthropic's prompting docs give the related advice to tell the model when the harness compacts, or it may wrap up early near the limit ([[2026-11-30 Claude Prompting Best Practices]]).
 - The research notes also list lossy compaction, cache busting, unscoped hand-offs between agents, and untrusted content next to private data (the [[Lethal Trifecta]]) ([[2026-11-30 Context Engineering Research]]).
 
+- Long-job failures ([[Anthropic]], October 2026; slide "On big jobs, agents struggle in three ways"): **agentic laziness**, where the agent "stops at 35 of 50 items and calls it done" because "As it fills up, 35 starts to look like done"; **self-preferential bias**, where it "grades its own work kindly" (see [[Generator-Evaluator Loop]]); and **goal drift**, where it "loses the original constraints along the way, most of all after compaction": "'Don't touch prod' is the kind of line that gets lost". Their fix is structural: one agent per item in a fresh context with code doing the counting, and the goal written into the plan once so each agent gets its brief straight from it ([[2026-10-16 Why One AI Agent Isn't Enough]]). See [[Multi-Agent Systems]].
+- Budget anxiety: Anthropic does not tell agents their budget in Flows because "if you tell it the budget, Claude can get a little bit anxious" ([[2026-10-16 Why One AI Agent Isn't Enough]]). Inference: a cousin of context anxiety above.
+
+![[raw/assets/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h/01-15-24.jpg]]
+
 ## Examples
 
 - Contradictory prompt rules, a form of clash, cost GPT-5 reasoning tokens and lower quality ([[2026-11-30 Prompt Engineering Research]]).
 - Tool confusion in numbers: DeepSeek-v3 tool selection nearly always failed above 100 tools, and Llama 3.1 8B failed with 46 tools but succeeded with 19 ([[2026-11-30 Context Engineering Research]]).
 - Factory's list of context bloat from tools: every MCP tool schema in every prompt, attention dilution, wrong tool picks between similar tools, and a window that "fills faster -> loss of evidence" through compaction; enterprises use hundreds of tools (Figma, Notion, Gmail, Drive, Slack) ([[2026-09-27 What It Actually Takes to Build a Software Factory]]).
+- Poisoning in practice (Brendan O'Leary, [[Kilo Code]], April 2026; slide "Once bad information enters the context window, the model treats it as ground truth — and builds on it"): task mixing, outdated comments (stale docs and TODOs), massive debug logs and compounding hallucinations. Steering a derailed agent back fails because the wrong turns stay in context and "you see those negative patterns creeping back in"; the fix is "Start a new session ... Don't try to fix it — reset it" ([[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]).
 
 ## Related Ideas
 

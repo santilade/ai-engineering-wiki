@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion]]"]
-related: ["[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Notion]]", "[[Code Explainers]]", "[[Microworlds]]", "[[Cognitive Debt]]", "[[Human-in-the-Loop]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion]]", "[[raw/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a]]"]
+related: ["[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Notion]]", "[[Code Explainers]]", "[[Microworlds]]", "[[Cognitive Debt]]", "[[Human-in-the-Loop]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[Maggie Appleton]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, code-review]
@@ -27,3 +27,4 @@ Geoffrey Litt is a design engineer at [[Notion]] who argues that humans must kee
 
 - Employer: [[Notion]] ([[2026-07-10 Understanding Is the New Bottleneck]]).
 - Credits Margaret-Anne Storey and [[Simon Willison]] for the term [[Cognitive Debt]]; draws on Andy Matuschak and Michael Nielsen (Quantum Country), Seymour Papert and Alan Kay ([[2026-07-10 Understanding Is the New Bottleneck]]).
+- [[Maggie Appleton]] (GitHub Next) makes a similar case for shared, multiplayer agent spaces and plans edited together, in [[GitHub Ace]] ([[2026-04-26 Collaborative AI Engineering]]).

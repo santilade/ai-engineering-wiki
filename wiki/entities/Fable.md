@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-11-12-rethinking-claude-code-best-practices-lydia-hallie-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]", "[[raw/software-factories/ai-engineer/2026-09-11-building-ambitious-software-jonathan-kelley-dioxus-labs-cogn]]"]
-related: ["[[Anthropic]]", "[[Claude Code]]", "[[Thariq Shihipar]]", "[[2026-07-06 Field Guide to Fable]]", "[[Capability Overhang]]", "[[Finding Your Unknowns]]", "[[2026-11-12 Rethinking Claude Code Best Practices]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Agent Benchmarks]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Steve Yegge]]", "[[Model Welfare]]", "[[2026-09-11 Building Ambitious Software]]", "[[Dioxus]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-11-12-rethinking-claude-code-best-practices-lydia-hallie-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]", "[[raw/software-factories/ai-engineer/2026-09-11-building-ambitious-software-jonathan-kelley-dioxus-labs-cogn]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]"]
+related: ["[[Anthropic]]", "[[Claude Code]]", "[[Thariq Shihipar]]", "[[2026-07-06 Field Guide to Fable]]", "[[Capability Overhang]]", "[[Finding Your Unknowns]]", "[[2026-11-12 Rethinking Claude Code Best Practices]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Agent Benchmarks]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Steve Yegge]]", "[[Model Welfare]]", "[[2026-09-11 Building Ambitious Software]]", "[[Dioxus]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[Model Routing]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Generator-Evaluator Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, models, anthropic]
@@ -25,6 +25,10 @@ Fable is a family of [[Anthropic]] models, alongside the Opus line, that the wik
 - In a UC Berkeley harness study shown by [[Jediah Katz]], Claude Fable 5 scored 96.7%, 96.7% and 97.8% on SWE-Bench-Lite in Pi, Codex and [[Claude Code]] ([[2026-10-19 Is the Agent Harness Dead]]).
 - [[Steve Yegge]] (November 2026) claims Fable 5.2 "writes better code when told it owns the codebase", and predicts distillation will bring "Fable-class models for all by mid-2027" ([[2026-11-24 Escape from Trash Mountain]]).
 - Jonathan Kelley ([[Dioxus]], July 2026): "with [Fable]-level tools, the actual code quality itself is so high, provided you properly communicate your intent, that proper software architecture will probably take the vast majority of time in the future" ([[2026-09-11 Building Ambitious Software]]).
+
+- Review-phase model (October 2026): Anthropic's workshop suggests Haiku for a cheap scan phase and "a Fable agent at the review phase", two or three per ticker, when details are being missed ([[2026-10-16 Why One AI Agent Isn't Enough]]). See [[Model Routing]].
+
+- Memory (June 2026, [[Lance Martin]]'s slide): on Continual Learning Bench's database task, Fable 5 went from 0.555 stateless to 0.839 with a memory store, ahead of Opus 4.7 (0.383 → 0.700) and Sonnet 4.6 (0.330 → 0.364) ([[2026-07-22 Claude for Long-Horizon Tasks]]). See [[Memory Engineering#Open Questions]] for a different top row in the November research notes.
 
 ## Relationships
 

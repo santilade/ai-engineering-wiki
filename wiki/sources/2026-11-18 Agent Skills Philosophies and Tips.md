@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]"]
-related: ["[[Addy Osmani Agent Skills]]", "[[Addy Osmani]]", "[[Agent Skills]]", "[[Anti-Rationalization Tables]]", "[[Agent Verification]]", "[[Definition of Done]]", "[[Orchestration Engineering]]", "[[Code Review Agents]]", "[[Spec-Driven Development]]", "[[Constraint-Driven Development]]", "[[Context Engineering]]", "[[Source-Driven Development]]", "[[Doubt-Driven Development]]", "[[Test-Driven Development]]", "[[Grilling]]", "[[Skill Evals]]", "[[Deterministic Agent Guardrails]]", "[[Superpowers]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[Prompt Injection]]", "[[Architecture Decision Records]]", "[[Context Compaction]]", "[[Worktree Isolation]]", "[[Progressive Disclosure]]", "[[Tracer Bullets]]", "[[Long-Running Agents]]", "[[Ratchet]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]"]
+related: ["[[Addy Osmani Agent Skills]]", "[[Addy Osmani]]", "[[Agent Skills]]", "[[Anti-Rationalization Tables]]", "[[Agent Verification]]", "[[Definition of Done]]", "[[Orchestration Engineering]]", "[[Code Review Agents]]", "[[Spec-Driven Development]]", "[[Constraint-Driven Development]]", "[[Context Engineering]]", "[[Source-Driven Development]]", "[[Doubt-Driven Development]]", "[[Test-Driven Development]]", "[[Grilling]]", "[[Skill Evals]]", "[[Deterministic Agent Guardrails]]", "[[Superpowers]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[Prompt Injection]]", "[[Architecture Decision Records]]", "[[Context Compaction]]", "[[Worktree Isolation]]", "[[Progressive Disclosure]]", "[[Tracer Bullets]]", "[[Long-Running Agents]]", "[[Ratchet]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]", "[[2026-09-21 The Dark Arts of Skill Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, coding-agents, skill-evals, agent-orchestration]
@@ -104,3 +104,4 @@ A long explainer of [[Addy Osmani]]'s agent-skills repository ([[Addy Osmani Age
 
 - The document names no author and no date ([[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]). Inference: it reads as a compiled digest of the repository rather than a text by [[Addy Osmani]]; its quotes are quotes from the repository files.
 - The cross-model measurement it cites is not named here; the later repository snapshot names it as WikiSkill, arXiv:2608.27454 ([[raw/software-factories/repos/addyosmani-agent-skills/docs/skill-anatomy|skill-anatomy]]).
+- "Write the procedure, not the workaround" vs per-model builds: [[Paul Bakaus]] (June 2026) compiles model-specific patches and a Codex-only gate file into [[Impeccable]], keeping each patch out of the other models' builds and ablation-testing every line on every model ([[2026-09-21 The Dark Arts of Skill Engineering]]). See [[Agent Skills#Open Questions]].

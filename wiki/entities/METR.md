@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-state-of-ai-in-software-development-data-from-400-orgs-j]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]"]
-related: ["[[2026-09-30 The Death of the Code Review]]", "[[METR Time Horizon]]", "[[Reward Hacking]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[Harness Engineering]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Factory Metrics]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-09-30 The State of AI in Software Development]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-state-of-ai-in-software-development-data-from-400-orgs-j]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]"]
+related: ["[[2026-09-30 The Death of the Code Review]]", "[[METR Time Horizon]]", "[[Reward Hacking]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[Harness Engineering]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Factory Metrics]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-09-30 The State of AI in Software Development]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evaluation-engineering, benchmarks]
@@ -20,6 +20,8 @@ METR is an AI evaluation organization. The sources cite it for the [[METR Time H
 
 - METR's 50% time horizon doubled about every 7 months over 2019-2025; Time Horizon 1.1 (2026-01-29) estimates a 131-day doubling after 2023, with wide confidence intervals ([[2026-11-30 Evaluation Engineering Research]]). Details on [[METR Time Horizon]].
 - Moving its evaluation scaffold from Vivaria to Inspect changed GPT-4o and o3 scores: harness choice shifts benchmark results ([[2026-11-30 Harness Engineering Research]]).
+
+- [[Lance Martin]] ([[Anthropic]], June 2026) uses METR's measure to date product shapes: 10 to 20 minutes for Opus 3 (2024), about an hour for synchronous coding agents, and a "12 plus hour regime" for frontier models from Anthropic and OpenAI ([[2026-07-22 Claude for Long-Horizon Tasks]]). See [[METR Time Horizon]].
 
 ### Reward hacking
 

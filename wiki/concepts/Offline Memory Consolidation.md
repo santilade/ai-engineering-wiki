@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]"]
-related: ["[[Memory Engineering]]", "[[Letta]]", "[[Loop Engineering]]", "[[LLM Wiki]]", "[[Anthropic]]", "[[Self-Improvement Loop]]", "[[2026-11-30 Memory Engineering Research]]", "[[Inner Loop and Outer Loop]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Continual Learning]]", "[[Oracle]]", "[[2026-04-17 State of the Claw]]", "[[OpenClaw]]", "[[Peter Steinberger]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]", "[[raw/software-factories/ai-engineer/2026-09-27-building-self-improving-agent-software-factories-suraj-gupta]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/assets/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic/00-13-18.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic/00-14-02.jpg]]"]
+related: ["[[Memory Engineering]]", "[[Letta]]", "[[Loop Engineering]]", "[[LLM Wiki]]", "[[Anthropic]]", "[[Self-Improvement Loop]]", "[[2026-11-30 Memory Engineering Research]]", "[[Inner Loop and Outer Loop]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Continual Learning]]", "[[Oracle]]", "[[2026-04-17 State of the Claw]]", "[[OpenClaw]]", "[[Peter Steinberger]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[Claude Managed Agents]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Lance Martin]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
@@ -19,11 +19,19 @@ A second, offline process that reviews an agent's logs and memory between tasks 
 - Letta shipped sleep-time agents in April 2025 (blog post 2025-04-21): a second agent edits shared memory blocks in the background ([[2026-11-30 Memory Engineering Research]]).
 - Anthropic (November 2026): in "dreaming" the agent reviews its logs offline to fix errors, write notes, build representations and decide what to preload ([[2026-11-30 Memory Engineering Research]]).
 - It is a second, offline loop next to the task loop ([[2026-11-30 Memory Engineering Research]]).
+- Why it is needed ([[Lance Martin]], [[Anthropic]], June 2026): in-band memory written during a session can be wrong, or "locally optimal, but not globally optimal", helpful for the task at hand but not for future ones, and such mistakes "get stuck in memory unless you have an offline process to kind of correct them". The analogy is the hippocampus writing fast daily traces and dreaming moving what matters into long-term memory in the cortex. Dreaming reads the memory store and all prior sessions; slide: transcripts from agents' daily sessions → "Dreaming, periodic batch process" → updated memory state (new insights, organized structure) → "Next day's agent sessions are automatically more intelligent" ([[2026-07-22 Claude for Long-Horizon Tasks]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic/00-13-18.jpg]]
+
+- Is it worth it? Martin says Anthropic has run "a lot of different evals" showing gains, but you should run evals in your own context "to confirm it's actually worth the offline compute" ([[2026-07-22 Claude for Long-Horizon Tasks]]).
 - Advice: focus consolidation on facts that are likely to change, and tune its frequency to how often memory is read ([[2026-11-30 Memory Engineering Research]]).
 
 ## Examples
 
 - In a Pokémon test, dreaming corrected a wrong landmark note against the transcript, and only the corrected run reached Cerulean City ([[2026-11-30 Memory Engineering Research]]).
+- The same kind of example as [[Lance Martin]] presented it (June 2026): a wrong location note (slide: raw memory "walks south 'toward Cerulean'", "stored note is WRONG") made Claude mislocalize and fall through a trapdoor in five of five replicates; after an offline pass "corrected the note" ("walks north, back to the cave entrance") it moved on to the next level, while a no-memory baseline stayed stuck ([[2026-07-22 Claude for Long-Horizon Tasks]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic/00-14-02.jpg]]
 - Over 128 dreaming sessions, wiki-only accuracy rose from 13% to 48% ([[2026-11-30 Memory Engineering Research]]).
 - On Letta's FrontierMemory benchmark the top score was Letta Dream at 73.3%; this is Letta's own benchmark ([[2026-11-30 Memory Engineering Research]]).
 - [[Nick Nisi]] (April 2026) plans to add memory pruning to [[Case Harness|Case]] "like that auto dream thing that Claude is now doing where it can kind of prune its memory over time" ([[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]). Inference: this is the Claude Code form of Anthropic's dreaming.
@@ -32,6 +40,10 @@ A second, offline process that reviews an agent's logs and memory between tasks 
 - Workflow promotion: a long successful workflow is distilled into an improved SKILL.md and the old version retired ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]). See [[Continual Learning]].
 
 - [[OpenClaw]] (April 2026): "Dreaming" shipped as "REM backfill + diary UI for agent memory", described by [[Peter Steinberger]] as "a way to reconcile memories and ... create a little bit like a dream log, go through your session logs", modelled on sleep, where the brain does "a garbage collect" that moves some memories to long-term storage and drops others; what shipped is "the first little step". swyx adds that the Anthropic source-code leak showed Anthropic works on dreaming too ([[2026-04-17 State of the Claw]]). Memory, wiki and dreaming are plugins in OpenClaw, so each can be swapped ([[2026-04-17 State of the Claw]]).
+
+- Extraction by a separate agent ([[Warp]], July 2026): in Oz an outer-loop agent extracts facts, learnings and outcomes from an agent's runs into its memory store, which humans can review, version and edit ([[2026-09-27 Building Self-Improving Agent Software Factories]]). Inference: the talk does not say whether extraction runs after each run or offline in batches.
+
+- Dreams in [[Claude Managed Agents]] (October 2026): attach a memory store, run sessions or flows, then pass a set of sessions through "this dreaming process where it can kind of like crystallize and ... improve the memory store that is related to those sessions"; "you can either use the product dreaming or you can use flows to implement dreaming" ([[2026-10-16 Why One AI Agent Isn't Enough]]).
 
 ## Related Ideas
 
@@ -42,6 +54,8 @@ A second, offline process that reviews an agent's logs and memory between tasks 
 
 ## Open Questions
 
-- All evidence comes from the vendors who sell the feature (Anthropic, Letta) ([[2026-11-30 Memory Engineering Research]]).
+- All evidence comes from the vendors who sell the feature (Anthropic, Letta) ([[2026-11-30 Memory Engineering Research]]). Martin's June 2026 talk adds a public example (five replicates of one Pokémon situation) but cites the broader evals without numbers ([[2026-07-22 Claude for Long-Horizon Tasks]]).
+- Same experiment? The research notes say only the corrected run "reached Cerulean City" ([[2026-11-30 Memory Engineering Research]]); Martin's slide shows the wrong note sending the agent south "toward Cerulean" and the corrected one north to a cave entrance ([[2026-07-22 Claude for Long-Horizon Tasks]]). Inference: probably the same case described from different ends, but the sources do not confirm it.
 - Visibility: [[Ben Holmes]] ([[Warp]]) argues that with memory and dreaming "it's very invisible what the agent actually decided or what takeaways that it got", and prefers scoring with a dashboard plus PRs a human reviews ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]). See [[Self-Improvement Loop]].
+- [[Suraj Gupta]] (same company, July 2026) shows memories that link to their source run and keep versions ([[2026-09-27 Building Self-Improving Agent Software Factories]]), a partial answer to Holmes' objection. Both kept; see [[Memory Engineering#Open Questions]].
 - Dating: OpenClaw shipped a dreaming feature by April 2026 ([[2026-04-17 State of the Claw]]), before the November 2026 Anthropic description in the research notes ([[2026-11-30 Memory Engineering Research]]); the leak swyx mentions is not otherwise in the sources.

@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/warp]]"]
-related: ["[[Warp]]", "[[Zach Lloyd]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Evaluation Engineering]]", "[[Orchestration Engineering]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[Assistance vs Automation]]", "[[Claude Code]]", "[[Insight Helios]]", "[[Codex]]", "[[Issue Triage]]", "[[Agent Sandboxing]]", "[[Agent Benchmarks]]", "[[Factory Metrics]]", "[[LLM-as-Judge]]", "[[Encode Lessons in Structure]]", "[[Spec Frameworks Compared]]", "[[Helios vs Warp Factories]]", "[[Product Engineer]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[Model Routing]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Ben Holmes]]", "[[Computer Use]]"]
+related: ["[[Warp]]", "[[Zach Lloyd]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Evaluation Engineering]]", "[[Orchestration Engineering]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[Assistance vs Automation]]", "[[Claude Code]]", "[[Insight Helios]]", "[[Codex]]", "[[Issue Triage]]", "[[Agent Sandboxing]]", "[[Agent Benchmarks]]", "[[Factory Metrics]]", "[[LLM-as-Judge]]", "[[Encode Lessons in Structure]]", "[[Spec Frameworks Compared]]", "[[Helios vs Warp Factories]]", "[[Product Engineer]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[Model Routing]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Ben Holmes]]", "[[Computer Use]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[2026-11-20 Engineer Your Coding Agents Like Any Other System]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, talk, cloud-agents, agent-evaluation, benchmarks, self-improvement]
@@ -15,6 +15,8 @@ aliases: [Warp Software Factories Talk]
 Talk by [[Zach Lloyd]], founder and CEO of [[Warp]], on an "infrastructure approach" to software factories, with a live demo of [[Warp Factories]] running Warp's own internal factory "wilson". Core claims: companies want to move from interactive prompting on laptops to automated development in a sandboxed cloud factory; the factory should be open, adaptable and defined in code; and it must be measured on the company's own data with scorers, self-improvement loops and private benchmarks ([[raw/software-factories/warp/transcript.txt]]).
 
 An earlier, different talk by the same speaker (AI Engineer World's Fair 2026, posted 2026-09-27) shares the factory loop slide and the factory engineering idea but focuses on open source, the factory floor stage by stage and skill loops; it has no demo. See [[2026-09-27 Software Engineering Is Becoming Factory Engineering]].
+
+A shorter keynote by the same speaker at AI Engineer Code Summit (posted 2026-11-20) reuses the stack slide and this WarpBench run. Its demo dashboards cover the same week (6–12 Nov 2026), but it shows a second factory, eng-factory-slim, and has no Q&A. Inference: this talk was probably given the same week. See [[2026-11-20 Engineer Your Coding Agents Like Any Other System]].
 
 ## Summary
 
@@ -143,3 +145,4 @@ Slide "The Factories Stack", each layer Warp-hosted or customer-hosted ([[raw/as
 
 - The transcript says "GLM 53 flash" and "GPT 56 saw"; the screenshots show "glm 5.3 flash" and "gpt-5.6-sol (high)". This page uses the screenshot names. The foreman's configured model ("gpt-6.1-sol (high)") differs from the benchmark recommendation; the talk does not explain why ([[raw/software-factories/warp/transcript.txt]]; [[raw/assets/software-factories/warp/Screenshot 2026-11-12 at 23.20.08.png]]).
 - The demo is of Warp's own internal factory on a staging host; the talk gives no numbers from other customers ([[raw/assets/software-factories/warp/Screenshot 2026-11-12 at 23.15.46.png]]).
+- The Code Summit keynote's demo factory approved 1 of 43 self-improvement changes (2%) in the same week that wilson approved 13 of 51 (25%) ([[2026-11-20 Engineer Your Coding Agents Like Any Other System]]).

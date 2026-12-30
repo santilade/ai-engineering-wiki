@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]"]
-related: ["[[Warp]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Assistance vs Automation]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[2026-11-30 Warp Factories Talk]]", "[[Evaluation Engineering]]", "[[Product Engineer]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Ben Holmes]]", "[[Taste]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[2026-11-24 Escape from Trash Mountain]]"]
+sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/software-factories/ai-engineer/2026-09-27-building-self-improving-agent-software-factories-suraj-gupta]]", "[[raw/software-factories/ai-engineer/2026-11-20-engineer-your-coding-agents-like-any-other-system-zach-lloyd]]"]
+related: ["[[Warp]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Assistance vs Automation]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[2026-11-30 Warp Factories Talk]]", "[[Evaluation Engineering]]", "[[Product Engineer]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Ben Holmes]]", "[[Taste]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Suraj Gupta]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[2026-11-20 Engineer Your Coding Agents Like Any Other System]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, cloud-agents]
@@ -33,13 +33,22 @@ Zach Lloyd is the founder and CEO of [[Warp]] and a former principal engineer at
 - Recommends buying rather than building factory infrastructure for most teams, and keeping the engineering effort for tuning the factory to the product ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 - Engineers will "code less, but ... ship more"; factory engineering is "meta engineering". Human taste and product sense at the touch points that cannot be automated stay "absolutely like essential" ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]). See [[Product Engineer]].
 
+### Code Summit keynote (posted 2026-11-20)
+
+- Defines a software factory as "a code-defined, closed-loop system for continuously measuring and improving cloud coding agents". It is not a loose set of automations, a collection of AI teammates, a shared skills and MCP setup, or a personal agent swarm ([[2026-11-20 Engineer Your Coding Agents Like Any Other System]]). See [[Software Factory]].
+- Main message: "Engineer your agents." He crosses out prompting and managing them. Coding agents are "a new engineering primitive". The factory engineer's new tools are evals, self-improvement loops, benchmarks and A/B tests of the factory, the way debuggers and profilers were for hand-built software. "It's not about like growing a garden or following a recipe" ([[2026-11-20 Engineer Your Coding Agents Like Any Other System]]).
+- Warp's own improvement recipe: get a baseline, add focused scorers, benchmark orchestration patterns and models, build custom model routers, and feed the results into the factory code ([[2026-11-20 Engineer Your Coding Agents Like Any Other System]]). See [[Factory Benchmarks]].
+
 ## Relationships
 
 - Leads [[Warp]]; presents [[Warp Factories]].
 - Colleague [[Ben Holmes]] presented the self-improvement loop and Skill Doctor in more detail at AI Engineer New York (Oct 2026) ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]).
+
+- Co-authored (with oz-agent) the commit behind the `issue-triage-loop` demo repo that his colleague [[Suraj Gupta]] presented at the same World's Fair ([[2026-09-27 Building Self-Improving Agent Software Factories]]).
 
 ## Open Questions
 
 - Biographical details come from the speaker's own introduction in an auto-generated transcript; the demo account confirms the name "Zach Lloyd" ([[2026-11-30 Warp Factories Talk]]).
 - Update 2026-12-30: the World's Fair talk's speaker slide and the video description confirm the name and the Google Docs background ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 - Build or buy: Lloyd says most teams should not build factory infrastructure ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]); [[Uber]], whose talk he referred to, built all of it in-house ([[2026-08-21 Building Blocks for Uber's Software Factory]]).
+- Same week, two talks: the Code Summit keynote ([[2026-11-20 Engineer Your Coding Agents Like Any Other System]]) and the longer, undated Warp Factories talk ([[2026-11-30 Warp Factories Talk]]) share the stack slide and the WarpBench run, and both demo dashboards cover 6–12 Nov 2026. They demo different factories (eng-factory-slim and wilson), and the transcripts differ. Inference: separate sessions in the same week.

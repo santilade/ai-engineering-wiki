@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-12-07-i-deleted-90-of-my-harness-and-it-got-better-philipp-schmid]]", "[[raw/assets/software-factories/ai-engineer/2026-12-07-i-deleted-90-of-my-harness-and-it-got-better-philipp-schmid/00-00-20.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-07-i-deleted-90-of-my-harness-and-it-got-better-philipp-schmid/00-00-42.jpg]]", "[[raw/software-factories/ai-engineer/2026-07-14-dont-ship-skills-without-evals-philipp-schmid-google-deepmin]]", "[[raw/software-factories/yk-sugi/transcript.txt]]", "[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]"]
-related: ["[[Philipp Schmid]]", "[[2026-12-07 I Deleted 90 Percent of My Harness]]", "[[2026-07-14 Don't Ship Skills Without Evals]]", "[[2026-12-21 How to Review AI-Generated Code]]", "[[Token Efficiency]]", "[[Bash Is All You Need]]", "[[Harness Engineering]]", "[[2026-09-14 Agents Without Code]]", "[[Antigravity]]", "[[Responses API]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-12-07-i-deleted-90-of-my-harness-and-it-got-better-philipp-schmid]]", "[[raw/assets/software-factories/ai-engineer/2026-12-07-i-deleted-90-of-my-harness-and-it-got-better-philipp-schmid/00-00-20.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-07-i-deleted-90-of-my-harness-and-it-got-better-philipp-schmid/00-00-42.jpg]]", "[[raw/software-factories/ai-engineer/2026-07-14-dont-ship-skills-without-evals-philipp-schmid-google-deepmin]]", "[[raw/software-factories/yk-sugi/transcript.txt]]", "[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]", "[[raw/software-factories/ai-engineer/2026-09-21-the-dark-arts-of-skill-engineering-paul-bakaus-renaissance-g]]"]
+related: ["[[Philipp Schmid]]", "[[2026-12-07 I Deleted 90 Percent of My Harness]]", "[[2026-07-14 Don't Ship Skills Without Evals]]", "[[2026-12-21 How to Review AI-Generated Code]]", "[[Token Efficiency]]", "[[Bash Is All You Need]]", "[[Harness Engineering]]", "[[2026-09-14 Agents Without Code]]", "[[Antigravity]]", "[[Responses API]]", "[[2026-09-21 The Dark Arts of Skill Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, google-deepmind, llm-models]
@@ -28,6 +28,8 @@ Google DeepMind's model family and API. In this wiki it appears mostly through [
 - Interactions API ("our new Gemini API", July 2026): one interface for Gemini models and Google's agents, with server-side state and background execution; it replaces turn-based history with a flat timeline of typed steps (`user_input`, `thought` with a signature and summary, `function_call`, `function_result`), so tool results no longer ride in the `user` role. An agents API saves an agent (base agent, system instruction, environment) under an ID callable like a model ([[2026-09-14 Agents Without Code]]). See [[Antigravity]].
 
 ![[raw/assets/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt/00-01-34.jpg]]
+
+- Design tells ([[Paul Bakaus]], June 2026): Gemini "loves" to animate images with a hover zoom, so [[Impeccable]] adds a Gemini-specific rule and its hooks flag the pattern; as a judge, Gemini rates a first viewport higher the more is crammed into it ([[2026-09-21 The Dark Arts of Skill Engineering]]).
 
 ## Relationships
 

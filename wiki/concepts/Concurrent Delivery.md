@@ -4,8 +4,8 @@ created: 2026-12-29
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-02-06.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-04-54.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-24-18.jpg]]"]
-related: ["[[Patrick Debois]]", "[[Tessl]]", "[[Software Factory]]", "[[Merge Queue]]", "[[Agent Conflict Resolution]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[Agent Sandboxing]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Human-in-the-Loop]]", "[[One-Way and Two-Way Doors]]", "[[Code Review Agents]]", "[[Agent Skills]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Theory of Constraints]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-02-06.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-04-54.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-24-18.jpg]]", "[[raw/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a]]"]
+related: ["[[Patrick Debois]]", "[[Tessl]]", "[[Software Factory]]", "[[Merge Queue]]", "[[Agent Conflict Resolution]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[Agent Sandboxing]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Human-in-the-Loop]]", "[[One-Way and Two-Way Doors]]", "[[Code Review Agents]]", "[[Agent Skills]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Theory of Constraints]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[GitHub Ace]]", "[[Maggie Appleton]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, multi-agent, git, coding-agents]
@@ -62,6 +62,8 @@ Steps 4 to 6 are on [[Agent Conflict Resolution]].
 - The talk's running example: ticket BIL-142 "CSV billing export", started in a #billing chat by Ana (finance) and Raj, paused on an unclear VAT rule, decided by Ana from three options, recorded in the ledger, and reviewed by Mei as five small PRs ([[2026-12-14 Multiplayer Software Factories]]).
 - [[Tessl]]'s internal factory, which moved work to Slack with agents in the room and added per-audience summaries ([[2026-12-14 Multiplayer Software Factories]]).
 
+- [[GitHub Ace]] ([[Maggie Appleton]], GitHub Next, April 2026), a product prototype of the multiplayer level: sessions are shared chats with teammates and the agent, one cloud microVM per session that everyone uses, plans the team edits together before "@ace, do this", PRs that link back to the session, and a "Team pulse" of agent-written summaries, close to Debois's "Tell" step ([[2026-04-26 Collaborative AI Engineering]]).
+
 ## Related Ideas
 
 - [[Software Factory]]: most definitions in this wiki describe one team's or one person's factory; concurrent delivery is about many people and agents sharing one.
@@ -71,3 +73,5 @@ Steps 4 to 6 are on [[Agent Conflict Resolution]].
 ## Open Questions
 
 - Only one source so far; the tools named for each step are listed, not evaluated. concurrent.cd is said to collect the evidence ([[2026-12-14 Multiplayer Software Factories]]).
+- A second source now: [[Maggie Appleton]]'s argument for collaborative AI engineering, eight months before Debois, frames the same move from single-player tools to multiplayer ones ([[2026-04-26 Collaborative AI Engineering]]). Neither gives measurements.
+- Where should the shared room live? [[Tessl]] moved its work to Slack with agents in the room ([[2026-12-14 Multiplayer Software Factories]]), and [[Geoffrey Litt]]'s team at [[Notion]] builds code in Notion's shared space ([[2026-07-10 Understanding Is the New Bottleneck]]); Appleton argues "Slack is never going to become a fully featured software development tool" because diffs and terminals are "not Slack's business", so GitHub Next built its own environment ([[2026-04-26 Collaborative AI Engineering]]).

@@ -1,17 +1,17 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/cognition-dont-build-multi-agents]]"]
-related: ["[[Cognition]]", "[[Multi-Agent Systems]]", "[[Context Engineering]]", "[[Prompt Engineering]]", "[[Context Compaction]]", "[[Claude Code]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[OpenAI]]", "[[Microsoft Agent Framework]]", "[[Worktree Isolation]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[Agent Conflict Resolution]]"]
+related: ["[[Cognition]]", "[[Multi-Agent Systems]]", "[[Context Engineering]]", "[[Prompt Engineering]]", "[[Context Compaction]]", "[[Claude Code]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[OpenAI]]", "[[Microsoft Agent Framework]]", "[[Worktree Isolation]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[Agent Conflict Resolution]]", "[[Walden Yan]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, multi-agent, context-engineering, agents]
 ---
 
-Cognition blog post (Walden Yan, 2025-06-12) arguing against multi-agent architectures: reliability comes from context engineering, and two principles (share full traces; actions carry implicit decisions) rule out parallel subagents in favor of a single-threaded linear agent ([[raw/software-factories/web/cognition-dont-build-multi-agents]]).
+Cognition blog post ([[Walden Yan]], 2025-06-12) arguing against multi-agent architectures: reliability comes from context engineering, and two principles (share full traces; actions carry implicit decisions) rule out parallel subagents in favor of a single-threaded linear agent ([[raw/software-factories/web/cognition-dont-build-multi-agents]]).
 
 ## Key Points
 

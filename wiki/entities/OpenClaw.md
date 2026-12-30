@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]"]
-related: ["[[Peter Steinberger]]", "[[2026-04-17 State of the Claw]]", "[[OpenAI]]", "[[Codex]]", "[[Lethal Trifecta]]", "[[Prompt Injection]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Agent Skills]]", "[[Offline Memory Consolidation]]", "[[Hermes Agent]]", "[[Orca]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[2026-07-13 From Fork to Fleet]]", "[[2026-05-03 Context Is the New Code]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]"]
+related: ["[[Peter Steinberger]]", "[[2026-04-17 State of the Claw]]", "[[OpenAI]]", "[[Codex]]", "[[Lethal Trifecta]]", "[[Prompt Injection]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Agent Skills]]", "[[Offline Memory Consolidation]]", "[[Hermes Agent]]", "[[Orca]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[2026-07-13 From Fork to Fleet]]", "[[2026-05-03 Context Is the New Code]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Kilo Code]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, openclaw, personal-agents, open-source, agent-security]
@@ -44,6 +44,7 @@ OpenClaw is an open-source personal-assistant agent, created by [[Peter Steinber
 
 - Created by [[Peter Steinberger]]; supported by [[OpenAI]]; contributors use [[Codex]] heavily ("burning through multiple Codex Pro accounts per day") ([[2026-04-17 State of the Claw]]).
 - Similar bots: [[Hermes Agent]]; [[Orca]] can import an OpenClaw bot.
+- [[Kilo Code]] (April 2026) names a focus on OpenClaw and "KiloClaw", "a very safe way to use OpenClaw agents"; no details are given ([[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]).
 
 ## Open Questions
 
