@@ -1,0 +1,55 @@
+---
+type: concept
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-07-13-from-fork-to-fleet-designing-an-agent-sandbox-cloud-abhishek]]", "[[raw/assets/software-factories/ai-engineer/2026-07-13-from-fork-to-fleet-designing-an-agent-sandbox-cloud-abhishek/00-35-58.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-13-from-fork-to-fleet-designing-an-agent-sandbox-cloud-abhishek/00-43-14.jpg]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob]]"]
+related: ["[[Agent Sandboxing]]", "[[Durable Execution]]", "[[Long-Running Agents]]", "[[Worktree Isolation]]", "[[Abhishek Bhardwaj]]", "[[OpenAI]]", "[[Codex]]", "[[Patrick Debois]]", "[[2026-07-13 From Fork to Fleet]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-12 Sandboxes Aren't Optional]]", "[[Robert Brennan]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, agent-sandboxing, agent-infrastructure, long-running-agents]
+aliases: [Sandbox Snapshots, Sandbox Checkpointing, Disk Snapshots, Snapshot and Restore]
+---
+
+Sandbox persistence saves an agent sandbox's disk (and sometimes memory) state so it can be restored later, on the same node or another one. [[Abhishek Bhardwaj]] ([[OpenAI]], July 2026) calls it "the next unlock" after compute: a sandbox without a saved disk is like "a computer without a disk", where closing the lid loses the work ([[2026-07-13 From Fork to Fleet]]). It is durability at the machine level, below the run-state checkpoints of [[Durable Execution]].
+
+## Explanation
+
+- Why: sandboxes accumulate valuable state (installed packages, generated presentations, whole repos); sessions end on node failure, inactivity, resource limits or cluster overload; restarting repeats token, GPU and sandbox compute, and generated artifacts may not be reproducible ([[2026-07-13 From Fork to Fleet]]).
+- Three uses ([[2026-07-13 From Fork to Fleet]]):
+  - **Reliability and scale**: checkpoint periodically and restore on another node after a failure, or deliberately for cluster upgrades and A/B tests.
+  - **Longer tasks**: runs such as Codex `/goal` (his record is about 3 days) move across nodes and survive infrastructure failures. See [[Long-Running Agents]].
+  - **Exploration**: checkpoint, branch, backtrack, Monte Carlo tree search style, so rollouts can run for days.
+- Requirements at scale: incremental snapshots (only the diff since the last one), a snapshot API cheap enough to call often, and fast restore, since restore is creation from a snapshot ([[2026-07-13 From Fork to Fleet]]).
+
+### Design choices
+
+- Snapshot shape: full (simple, largest transfer) vs. incremental (smaller, needs a base plus lineage; "favored at scale"). Scope: entire root FS vs. selected mounts with an explicit contract. Granularity: filesystem (changed files, larger artifact) vs. block device (changed blocks, smaller artifact) ([[2026-07-13 From Fork to Fleet]]).
+- Explicit persistence: the harness calls `save`, gets a snapshot ID, and restores by ID. Bhardwaj's reference design uses copy-on-write on XFS with reflink (base image, writable reflink copy, reflinked checkpoint, FIEMAP to find changed extents, a block diff uploaded asynchronously to object storage) ([[2026-07-13 From Fork to Fleet]]).
+- Always-on persistence: no save call; every block write goes through NBD to node-local and cluster block caches and on to object storage. He prefers this block-level design to NFS, which he calls less performant and not POSIX-compliant ([[2026-07-13 From Fork to Fleet]]).
+- Block devices (virtio-blk) beat shared folders (virtiofs) inside microVMs, because the guest can cache and exits to the host less often ([[2026-07-13 From Fork to Fleet]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-07-13-from-fork-to-fleet-designing-an-agent-sandbox-cloud-abhishek/00-35-58.jpg]]
+
+### Snapshots in orchestration
+
+- Memory snapshots of a paused microVM start a sandbox "in milliseconds", faster than cold boot without the idle cost of a pre-booted pool; a hybrid keeps a small warm pool refilled from snapshots in the background ([[2026-07-13 From Fork to Fleet]]).
+- The scheduler can route a restore to the node that already holds most layers of the snapshot's lineage ([[2026-07-13 From Fork to Fleet]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-07-13-from-fork-to-fleet-designing-an-agent-sandbox-cloud-abhishek/00-43-14.jpg]]
+
+## Examples
+
+- [[Patrick Debois]] (December 2026): each agent gets its own world by forking the machine from a snapshot of disk and memory (E2B, forkd), with copy-on-write database branches and API twins alongside ([[2026-12-14 Multiplayer Software Factories]]).
+- [[Robert Brennan]] ([[OpenHands]], July 2026) treats persistence as one axis for comparing sandbox setups. A dedicated VM or Mac Mini is persistent by default, "which is good and bad": agents can change the system and find it the same two days later, but the machine can get into a bad state you must debug. Local Docker, GitHub Actions and a Kubernetes pod per session are ephemeral, and he prefers the pod because "you don't have to worry about it getting into a bad state"; ephemeral setups can still persist work by saving files out or writing to external systems ([[2026-10-12 Sandboxes Aren't Optional]]).
+
+## Related Ideas
+
+- [[Agent Sandboxing]]: persistence is the second pillar of a sandbox cloud after the isolation runtime ([[2026-07-13 From Fork to Fleet]]).
+- [[Durable Execution]]: saves run state (steps, event history); sandbox persistence saves the machine. Inference: a long run needs both, since replaying a workflow does not bring back files the agent built.
+- [[Worktree Isolation]]: Inference: a copy-on-write disk snapshot is the machine-level analogue of a worktree, a cheap branch of state that can be thrown away.
+
+## Open Questions
+
+- Persistent or ephemeral? [[Abhishek Bhardwaj]] calls persistence "the next unlock" and designs snapshots so sandboxes survive for days ([[2026-07-13 From Fork to Fleet]]); [[Robert Brennan]] calls a fresh Kubernetes pod per session the most robust setup because long-lived machines drift into bad states ([[2026-10-12 Sandboxes Aren't Optional]]). Inference: snapshots that restore a known state may give both, but neither source says so.

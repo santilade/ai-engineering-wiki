@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]"]
-related: ["[[Memory Engineering]]", "[[Letta]]", "[[Loop Engineering]]", "[[LLM Wiki]]", "[[Anthropic]]", "[[Self-Improvement Loop]]", "[[2026-11-30 Memory Engineering Research]]", "[[Inner Loop and Outer Loop]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]"]
+related: ["[[Memory Engineering]]", "[[Letta]]", "[[Loop Engineering]]", "[[LLM Wiki]]", "[[Anthropic]]", "[[Self-Improvement Loop]]", "[[2026-11-30 Memory Engineering Research]]", "[[Inner Loop and Outer Loop]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
@@ -38,3 +38,4 @@ A second, offline process that reviews an agent's logs and memory between tasks 
 ## Open Questions
 
 - All evidence comes from the vendors who sell the feature (Anthropic, Letta) ([[2026-11-30 Memory Engineering Research]]).
+- Visibility: [[Ben Holmes]] ([[Warp]]) argues that with memory and dreaming "it's very invisible what the agent actually decided or what takeaways that it got", and prefers scoring with a dashboard plus PRs a human reviews ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]). See [[Self-Improvement Loop]].

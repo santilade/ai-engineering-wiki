@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]"]
-related: ["[[Retrospective Loop]]", "[[Encode Lessons in Structure]]", "[[Factory as Code]]", "[[Factory Benchmarks]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Error Analysis]]", "[[Software Factory]]", "[[Warp Factories]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[Zach Lloyd]]", "[[Warp]]", "[[Offline Memory Consolidation]]", "[[Helios vs Warp Factories]]", "[[12-Factor Factories]]", "[[2026-06-15 Factory 2.0]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]"]
+sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]", "[[raw/software-factories/ai-engineer/2026-10-06-harness-engineering-how-to-build-a-software-factory-dru-knox]]", "[[raw/assets/software-factories/ai-engineer/2026-10-06-harness-engineering-how-to-build-a-software-factory-dru-knox/00-18-24.jpg]]"]
+related: ["[[Retrospective Loop]]", "[[Encode Lessons in Structure]]", "[[Factory as Code]]", "[[Factory Benchmarks]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Error Analysis]]", "[[Software Factory]]", "[[Warp Factories]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[Zach Lloyd]]", "[[Warp]]", "[[Offline Memory Consolidation]]", "[[Helios vs Warp Factories]]", "[[12-Factor Factories]]", "[[2026-06-15 Factory 2.0]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Ben Holmes]]", "[[Warp Skill Doctor]]", "[[Dru Knox]]", "[[Tessl]]", "[[2026-10-06 Harness Engineering How to Build a Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evals]
@@ -20,6 +20,13 @@ In [[Warp Factories]], agents aggregate the failures that scorers find across ma
 - Agents look at failure modes, aggregate them, look for patterns and suggest a PR to the factory definition; Warp calls this "closing the loop" ([[2026-11-30 Warp Factories Talk]]).
 - The failures come from scorers: agents that judge every run with LLM-as-judge, which Warp calls online evals ([[2026-11-30 Warp Factories Talk]]).
 - Layer 04 (Improvement) of Warp's stack names it the "automatic observer loop", next to metrics, scorers and benchmarks ([[2026-11-30 Warp Factories Talk]]).
+- [[Ben Holmes]] (Warp, Oct 2026) breaks the loop into four steps ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]):
+  - Collect every agent conversation in one place, with the transcript, the tool and MCP calls, and the outputs (diffs or the merged PR). Local harnesses keep them as JSONL files (`~/.claude/**/*.jsonl`, `~/.codex/*.jsonl`); in a factory they "kind of come for free" because all runs share one compute environment.
+  - Score each conversation, usually when its PR merges, with markdown LLM-as-judge rubrics: redundant tests, verbosity, efficiency. All or a random sample.
+  - Isolate failures: on a 24-hour cron, filter the day's graded conversations (say 200) to the failures (say 50) and hand their reports to a self-improvement agent with access to the skills repo and the codebase, told to "find commonalities".
+  - Propose improvements as PRs to skills or factory config, then keep scoring to see whether the change moved the score.
+- Why traces and not outcomes: "agents these days are very persistent and will work around whatever roadblock that they run into, and they won't tell you about it." Warp's out-of-date test-harness skills only showed up as runs about 2 minutes slower; the efficiency scorer exposed them ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]).
+- Holmes contrasts scoring with memory and overnight "dreaming": similar introspection, but with memory "it's very invisible what the agent actually decided"; scores give a dashboard where a merged change shows up as an inflection ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]). See [[Offline Memory Consolidation]].
 
 ## Examples
 
@@ -28,6 +35,11 @@ In [[Warp Factories]], agents aggregate the failures that scorers find across ma
 - Skill loop (Warp, Sep 2026): factory agents run skills while observer agents watch how the skills are applied and improve them. Example: a code review agent leaves comments, senior engineers correct them, and an observer agent uses the corrections to improve the review agent for the next run ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 - The slide pairs an inner loop `issue-triage/SKILL.md` (a triage agent classifies new issues) with an outer loop `improve-issue-triage/SKILL.md` (a skill updater reviews comments and the agent opens PRs with improvements to the skill) ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]). See [[Inner Loop and Outer Loop]].
 - Inference: the Sep 2026 talk learns from human corrections, while the later demo learns from scorer failures; both end in a PR to the factory's own instructions ([[2026-11-30 Warp Factories Talk]]; [[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
+- [[Warp Skill Doctor]] is the one-off, single-player version: it grades local Claude Code or Codex conversations once and proposes skill edits, each backed by failed session IDs (new `push-to-pr` skill, rewritten triggers for `writing-tests` and `changelog`, port handling in `test-desktop-app`) ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]).
+- Merged in Warp's own factory: the triage skill was told to start research subagents, but the factory config did not let it spawn them, so it wasted tool calls trying; the self-improvement PR patched the config ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]). The same item ("Let triage start research subagents") appears in Lloyd's demo inbox ([[2026-11-30 Warp Factories Talk]]).
+- [[Dru Knox]]'s meta loop ([[Tessl]], July 2026) reads coding agent logs, PRs, the issue tracker and user feedback, finds mistakes that reached users or needed a human correction, and feeds fixes back into the inner and outer loops, for example updating the skill for adding a CLI feature after an agent mistake. He names it the hardest to staff because it is "fundamentally unplanned work" competing with shipping. Tessl Agent automates part of it: it mines PRs and issues for repeated work ("every week you do a hunt for flaky tests"), turns it into a skill and runs it on a GitHub Action ([[2026-10-06 Harness Engineering How to Build a Software Factory]]). See [[Inner Loop and Outer Loop]].
+
+![[raw/assets/software-factories/ai-engineer/2026-10-06-harness-engineering-how-to-build-a-software-factory-dru-knox/00-18-24.jpg]]
 
 ## Related Ideas
 
@@ -39,3 +51,5 @@ In [[Warp Factories]], agents aggregate the failures that scorers find across ma
 ## Open Questions
 
 - Only 25% of proposals were approved in the demo; the talk does not say why the rest were rejected ([[2026-11-30 Warp Factories Talk]]).
+- Does an approved change help? Holmes' answer is to track scores over time and attribute inflections to merged changes, but his live dashboard failed and the chart was drawn by hand; no before/after numbers are shown ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]).
+- Every run or a sample? Lloyd's scorers judge every run ([[2026-11-30 Warp Factories Talk]]); Holmes allows a random sample for token cost ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]).

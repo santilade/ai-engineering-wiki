@@ -4,12 +4,12 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]"]
-related: ["[[Context Engineering]]", "[[Context Rot]]", "[[Context Compaction]]", "[[Prompt Engineering]]", "[[Manus]]", "[[Lethal Trifecta]]", "[[LangChain]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Retrieval-Augmented Generation]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]"]
+related: ["[[Context Engineering]]", "[[Context Rot]]", "[[Context Compaction]]", "[[Prompt Engineering]]", "[[Manus]]", "[[Lethal Trifecta]]", "[[LangChain]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Retrieval-Augmented Generation]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-05-18 Build Agents That Run for Hours]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
-aliases: [Context Poisoning, Context Distraction, Context Confusion, Context Clash, Context Collapse]
+aliases: [Context Poisoning, Context Distraction, Context Confusion, Context Clash, Context Collapse, Context Anxiety]
 ---
 
 Named ways a long context makes an agent fail. Drew Breunig's four (poisoning, distraction, confusion, clash) are the common base, and later writers added context collapse, brevity bias and self-imitation ([[2026-11-30 Context Engineering Research]]; [[2025-07-02 LangChain Context Engineering for Agents]]).
@@ -29,6 +29,7 @@ Later additions:
 
 - Context collapse and brevity bias (ACE paper): repeated summarization rewrites erode detail and drop domain insight ([[2026-11-30 Context Engineering Research]]).
 - Self-imitation ([[Manus]]): uniform, repetitive context makes the agent copy its own pattern; "the more uniform your context, the more brittle your agent becomes". A 20-resume batch drifted this way ([[2026-11-30 Context Engineering Research]]).
+- Context anxiety ([[Anthropic]] Applied AI, May 2026): near the end of its window the model "gets kind of nervous" and hurries to finish what it is doing. Anthropic reset context between sessions to work around it and dropped the resets once Opus 4.6 no longer showed it; the talk's slide calls it "largely gone" with Opus 4.5, while the speaker attributes "really bad context anxiety" to Opus 4.5 ([[2026-05-18 Build Agents That Run for Hours]]). Anthropic's prompting docs give the related advice to tell the model when the harness compacts, or it may wrap up early near the limit ([[2026-11-30 Claude Prompting Best Practices]]).
 - The research notes also list lossy compaction, cache busting, unscoped hand-offs between agents, and untrusted content next to private data (the [[Lethal Trifecta]]) ([[2026-11-30 Context Engineering Research]]).
 
 ## Examples

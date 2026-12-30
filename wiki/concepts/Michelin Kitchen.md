@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]"]
-related: ["[[Software Factory]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Trust Ladder]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Gardening Loops]]", "[[poteto]]", "[[Matt Pocock]]", "[[pstack]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Don't Automate a Bad Loop]]", "[[Software Atelier]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]"]
+related: ["[[Software Factory]]", "[[Dark Factory]]", "[[Progressive Autonomy]]", "[[Trust Ladder]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Gardening Loops]]", "[[poteto]]", "[[Matt Pocock]]", "[[pstack]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Don't Automate a Bad Loop]]", "[[Software Atelier]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Answerability]]", "[[Taste]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents]

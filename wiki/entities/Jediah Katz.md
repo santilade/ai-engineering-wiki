@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-01-08.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-13-30.jpg]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/poteto/transcript.txt]]"]
-related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[SpaceX AI]]", "[[Cursor]]", "[[Grok Bot]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Context Engineering]]", "[[Progressive Disclosure]]", "[[Prompt Caching]]", "[[poteto]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]"]
+related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[SpaceX AI]]", "[[Cursor]]", "[[Grok Bot]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Context Engineering]]", "[[Progressive Disclosure]]", "[[Prompt Caching]]", "[[poteto]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-08-10 How Codex Works]]", "[[Agent Sandboxing]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, agent-harness]

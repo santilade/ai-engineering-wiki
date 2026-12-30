@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-04-32.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-16-36.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-19-12.jpg]]"]
-related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Michael Patterson]]", "[[Agent Sandboxing]]", "[[Lethal Trifecta]]", "[[Deterministic Agent Guardrails]]", "[[Shadow AI]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-04-32.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-16-36.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-19-12.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob]]"]
+related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Michael Patterson]]", "[[Agent Sandboxing]]", "[[Lethal Trifecta]]", "[[Deterministic Agent Guardrails]]", "[[Shadow AI]]", "[[2026-10-12 Sandboxes Aren't Optional]]", "[[OpenHands]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-security, companies]
@@ -26,6 +26,7 @@ Coder is a company that sells self-hosted remote development environments, which
 ## Relationships
 
 - Employer of [[Michael Patterson]] ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
+- Inference: [[OpenHands]] makes the same off-the-laptop argument at the same event (July 2026), but its Agent Canvas spans laptop, Docker, VM and Kubernetes environments instead of self-hosted CDEs ([[2026-10-12 Sandboxes Aren't Optional]]).
 - Listed with GitHub Codespaces, Gitpod and VS Code Remote Development as examples of CDEs ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).
 
 ## Open Questions

@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
-related: ["[[Michelin Kitchen]]", "[[poteto]]", "[[Matt Pocock]]", "[[pstack]]", "[[Cursor]]", "[[Grok Bot]]", "[[Dune Framework]]", "[[Andrej Karpathy]]", "[[Matt Pocock Skills]]", "[[Software Factory]]", "[[Progressive Autonomy]]", "[[Agent Verification]]", "[[Loop Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Gardening Loops]]", "[[Sampled Review]]", "[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Agent Skills]]", "[[Grilling]]", "[[Test-Driven Development]]", "[[Context Engineering]]", "[[Benny]]", "[[TLA+]]", "[[Trust Ladder]]", "[[Context Compaction]]", "[[Issue Triage]]", "[[Formal Verification]]", "[[Harness Engineering]]", "[[Retrospective Loop]]", "[[Feature Map]]", "[[Prompt Engineering]]", "[[Factory Metrics]]", "[[Context Graphs]]", "[[Wayfinding]]", "[[Memory Engineering]]", "[[Tool Engineering]]", "[[Build the Lever]]", "[[Helios vs Warp Factories]]", "[[Skill Libraries Compared]]"]
+related: ["[[Michelin Kitchen]]", "[[poteto]]", "[[Matt Pocock]]", "[[pstack]]", "[[Cursor]]", "[[Grok Bot]]", "[[Dune Framework]]", "[[Andrej Karpathy]]", "[[Matt Pocock Skills]]", "[[Software Factory]]", "[[Progressive Autonomy]]", "[[Agent Verification]]", "[[Loop Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Gardening Loops]]", "[[Sampled Review]]", "[[One-Way and Two-Way Doors]]", "[[Dark Factory]]", "[[Agent Skills]]", "[[Grilling]]", "[[Test-Driven Development]]", "[[Context Engineering]]", "[[Benny]]", "[[TLA+]]", "[[Trust Ladder]]", "[[Context Compaction]]", "[[Issue Triage]]", "[[Formal Verification]]", "[[Harness Engineering]]", "[[Retrospective Loop]]", "[[Feature Map]]", "[[Prompt Engineering]]", "[[Factory Metrics]]", "[[Context Graphs]]", "[[Wayfinding]]", "[[Memory Engineering]]", "[[Tool Engineering]]", "[[Build the Lever]]", "[[Helios vs Warp Factories]]", "[[Skill Libraries Compared]]", "[[Leading Words]]", "[[Answerability]]", "[[Taste]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-verification, coding-agents, agent-skills]

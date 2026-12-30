@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-12-04.jpg]]"]
-related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Michael Patterson]]", "[[Coder]]", "[[Lethal Trifecta]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-12-04.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]"]
+related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Michael Patterson]]", "[[Coder]]", "[[Lethal Trifecta]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-security, enterprise-adoption]
@@ -22,6 +22,8 @@ Shadow AI is unauthorized, decentralized use of AI tools at work: developers who
 - His remedy is to remove the reasons for it: agents "cannot get in the door without" CISO and security-architect approval, platform and DevOps buy-in, and real developer use cases; without those, "AI will still get used by developers - they will just resort to shadow AI" (slide). Sanctioned, isolated environments then give the company visibility ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]). See [[Agent Sandboxing]].
 
 ![[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-12-04.jpg]]
+
+- A sanctioned version of the same problem ([[Addy Osmani]], October 2026): companies that allowed teams to "go off and play around with agents" ended up with "hundreds, thousands of agents in some cases, and they just didn't know what they were doing"; enterprises now look at agent identity and telemetry to track what is happening ([[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]).
 
 ## Related Ideas
 

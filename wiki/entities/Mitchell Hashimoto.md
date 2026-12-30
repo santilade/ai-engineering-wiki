@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[Harness Engineering]]", "[[Encode Lessons in Structure]]", "[[Agent Instruction Files]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Feedback Loops]]"]
+sources: ["[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]"]
+related: ["[[Harness Engineering]]", "[[Encode Lessons in Structure]]", "[[Agent Instruction Files]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Feedback Loops]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Taste]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, people]
@@ -22,6 +22,8 @@ Mitchell Hashimoto is a software engineer (Ghostty) whose post "My AI Adoption J
 - Lessons from redoing past commits with an agent: split sessions into clear tasks; separate planning from execution for vague requests; give the agent a way to verify its work ([[2026-02-05 My AI Adoption Journey]]).
 - Practice: runs one agent, not many; a background agent about 10-20% of a working day; no all-night loops; turns off agent notifications so the human controls context switches ([[2026-02-05 My AI Adoption Journey]]).
 - Was unsure "harness engineering" is an industry-accepted term; has no financial stake in AI companies; worries about skill formation in junior engineers ([[2026-02-05 My AI Adoption Journey]]).
+
+- Defined taste in a tweet (26 Jun 2026) that [[Addy Osmani]] showed at World's Fair: "the ability to consistently make high-quality qualitative judgments where no objective metric exists"; taste is "hard to create, but its result is very easy to copy" ([[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]). See [[Taste]].
 
 ## Relationships
 

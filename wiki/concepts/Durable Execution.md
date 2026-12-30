@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]"]
-related: ["[[Graph Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Claude Code]]", "[[Loop Engineering]]", "[[Long-Running Agents]]", "[[Memory Engineering]]", "[[Human-in-the-Loop]]", "[[Model Context Protocol]]", "[[LangChain]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/software-factories/ai-engineer/2026-07-13-from-fork-to-fleet-designing-an-agent-sandbox-cloud-abhishek]]"]
+related: ["[[Graph Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Claude Code]]", "[[Loop Engineering]]", "[[Long-Running Agents]]", "[[Memory Engineering]]", "[[Human-in-the-Loop]]", "[[Model Context Protocol]]", "[[LangChain]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Abhishek Bhardwaj]]", "[[Sandbox Persistence]]", "[[2026-07-13 From Fork to Fleet]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, graph-engineering, agent-runtime]
@@ -33,6 +33,7 @@ Durable execution saves an agent run's state at each node or step, so a crash re
 ## Related Ideas
 
 - [[Graph Engineering]]: durable execution is a runtime property of graphs; a [[Human-in-the-Loop]] pause needs saved state to resume ([[2026-11-30 Graph Engineering Research]]).
+- [[Sandbox Persistence]]: the same idea one level down. [[Abhishek Bhardwaj]] (OpenAI, July 2026) checkpoints the sandbox's disk (incremental block-level snapshots) so a run restores on another node after a failure or branches to explore alternatives ([[2026-07-13 From Fork to Fleet]]). Inference: run-state checkpoints do not bring back files the agent built, so long runs need both.
 - [[Long-Running Agents]]: Inference: progress files, feature lists and git commits are an agent-written form of checkpointing, used when the runtime does not provide one.
 - [[Loop Engineering]]: Temporal keeps the loop structure fixed in code while the model chooses each step ([[2026-11-30 Graph Engineering Research]]).
 

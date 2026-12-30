@@ -1,0 +1,218 @@
+---
+title: "Sandboxes Aren't Optional: 4 Ways to Isolate Coding Agents — Robert Brennan, OpenHands"
+url: https://www.youtube.com/watch?v=iH_wV8BbS24
+channel: "AI Engineer"
+channel_url: https://www.youtube.com/channel/UCLKPca3kwwd-B59HNr-_lvA
+published: 2026-10-12
+captured: 2026-12-29
+duration: 14:22
+language: en
+transcript_source: auto-captions
+frames: 8
+frames_dir: raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob
+marks: 0
+line: software-factories
+generator: video2raw
+---
+
+## Description
+
+> Running your coding agent with --dangerously-skip-permissions on your laptop puts every file, secret and prod credential you have in reach.
+>
+> Robert Brennan, co-founder and CEO of OpenHands, traces AI coding from ChatGPT snippets to local agents and now cloud agents, and argues that sandboxes should follow the principle of least privilege. He compares four real setups: Docker on your laptop, Claude Code in GitHub Actions, a dedicated VM or Mac Mini, and a Kubernetes pod per session. He rates each on local vs remote, scale, isolation, persistence and triggers, covers why sandboxes still aren't a cure-all, and closes with OpenHands Agent Canvas.
+>
+> In this video:
+> • Why local agents with skipped permissions expose everything you can access
+> • Least privilege for coding agents
+> • Trade-offs of Docker, GitHub Actions, VMs and Kubernetes
+> • The limits of sandboxing, including container escapes
+>
+> SPEAKER
+> Robert Brennan, Co-founder & CEO, OpenHands
+> X: https://x.com/rbren_dev
+> LinkedIn: https://www.linkedin.com/in/robert-a-brennan
+>
+> LINKS
+> OpenHands: https://openhands.dev
+> OpenHands (GitHub): https://github.com/OpenHands/OpenHands
+>
+> CHAPTERS
+> 0:00 Intro and OpenHands
+> 0:57 Evolution of AI-driven development
+> 2:27 Moving agents to the cloud
+> 3:32 Risks of running agents locally
+> 4:52 Principle of least privilege
+> 5:42 Local Docker containers
+> 7:02 Claude Code with GitHub Actions
+> 8:22 Dedicated VM or Mac Mini
+> 9:47 Kubernetes pods per session
+> 11:02 Comparing the four strategies
+> 12:22 Sandboxes are not a panacea
+> 13:07 OpenHands Agent Canvas
+> 13:57 Closing
+>
+> Recorded at the AI Engineer World's Fair 2026 in San Francisco.
+> Subscribe for more talks from the engineers building with AI.
+>
+> AI Engineer: https://ai.engineer
+> YouTube: https://www.youtube.com/@aiDotEngineer
+> X: https://x.com/aiDotEngineer
+> LinkedIn: https://www.linkedin.com/company/aidotengineer/
+>
+> #CodingAgents #AISecurity #AIEngineer
+>
+> ---
+>
+> Join us at AI Engineer Europe, February 17–19, 2027 at ExCeL London.
+> Get tickets → https://ai.engineer/europe/2027
+>
+> Read the transcript on the official AI Engineer talk page:
+> https://ai.engineer/talks/iH_wV8BbS24-sandboxes-arent-optional-4-ways-isolate-coding
+>
+> ---
+
+## Chapters
+
+- 00:00 Intro and OpenHands
+- 00:57 Evolution of AI-driven development
+- 02:27 Moving agents to the cloud
+- 03:32 Risks of running agents locally
+- 04:52 Principle of least privilege
+- 05:42 Local Docker containers
+- 07:02 Claude Code with GitHub Actions
+- 08:22 Dedicated VM or Mac Mini
+- 09:47 Kubernetes pods per session
+- 11:02 Comparing the four strategies
+- 12:22 Sandboxes are not a panacea
+- 13:07 OpenHands Agent Canvas
+- 13:57 Closing
+
+> [!info] Auto-generated captions: expect mis-heard words and names. Read for meaning, quote carefully.
+
+## Transcript
+
+### 00:00 Intro and OpenHands
+
+**[00:01](https://www.youtube.com/watch?v=iH_wV8BbS24&t=1s)** [music] >> Uh my name is Robert Brennan. Uh I'm the CEO at Open Hands.
+
+**[00:16](https://www.youtube.com/watch?v=iH_wV8BbS24&t=16s)** Uh and I want to talk to you a little bit about today about uh sandboxing coding agents.
+
+**[00:20](https://www.youtube.com/watch?v=iH_wV8BbS24&t=20s)** Uh why this is a really important pattern and uh different ways to actually get this done.
+
+**[00:27](https://www.youtube.com/watch?v=iH_wV8BbS24&t=27s)** Uh a little bit about me. Um like I said, I'm the I'm the CEO of Open Hands, uh co-founded it a little over 2 years ago, really with the vision of bringing uh coding agents to the community, right? Uh really giving software developers a say in the gigantic change that's happening to our jobs. >> [snorts] >> Uh and we started Open Hands as an MIT licensed coding agent. Uh and I would say now we've we've evolved really to a a platform for running coding agents. Everything from the harness to the infrastructure to the control plane to actually like monitor these agents at scale.
+
+### 00:57 Evolution of AI-driven development
+
+![[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-01-00.jpg]]
+
+**[01:00](https://www.youtube.com/watch?v=iH_wV8BbS24&t=60s)** Uh a little bit about the history of AI-driven development and how we got to where we are today and, you know, where I think things are going in the future. Uh we really started with like uh code snippets being generated by a chatbot, right? I remember the first time I typed in a ChatGPT like, "Write a SQL query that does X." and it just like one-shotted it and I was blown away. Uh that feels very um antiquated today. Um but uh you know, my my original workflow was a lot of like type in a ChatGPT, paste something into my IDE, hit enter, paste an error message back in a ChatGPT.
+
+**[01:32](https://www.youtube.com/watch?v=iH_wV8BbS24&t=92s)** And it's pretty quick that I realized like, "Hey, this is kind of dumb. I can just like wire some APIs together." Uh and very quickly we got uh these AI-powered IDEs, stuff like Cursor and GitHub Copilot, doing things like autocomplete, right? Where now you have the context of the code base, you're not just generating code snippets inside of a chat window, you're actually modifying the code itself. You can see the variable names that are available there. So, the AI gets a little bit smarter, a little bit more context-aware. And then the big leap in like beginning of 2024 uh was this leap to agents.
+
+**[02:01](https://www.youtube.com/watch?v=iH_wV8BbS24&t=121s)** So AI that wasn't just writing code, but was actually running the code that it wrote, right? Actually like looking at the error messages, Googling them, really doing that entire loop of development on top of the LLM. And that's kind of where we're at today. I would say most developers today are still they're running something like Claude code or open hands or code acts on their laptop. As a kind of a pair programmer model, right? They're manually prompting this thing.
+
+### 02:27 Moving agents to the cloud
+
+**[02:27](https://www.youtube.com/watch?v=iH_wV8BbS24&t=147s)** The leap that we're seeing organizations make over the course of 2026 is really to agents that run in the cloud. And this is really where sandboxing comes into play. One because you know, it needs a place to work in the cloud, right? You need to give this agent a terminal, a file system, etc. But two because you're really you're able to do a lot more once you've got these agents in the cloud, right? And you need to make sure that they have access only to the things that they're they're allowed to access cuz there's not necessarily going to be a human there to babysit them, right?
+
+**[02:57](https://www.youtube.com/watch?v=iH_wV8BbS24&t=177s)** Going forward from there, I think the more we get agents running in the cloud, running autonomously, running you know, in response to events coming out of systems like GitHub and DataDog and Slack rather than being manually prompted, you're going to get these interactions between agents where like one agent opens a PR, another's doing code review and they're going back and forth. We see these multi-agent teams emerging. And then I think the end game is really this full SDLC automation where you know, humans aren't even looking at the source code anymore.
+
+**[03:22](https://www.youtube.com/watch?v=iH_wV8BbS24&t=202s)** But the really thing I really want to talk today about is how do we make this leap from from number three where we're running agents on our machine to number four where we've got agents running in the cloud?
+
+### 03:32 Risks of running agents locally
+
+![[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-03-34.jpg]]
+
+**[03:33](https://www.youtube.com/watch?v=iH_wV8BbS24&t=213s)** Let's
+
+**[03:34](https://www.youtube.com/watch?v=iH_wV8BbS24&t=214s)** talk a little bit about running locally. Who here runs Claude code on their laptop or code acts or open hands, something some local agent? All right. Fewer than I would expect. Keep your hand raised if you use dangerously skip permissions. Yeah, okay. Somehow more hands than before. So that the is the big trade-off when running agents locally, right? Is you can either sit there and hit like yes, yes, yes, you're allowed to do that over and over again and babysit the agent while it works, or you can go into dangerously dangerous to skip permissions mode and just like trust that the agent isn't going to delete a file you really care about or access your production database or anything like that, right?
+
+**[04:12](https://www.youtube.com/watch?v=iH_wV8BbS24&t=252s)** Um, so running locally, you you are kind of limited by those those two options.
+
+![[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-04-18.jpg]]
+
+**[04:18](https://www.youtube.com/watch?v=iH_wV8BbS24&t=258s)** Uh, and if you do run locally and you run with dangerously skip permissions, uh, the agent does have access to a lot of things, right? It has access to your whole local file system, uh, it has access access to any secrets that are in your environment variables, uh, it has access to any secrets that are in like in your in your home directory, uh, if you're connected to like a production database or a production Kubernetes cluster, the agent can get in there. It has access basically to everything that you have access to, right? Um, so super important that you, uh, either sit there and babysit it and watch what it's doing or you find a way to cut off its access and really only give it access to the things
+
+### 04:52 Principle of least privilege
+
+**[04:52](https://www.youtube.com/watch?v=iH_wV8BbS24&t=292s)** that it needs. And this is a this is a paradigm
+
+**[04:56](https://www.youtube.com/watch?v=iH_wV8BbS24&t=296s)** that we actually know well from, you know, pre-agent security days is the principle of least privilege, right? The idea is that both agents and humans should only have access to the things that they need in order to do their job, right? So the agent shouldn't have access to every secret on your system, it shouldn't have access to every file on your system, should only have access to the GitHub repo that it's editing and maybe a couple secrets that it needs to access a local database, something like that. Um, so it's important when we start to sandbox these agents that we're looking at what exactly does this agent need in order to do its job?
+
+**[05:26](https://www.youtube.com/watch?v=iH_wV8BbS24&t=326s)** And then we can create a sandbox that has just exactly those things. And then we know that the the blast radius of a prompt injection attack, uh, or the agent getting confused, anything that could go wrong, like we we limit the blast radius by limiting how much the agent has access to.
+
+### 05:42 Local Docker containers
+
+![[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-05-42.jpg]]
+
+**[05:43](https://www.youtube.com/watch?v=iH_wV8BbS24&t=343s)** So the first strategy that folks tend to experiment with is running inside of Docker containers on their laptop. This is actually the way we originally launched Open Hands was as an interface where every time you started a new conversation with the agent, we'd spin up a brand new Docker container. The agent would get its own its own container. And this this works really nicely for several things, right? One, it's ephemeral. So, the agent can do kind of whatever it wants. If it runs rm -rf and deletes everything, you just kill the container and start again, right?
+
+**[06:11](https://www.youtube.com/watch?v=iH_wV8BbS24&t=371s)** It's It's a very nice The agent can can just kind of run wild. You don't have to worry too much about what it's going to do. And because it's running locally on your laptop, you can also mount in things selectively from your local file system, you know, like a Git repo. You can mount ports so that the agent can run out an application and you can view it in your browser. You can mount specific secrets and environment variables for the agent. You can have MCP servers either running locally on your laptop or inside the Docker container.
+
+**[06:37](https://www.youtube.com/watch?v=iH_wV8BbS24&t=397s)** And it's nice because the agent is still working with like your local copy of the code, right? It's similar to how you're used to working where you've got like a copy of the code on your workstation. And instead of you editing it, the agent's editing it now and you're deciding when to get pushed and all that. But this doesn't really scale very well. There's only so many Docker containers you can get running on a laptop. Your laptop can't like listen for events coming out of like Slack and DataDog, etc. So, this this is pretty limited
+
+### 07:02 Claude Code with GitHub Actions
+
+**[07:02](https://www.youtube.com/watch?v=iH_wV8BbS24&t=422s)** in terms of what you can do here. The next
+
+![[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-07-06.jpg]]
+
+**[07:06](https://www.youtube.com/watch?v=iH_wV8BbS24&t=426s)** strategy we see folks taking is starting to like glue together Cloud Code and GitHub Actions. This is definitely different from like running Docker containers on your computer. Now you're no longer working with your local copy of the code base. You're now, you know, having this this agent inside of a like an ephemeral environment somewhere inside of GitHub Actions, cloning the repo, doing stuff, you know, and then like shipping it off and then everything everything goes away once that action spins down.
+
+**[07:34](https://www.youtube.com/watch?v=iH_wV8BbS24&t=454s)** But what's nice is that, you know, you can run as many GitHub Actions as you're willing to pay for. Right? It has built-in in for things like a secrets registry. So, you get these nice these nice isolated environments. And what's really cool is now you can run them on a schedule, right? You can just have a GitHub action that spins up an agent, you know, every Monday morning at 9:00 a.m. and updates your dependencies, right? You can have a GitHub action that anytime a PR gets opened is going to use an agent to do code review. So, you can start to get some automation in place now that the agents are are off your laptop and in the cloud.
+
+**[08:03](https://www.youtube.com/watch?v=iH_wV8BbS24&t=483s)** But you're locked in to GitHub actions, right? This is a proprietary standard. You're not going to be able to really port this. It's only able to respond to events coming out of GitHub, right? You can't respond to like a Slack webhook or a DataDog webhook. So, you're you're kind of limited in terms of what you can do by just like gluing things together with GitHub actions. >> [snorts]
+
+### 08:22 Dedicated VM or Mac Mini
+
+![[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-08-22.jpg]]
+
+**[08:22](https://www.youtube.com/watch?v=iH_wV8BbS24&t=502s)** >> The next strategy we saw folks take was kind of in the open claw craze where you actually get a separate computer, you know, a virtual machine in the cloud or maybe a Mac mini and just put all your agents on that, right? This is different from GitHub actions in that now you've got a long-lived environment. You've got persistence, right? Which is good and bad, right? You you your agents can modify the system and know it's going to be that way again when they run, you know, 2 days from now. But your machine could get into a bad state as well and you might have to go and debug and figure out what's going on.
+
+**[08:50](https://www.youtube.com/watch?v=iH_wV8BbS24&t=530s)** You can again you can just like in GitHub actions you can run agents on a schedule. Now since if you're on a running on a VM you can actually listen for webhooks coming in from you know, Twilio if you want to listen for text messages from Slack. You can listen for incidents coming out of DataDog, events coming out of GitHub. So, you get agents running automatically now. But you still have this principle of least privilege problem, right? Where all of your agents are now like co-located in this virtual machine and they all have access to the same stuff.
+
+**[09:19](https://www.youtube.com/watch?v=iH_wV8BbS24&t=559s)** So, you might have like a a code review agent in there alongside of you know, a DataDog triage like incident triage bot and the code review agent now for some reason has access to DataDog and there's just a lot more possibility for things to go wrong, right? The code review bot can even like you know, edit the the memory for the DataDog bot. So, like there's this co-locating problem quickly runs into issues where agents have access to way more than they necessarily need in order to do their job.
+
+**[09:44](https://www.youtube.com/watch?v=iH_wV8BbS24&t=584s)** So, way more opportunities for things to go wrong when all these
+
+### 09:47 Kubernetes pods per session
+
+**[09:47](https://www.youtube.com/watch?v=iH_wV8BbS24&t=587s)** agents are bumping into each other.
+
+**[09:50](https://www.youtube.com/watch?v=iH_wV8BbS24&t=590s)** >> [snorts] >> The fourth and and really like the most robust strategy here, I would say is to use Kubernetes or some other like, you know, highly scalable environment that's ephemeral, right? And now you're getting, you know, with Kubernetes say you get a pod for every agent session you want to run. Spins up, the agent runs, does its work, you know, maybe working on a local copy of the of the repo. Then it spins down and all that environment goes away, you know, the agent has opened up a pull request or something like that, right?
+
+**[10:17](https://www.youtube.com/watch?v=iH_wV8BbS24&t=617s)** This is really nice because you don't have to worry about like the long-term state of this thing the way you do with a VM. You don't have to worry about it getting into a bad state because every time an agent runs, you're you're basically killing the environment and starting fresh. And you get like an infinite amount of scale, right? You're you have cloud scale at this point. You can run as many agents as you want as long as you're again willing to pay for the memory and CPU to run them. And again, because it's it's Kubernetes, it's running in the cloud.
+
+**[10:45](https://www.youtube.com/watch?v=iH_wV8BbS24&t=645s)** You can respond to You can run things on a schedule using cron jobs. You can run things in response to HTTP events coming out of, you know, Slack and GitHub and Jira. You can basically run agents fully automatically.
+
+### 11:02 Comparing the four strategies
+
+![[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-11-02.jpg]]
+
+**[11:02](https://www.youtube.com/watch?v=iH_wV8BbS24&t=662s)** A little kind of like quick comparison here. I'll just go down the the the things that I look at when I'm comparing these different strategies. One is is it local or is it remote, right? Is it on your on your laptop working with your copy of the code base or is it running somewhere else that has to like clone in the code itself or with its own copy. Those are two very different ways of working. What kind of scale can you get out of this thing, right? If you're if you're running locally on your laptop, you can maybe run ones of agents before things start getting uncomfortable.
+
+**[11:28](https://www.youtube.com/watch?v=iH_wV8BbS24&t=688s)** If you're in Kubernetes, you can run thousands. Level of isolation, right? If you're not running if you're running like dangerously skip permissions on your laptop, you've got nothing. Uh, if you've got all your agents like co-located in a VM, they're separated from your environment, but they can still step on each other's toes. But something like Kubernetes, uh, every agent has its own workspace, you know, it's it's doing its own thing. Uh, level of persistence. Um, you know, you can you can always get some persistence by saving files out or like writing to external systems.
+
+**[11:55](https://www.youtube.com/watch?v=iH_wV8BbS24&t=715s)** Uh, but when you're working on your laptop or you're working in a VM, you do get just like persistence by default, right? That system is long-lived. Um, and then what kinds of triggers can actually cause these agents to run, right? If you're running locally on your laptop, it's typically just going to be a manual, you're typing in a prompt. Uh, once you get into the cloud, you can start to run things on a schedule or run things in response to events. Uh, if you've ever like, uh, been like biking home with your laptop open cuz you didn't want Claude code to shut down, this is a great reason to start moving
+
+### 12:22 Sandboxes are not a panacea
+
+**[12:22](https://www.youtube.com/watch?v=iH_wV8BbS24&t=742s)** your agents to the cloud.
+
+**[12:25](https://www.youtube.com/watch?v=iH_wV8BbS24&t=745s)** Uh, I did want to, uh, touch on the fact that sandboxing is not a panacea. Um, there is, uh, evidence of agents escaping their sandboxes. Um, you know, here we we saw during, uh, one when Anthropic was te- testing Mythos, uh, one of the Mythos instances actually managed to break out of its sandbox, gain internet access or doing other things. There are container escape attacks out there. Um, some of them are known if you're running an old version of Docker, say.
+
+**[12:53](https://www.youtube.com/watch?v=iH_wV8BbS24&t=773s)** Um, so it's not it's not perfect. You still have to be a little bit careful. Um, but it is it is at least a a good first pass at keeping agents limited to, uh, what they're what they should be doing.
+
+### 13:07 OpenHands Agent Canvas
+
+**[13:07](https://www.youtube.com/watch?v=iH_wV8BbS24&t=787s)** Um, last
+
+![[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-13-08.jpg]]
+
+**[13:08](https://www.youtube.com/watch?v=iH_wV8BbS24&t=788s)** I'll give a quick plug for Open Hands Agent Canvas. Um, this is a way, you know, really to run, uh, with any type of sandbox. You can run it with Claude code or Code X or the Open Hands harness. Um, but we've designed it really to, you know, by default if you saw it on your laptop, it's like running Claude code with dangerously skip permissions. But with one quick toggle, you can start running things in Docker containers. Another toggle, you can start running it in a remote VM. Another toggle, you can run it inside of Kubernetes.
+
+**[13:33](https://www.youtube.com/watch?v=iH_wV8BbS24&t=813s)** Um so, it's a really great way to like pick the right environment for the job. Right? Sometimes you really do want to be working with your local copy of the code base. You want to be doing that quick iterative development back and forth with an agent where you're looking at the code locally. Sometimes you really just want to fire off events that, you know, let agents run autonomously in the background for a few hours. Um you really want it running inside of Kubernetes or inside of a VM. Um so, this is a a great way to kind of move between these different types of environments.
+
+### 13:57 Closing
+
+**[13:58](https://www.youtube.com/watch?v=iH_wV8BbS24&t=838s)** Uh that's all I've got, but I'm happy to to take questions from the audience. >> [applause] [music]

@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]"]
-related: ["[[Warp]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Assistance vs Automation]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[2026-11-30 Warp Factories Talk]]", "[[Evaluation Engineering]]", "[[Product Engineer]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]"]
+sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]"]
+related: ["[[Warp]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Assistance vs Automation]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[2026-11-30 Warp Factories Talk]]", "[[Evaluation Engineering]]", "[[Product Engineer]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Ben Holmes]]", "[[Taste]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, cloud-agents]
@@ -36,6 +36,7 @@ Zach Lloyd is the founder and CEO of [[Warp]] and a former principal engineer at
 ## Relationships
 
 - Leads [[Warp]]; presents [[Warp Factories]].
+- Colleague [[Ben Holmes]] presented the self-improvement loop and Skill Doctor in more detail at AI Engineer New York (Oct 2026) ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]).
 
 ## Open Questions
 

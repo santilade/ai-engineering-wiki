@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]"]
-related: ["[[Tool Engineering]]", "[[Progressive Disclosure]]", "[[Model Context Protocol]]", "[[Retrieval-Augmented Generation]]", "[[Code Mode]]", "[[Context Engineering]]", "[[Agent Skills]]", "[[Cursor]]", "[[LangGraph]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-07-06 Field Guide to Fable]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-08-10-how-codex-works-dominik-kundel-openai]]", "[[raw/assets/software-factories/ai-engineer/2026-08-10-how-codex-works-dominik-kundel-openai/00-06-36.jpg]]", "[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]"]
+related: ["[[Tool Engineering]]", "[[Progressive Disclosure]]", "[[Model Context Protocol]]", "[[Retrieval-Augmented Generation]]", "[[Code Mode]]", "[[Context Engineering]]", "[[Agent Skills]]", "[[Cursor]]", "[[LangGraph]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Context Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-07-06 Field Guide to Fable]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-08-10 How Codex Works]]", "[[Dominik Kundel]]", "[[Responses API]]", "[[Codex]]", "[[2026-05-18 Build Agents That Run for Hours]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, tool-engineering, context-engineering, mcp]
@@ -28,8 +28,13 @@ Tool search keeps most tool definitions out of the context window and lets the m
 - Anthropic's own test: tool context fell from about 77K to about 8.7K tokens (85% less); MCP eval accuracy rose from 49% to 74% (Opus 4) and from 79.5% to 88.1% (Opus 4.5). These are vendor numbers on the vendor's feature ([[2026-11-30 Tool Engineering Research]]).
 - Anthropic saw tool definitions use 134K tokens before optimization ([[2026-11-30 Context Engineering Research]]).
 - [[Cursor]] syncs MCP tool descriptions to a folder so only names load up front; on-demand MCP tool loading cut total agent tokens by 46.9% in runs that called an MCP tool (A/B test, high variance) ([[2026-11-30 Context Engineering Research]]).
+- [[Codex]] marks some tools as deferred so they never enter the context window and surface through tool search; in the [[Responses API]] since GPT-5.4 any tool can be marked `defer_loading`, grouped into namespaces, and found with the built-in `tool_search` tool or your own ([[Dominik Kundel]], July 2026) ([[2026-08-10 How Codex Works]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-08-10-how-codex-works-dominik-kundel-openai/00-06-36.jpg]]
+
 - Claude Code's system prompt for the newest model class is "smaller system prompt, tool search, no examples" (slide), against "few tools" and then "many tools" for earlier models ([[2026-07-06 Field Guide to Fable]]).
 - Factory's deferred context engine, average tool-context reduction for MCP-triggered sessions over five days by hidden tool count: 1–5 −2.1%, 5–20 15.4%, 20–50 21.0%, 50–100 30.5%, 100+ 50.8%. A typical enterprise stack has about 330 tools and 47,000 tokens of them; 5.4% of sessions ever call an MCP tool. Vendor numbers ([[2026-09-27 What It Actually Takes to Build a Software Factory]]).
+- Anthropic Applied AI lists tool search with programmatic tool calling, structured outputs and client-side compaction as the harness releases that came with Opus 4.5 (Nov 2025) ([[2026-05-18 Build Agents That Run for Hours]]).
 
 ## Related Ideas
 

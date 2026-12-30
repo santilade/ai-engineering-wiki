@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]"]
-related: ["[[Agent Skills]]", "[[Skill Evals]]", "[[Addy Osmani Agent Skills]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[pstack]]", "[[OpenSpec]]", "[[Spec-Driven Development]]", "[[Test-Driven Development]]", "[[Worktree Isolation]]", "[[Multi-Agent Systems]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Spec Kit]]", "[[Anti-Rationalization Tables]]", "[[Retrospective Loop]]", "[[Skill Libraries Compared]]"]
+sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/ai-engineer/2026-06-29-building-great-agent-skills-the-missing-manual]]"]
+related: ["[[Agent Skills]]", "[[Skill Evals]]", "[[Addy Osmani Agent Skills]]", "[[Matt Pocock Skills]]", "[[Matt Pocock]]", "[[pstack]]", "[[OpenSpec]]", "[[Spec-Driven Development]]", "[[Test-Driven Development]]", "[[Worktree Isolation]]", "[[Multi-Agent Systems]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[Spec Kit]]", "[[Anti-Rationalization Tables]]", "[[Retrospective Loop]]", "[[Skill Libraries Compared]]", "[[2026-06-29 Building Great Agent Skills The Missing Manual]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, coding-agents]
@@ -37,8 +37,9 @@ Skill pack and development method by Jesse Vincent (obra), built around one stri
 - agent-skills' behavioural eval runner follows Superpowers' pattern of bash plus `claude -p` plus fixtures plus a grader ([[2026-11-23 Addy Osmani Agent Skills Repo]]); see [[Skill Evals]].
 - [[OpenSpec]] maintainers say their explore skill "serves a similar purpose" to Superpowers and [[Matt Pocock Skills]]; the community schema `superpowers-bridge` joins OpenSpec's artifact governance with Superpowers execution skills (brainstorming, writing-plans, TDD via subagents, code review, finishing) and adds an evidence-first `retrospective` artifact ([[2026-11-29 OpenSpec Repo]]).
 - The skill-pack talk lists Superpowers with BMAD as spec-driven approaches, and says [[Matt Pocock]] thinks BMAD, Spec-Kit and Superpowers "take away your control" ([[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]).
+- [[Matt Pocock]] (June 2026): Superpowers is "primarily model invoked skills. It gives the agent superpowers", while his own skills are mostly user-invoked; the trade-off is context load on the agent versus cognitive load on the user ([[2026-06-29 Building Great Agent Skills The Missing Manual]]).
 - Three router designs compared: Pocock's `ask-matt` recommends, [[pstack]]'s `poteto-mode` drives as a sticky mode, Superpowers injects its router at session start ([[2026-10-13 Modern AI Engineering Workbook]]).
 
 ## Open Questions
 
-- No primary snapshot of the Superpowers repo is in the wiki; skill counts and the recent-direction claims come from a competitor's comparison doc ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
+- No primary snapshot of the Superpowers repo is in the wiki; skill counts and the recent-direction claims come from a competitor's comparison doc ([[2026-11-23 Addy Osmani Agent Skills Repo]]). Pocock's "primarily model invoked" description is also second-hand ([[2026-06-29 Building Great Agent Skills The Missing Manual]]).

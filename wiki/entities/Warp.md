@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]"]
-related: ["[[Zach Lloyd]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Factory Metrics]]", "[[Claude Code]]", "[[Codex]]", "[[2026-11-30 Warp Factories Talk]]", "[[Assistance vs Automation]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]"]
+sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]"]
+related: ["[[Zach Lloyd]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Factory Metrics]]", "[[Claude Code]]", "[[Codex]]", "[[2026-11-30 Warp Factories Talk]]", "[[Assistance vs Automation]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Ben Holmes]]", "[[Warp Skill Doctor]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, cloud-agents]
@@ -32,6 +32,11 @@ Warp is a company in the agentic development space, founded and led by [[Zach Ll
 - Warp's own factory writes a product spec and a tech spec for hard issues; the factory primitives slide names product surfaces Terminal, Oz Web, Warp Drive and Warp Hosted Cloud ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 - Published a starter repo, "Cloud Factory Demo": agent skills and GitHub Actions workflows that move work from an incoming issue to a verified change ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 - Lloyd says Warp is "hiring more people than we've ever hired" ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
+
+### Self-improvement and Skill Doctor (Oct 2026 talk)
+
+- [[Ben Holmes]], DevEx engineering lead, presented the factory's self-improvement loop at AI Engineer New York and released [[Warp Skill Doctor]] (warp.dev/skilldoctor), a skill that grades local agent conversations and proposes skill edits ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]).
+- On Warp's own team "about 100%" felt agents write too many tests, which is why a redundant-tests scorer exists ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]).
 
 ## Relationships
 

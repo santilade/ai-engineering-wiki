@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-03-52.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]"]
-related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Harness Engineering]]", "[[Bash Is All You Need]]", "[[Code Mode]]", "[[Bitter Lesson]]", "[[Codex]]", "[[Claude Code]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[Nick Nisi]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-03-52.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]"]
+related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Harness Engineering]]", "[[Bash Is All You Need]]", "[[Code Mode]]", "[[Bitter Lesson]]", "[[Codex]]", "[[Claude Code]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[Nick Nisi]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, agent-harness]
@@ -26,6 +26,7 @@ Pi is a coding agent (harness) built by Earendil, whose CTO is [[Armin Ronacher]
 - Pi was one of three harnesses (with Codex and Claude Code) in the UC Berkeley study shown by [[Jediah Katz]], where harness choice barely moved SWE-Bench-Lite scores ([[2026-10-19 Is the Agent Harness Dead]]).
 - [[Orca]] lists Pi among its preconfigured CLI agents ([[2026-11-30 Orca Repo]]).
 - [[Nick Nisi]] built [[Case Harness|Case]] on Pi, with a TypeScript state machine driving five agents, so step order is controlled outside "the Pi or Claude deciding" ([[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]).
+- Named with Claude Code and Codex as a local harness whose conversation files [[Warp Skill Doctor]] can grade ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]).
 
 ## Relationships
 

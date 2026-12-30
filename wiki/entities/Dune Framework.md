@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
-related: ["[[Grok Bot]]", "[[Cursor]]", "[[poteto]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Organic Architecture]]", "[[Trust Ladder]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[AI Slop]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]"]
+related: ["[[Grok Bot]]", "[[Cursor]]", "[[poteto]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Organic Architecture]]", "[[Trust Ladder]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[AI Slop]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Taste]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, lint-rules, architecture]

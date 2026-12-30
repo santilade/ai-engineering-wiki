@@ -1,0 +1,33 @@
+---
+type: entity
+created: 2026-12-30
+updated: 2026-12-30
+confidence: medium
+status: current
+sources: ["[[raw/software-factories/ai-engineer/2026-08-10-how-codex-works-dominik-kundel-openai]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]"]
+related: ["[[2026-08-10 How Codex Works]]", "[[OpenAI]]", "[[Codex]]", "[[Dominik Kundel]]", "[[Tool Search]]", "[[Context Compaction]]", "[[Prompt Caching]]", "[[Code Mode]]", "[[Harness Engineering]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]"]
+supersedes: []
+superseded_by: []
+tags: [software-factories, agent-harness, openai, llm-agents]
+aliases: [OpenAI Responses API, Open Responses, OpenResponses]
+---
+
+The Responses API is [[OpenAI]]'s inference API for agents, released in 2025 as a rethinking of Chat Completions "in a more agentic world". It is the protocol between the [[Codex]] harness and the model, and most of Codex's distinctive features (tool search, `apply_patch`, WebSocket mode, server-side compaction) are Responses API features any harness can use ([[2026-08-10 How Codex Works]]).
+
+## Details
+
+- Built-in agent capabilities such as web search and image generation ([[2026-08-10 How Codex Works]]).
+- Open Responses: OpenAI worked with partners including Ollama, LM Studio and Nvidia to codify an open Responses schema with a governance body, so any Responses-compatible model provider plugs into the Codex harness ([[2026-08-10 How Codex Works]]).
+- Tool search: since GPT-5.4 any tool can be marked `defer_loading`; namespaces group tools; use the built-in `tool_search` tool or your own ([[2026-08-10 How Codex Works]], [[2026-11-30 Tool Engineering Research]]). See [[Tool Search]].
+- Computer use: first a specialized `computer` tool with fixed commands, one action at a time, on a computer you implement; recent models do computer use through code execution instead ([[2026-08-10 How Codex Works]]). See [[Code Mode]].
+- WebSocket mode: a persistent connection instead of server-sent events over HTTP, with stateful context so a turn sends only what changed, for example just the tool result. Introduced because with GPT-5.3-Codex-Spark at over 1,000 tokens per second the network became the bottleneck ([[2026-08-10 How Codex Works]]).
+- Compaction: server-side `context_management` with `compact_threshold`, and a stateless `/responses/compact` endpoint that returns an encrypted compaction item ([[2026-11-30 Context Engineering Research]]); Kundel says the server-side auto-compaction (end of 2025) is trained into the models ([[2026-08-10 How Codex Works]]). See [[Context Compaction]].
+- `previous_response_id` carries reasoning between tool calls; OpenAI reports Tau-Bench Retail rising from 73.9% to 78.2% with it ([[2026-11-30 Prompt Engineering Research]]).
+
+## Relationships
+
+- Made by [[OpenAI]]; used by [[Codex]], whose UI side speaks the separate app-server protocol ([[2026-08-10 How Codex Works]]).
+
+## Open Questions
+
+- Inference: WebSocket mode's stateful context means the server holds the conversation, which may interact with [[Prompt Caching]] and with stateless use of `/responses/compact`; no source in the vault explains how.

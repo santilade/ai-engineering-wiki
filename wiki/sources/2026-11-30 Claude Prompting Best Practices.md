@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/anthropic-prompting-best-practices]]"]
-related: ["[[Anthropic]]", "[[Prompt Engineering]]", "[[Long-Running Agents]]", "[[Context Compaction]]", "[[Memory Engineering]]", "[[Agent Verification]]", "[[2026-11-12 Rethinking Claude Code Best Practices]]"]
+related: ["[[Anthropic]]", "[[Prompt Engineering]]", "[[Long-Running Agents]]", "[[Context Compaction]]", "[[Memory Engineering]]", "[[Agent Verification]]", "[[2026-11-12 Rethinking Claude Code Best Practices]]", "[[2026-05-18 Build Agents That Run for Hours]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, prompt-engineering, long-running-agents]

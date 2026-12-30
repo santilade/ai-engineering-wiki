@@ -4,8 +4,8 @@ created: 2026-12-29
 updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]"]
-related: ["[[Tessl]]", "[[Concurrent Delivery]]", "[[Merge Queue]]", "[[Agent Conflict Resolution]]", "[[Software Factory]]", "[[Decision Log]]", "[[One-Way and Two-Way Doors]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Theory of Constraints]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-10-06-harness-engineering-how-to-build-a-software-factory-dru-knox]]"]
+related: ["[[Tessl]]", "[[Concurrent Delivery]]", "[[Merge Queue]]", "[[Agent Conflict Resolution]]", "[[Software Factory]]", "[[Decision Log]]", "[[One-Way and Two-Way Doors]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Theory of Constraints]]", "[[Sandbox Persistence]]", "[[2026-07-13 From Fork to Fleet]]", "[[Dru Knox]]", "[[2026-10-06 Harness Engineering How to Build a Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, devops]
@@ -27,6 +27,7 @@ Patrick Debois works remotely for [[Tessl]] and speaks on how software factories
 
 - Works for [[Tessl]], from remote, while engineering sits in London ([[2026-12-14 Multiplayer Software Factories]]).
 - Cites John Cutler for the single-player, shared and multiplayer levels ([[2026-12-14 Multiplayer Software Factories]]).
+- Colleague of [[Dru Knox]], Tessl's head of product and design, whose July 2026 talk describes Tessl's issue-to-sandboxed-agent-to-PR control plane and its product ([[2026-10-06 Harness Engineering How to Build a Software Factory]]).
 
 ## Open Questions
 

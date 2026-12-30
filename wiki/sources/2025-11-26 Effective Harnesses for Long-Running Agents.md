@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]"]
-related: ["[[Anthropic]]", "[[Long-Running Agents]]", "[[Harness Engineering]]", "[[Claude Agent SDK]]", "[[Context Compaction]]", "[[Agent Verification]]", "[[Memory Engineering]]", "[[Multi-Agent Systems]]", "[[Model Context Protocol]]", "[[Spec-Driven Development]]", "[[Tracer Bullets]]"]
+related: ["[[Anthropic]]", "[[Long-Running Agents]]", "[[Harness Engineering]]", "[[Claude Agent SDK]]", "[[Context Compaction]]", "[[Agent Verification]]", "[[Memory Engineering]]", "[[Multi-Agent Systems]]", "[[Model Context Protocol]]", "[[Spec-Driven Development]]", "[[Tracer Bullets]]", "[[2026-05-18 Build Agents That Run for Hours]]", "[[Generator-Evaluator Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, long-running-agents, agents]
@@ -61,3 +61,4 @@ Anthropic engineering post (Justin Young, 2025-11-26) on making a coding agent p
 
 - Whether one general-purpose coding agent or a [[Multi-Agent Systems|multi-agent]] setup (testing, QA, cleanup agents) performs better ([[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]).
 - How to generalize beyond full-stack web apps, for example to scientific research or financial modeling ([[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]).
+- Anthropic's follow-up (May 2026) answers part of both: a planner, generator and evaluator harness built full apps, and on Opus 4.6 Anthropic dropped this post's context resets and one-feature sprints; the speakers say the 200-feature spec "may lead to incorrect design decisions" ([[2026-05-18 Build Agents That Run for Hours]]; [[Generator-Evaluator Loop]]).

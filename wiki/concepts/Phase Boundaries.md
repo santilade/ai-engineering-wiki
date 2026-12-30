@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-30
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]"]
-related: ["[[Matt Pocock Skills]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Context Rot]]", "[[Orchestration Engineering]]", "[[Grilling]]", "[[Prototyping]]", "[[Human-in-the-Loop]]", "[[One-Way and Two-Way Doors]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[Tracer Bullets]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Dex Horthy]]", "[[Matt Pocock]]", "[[Code Review Agents]]", "[[HumanLayer]]", "[[2026-09-26 Fixing the PR Bottleneck]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]", "[[raw/software-factories/ai-engineer/2026-06-29-building-great-agent-skills-the-missing-manual]]", "[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]"]
+related: ["[[Matt Pocock Skills]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Context Rot]]", "[[Orchestration Engineering]]", "[[Grilling]]", "[[Prototyping]]", "[[Human-in-the-Loop]]", "[[One-Way and Two-Way Doors]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[Tracer Bullets]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Dex Horthy]]", "[[Matt Pocock]]", "[[Code Review Agents]]", "[[HumanLayer]]", "[[2026-09-26 Fixing the PR Bottleneck]]", "[[2026-06-29 Building Great Agent Skills The Missing Manual]]", "[[2026-05-18 Build Agents That Run for Hours]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, context-engineering, coding-agents]
@@ -38,6 +38,9 @@ The decision points between phases of an agent session (for example grilling, im
 - In Pocock's main flow, [[Grilling]], spec and tickets stay in one unbroken window until after `to-tickets`; each `implement` run then starts fresh ([[2026-11-27 Matt Pocock Skills Repository]]).
 - A [[Prototyping|prototype]] detour is bridged by `/handoff` in both directions ([[2026-11-27 Matt Pocock Skills Repository]]).
 - Every skill that dispatches subagents asks for a fresh context window, because Codex forks the parent conversation by default ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+- Skill boundaries are a related lever: Pocock split plan mode into `grill-with-docs` and then `to-prd` so the agent "only sees one step at a time" and does more legwork on the questions ([[2026-06-29 Building Great Agent Skills The Missing Manual]]). Inference: this hides the next phase's instructions, not its context; it fits the main flow's single unbroken window from grilling to tickets. See [[Grilling]].
+- Asked about the smart zone and dumb zone, Anthropic's speakers (May 2026) said that with 1M context GA and Opus 4.6 they moved their harness from fresh sessions to one continuous session with compaction, but that fresh sessions vs one session is "still up to your use case and your evals"; [[Ash Prabaker]] sees context rot as a temporary model failing ([[2026-05-18 Build Agents That Run for Hours]]).
 
 ## Related Ideas
 

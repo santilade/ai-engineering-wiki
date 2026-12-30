@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]"]
-related: ["[[Arize AI]]", "[[Product Engineer]]", "[[Theory of Constraints]]", "[[Code Review Agents]]", "[[Factory Metrics]]", "[[Evaluation Engineering]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Spec-Driven Development]]", "[[2026-09-30 The Death of the Code Review]]", "[[Agent Benchmarks]]", "[[Prompt Injection]]", "[[Sampled Review]]"]
+related: ["[[Arize AI]]", "[[Product Engineer]]", "[[Theory of Constraints]]", "[[Code Review Agents]]", "[[Factory Metrics]]", "[[Evaluation Engineering]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Spec-Driven Development]]", "[[2026-09-30 The Death of the Code Review]]", "[[Agent Benchmarks]]", "[[Prompt Injection]]", "[[Sampled Review]]", "[[Answerability]]", "[[Taste]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]

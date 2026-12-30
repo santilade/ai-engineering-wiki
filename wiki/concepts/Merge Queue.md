@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-38.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-11-40.jpg]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Software Factory]]", "[[Steve Yegge]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-38.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-11-40.jpg]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]"]
+related: ["[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Software Factory]]", "[[Steve Yegge]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, git, ci, multi-agent]
@@ -27,6 +27,8 @@ A merge queue lines up approved PRs and tests each one against the main it will 
 ## Examples
 
 - [[Steve Yegge]]'s Gas Town runs many parallel agents under a Mayor coordinator "with a merge serialiser" ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[Sonar]]'s slide relays CircleCI's 2026 State of Software Delivery (28 million CI workflows): CI throughput +59%, yet "~3 in 10 attempts to merge into production now fail". "Writing code is no longer the constraint. Checking it is." ([[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]).
+- [[Anthropic]] merges about 30,000 changes a day (October 2026), up from about 2,500 in May; [[Addy Osmani]]'s account of how it copes is about review and verification evidence, not the queue itself ([[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]).
 - Slide 9 cites Tian Pan's post "the merge queue is the new bottleneck" (tianpan.co, 2026-07-02) ([[2026-12-14 Multiplayer Software Factories]]).
 
 ![[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-38.jpg]]
