@@ -4,15 +4,15 @@ created: 2026-12-30
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo/00-02-40.jpg]]"]
-related: ["[[NVIDIA]]", "[[EXO Labs]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Small Language Models]]", "[[Fine-Tuning]]", "[[Quantization]]", "[[Model Routing]]", "[[Continual Learning]]", "[[LLM-as-Judge]]", "[[Hermes Agent]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Andrej Karpathy]]", "[[Cursor]]", "[[Codex]]", "[[Fable]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Speculative Decoding]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo/00-02-40.jpg]]", "[[raw/self-hosting/ai-engineer/2026-11-21-what-runs-where-local-ai-in-production-ahmad-osman-osmantic]]"]
+related: ["[[NVIDIA]]", "[[EXO Labs]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Small Language Models]]", "[[Fine-Tuning]]", "[[Quantization]]", "[[Model Routing]]", "[[Continual Learning]]", "[[LLM-as-Judge]]", "[[Hermes Agent]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Andrej Karpathy]]", "[[Cursor]]", "[[Codex]]", "[[Fable]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Speculative Decoding]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[Modal]]", "[[Alex Cheema]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[2026-11-21 What Runs Where Local AI in Production]]", "[[Ahmad Osman]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, local-inference, open-weight-models, small-language-models, nvidia, panel]
 aliases: [State of the Union Why Local Why Now, Why Local Why Now, Local AI Summit Opening Panel]
 ---
 
-A 44-minute opening panel of the Local AI Summit at AI Engineer (posted 11 July 2026), moderated by Nader Khalil ([[NVIDIA]], Brev) with Alex Cheema ([[EXO Labs]]), Ahmad Osman (Osmantic, moderator of r/LocalLLaMA), Matthew Berman (Forward Future) and Joseph Nelson (Roboflow). It argues local AI hit an inflection point in 2026 because both open models and harnesses got good; the case for local is cost under always-on agents, privacy and sovereignty (pinned versions, no rug pulls); the hardware is already there (a DGX Spark is the data-center Grace Blackwell architecture on a desk, and EXO got 10x on it in three weeks at NVIDIA by assembling known optimizations); the missing piece is point-and-click onboarding, not capability ([[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]). Video: https://www.youtube.com/watch?v=KB41dTlX1Uc
+A 44-minute opening panel of the Local AI Summit at AI Engineer (posted 11 July 2026), moderated by Nader Khalil ([[NVIDIA]], Brev) with [[Alex Cheema]] ([[EXO Labs]]), [[Ahmad Osman]] (Osmantic, moderator of r/LocalLLaMA), Matthew Berman (Forward Future) and Joseph Nelson (Roboflow). It argues local AI hit an inflection point in 2026 because both open models and harnesses got good; the case for local is cost under always-on agents, privacy and sovereignty (pinned versions, no rug pulls); the hardware is already there (a DGX Spark is the data-center Grace Blackwell architecture on a desk, and EXO got 10x on it in three weeks at NVIDIA by assembling known optimizations); the missing piece is point-and-click onboarding, not capability ([[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]). Video: https://www.youtube.com/watch?v=KB41dTlX1Uc
 
 ![[raw/assets/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo/00-02-40.jpg]]
 
@@ -90,6 +90,7 @@ The capture has no slides: every frame was a camera shot of the panel, so all cl
 ## Entities
 
 - [[NVIDIA]]: host; DGX Spark, DGX Station, Nemotron, Brev; swarming on the Spark.
+- [[Alex Cheema]]: EXO Labs co-founder; also gives a workshop ([[2026-05-26 Run Frontier AI at Home]]).
 - [[EXO Labs]]: Alex Cheema's company; 10x on the DGX Spark, Nemotron 3 Ultra on four Sparks.
 - [[Hermes Agent]]: used in NVIDIA's pre-existing Spark playbook (the 10x baseline).
 - [[Cursor]], [[Codex]]: Berman's bar for ease of use.
@@ -159,6 +160,6 @@ The capture has no slides: every frame was a camera shot of the panel, so all cl
 - "Qwen 3.5 4B ≈ GPT-4o" and "GLM 5.2 is Opus level" are panelists' impressions with no benchmark named.
 - "DTOR" at 37:22: probably a DETR-family detector, possibly Roboflow's RF-DETR [?].
 - Alex Cheema introduces himself as "creator of local.ai" [?] (02:40); the description lists only EXO Labs.
-- What ODS stands for and where it is published is not said.
+- What ODS stands for and where it is published is not said. Partly answered: the panel calls it an open-source deployment system, and Osman's November 2026 talk links github.com/Osmantic/ODS ([[2026-11-21 What Runs Where Local AI in Production]]).
 - Off-line tangent: the moderator's history of Silicon Valley as a tension between capitalists and hippies who shared software ideas freely (42:58); no substance for this line.
 - Partly resolved: the name DFlash is confirmed by Baseten's slides (a diffusion drafter for speculative decoding, in Baseten production by July 2026); its authorship (Modal with the SGLang team) is still unconfirmed ([[2026-09-19 What's New in Inference Engineering]]). See [[Speculative Decoding]].

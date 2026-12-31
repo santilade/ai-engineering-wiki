@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-00-58.jpg]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]"]
-related: ["[[2026-09-19 What's New in Inference Engineering]]", "[[Baseten]]", "[[Self-Hosted Inference]]", "[[Speculative Decoding]]", "[[Quantization]]", "[[Anti-Slop Manifesto]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[Local Inference]]", "[[NVIDIA]]", "[[Context Compaction]]", "[[Data Flywheel]]", "[[Long Context]]"]
+related: ["[[2026-09-19 What's New in Inference Engineering]]", "[[Baseten]]", "[[Self-Hosted Inference]]", "[[Speculative Decoding]]", "[[Quantization]]", "[[Anti-Slop Manifesto]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[Local Inference]]", "[[NVIDIA]]", "[[Context Compaction]]", "[[Data Flywheel]]", "[[Long Context]]", "[[2026-12-13 Keep the Harness Own Your Inference]]", "[[Prefill-Decode Disaggregation]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, software-factories, inference, person, baseten]

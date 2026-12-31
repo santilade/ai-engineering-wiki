@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-state-of-ai-in-software-development-data-from-400-orgs-j]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]"]
-related: ["[[2026-09-30 The Death of the Code Review]]", "[[METR Time Horizon]]", "[[Reward Hacking]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[Harness Engineering]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Factory Metrics]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-09-30 The State of AI in Software Development]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]"]
+related: ["[[2026-09-30 The Death of the Code Review]]", "[[METR Time Horizon]]", "[[Reward Hacking]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[Harness Engineering]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Factory Metrics]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-09-30 The State of AI in Software Development]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[2026-10-17 The AI Bill Is Too Damn High Tokenomics 101]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evaluation-engineering, benchmarks]

@@ -4,8 +4,8 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-the-frontier-ai-inference-cloud-for-agents-byung-gon-gon-chu]]", "[[raw/self-hosting/ai-engineer/2026-09-04-why-ai-agents-need-million-token-context-thomas-wolf-olive-s]]"]
-related: ["[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[Byung-Gon Chun]]", "[[Self-Hosted Inference]]", "[[Prompt Caching]]", "[[Open-Weight Models]]", "[[Kilo Code]]", "[[Baseten]]", "[[Together AI]]", "[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[MiniMax]]", "[[Long Context]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-the-frontier-ai-inference-cloud-for-agents-byung-gon-gon-chu]]", "[[raw/self-hosting/ai-engineer/2026-09-04-why-ai-agents-need-million-token-context-thomas-wolf-olive-s]]", "[[raw/self-hosting/ai-engineer/2026-11-09-your-self-hosted-llm-needs-to-say-no-harshul-jain-parv-khatr]]"]
+related: ["[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[Byung-Gon Chun]]", "[[Self-Hosted Inference]]", "[[Prompt Caching]]", "[[Open-Weight Models]]", "[[Kilo Code]]", "[[Baseten]]", "[[Together AI]]", "[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[MiniMax]]", "[[Long Context]]", "[[2026-11-09 Your Self-Hosted LLM Needs to Say No]]", "[[Admission Control]]", "[[CoreWeave]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, company, kv-cache]
@@ -29,6 +29,7 @@ Inference provider (friendli.ai) that bills itself as "the frontier AI inference
 - Models on its stack slide: GLM-5.2, MiniMax M3, Kimi K2.7 ([[2026-09-19 The Frontier AI Inference Cloud for Agents]]). See [[Open-Weight Models]].
 
 ![[raw/assets/self-hosting/ai-engineer/2026-09-19-the-frontier-ai-inference-cloud-for-agents-byung-gon-gon-chu/00-07-26.jpg]]
+- Contrast: Jain and Khatri (Audible, SAP) keep [[Admission Control]] at the ingress so it works on a stock engine, while FriendliAI's agent-aware scheduling, preemption and eviction live inside its own engine ([[2026-11-09 Your Self-Hosted LLM Needs to Say No]]). Inference: the two are complementary placements, not competing claims.
 
 ## Relationships
 

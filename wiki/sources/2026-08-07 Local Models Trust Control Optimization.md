@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/assets/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid/00-01-04.jpg]]"]
-related: ["[[NVIDIA]]", "[[Prime Intellect]]", "[[Arcee AI]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[Local Inference]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Pretraining]]", "[[Small Language Models]]", "[[Data Flywheel]]", "[[Harness Engineering]]", "[[Fable]]", "[[verifiers]]", "[[prime-rl]]", "[[Hermes Agent]]", "[[Pi Coding Agent]]", "[[Together AI]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[Baseten]]", "[[Continual Learning]]"]
+related: ["[[NVIDIA]]", "[[Prime Intellect]]", "[[Arcee AI]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[Local Inference]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Pretraining]]", "[[Small Language Models]]", "[[Data Flywheel]]", "[[Harness Engineering]]", "[[Fable]]", "[[verifiers]]", "[[prime-rl]]", "[[Hermes Agent]]", "[[Pi Coding Agent]]", "[[Together AI]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[Baseten]]", "[[Continual Learning]]", "[[Inference Economics]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, open-weight-models, local-inference, post-training, panel, nvidia, prime-intellect]

@@ -4,11 +4,11 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/retrieval/ai-engineer/2026-09-16-stop-chunking-like-its-2022-yuval-belfer-ai21-labs]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-stop-chunking-like-its-2022-yuval-belfer-ai21-labs/00-11-04.jpg]]"]
-related: ["[[2026-09-16 Stop Chunking Like It's 2022]]", "[[Chunking]]", "[[Retrieval Engineering]]", "[[Hybrid Search]]"]
+sources: ["[[raw/retrieval/ai-engineer/2026-09-16-stop-chunking-like-its-2022-yuval-belfer-ai21-labs]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-stop-chunking-like-its-2022-yuval-belfer-ai21-labs/00-11-04.jpg]]", "[[raw/self-hosting/ai-engineer/2026-09-19-two-bugs-that-hid-in-plain-sight-a-vllm-debugging-detective]]"]
+related: ["[[2026-09-16 Stop Chunking Like It's 2022]]", "[[Chunking]]", "[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[2026-09-19 Two Bugs That Hid in Plain Sight]]", "[[Inference Engines]]", "[[KV Cache]]", "[[GPU Kernels]]", "[[Post-Training]]", "[[Self-Hosted Inference]]"]
 supersedes: []
 superseded_by: []
-tags: [retrieval, companies]
+tags: [retrieval, companies, self-hosting]
 aliases: [AI21, AI21 Labs research]
 ---
 
@@ -21,6 +21,8 @@ AI21 Labs describes itself as "essentially an AI research lab". In this wiki it 
 - Seinfeld dataset: trivia questions over Seinfeld transcripts, built in-house as "a kind of a trolling data set" and published, with example code, on AI21's blog ([[2026-09-16 Stop Chunking Like It's 2022]]).
 
 ![[raw/assets/retrieval/ai-engineer/2026-09-16-stop-chunking-like-its-2022-yuval-belfer-ai21-labs/00-11-04.jpg]]
+
+- Jamba: AI21's best-known foundation model, a hybrid of transformer attention and Mamba state-space layers. Inference engineer Asaf Gardin and Belfer described two vLLM bugs found while GRPO-training and serving it: decode run before prefill on a fresh request, and a 32-bit index overflow in the Mamba kernels; both fixed with small upstream changes ([[2026-09-19 Two Bugs That Hid in Plain Sight]]). See [[Inference Engines#Debugging engine correctness]].
 
 ## Relationships
 
