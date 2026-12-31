@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-the-frontier-ai-inference-cloud-for-agents-byung-gon-gon-chu]]"]
-related: ["[[FriendliAI]]", "[[Byung-Gon Chun]]", "[[Self-Hosted Inference]]", "[[Prompt Caching]]", "[[Open-Weight Models]]", "[[Kilo Code]]", "[[Long-Running Agents]]", "[[Multi-Agent Systems]]", "[[Baseten]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[MiniMax]]", "[[Long Context]]", "[[Together AI]]", "[[GPU Kernels]]", "[[Inference Economics]]", "[[2026-09-08 Deep Dive on LLM Inference at Scale]]", "[[2026-11-09 Your Self-Hosted LLM Needs to Say No]]", "[[2026-09-19 Vertical Mobility Inference from MVP to Trillion-Parameter Workloads]]"]
+related: ["[[FriendliAI]]", "[[Byung-Gon Chun]]", "[[Self-Hosted Inference]]", "[[Prompt Caching]]", "[[Open-Weight Models]]", "[[Kilo Code]]", "[[Long-Running Agents]]", "[[Multi-Agent Systems]]", "[[Baseten]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[MiniMax]]", "[[Long Context]]", "[[Together AI]]", "[[GPU Kernels]]", "[[Inference Economics]]", "[[2026-09-08 Deep Dive on LLM Inference at Scale]]", "[[2026-11-09 Your Self-Hosted LLM Needs to Say No]]", "[[2026-09-19 Vertical Mobility Inference from MVP to Trillion-Parameter Workloads]]", "[[Inference Control Plane]]", "[[2026-09-19 Operating Distributed Inference Systems at Scale]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, open-weight-models, kv-cache, vendor-talk]

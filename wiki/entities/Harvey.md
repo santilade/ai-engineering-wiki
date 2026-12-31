@@ -4,8 +4,8 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-11-10-the-agents-were-fine-everything-around-them-broke-joey-wang]]", "[[raw/evals/ai-engineer/2026-08-12-improving-agents-is-a-data-mining-problem-vivek-trivedy-lang]]", "[[raw/retrieval/ai-engineer/2026-09-23-from-ingestion-to-agents-how-ai-teams-build-on-document-inte]]"]
-related: ["[[2026-11-10 The Agents Were Fine Everything Around Them Broke]]", "[[2026-08-12 Improving Agents Is a Data Mining Problem]]", "[[2026-09-23 From Ingestion to Agents Document Intelligence]]", "[[LangChain]]", "[[Reducto]]", "[[LLM-as-Judge]]", "[[Harness Engineering]]", "[[Merge Queue]]", "[[Stripe Minions]]", "[[Uber]]", "[[2026-10-20 A Bank Built Its Own Coding Agent]]", "[[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-11-10-the-agents-were-fine-everything-around-them-broke-joey-wang]]", "[[raw/evals/ai-engineer/2026-08-12-improving-agents-is-a-data-mining-problem-vivek-trivedy-lang]]", "[[raw/retrieval/ai-engineer/2026-09-23-from-ingestion-to-agents-how-ai-teams-build-on-document-inte]]", "[[raw/self-hosting/ai-engineer/2026-09-27-glm-52-open-weights-near-frontier-intelligence-zixuan-li-zai]]"]
+related: ["[[2026-11-10 The Agents Were Fine Everything Around Them Broke]]", "[[2026-08-12 Improving Agents Is a Data Mining Problem]]", "[[2026-09-23 From Ingestion to Agents Document Intelligence]]", "[[LangChain]]", "[[Reducto]]", "[[LLM-as-Judge]]", "[[Harness Engineering]]", "[[Merge Queue]]", "[[Stripe Minions]]", "[[Uber]]", "[[2026-10-20 A Bank Built Its Own Coding Agent]]", "[[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]", "[[2026-09-27 GLM-5.2 Open Weights Near-Frontier Intelligence]]", "[[Z.ai]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evals, retrieval, legal-ai, agent-platform]
@@ -29,6 +29,8 @@ Harvey is a legal AI company. In the wiki it appears as the builder of Spectre, 
 ### Document parsing customer
 
 - Listed on [[Reducto]]'s customer slide ([[2026-09-23 From Ingestion to Agents Document Intelligence]]).
+
+- Fine-tunes open GLM models for legal work, per Z.ai's Zixuan Li ("Harvey is fine-tuning GLM 4.1"; version unclear), and may move to GLM-5.2 (2026) ([[2026-09-27 GLM-5.2 Open Weights Near-Frontier Intelligence]]).
 
 ## Relationships
 

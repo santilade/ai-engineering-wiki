@@ -4,12 +4,12 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-10-06-what-is-an-inference-engine-anyway-charles-frye-modal]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-09-19-weight-folding-cuda-streams-and-the-bug-that-made-my-model-s]]", "[[raw/evals/ai-engineer/2026-10-26-how-to-test-your-agents-on-real-tasks-with-harbor-xander-son]]", "[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/self-hosting/ai-engineer/2026-11-21-what-runs-where-local-ai-in-production-ahmad-osman-osmantic]]"]
-related: ["[[2026-10-06 What Is an Inference Engine Anyway]]", "[[Inference Engines]]", "[[Self-Hosted Inference]]", "[[Speculative Decoding]]", "[[KV Cache]]", "[[Agent Sandboxing]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]", "[[Harbor]]", "[[verifiers]]", "[[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[CoreWeave]]", "[[2026-11-21 What Runs Where Local AI in Production]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-10-06-what-is-an-inference-engine-anyway-charles-frye-modal]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-09-19-weight-folding-cuda-streams-and-the-bug-that-made-my-model-s]]", "[[raw/evals/ai-engineer/2026-10-26-how-to-test-your-agents-on-real-tasks-with-harbor-xander-son]]", "[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/self-hosting/ai-engineer/2026-11-21-what-runs-where-local-ai-in-production-ahmad-osman-osmantic]]", "[[raw/self-hosting/ai-engineer/2026-06-02-what-lies-beneath-the-api-benjamin-cowen-modal]]"]
+related: ["[[2026-10-06 What Is an Inference Engine Anyway]]", "[[Inference Engines]]", "[[Self-Hosted Inference]]", "[[Speculative Decoding]]", "[[KV Cache]]", "[[Agent Sandboxing]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]", "[[Harbor]]", "[[verifiers]]", "[[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[CoreWeave]]", "[[2026-11-21 What Runs Where Local AI in Production]]", "[[Runpod]]", "[[Inference Control Plane]]", "[[2026-06-02 What Lies Beneath the API]]", "[[Fine-Tuning]]", "[[Post-Training]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, evals, inference, company, serverless-gpu]
-aliases: [Modal Labs, Modal Endpoints, modal.com]
+aliases: [Modal Labs, Modal Endpoints, modal.com, Benjamin Cowen]
 ---
 
 Serverless GPU cloud (modal.com). In the wiki it shows up two ways: as a platform where teams deploy and autoscale inference engines on hundreds or thousands of GPUs, and as one of the sandbox providers that agent and eval harnesses run code on. Charles Frye works on inference there ([[2026-10-06 What Is an Inference Engine Anyway]]).
@@ -23,6 +23,8 @@ Serverless GPU cloud (modal.com). In the wiki it shows up two ways: as a platfor
 - **One model per GPU**: Superlinked's slide lists Modal (with TEI) as the one-model-per-GPU pattern its own packing scheduler competes with (vendor comparison) ([[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]).
 - **Sandbox provider**: harnesses such as [[Harbor]] and [[verifiers]] run trials or RL rollouts on Modal alongside Daytona and E2B ([[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]; [[2026-07-13 Modern Post-Training Deep Dive]]). See [[Agent Sandboxing]].
 - [[Ahmad Osman]] (November 2026) points to Modal's CLI for renting GPUs on the fly, so a colleague or a local agent can start a short job and stop it when done (Modal named from context) ([[2026-11-21 What Runs Where Local AI in Production]]).
+
+- **Fine-tuning and RL platform** (Benjamin Cowen, forward-deployed ML engineer, AI Engineer Europe, 2026): Modal pitches "fine-tuning + serverless" as the middle of the spectrum between frontier APIs and self-run Kubernetes clusters: SFT and GRPO examples in about 300 lines each, vLLM serving in 200, on-demand hyperparameter sweeps, and unified sandbox and GPU APIs; a customer scaled to 50,000 to 100,000 sandboxes for RL rollouts in one quarter (vendor-reported). Decagon is named as a customer ([[2026-06-02 What Lies Beneath the API]]). See [[Fine-Tuning]], [[Post-Training]].
 
 ## Relationships
 

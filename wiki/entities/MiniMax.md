@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-04-why-ai-agents-need-million-token-context-thomas-wolf-olive-s]]", "[[raw/self-hosting/ai-engineer/2026-09-19-the-frontier-ai-inference-cloud-for-agents-byung-gon-gon-chu]]"]
-related: ["[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[Long Context]]", "[[Open-Weight Models]]", "[[Pretraining]]", "[[FriendliAI]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[Self-Hosted Inference]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[GPU Kernels]]", "[[Model Routing]]", "[[Multi-Agent Systems]]"]
+related: ["[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[Long Context]]", "[[Open-Weight Models]]", "[[Pretraining]]", "[[FriendliAI]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[Self-Hosted Inference]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[GPU Kernels]]", "[[Model Routing]]", "[[Multi-Agent Systems]]", "[[Z.ai]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, open-weight-models, company, llm-models, long-context]

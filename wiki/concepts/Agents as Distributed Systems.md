@@ -4,8 +4,8 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-05-14-make-your-own-event-sourced-agent-harness-using-stream-proce]]", "[[raw/software-factories/ai-engineer/2026-11-10-your-sub-agents-are-a-distributed-system-treat-them-like-one]]", "[[raw/software-factories/ai-engineer/2026-05-23-the-missing-primitive-for-agent-swarms-lou-bichard-ona]]", "[[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]"]
-related: ["[[2026-05-14 Make Your Own Event-Sourced Agent Harness]]", "[[Harness Engineering]]", "[[Durable Execution]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Agent Observability]]", "[[Brain and Hands Separation]]", "[[Claude Managed Agents]]", "[[2026-11-10 Your Sub-Agents Are a Distributed System]]", "[[A2A Protocol]]", "[[Model Context Protocol]]", "[[Agent Verification]]", "[[2026-05-23 The Missing Primitive for Agent Swarms]]", "[[2026-05-26 Run Frontier AI at Home]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-05-14-make-your-own-event-sourced-agent-harness-using-stream-proce]]", "[[raw/software-factories/ai-engineer/2026-11-10-your-sub-agents-are-a-distributed-system-treat-them-like-one]]", "[[raw/software-factories/ai-engineer/2026-05-23-the-missing-primitive-for-agent-swarms-lou-bichard-ona]]", "[[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]", "[[raw/self-hosting/ai-engineer/2026-09-19-operating-distributed-inference-systems-at-scale-nishant-gup]]"]
+related: ["[[2026-05-14 Make Your Own Event-Sourced Agent Harness]]", "[[Harness Engineering]]", "[[Durable Execution]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Agent Observability]]", "[[Brain and Hands Separation]]", "[[Claude Managed Agents]]", "[[2026-11-10 Your Sub-Agents Are a Distributed System]]", "[[A2A Protocol]]", "[[Model Context Protocol]]", "[[Agent Verification]]", "[[2026-05-23 The Missing Primitive for Agent Swarms]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[2026-09-19 Operating Distributed Inference Systems at Scale]]", "[[Inference Control Plane]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, distributed-systems, agent-harness, multi-agent]
@@ -30,6 +30,8 @@ Treating an agent harness, or a set of agents, with the tools of distributed sys
 - MCP Pacemaker (Konda's open-source bridge): a slow first-run server looked dead under a 30 s timeout; a crash mid-call was hidden by the timeout; parallel npx cold starts corrupted a shared cache until starts were gated two at a time ([[2026-11-10 Your Sub-Agents Are a Distributed System]]).
 - Coordination as the missing primitive (Lou Bichard, Ona, April 2026): model agent work as explicit states with transitions and ownership ("not labels on a PR"), run it as durable workflows with retry, timeout and checkpointing, and gate each SDLC micro-step; GitHub and Linear are human tools and too noisy to coordinate agents ([[2026-05-23 The Missing Primitive for Agent Swarms]]).
 - Event sourcing outside agents: [[EXO Labs]] keeps its local inference cluster's state as merged append-only logs per node, so a joining node replays history and requests survive devices coming and going ([[2026-05-26 Run Frontier AI at Home]]).
+
+- Serving-layer counterpart: Meta's speakers treat each inference request as a distributed transaction whose hops can retry, time out or fail, and put reliability in an [[Inference Control Plane]] (July 2026) ([[2026-09-19 Operating Distributed Inference Systems at Scale]]).
 
 ## Related Ideas
 

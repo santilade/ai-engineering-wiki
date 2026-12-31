@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]"]
-related: ["[[EXO Labs]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[Local Inference]]", "[[Prefill-Decode Disaggregation]]", "[[Inference Economics]]", "[[NVIDIA]]", "[[Ahmad Osman]]"]
+related: ["[[EXO Labs]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[Local Inference]]", "[[Prefill-Decode Disaggregation]]", "[[Inference Economics]]", "[[NVIDIA]]", "[[Ahmad Osman]]", "[[2026-08-07 Compression at the Edge]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, local-inference, person]

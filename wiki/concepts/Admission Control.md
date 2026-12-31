@@ -4,8 +4,8 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-11-09-your-self-hosted-llm-needs-to-say-no-harshul-jain-parv-khatr]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-09-your-self-hosted-llm-needs-to-say-no-harshul-jain-parv-khatr/00-22-06.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-09-your-self-hosted-llm-needs-to-say-no-harshul-jain-parv-khatr/00-37-30.jpg]]", "[[raw/self-hosting/ai-engineer/2026-09-19-the-frontier-ai-inference-cloud-for-agents-byung-gon-gon-chu]]", "[[raw/self-hosting/ai-engineer/2026-10-06-what-is-an-inference-engine-anyway-charles-frye-modal]]"]
-related: ["[[2026-11-09 Your Self-Hosted LLM Needs to Say No]]", "[[Harshul Jain]]", "[[Self-Hosted Inference]]", "[[Inference Engines]]", "[[KV Cache]]", "[[Prompt Caching]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[FriendliAI]]", "[[2026-10-06 What Is an Inference Engine Anyway]]", "[[Modal]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-11-09-your-self-hosted-llm-needs-to-say-no-harshul-jain-parv-khatr]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-09-your-self-hosted-llm-needs-to-say-no-harshul-jain-parv-khatr/00-22-06.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-09-your-self-hosted-llm-needs-to-say-no-harshul-jain-parv-khatr/00-37-30.jpg]]", "[[raw/self-hosting/ai-engineer/2026-09-19-the-frontier-ai-inference-cloud-for-agents-byung-gon-gon-chu]]", "[[raw/self-hosting/ai-engineer/2026-10-06-what-is-an-inference-engine-anyway-charles-frye-modal]]", "[[raw/self-hosting/ai-engineer/2026-09-19-operating-distributed-inference-systems-at-scale-nishant-gup]]"]
+related: ["[[2026-11-09 Your Self-Hosted LLM Needs to Say No]]", "[[Harshul Jain]]", "[[Self-Hosted Inference]]", "[[Inference Engines]]", "[[KV Cache]]", "[[Prompt Caching]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[FriendliAI]]", "[[2026-10-06 What Is an Inference Engine Anyway]]", "[[Modal]]", "[[2026-09-19 Operating Distributed Inference Systems at Scale]]", "[[Inference Control Plane]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, admission-control, coding-agents]
@@ -58,6 +58,8 @@ Four choices, each limiting the next ([[2026-11-09 Your Self-Hosted LLM Needs to
 
 - Speakers' run (Qwen2.5 0.5B, one A10, engine capped at 4 sequences): a queue policy allowing at most 2 waiting admitted 63% of requests and cut P95 TTFT from about 2.5 s to about 1 s; KV usage peaked at 0.5% while the queue hit 24, so a KV-pressure policy would never have fired ([[2026-11-09 Your Self-Hosted LLM Needs to Say No]]).
 - Public outages cited as motivation: OpenAI (8 November 2023, follow-up "graceful load shedding") and Anthropic (21 January 2026, follow-up "detect capacity limits earlier") ([[2026-11-09 Your Self-Hosted LLM Needs to Say No]]).
+
+- Meta's view (Gupta and Ahuja, July 2026): admission is the "delay" quadrant of inference optimization and one of the loop breakers against cascading failure, together with circuit breakers, load shedding on queue depth rather than CPU or memory, and retry budgets; admission "rejects rather than just queuing" and should know the workflow step (step three of five has sunk cost) ([[2026-09-19 Operating Distributed Inference Systems at Scale]]). See [[Inference Control Plane]].
 
 ## Related Ideas
 

@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/retrieval/ai-engineer/2026-07-22-crabrag-why-automated-assistants-need-graph-memory-not-more]]"]
-related: ["[[Orca]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-11-30 Orca Repo]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[OpenClaw]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[2026-08-12 Lessons from Studying Every Memory System]]", "[[2026-06-26 Turn 10994 Notes Into Memory]]", "[[2026-10-08 Giving AI Agents Memory That Learns]]"]
+sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/retrieval/ai-engineer/2026-07-22-crabrag-why-automated-assistants-need-graph-memory-not-more]]", "[[raw/self-hosting/ai-engineer/2026-08-07-compression-at-the-edge-nvidia-unsloth-huggingface-ollama]]"]
+related: ["[[Orca]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-11-30 Orca Repo]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[OpenClaw]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[2026-08-12 Lessons from Studying Every Memory System]]", "[[2026-06-26 Turn 10994 Notes Into Memory]]", "[[2026-10-08 Giving AI Agents Memory That Learns]]", "[[2026-08-07 Compression at the Edge]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, self-hosting, retrieval]
@@ -26,6 +26,8 @@ Hermes Agent is an agent with a CLI and a per-profile gateway process. In this w
 
 - Named on the July 2026 open-models panel as one of the harnesses Nemotron is tuned to work in, and in Chris Alexiuk's prediction of a DGX Spark sold "preloaded with Hermes"; Nous Research post-trains models for its own harness (Inference: Hermes) ([[2026-08-07 Local Models Trust Control Optimization]]).
 - Stephen Chin ([[Neo4j]], July 2026) says Hermes has "a much better memory system" than [[OpenClaw]]: at the end of each task it reflects and adds back new skills; his slide says Hermes' skills hub "alone ships ~700", which makes choosing the right skill "its own hard problem" ([[2026-07-22 CrabRAG Graph Memory Not More Tokens]]). See [[Agent Skills]].
+
+- Runs on local quantized models: Merve Noyan used it with Qwen 3.6 quants on long-horizon tasks (August 2026) ([[2026-08-07 Compression at the Edge]]).
 
 ## Relationships
 

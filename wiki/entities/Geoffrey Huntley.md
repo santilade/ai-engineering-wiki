@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-31
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]"]
-related: ["[[Ralph Loop]]", "[[Loop Engineering]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Encode Lessons in Structure]]", "[[Long-Running Agents]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Loop Engineering Research]]", "[[Agent Instruction Files]]", "[[Prompt Engineering]]", "[[Context Rot]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Forward Pressure and Back Pressure]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-05-18 Build Agents That Run for Hours]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Kyle Mistele]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Steve Yegge]]"]
+sources: ["[[raw/software-factories/web/huntley-ralph-wiggum-software-engineer]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/self-hosting/ai-engineer/2026-10-19-the-model-swap-workshop-gpt-55-vs-kimi-vs-deepseek-vs-mistra]]"]
+related: ["[[Ralph Loop]]", "[[Loop Engineering]]", "[[Agent Verification]]", "[[Spec-Driven Development]]", "[[Encode Lessons in Structure]]", "[[Long-Running Agents]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Loop Engineering Research]]", "[[Agent Instruction Files]]", "[[Prompt Engineering]]", "[[Context Rot]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Forward Pressure and Back Pressure]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-05-18 Build Agents That Run for Hours]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Kyle Mistele]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Steve Yegge]]", "[[2026-10-19 The Model Swap Workshop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, loop-engineering]
@@ -25,6 +25,8 @@ Geoffrey Huntley is the engineer who named and popularised the "Ralph" (Ralph Wi
 - Avoids agent-to-agent setups, comparing them to non-deterministic microservices ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
 - Anthropic's Andrew Wilson (May 2026) dates the Ralph technique to July 2025 and its wide uptake to about December 2025, and quotes its "deterministically bad in an undeterministic world" framing ([[2026-05-18 Build Agents That Run for Hours]]).
 - [[Kyle Mistele]] (July 2026) calls Ralph "a sharp tool" for solo, non-critical work, says Huntley was "out in the hall" at World's Fair and would say Ralph "is a teaching device" that some read too literally ([[2026-07-25 Loop Engineering from First Principles]]). See [[Ralph Loop#Open Questions]].
+
+- Credited by Pamela Fox (June 2026, with Huntley in the audience) for the Ralph loop as a way to force agents that stop early to keep going ([[2026-10-19 The Model Swap Workshop]]).
 
 ## Relationships
 

@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-vertical-mobility-inference-from-mvp-to-trillion-parameter-w]]", "[[raw/evals/ai-engineer/2026-09-26-how-we-built-an-agent-that-improves-itself-zubin-aysola-weig]]"]
-related: ["[[2026-09-19 Vertical Mobility Inference from MVP to Trillion-Parameter Workloads]]", "[[Weights & Biases]]", "[[2026-09-26 How We Built an Agent That Improves Itself]]", "[[Self-Hosted Inference]]", "[[Inference Engines]]", "[[KV Cache]]", "[[Prefill-Decode Disaggregation]]", "[[Speculative Decoding]]", "[[Inference Economics]]", "[[Baseten]]", "[[FriendliAI]]", "[[Together AI]]", "[[Modal]]", "[[NVIDIA]]"]
+related: ["[[2026-09-19 Vertical Mobility Inference from MVP to Trillion-Parameter Workloads]]", "[[Weights & Biases]]", "[[2026-09-26 How We Built an Agent That Improves Itself]]", "[[Self-Hosted Inference]]", "[[Inference Engines]]", "[[KV Cache]]", "[[Prefill-Decode Disaggregation]]", "[[Speculative Decoding]]", "[[Inference Economics]]", "[[Baseten]]", "[[FriendliAI]]", "[[Together AI]]", "[[Modal]]", "[[NVIDIA]]", "[[Runpod]]", "[[SemiAnalysis]]", "[[2026-10-20 Same GPU 50 Percent More Output]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, companies]

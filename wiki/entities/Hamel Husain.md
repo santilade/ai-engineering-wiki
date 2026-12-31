@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/software-factories/web/hamel-ai-evals-faq]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]"]
-related: ["[[Evaluation Engineering]]", "[[Error Analysis]]", "[[LLM-as-Judge]]", "[[Graph Engineering]]", "[[Validation Engineering]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[Context Rot]]", "[[Shreya Shankar]]", "[[Peter Steinberger]]"]
+sources: ["[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/software-factories/web/hamel-ai-evals-faq]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/self-hosting/ai-engineer/2026-10-19-the-model-swap-workshop-gpt-55-vs-kimi-vs-deepseek-vs-mistra]]"]
+related: ["[[Evaluation Engineering]]", "[[Error Analysis]]", "[[LLM-as-Judge]]", "[[Graph Engineering]]", "[[Validation Engineering]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[Context Rot]]", "[[Shreya Shankar]]", "[[Peter Steinberger]]", "[[2026-10-19 The Model Swap Workshop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evaluation, people]
@@ -21,6 +21,8 @@ Hamel Husain is an AI evals practitioner who co-wrote, with [[Shreya Shankar]], 
 - With Shreya Shankar, distinguishes model benchmarks from product evals and advises against writing evals before seeing failures, except for known constraints ([[2026-09-18 AI Evals FAQ]]) ([[2026-11-30 Evaluation Engineering Research]]).
 - The authors call the FAQ's content sharp opinions, not universal truths ([[2026-09-18 AI Evals FAQ]]).
 - On 2026-07-18, about 4.5 hours after [[Peter Steinberger]] asked "Are we still talking loops or did we shift to graphs yet?", Hamel Husain published the X Article "Loop Engineering Is Dead. Enter Graph Engineering." ([[2026-11-30 Graph Engineering Research]]).
+
+- Recommended by Pamela Fox (June 2026) as the evals resource (hamel.dev, courses) for building and calibrating LLM judges ([[2026-10-19 The Model Swap Workshop]]).
 
 ## Relationships
 
