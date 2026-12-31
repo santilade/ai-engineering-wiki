@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-07-36.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-13-38.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-11-52.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-16-12.jpg]]"]
-related: ["[[Kyle Mistele]]", "[[HumanLayer]]", "[[Dex Horthy]]", "[[Agentic Control Loops]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Geoffrey Huntley]]", "[[Peter Steinberger]]", "[[Claude Code]]", "[[OpenCode]]", "[[Matt Pocock]]", "[[Human-in-the-Loop]]", "[[Inner Loop and Outer Loop]]", "[[Context Engineering]]", "[[Doom Loop]]", "[[Generator-Evaluator Loop]]", "[[Guides and Sensors]]", "[[Gardening Loops]]", "[[Ratchet]]", "[[Deterministic Agent Guardrails]]", "[[Agent Skills]]", "[[AI Slop]]", "[[Forward Pressure and Back Pressure]]", "[[2026-04-17 State of the Claw]]", "[[OpenClaw]]", "[[2026-10-18 Stop Telling Agents How]]"]
+related: ["[[Kyle Mistele]]", "[[HumanLayer]]", "[[Dex Horthy]]", "[[Agentic Control Loops]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Geoffrey Huntley]]", "[[Peter Steinberger]]", "[[Claude Code]]", "[[OpenCode]]", "[[Matt Pocock]]", "[[Human-in-the-Loop]]", "[[Inner Loop and Outer Loop]]", "[[Context Engineering]]", "[[Doom Loop]]", "[[Generator-Evaluator Loop]]", "[[Guides and Sensors]]", "[[Gardening Loops]]", "[[Ratchet]]", "[[Deterministic Agent Guardrails]]", "[[Agent Skills]]", "[[AI Slop]]", "[[Forward Pressure and Back Pressure]]", "[[2026-04-17 State of the Claw]]", "[[OpenClaw]]", "[[2026-10-18 Stop Telling Agents How]]", "[[Agent-Driven Code Migrations]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, loop-engineering, agent-loops, coding-agents, code-review]

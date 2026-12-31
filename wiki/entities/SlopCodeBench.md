@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/orlanski-slop-is-moving-up-the-stack]]", "[[raw/software-factories/web/orlanski-can-agents-design-libraries-for-agents]]", "[[raw/software-factories/web/orlanski-library-design-bench-launch]]", "[[raw/software-factories/web/librarydesignbench-site]]", "[[raw/software-factories/web/orlanski-slopcodebench-paper]]", "[[raw/software-factories/web/slopcodebench-site]]", "[[raw/software-factories/web/horthy-slopcodebench-update-2026-10]]"]
-related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[Deterministic Agent Guardrails]]", "[[12-Factor Factories]]", "[[Anti-Slop Manifesto]]", "[[Dark Factory]]", "[[Software Factory]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]", "[[2026-12-06 Why Software Factories Fail]]"]
+related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[Deterministic Agent Guardrails]]", "[[12-Factor Factories]]", "[[Anti-Slop Manifesto]]", "[[Dark Factory]]", "[[Software Factory]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-05-31 Can LLMs Generate Enterprise Quality Code]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, benchmarks, ai-slop, code-quality]
@@ -58,6 +58,7 @@ SlopCodeBench is a benchmark that measures how well a model evolves a codebase o
 - [[Dex Horthy]]: did research with the lab and presents the data ([[2026-12-06 12-Factor Factories and the War on Slop]]).
 - [[Agent Benchmarks]]: a public benchmark of code quality over time, not of task completion in one pass.
 - [[Deterministic Agent Guardrails]]: the speaker suggests copying its Python code quality rules into a team's own linters ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- [[Sonar]]'s LLM leaderboard also tracks verbosity and complexity per model, on single Java assignments rather than evolving checkpoints ([[2026-05-31 Can LLMs Generate Enterprise Quality Code]]).
 
 ## Open Questions
 

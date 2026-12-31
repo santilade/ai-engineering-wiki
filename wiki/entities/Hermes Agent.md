@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/retrieval/ai-engineer/2026-07-22-crabrag-why-automated-assistants-need-graph-memory-not-more]]"]
-related: ["[[Orca]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-11-30 Orca Repo]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[OpenClaw]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]"]
+related: ["[[Orca]]", "[[Memory Engineering]]", "[[Agent Permissions]]", "[[2026-11-30 Orca Repo]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[OpenClaw]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[2026-08-12 Lessons from Studying Every Memory System]]", "[[2026-06-26 Turn 10994 Notes Into Memory]]", "[[2026-10-08 Giving AI Agents Memory That Learns]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, self-hosting, retrieval]

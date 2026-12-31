@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-09-11-building-ambitious-software-jonathan-kelley-dioxus-labs-cogn]]"]
-related: ["[[2026-09-11 Building Ambitious Software]]", "[[Cognition]]", "[[AI Slop]]", "[[Agent Verification]]", "[[Test-Driven Development]]", "[[Gardening Loops]]", "[[Sampled Review]]", "[[Harness Engineering]]", "[[Claude Code]]", "[[Organic Architecture]]", "[[Prompt Engineering]]", "[[Code Review Agents]]", "[[Disposable vs Durable Software]]", "[[Fable]]", "[[2026-11-11 225000 Lines of Tests Written and Merged by Agents]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-09-11-building-ambitious-software-jonathan-kelley-dioxus-labs-cogn]]", "[[raw/software-factories/ai-engineer/2026-05-27-why-rust-is-the-ideal-language-for-vibe-coding-daniel-szoke]]"]
+related: ["[[2026-09-11 Building Ambitious Software]]", "[[Cognition]]", "[[AI Slop]]", "[[Agent Verification]]", "[[Test-Driven Development]]", "[[Gardening Loops]]", "[[Sampled Review]]", "[[Harness Engineering]]", "[[Claude Code]]", "[[Organic Architecture]]", "[[Prompt Engineering]]", "[[Code Review Agents]]", "[[Disposable vs Durable Software]]", "[[Fable]]", "[[2026-11-11 225000 Lines of Tests Written and Merged by Agents]]", "[[2026-05-27 Why Rust Is the Ideal Language for Vibe-Coding]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, open-source, rust, frameworks]
@@ -22,6 +22,7 @@ Dioxus is an open-source cross-platform app framework written in Rust (web, desk
 - **Subsecond**: a hot reload engine for Rust, C and C++ that patches running native code (and WebAssembly) in about 100 ms ([[2026-09-11 Building Ambitious Software]]).
 - Until early 2026 every line was written by hand. The first agent push produced tens of thousands of lines that mostly stayed in draft ("slop cannon"); the team then used agents for knowledge-heavy work (Kotlin and Swift build plugins in two to three weeks, CSS-spec debugging in Blitz), release and docs chores, and fuzzing harnesses, while still writing test conditions by hand and reviewing every PR line by line ([[2026-09-11 Building Ambitious Software]]). See [[AI Slop]], [[Gardening Loops]], [[Agent Verification]], [[Test-Driven Development]], [[Sampled Review]].
 - Kelley sees Rust's strictness as an advantage with agents: they "fight the borrow checker" for the developer ([[2026-09-11 Building Ambitious Software]]). See [[Harness Engineering]].
+- Daniel Szoke (Sentry's Rust SDK maintainer, April 2026) makes the same case in general form: Rust's strict compiler gives agents a deterministic feedback loop that catches type, null and concurrency bugs ([[2026-05-27 Why Rust Is the Ideal Language for Vibe-Coding]]).
 
 ## Relationships
 

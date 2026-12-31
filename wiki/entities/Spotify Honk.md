@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]"]
-related: ["[[Factory Metrics]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[LLM-as-Judge]]", "[[Deterministic Agent Guardrails]]", "[[Reward Hacking]]", "[[Evaluation Engineering]]", "[[Sampled Review]]", "[[Software Factory]]", "[[Stripe Minions]]", "[[Shopify River]]", "[[Claude Code]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Code Review Agents]]", "[[Helios vs Warp Factories]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[2026-09-27 No That's Not a Software Factory]]"]
+related: ["[[Factory Metrics]]", "[[Validation Engineering]]", "[[Agent Verification]]", "[[LLM-as-Judge]]", "[[Deterministic Agent Guardrails]]", "[[Reward Hacking]]", "[[Evaluation Engineering]]", "[[Sampled Review]]", "[[Software Factory]]", "[[Stripe Minions]]", "[[Shopify River]]", "[[Claude Code]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Code Review Agents]]", "[[Helios vs Warp Factories]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[Agent-Driven Code Migrations]]"]
 supersedes: []
 superseded_by: ["[[2026-11-30 Validation Engineering Research#Failure modes and anti-patterns]]"]
 tags: [software-factories, coding-agents, validation]

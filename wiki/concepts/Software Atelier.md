@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-00-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-07-58.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-15-00.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]"]
-related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Software Factory]]", "[[Michelin Kitchen]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Theory of Constraints]]", "[[Disposable vs Durable Software]]", "[[Reward Hacking]]", "[[Formal Verification]]", "[[Inner Loop and Outer Loop]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Software Orchestra]]"]
+related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Software Factory]]", "[[Michelin Kitchen]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Theory of Constraints]]", "[[Disposable vs Durable Software]]", "[[Reward Hacking]]", "[[Formal Verification]]", "[[Inner Loop and Outer Loop]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Software Orchestra]]", "[[2026-04-18 The Friction Is Your Judgment]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-quality, coding-agents]

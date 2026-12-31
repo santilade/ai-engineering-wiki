@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/software-factories/ai-engineer/2026-10-06-cooking-with-codex-charlie-guo-gabriel-chua-openai]]"]
-related: ["[[LLM Wiki]]", "[[qmd]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[Memory Engineering]]", "[[2026-10-06 Cooking with Codex]]", "[[Charlie Guo]]"]
+sources: ["[[raw/llm-wiki-pattern-notes]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/software-factories/ai-engineer/2026-10-06-cooking-with-codex-charlie-guo-gabriel-chua-openai]]", "[[raw/software-factories/ai-engineer/2026-06-26-turn-10994-notes-into-memory-paul-iusztin-decoding-ai-louis]]"]
+related: ["[[LLM Wiki]]", "[[qmd]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Jason Liu]]", "[[Memory Engineering]]", "[[2026-10-06 Cooking with Codex]]", "[[Charlie Guo]]", "[[2026-06-26 Turn 10994 Notes Into Memory]]"]
 supersedes: []
 superseded_by: []
 tags: [llm-wiki, knowledge-management, tools, software-factories]
@@ -21,6 +21,7 @@ Markdown note app used as the viewer for an [[LLM Wiki]]. In Karpathy's analogy,
 - Setting the attachment folder to `raw/assets/` stores images locally next to the sources ([[2026-11-28 LLM Wiki Pattern]]).
 - The Dataview plugin queries YAML frontmatter, and Marp makes slides from markdown ([[2026-11-28 LLM Wiki Pattern]]).
 - [[Jason Liu]] ([[OpenAI]]) still uses Obsidian alongside his agent-maintained personal monorepo vault "because I still want to sort of like keep track of everything", and connects it to [[Codex]] as a plugin ([[2026-07-24 Setting Yourself Up for Success]]).
+- Iusztin and Bouchard (June 2026) use Obsidian as the viewer and store for an agent-maintained research wiki and as an immutable PARA snapshot of personal notes; Bouchard moved meeting recaps, highlights and agent skills into it as "just a file hierarchy, shared across devices" ([[2026-06-26 Turn 10994 Notes Into Memory]]).
 
 ## Relationships
 
