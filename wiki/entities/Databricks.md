@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-06-18-the-production-ai-playbook-deploying-agents-at-enterprise-sc]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/retrieval/ai-engineer/2026-07-23-ai-on-your-lakehouse-context-comes-in-shapes-not-queries-zac]]"]
-related: ["[[Sandipan Bhaumik]]", "[[2026-06-18 The Production AI Playbook]]", "[[Agent Observability]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Model Gateway]]", "[[Agent Sandboxing]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]", "[[Neo4j]]"]
+related: ["[[Sandipan Bhaumik]]", "[[2026-06-18 The Production AI Playbook]]", "[[Agent Observability]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Model Gateway]]", "[[Agent Sandboxing]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]", "[[Neo4j]]", "[[Patrick Debois]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, company, databricks, enterprise, observability, retrieval]

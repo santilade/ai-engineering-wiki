@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/insight-helios]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen]]", "[[raw/software-factories/ai-engineer/2026-01-09-spec-driven-development-agentic-coding-at-faang-scale-and-qu]]", "[[raw/software-factories/ai-engineer/2026-09-14-harness-engineering-building-the-production-cage-for-powerfu]]"]
-related: ["[[OpenSpec]]", "[[Spec-Driven Development]]", "[[Spec Kit]]", "[[Addy Osmani Agent Skills]]", "[[Insight Helios]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-23 Insight Helios Demo]]", "[[Spec Frameworks Compared]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[2026-08-28 From AI-Assisted to AI-Native]]", "[[Frontier Development]]", "[[Clare Liguori]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Property-Based Testing]]", "[[Formal Verification]]", "[[Delta Specs]]", "[[Agent Instruction Files]]", "[[Tessl]]", "[[2026-09-14 Building the Production Cage for Domain Agents]]", "[[Mike Chambers]]", "[[Amazon Bedrock AgentCore]]"]
+related: ["[[OpenSpec]]", "[[Spec-Driven Development]]", "[[Spec Kit]]", "[[Addy Osmani Agent Skills]]", "[[Insight Helios]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-23 Insight Helios Demo]]", "[[Spec Frameworks Compared]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[2026-08-28 From AI-Assisted to AI-Native]]", "[[Frontier Development]]", "[[Clare Liguori]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Property-Based Testing]]", "[[Formal Verification]]", "[[Delta Specs]]", "[[Agent Instruction Files]]", "[[Tessl]]", "[[2026-09-14 Building the Production Cage for Domain Agents]]", "[[Mike Chambers]]", "[[Amazon Bedrock AgentCore]]", "[[Architecture Decision Records]]", "[[Context Compaction]]", "[[Prompt Caching]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, spec-driven-development, coding-agents]
@@ -45,6 +45,7 @@ AWS agentic IDE and coding assistant with spec features ([[2026-11-29 OpenSpec R
 
 - One of the two alternatives OpenSpec compares itself with, next to [[Spec Kit]] ([[2026-11-29 OpenSpec Repo]]).
 - [[Stanislav Zmiev]]'s graph starts spec-driven development at Kiro's launch and ends it at GPT-5.4 ([[2026-10-26 The Bitter Lesson Ate Your AI Factory]]).
+- See also: [[Architecture Decision Records]], [[Context Compaction]].
 
 ## Open Questions
 

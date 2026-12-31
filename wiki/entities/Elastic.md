@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-05-08-agentic-search-for-context-engineering-leonie-monigatti-elas]]", "[[raw/assets/retrieval/ai-engineer/2026-05-08-agentic-search-for-context-engineering-leonie-monigatti-elas/00-42-24.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu]]"]
-related: ["[[2026-05-08 Agentic Search for Context Engineering]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[Agentic Search]]", "[[Vector Databases]]", "[[Hybrid Search]]", "[[Legora]]", "[[Retrieval Engineering]]", "[[Agent Skills]]", "[[Text-to-Query]]"]
+related: ["[[2026-05-08 Agentic Search for Context Engineering]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[Agentic Search]]", "[[Vector Databases]]", "[[Hybrid Search]]", "[[Legora]]", "[[Retrieval Engineering]]", "[[Agent Skills]]", "[[Text-to-Query]]", "[[LangChain]]", "[[Bash Is All You Need]]", "[[Context Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Tool Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, search, companies]
@@ -29,6 +29,7 @@ Elastic is the company behind Elasticsearch, the search engine, and ES|QL, its p
 
 - Competes with [[turbopuffer]] and Postgres-based search for multi-tenant retrieval; Legora moved from Elasticsearch to Postgres and then to turbopuffer ([[2026-09-16 Connect AI to Billions of Legal Documents]]).
 - Its workshop demos run on [[LangChain]] ([[2026-05-08 Agentic Search for Context Engineering]]).
+- See also: [[Bash Is All You Need]], [[Context Engineering]], [[Retrieval-Augmented Generation]], [[Tool Engineering]].
 
 ## Open Questions
 

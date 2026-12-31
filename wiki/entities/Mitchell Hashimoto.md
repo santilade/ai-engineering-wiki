@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]"]
-related: ["[[Harness Engineering]]", "[[Encode Lessons in Structure]]", "[[Agent Instruction Files]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Feedback Loops]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Taste]]", "[[2026-11-24 Escape from Trash Mountain]]"]
+related: ["[[Harness Engineering]]", "[[Encode Lessons in Structure]]", "[[Agent Instruction Files]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Feedback Loops]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Taste]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Steve Yegge]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, people]
@@ -29,6 +29,7 @@ Mitchell Hashimoto is a software engineer (Ghostty) whose post "My AI Adoption J
 
 - Early user of the name [[Harness Engineering]]; the post is a primary source for [[Encode Lessons in Structure]], [[Agent Instruction Files]] and [[Agent Verification]] ([[2026-02-05 My AI Adoption Journey]]).
 - Used [[Claude Code]] when reproducing past work ([[2026-02-05 My AI Adoption Journey]]).
+- See also: [[Steve Yegge]].
 
 ## Open Questions
 

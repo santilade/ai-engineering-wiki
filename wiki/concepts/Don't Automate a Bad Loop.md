@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-21-20.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-48-02.jpg]]"]
-related: ["[[Software Factory]]", "[[Trust Ladder]]", "[[Agent Verification]]", "[[Feedback Loops]]", "[[Inner Loop and Outer Loop]]", "[[Progressive Autonomy]]", "[[AI Slop]]", "[[Michelin Kitchen]]", "[[poteto]]", "[[Matt Palmer]]", "[[Grok Bot]]", "[[Cursor]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]"]
+related: ["[[Software Factory]]", "[[Trust Ladder]]", "[[Agent Verification]]", "[[Feedback Loops]]", "[[Inner Loop and Outer Loop]]", "[[Progressive Autonomy]]", "[[AI Slop]]", "[[Michelin Kitchen]]", "[[poteto]]", "[[Matt Palmer]]", "[[Grok Bot]]", "[[Cursor]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Factory Metrics]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, agent-trust, feedback-loops]

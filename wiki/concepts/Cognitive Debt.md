@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]", "[[raw/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a]]"]
-related: ["[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Geoffrey Litt]]", "[[Code Explainers]]", "[[Microworlds]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[AI Slop]]", "[[2026-07-06 Field Guide to Fable]]", "[[Finding Your Unknowns]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Answerability]]", "[[Long-Running Agents]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[GitHub Ace]]"]
+related: ["[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Geoffrey Litt]]", "[[Code Explainers]]", "[[Microworlds]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[AI Slop]]", "[[2026-07-06 Field Guide to Fable]]", "[[Finding Your Unknowns]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Answerability]]", "[[Long-Running Agents]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[GitHub Ace]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, human-oversight, cognitive-debt]

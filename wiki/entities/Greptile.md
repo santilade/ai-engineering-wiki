@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-26-how-to-build-an-ai-code-review-agent-daksh-gupta-greptile]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]"]
-related: ["[[Daksh Gupta]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[2026-09-30 The Death of the Code Review]]", "[[Code Review Agents]]", "[[Model Routing]]", "[[Agentic Search]]", "[[Computer Use]]", "[[Laurie Voss]]", "[[Eval Datasets]]", "[[2026-10-05 Agentic Search vs Vector Search for Coding Agents]]"]
+related: ["[[Daksh Gupta]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[2026-09-30 The Death of the Code Review]]", "[[Code Review Agents]]", "[[Model Routing]]", "[[Agentic Search]]", "[[Computer Use]]", "[[Laurie Voss]]", "[[Eval Datasets]]", "[[2026-10-05 Agentic Search vs Vector Search for Coding Agents]]", "[[Claude Code]]", "[[Codex]]", "[[Model Context Protocol]]", "[[OpenCode]]", "[[Pi Coding Agent]]", "[[Agent Readiness]]", "[[Agent Sandboxing]]", "[[Evaluation Engineering]]", "[[Feature Map]]", "[[LLM Wiki]]", "[[Retrieval-Augmented Generation]]", "[[Theory of Constraints]]", "[[Token Efficiency]]", "[[Validation Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-review, companies]
@@ -30,6 +30,7 @@ Greptile is a company that builds agents to review and test pull requests with t
 
 - [[Daksh Gupta]]: co-founder.
 - One of the production reviewers in [[Code Review Agents]], next to CodeRabbit, Graphite, Cursor Bugbot and GitHub Copilot ([[2026-09-30 The Death of the Code Review]]).
+- See also: [[Claude Code]], [[Codex]], [[Model Context Protocol]], [[OpenCode]], [[Pi Coding Agent]], [[Agent Readiness]], [[Agent Sandboxing]], [[Evaluation Engineering]], [[Feature Map]], [[LLM Wiki]], [[Retrieval-Augmented Generation]], [[Theory of Constraints]], [[Token Efficiency]], [[Validation Engineering]].
 
 ## Open Questions
 

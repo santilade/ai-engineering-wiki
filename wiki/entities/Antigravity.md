@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]", "[[raw/software-factories/ai-engineer/2026-07-14-dont-ship-skills-without-evals-philipp-schmid-google-deepmin]]", "[[raw/software-factories/ai-engineer/2026-12-07-i-deleted-90-of-my-harness-and-it-got-better-philipp-schmid]]"]
-related: ["[[Gemini]]", "[[Philipp Schmid]]", "[[2026-09-14 Agents Without Code]]", "[[2026-07-14 Don't Ship Skills Without Evals]]", "[[2026-12-07 I Deleted 90 Percent of My Harness]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Context Compaction]]", "[[Claude Agent SDK]]", "[[Responses API]]"]
+related: ["[[Gemini]]", "[[Philipp Schmid]]", "[[2026-09-14 Agents Without Code]]", "[[2026-07-14 Don't Ship Skills Without Evals]]", "[[2026-12-07 I Deleted 90 Percent of My Harness]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Context Compaction]]", "[[Claude Agent SDK]]", "[[Responses API]]", "[[Bash Is All You Need]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-harness, coding-agents, google-deepmind, product]
@@ -28,6 +28,7 @@ Google's agent harness. It powers the Antigravity IDE, a coding agent, and since
 
 - Made by Google DeepMind and served through the [[Gemini]] API ([[2026-09-14 Agents Without Code]]).
 - Inference: the hosted loop, server-side state and compaction parallel [[OpenAI]]'s [[Responses API]], and a harness offered as a library ([[Claude Agent SDK]]) is the self-hosted counterpart; no source compares them.
+- See also: [[Bash Is All You Need]].
 
 ## Open Questions
 

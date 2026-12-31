@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-the-frontier-ai-inference-cloud-for-agents-byung-gon-gon-chu]]", "[[raw/self-hosting/ai-engineer/2026-09-04-why-ai-agents-need-million-token-context-thomas-wolf-olive-s]]"]
-related: ["[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[Byung-Gon Chun]]", "[[Self-Hosted Inference]]", "[[Prompt Caching]]", "[[Open-Weight Models]]", "[[Kilo Code]]", "[[Baseten]]", "[[Together AI]]", "[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[MiniMax]]"]
+related: ["[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[Byung-Gon Chun]]", "[[Self-Hosted Inference]]", "[[Prompt Caching]]", "[[Open-Weight Models]]", "[[Kilo Code]]", "[[Baseten]]", "[[Together AI]]", "[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[MiniMax]]", "[[Long Context]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, company, kv-cache]
@@ -36,6 +36,7 @@ Inference provider (friendli.ai) that bills itself as "the frontier AI inference
 - Customers named: [[Kilo Code]] and LG ([[2026-09-19 The Frontier AI Inference Cloud for Agents]]).
 - Competes with [[Baseten]] and [[Together AI]] in open-model inference. Inference: Baseten describes the same cache ideas (KV-aware routing, offloading, sharing) in its own July 2026 talk ([[2026-09-19 What's New in Inference Engineering]]).
 - Not related to the [[Orca]] agent IDE, despite the shared name with FriendliAI's Orca serving paper.
+- See also: [[Long Context]].
 
 ## Open Questions
 

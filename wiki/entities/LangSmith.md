@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/evals/ai-engineer/2026-08-12-improving-agents-is-a-data-mining-problem-vivek-trivedy-lang]]", "[[raw/evals/ai-engineer/2026-07-19-build-evals-that-actually-matter-nick-ung-akshay-sharma-lyft]]"]
-related: ["[[LangChain]]", "[[LangGraph]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[LangChain Deep Agents]]", "[[2026-08-12 Improving Agents Is a Data Mining Problem]]", "[[Vivek Trivedy]]", "[[Agent Observability]]", "[[Braintrust]]", "[[Langfuse]]", "[[Arize Phoenix]]", "[[2026-07-19 Build Evals That Actually Matter]]", "[[Lyft]]"]
+related: ["[[LangChain]]", "[[LangGraph]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[LangChain Deep Agents]]", "[[2026-08-12 Improving Agents Is a Data Mining Problem]]", "[[Vivek Trivedy]]", "[[Agent Observability]]", "[[Braintrust]]", "[[Langfuse]]", "[[Arize Phoenix]]", "[[2026-07-19 Build Evals That Actually Matter]]", "[[Lyft]]", "[[Error Analysis]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evaluation, observability, tools, evals]
@@ -34,3 +34,4 @@ LangSmith is [[LangChain]]'s tracing, observability and evaluation platform ([[2
 
 - Product of [[LangChain]]; traces [[LangGraph]] agents.
 - Tool for [[Evaluation Engineering]] (offline and online evals) and [[LLM-as-Judge]] calibration.
+- See also: [[Error Analysis]].

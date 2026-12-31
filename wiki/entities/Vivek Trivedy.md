@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-08-12-improving-agents-is-a-data-mining-problem-vivek-trivedy-lang]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]"]
-related: ["[[2026-08-12 Improving Agents Is a Data Mining Problem]]", "[[LangChain]]", "[[LangSmith]]", "[[LangChain Deep Agents]]", "[[Agent Observability]]", "[[Continual Learning]]", "[[Harness Engineering]]", "[[Fine-Tuning]]", "[[LLM-as-Judge]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]"]
+related: ["[[2026-08-12 Improving Agents Is a Data Mining Problem]]", "[[LangChain]]", "[[LangSmith]]", "[[LangChain Deep Agents]]", "[[Agent Observability]]", "[[Continual Learning]]", "[[Harness Engineering]]", "[[Fine-Tuning]]", "[[LLM-as-Judge]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[Agent Benchmarks]]", "[[Automatic Prompt Optimization]]", "[[Context Compaction]]", "[[Error Analysis]]", "[[Evaluation Engineering]]", "[[Human-in-the-Loop]]", "[[Offline Memory Consolidation]]", "[[Open-Weight Models]]", "[[Reward Hacking]]", "[[Self-Hosted Inference]]", "[[Self-Improvement Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, observability, continual-learning, harness-engineering, people]
@@ -25,3 +25,4 @@ Vivek Trivedy leads applied research at [[LangChain]]. He argues that improving 
 
 - Works at [[LangChain]]; presents [[LangSmith]] Engine, its trace-mining product ([[2026-08-12 Improving Agents Is a Data Mining Problem]]).
 - Positions: [[Agent Observability]] and [[Continual Learning]] are one problem; [[Harness Engineering]] before [[Fine-Tuning]]; open models as [[LLM-as-Judge|trace judges]] ([[2026-08-12 Improving Agents Is a Data Mining Problem]]).
+- See also: [[Agent Benchmarks]], [[Automatic Prompt Optimization]], [[Context Compaction]], [[Error Analysis]], [[Evaluation Engineering]], [[Human-in-the-Loop]], [[Offline Memory Consolidation]], [[Open-Weight Models]], [[Reward Hacking]], [[Self-Hosted Inference]], [[Self-Improvement Loop]].

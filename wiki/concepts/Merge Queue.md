@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-29
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-38.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-11-40.jpg]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]"]
-related: ["[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Software Factory]]", "[[Steve Yegge]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Uber]]", "[[2026-11-24 Escape from Trash Mountain]]"]
+related: ["[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Software Factory]]", "[[Steve Yegge]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Uber]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Multi-Agent Systems]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, git, ci, multi-agent]
@@ -40,6 +40,7 @@ A merge queue lines up approved PRs and tests each one against the main it will 
 - [[Worktree Isolation]] keeps agents apart while they work; the merge queue is where their work meets again.
 - In the solo factory the developer is the merge queue ("You are the lock, the merge queue and the memory"); in the multiplayer factory the factory must be ([[2026-12-14 Multiplayer Software Factories]]).
 - An audience member suggested Subversion-style conflict resolution needs no rebase queue; Debois answered that the lessons exist, the work is applying them ([[2026-12-14 Multiplayer Software Factories]]).
+- See also: [[Multi-Agent Systems]].
 
 ## Open Questions
 

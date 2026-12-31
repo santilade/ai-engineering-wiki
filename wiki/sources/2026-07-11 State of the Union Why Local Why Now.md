@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo/00-02-40.jpg]]"]
-related: ["[[NVIDIA]]", "[[EXO Labs]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Small Language Models]]", "[[Fine-Tuning]]", "[[Quantization]]", "[[Model Routing]]", "[[Continual Learning]]", "[[LLM-as-Judge]]", "[[Hermes Agent]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Andrej Karpathy]]", "[[Cursor]]", "[[Codex]]", "[[Fable]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Speculative Decoding]]"]
+related: ["[[NVIDIA]]", "[[EXO Labs]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Small Language Models]]", "[[Fine-Tuning]]", "[[Quantization]]", "[[Model Routing]]", "[[Continual Learning]]", "[[LLM-as-Judge]]", "[[Hermes Agent]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Andrej Karpathy]]", "[[Cursor]]", "[[Codex]]", "[[Fable]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Speculative Decoding]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, local-inference, open-weight-models, small-language-models, nvidia, panel]

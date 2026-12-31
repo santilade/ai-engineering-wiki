@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-00.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-07-02.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-09-00.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-09-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-10-14.jpg]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/repos/pstack]]"]
-related: ["[[Concurrent Delivery]]", "[[Merge Queue]]", "[[Worktree Isolation]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Domain-Driven Design]]", "[[Patrick Debois]]", "[[Cognition]]", "[[pstack]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-11-26 pstack Repository Snapshot]]"]
+related: ["[[Concurrent Delivery]]", "[[Merge Queue]]", "[[Worktree Isolation]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Domain-Driven Design]]", "[[Patrick Debois]]", "[[Cognition]]", "[[pstack]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, multi-agent, git, coding-agents]
@@ -71,6 +71,7 @@ Five strategies when agent B collides with agent A, from "B stalls or loses its 
 - [[Merge Queue]]: the verify step after reruns and read checks.
 - [[Domain-Driven Design]]: splitting by module and domain ("billing, authentication") mirrors how human teams split tickets by expertise ([[2026-12-14 Multiplayer Software Factories]]).
 - [[Concurrent Delivery]]: these are steps 4 to 6 of its first act.
+- See also: [[Software Factory]].
 
 ## Open Questions
 

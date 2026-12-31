@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]"]
-related: ["[[Loop Engineering]]", "[[AI Engineering Disciplines]]", "[[Inner Loop and Outer Loop]]", "[[Ralph Loop]]", "[[Doom Loop]]", "[[METR Time Horizon]]", "[[Context Compaction]]", "[[Prompt Caching]]", "[[Claude Code]]", "[[Codex]]", "[[Google ADK]]", "[[Cursor]]", "[[LangChain Deep Agents]]", "[[Simon Willison]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Harness Engineering]]", "[[METR]]", "[[Geoffrey Huntley]]", "[[OpenAI Agents SDK]]", "[[Claude Agent SDK]]", "[[Definition of Done]]", "[[Deterministic Agent Guardrails]]", "[[Long-Running Agents]]", "[[Agent Permissions]]"]
+related: ["[[Loop Engineering]]", "[[AI Engineering Disciplines]]", "[[Inner Loop and Outer Loop]]", "[[Ralph Loop]]", "[[Doom Loop]]", "[[METR Time Horizon]]", "[[Context Compaction]]", "[[Prompt Caching]]", "[[Claude Code]]", "[[Codex]]", "[[Google ADK]]", "[[Cursor]]", "[[LangChain Deep Agents]]", "[[Simon Willison]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Harness Engineering]]", "[[METR]]", "[[Geoffrey Huntley]]", "[[OpenAI Agents SDK]]", "[[Claude Agent SDK]]", "[[Definition of Done]]", "[[Deterministic Agent Guardrails]]", "[[Long-Running Agents]]", "[[Agent Permissions]]", "[[Vivek Trivedy]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, loop-engineering, agent-loop, ai-engineering-disciplines, research-notes]

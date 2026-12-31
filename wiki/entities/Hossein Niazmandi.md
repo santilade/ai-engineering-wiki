@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-10-06-why-building-an-eval-platform-is-harder-than-it-looks-braint]]", "[[raw/evals/ai-engineer/2026-05-27-the-maturity-phases-of-running-evals-phil-hetzel-braintrust]]"]
-related: ["[[Braintrust]]", "[[2026-10-06 Why Building an Eval Platform Is Harder Than It Looks]]", "[[Phil Hetzel]]", "[[Evaluation Engineering]]", "[[Agent Observability]]"]
+related: ["[[Braintrust]]", "[[2026-10-06 Why Building an Eval Platform Is Harder Than It Looks]]", "[[Phil Hetzel]]", "[[Evaluation Engineering]]", "[[Agent Observability]]", "[[Self-Improvement Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, people]
@@ -25,3 +25,4 @@ Hossein Niazmandi leads solution engineering for the West at [[Braintrust]] ("He
 
 - [[Braintrust]]: employer.
 - [[Phil Hetzel]]: Braintrust's head of solution engineering, whose AI Engineer Europe talk uses the same flywheel slide ([[2026-05-27 The Maturity Phases of Running Evals]]) ([[2026-10-06 Why Building an Eval Platform Is Harder Than It Looks]]). Inference: Niazmandi's "West" title suggests a regional lead within that organization; the talks do not say.
+- See also: [[Self-Improvement Loop]].

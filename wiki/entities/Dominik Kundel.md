@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-08-10-how-codex-works-dominik-kundel-openai]]", "[[raw/software-factories/ai-engineer/2026-10-09-building-on-the-codex-harness-dominik-kundel-openai]]", "[[raw/software-factories/ai-engineer/2026-10-06-cooking-with-codex-charlie-guo-gabriel-chua-openai]]"]
-related: ["[[2026-08-10 How Codex Works]]", "[[OpenAI]]", "[[Codex]]", "[[Responses API]]", "[[Harness Engineering]]", "[[Agent Permissions]]", "[[Claude Code]]", "[[Jason Liu]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Romain Huet]]", "[[2026-10-06 Cooking with Codex]]", "[[2026-10-09 Building on the Codex Harness]]", "[[Codex App Server]]"]
+related: ["[[2026-08-10 How Codex Works]]", "[[OpenAI]]", "[[Codex]]", "[[Responses API]]", "[[Harness Engineering]]", "[[Agent Permissions]]", "[[Claude Code]]", "[[Jason Liu]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Romain Huet]]", "[[2026-10-06 Cooking with Codex]]", "[[2026-10-09 Building on the Codex Harness]]", "[[Codex App Server]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Agent Sandboxing]]", "[[Agent Skills]]", "[[Code Mode]]", "[[Context Compaction]]", "[[Context Engineering]]", "[[Definition of Done]]", "[[Long-Running Agents]]", "[[Loop Engineering]]", "[[Multi-Agent Systems]]", "[[Prompt Caching]]", "[[Tool Engineering]]", "[[Tool Search]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, agent-harness, openai]
@@ -28,3 +28,4 @@ Dominik Kundel works on [[Codex]] at [[OpenAI]] (developer experience, per the d
 
 - Second talk, "Building on the Codex Harness" (Expo Stage, 1 July 2026; posted 9 October 2026), now ingested: the app server as a JSON-RPC protocol with 120+ client messages, sign in with ChatGPT, developer instructions on top of the system prompt, deferred dynamic tools, per-thread model and sandbox config, shipping the binary, the Python SDK, `codex exec` versus the app server, and Codex running inside Doom ([[2026-10-09 Building on the Codex Harness]]). Its slide banner dates it the day before "How Codex Works", confirming the earlier inference that it is the Doom talk he mentions there.
 - Inference: the "Dom" named in [[Charlie Guo]] and [[Gabriel Chua]]'s June 2026 workshop (asked to review PRs, giving sessions on building on and behind the Codex harness) is Kundel; their app-server slide is the same diagram as his ([[2026-10-06 Cooking with Codex]]).
+- See also: [[2026-10-19 Is the Agent Harness Dead]], [[Agent Sandboxing]], [[Agent Skills]], [[Code Mode]], [[Context Compaction]], [[Context Engineering]], [[Definition of Done]], [[Long-Running Agents]], [[Loop Engineering]], [[Multi-Agent Systems]], [[Prompt Caching]], [[Tool Engineering]], [[Tool Search]].

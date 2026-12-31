@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-09-10-design-at-the-speed-of-adjectives-paul-bakaus-renaissance-ge]]", "[[raw/software-factories/ai-engineer/2026-09-21-the-dark-arts-of-skill-engineering-paul-bakaus-renaissance-g]]"]
-related: ["[[2026-09-10 Design at the Speed of Adjectives]]", "[[Impeccable]]", "[[Leading Words]]", "[[Taste]]", "[[AI Slop]]", "[[Matt Pocock]]", "[[2026-09-21 The Dark Arts of Skill Engineering]]", "[[Forced Divergence]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[Harness Engineering]]"]
+related: ["[[2026-09-10 Design at the Speed of Adjectives]]", "[[Impeccable]]", "[[Leading Words]]", "[[Taste]]", "[[AI Slop]]", "[[Matt Pocock]]", "[[2026-09-21 The Dark Arts of Skill Engineering]]", "[[Forced Divergence]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[Harness Engineering]]", "[[Human-in-the-Loop]]", "[[LLM-as-Judge]]", "[[Product Engineer]]", "[[Prompt Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, design, people]
@@ -31,3 +31,4 @@ Paul Bakaus (Renaissance Geek, Inc.) is a toolmaker of more than 20 years and th
 
 - Author of [[Impeccable]].
 - Borrows the Leitwort idea from [[Matt Pocock]] ([[Leading Words]]) ([[2026-09-10 Design at the Speed of Adjectives]]).
+- See also: [[Human-in-the-Loop]], [[LLM-as-Judge]], [[Product Engineer]], [[Prompt Engineering]].

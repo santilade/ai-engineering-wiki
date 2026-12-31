@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-14-42.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-16-32.jpg]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]"]
-related: ["[[2026-09-19 What's New in Inference Engineering]]", "[[Philip Kiely]]", "[[Self-Hosted Inference]]", "[[Speculative Decoding]]", "[[Quantization]]", "[[Prompt Caching]]", "[[Context Compaction]]", "[[Together AI]]", "[[NVIDIA]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[FriendliAI]]"]
+related: ["[[2026-09-19 What's New in Inference Engineering]]", "[[Philip Kiely]]", "[[Self-Hosted Inference]]", "[[Speculative Decoding]]", "[[Quantization]]", "[[Prompt Caching]]", "[[Context Compaction]]", "[[Together AI]]", "[[NVIDIA]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[FriendliAI]]", "[[Continual Learning]]", "[[Data Flywheel]]", "[[Local Inference]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, company, baseten]
@@ -27,6 +27,7 @@ Inference provider (baseten.co) for open and custom models, employer of [[Philip
 - [[Philip Kiely]] works there and wrote *Inference Engineering*, given away at its booth ([[2026-09-19 What's New in Inference Engineering]]).
 - Competes with [[Together AI]] in dedicated inference (Inference: both named as providers in the same panel).
 - [[FriendliAI]] gave a talk in the same July 2026 inference track describing the same KV ideas: cache-aware routing, tiered KV across GPU, host and disk, and distributed caching. It frames them around agent tasks rather than requests ([[2026-09-19 The Frontier AI Inference Cloud for Agents]]).
+- See also: [[Continual Learning]], [[Data Flywheel]], [[Local Inference]].
 
 ## Open Questions
 

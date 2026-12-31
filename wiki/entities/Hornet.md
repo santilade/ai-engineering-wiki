@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-09-16-the-unreasonable-effectiveness-of-bm25-for-agentic-search-jo]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-the-unreasonable-effectiveness-of-bm25-for-agentic-search-jo/00-15-34.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-16-if-we-want-them-to-do-knowledge-work-design-them-as-knowledg]]"]
-related: ["[[2026-09-16 The Unreasonable Effectiveness of BM25 for Agentic Search]]", "[[Hybrid Search]]", "[[Agentic Search]]", "[[Retrieval Engineering]]", "[[Agent Benchmarks]]", "[[2026-09-16 Design Agents as Knowledge Agents]]", "[[Mixedbread]]"]
+related: ["[[2026-09-16 The Unreasonable Effectiveness of BM25 for Agentic Search]]", "[[Hybrid Search]]", "[[Agentic Search]]", "[[Retrieval Engineering]]", "[[Agent Benchmarks]]", "[[2026-09-16 Design Agents as Knowledge Agents]]", "[[Mixedbread]]", "[[LlamaIndex]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, company, search-engine, bm25]

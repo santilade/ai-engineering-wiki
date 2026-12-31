@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-10-05-agentic-search-vs-vector-search-for-coding-agents-we-ran-the]]"]
-related: ["[[Braintrust]]", "[[2026-10-05 Agentic Search vs Vector Search for Coding Agents]]", "[[Evaluation Engineering]]", "[[Agentic Search]]"]
+related: ["[[Braintrust]]", "[[2026-10-05 Agentic Search vs Vector Search for Coding Agents]]", "[[Evaluation Engineering]]", "[[Agentic Search]]", "[[Agent Observability]]", "[[Retrieval-Augmented Generation]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, retrieval, people]
@@ -24,3 +24,4 @@ Jess (Jessica) Wang is a developer advocate (developer relations engineer) at [[
 ## Relationships
 
 - [[Braintrust]]: employer; the talk uses Braintrust's experiments and tracing UI.
+- See also: [[Agent Observability]], [[Retrieval-Augmented Generation]].

@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo]]"]
-related: ["[[2026-05-04 Training an LLM From Scratch Locally]]", "[[Pretraining]]", "[[Post-Training]]", "[[Andrej Karpathy]]"]
+related: ["[[2026-05-04 Training an LLM From Scratch Locally]]", "[[Pretraining]]", "[[Post-Training]]", "[[Andrej Karpathy]]", "[[Small Language Models]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, people, elevenlabs]
@@ -24,3 +24,4 @@ Research engineer at ElevenLabs who leads the speech-to-text team; his team trai
 
 - ElevenLabs (no page yet): employer.
 - [[Andrej Karpathy]]: nanoGPT inspired his workshop.
+- See also: [[Small Language Models]].

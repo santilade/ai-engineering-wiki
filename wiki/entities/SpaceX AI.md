@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-01-08.jpg]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
-related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Cursor]]", "[[Grok Bot]]", "[[poteto]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]"]
+related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Cursor]]", "[[Grok Bot]]", "[[poteto]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Harness Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, companies]
@@ -23,6 +23,7 @@ SpaceX AI is the AI organisation of SpaceX that acquired [[Cursor]] and builds [
 ## Relationships
 
 - Parent of [[Cursor]] (per Katz); employer of [[Jediah Katz]] and [[poteto]]; maker of [[Grok Bot]] ([[2026-10-19 Is the Agent Harness Dead]]).
+- See also: [[Harness Engineering]].
 
 ## Open Questions
 

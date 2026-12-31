@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-07-19-build-evals-that-actually-matter-nick-ung-akshay-sharma-lyft]]", "[[raw/assets/evals/ai-engineer/2026-07-19-build-evals-that-actually-matter-nick-ung-akshay-sharma-lyft/00-02-02.jpg]]", "[[raw/assets/evals/ai-engineer/2026-07-19-build-evals-that-actually-matter-nick-ung-akshay-sharma-lyft/00-32-30.jpg]]", "[[raw/evals/ai-engineer/2026-11-05-how-netflix-evaluates-ai-when-theres-no-right-answer-cameron]]"]
-related: ["[[2026-07-19 Build Evals That Actually Matter]]", "[[Evaluation Engineering]]", "[[User Simulation]]", "[[LLM-as-Judge]]", "[[Error Analysis]]", "[[Eval Datasets]]", "[[Agent Observability]]", "[[Continual Learning]]", "[[Post-Training]]", "[[LangGraph]]", "[[LangSmith]]", "[[Multi-Agent Systems]]", "[[Uber]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[2026-11-05 How Netflix Evaluates AI When There's No Right Answer]]", "[[Human Evaluation]]"]
+related: ["[[2026-07-19 Build Evals That Actually Matter]]", "[[Evaluation Engineering]]", "[[User Simulation]]", "[[LLM-as-Judge]]", "[[Error Analysis]]", "[[Eval Datasets]]", "[[Agent Observability]]", "[[Continual Learning]]", "[[Post-Training]]", "[[LangGraph]]", "[[LangSmith]]", "[[Multi-Agent Systems]]", "[[Uber]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[2026-11-05 How Netflix Evaluates AI When There's No Right Answer]]", "[[Human Evaluation]]", "[[Harness Engineering]]", "[[Human-in-the-Loop]]", "[[Self-Improvement Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, enterprise, customer-support, llm-agents]
@@ -32,6 +32,7 @@ Lyft, the ride-hailing company, appears in the wiki through its customer-support
 
 - A ride-hailing peer of [[Uber]], whose evals talk at the same conference covers a multimodal Uber Eats agent with auto-tuning and no human in the loop; Lyft keeps people in the tuning loop and puts more weight on simulation and statistics ([[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]) ([[2026-07-19 Build Evals That Actually Matter]]). Inference: the comparison is the wiki's, see [[2026-07-19 Build Evals That Actually Matter#Compared with Uber's closed-loop evals]].
 - A Netflix counterpart: Cameron Wolfe's roadmap has the same offline → production loop but inserts a calibrated human evaluation step between offline judges and the A/B test ([[2026-11-05 How Netflix Evaluates AI When There's No Right Answer]]). See [[Human Evaluation]].
+- See also: [[Harness Engineering]], [[Human-in-the-Loop]], [[Self-Improvement Loop]].
 
 ## Open Questions
 

@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-09-30-the-state-of-ai-in-software-development-data-from-400-orgs-j]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]"]
-related: ["[[Justin Reock]]", "[[2026-09-30 The State of AI in Software Development]]", "[[Factory Metrics]]", "[[Agent Readiness]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-11-08 What AI Coding Leaders Do Differently]]", "[[McKinsey]]"]
+related: ["[[Justin Reock]]", "[[2026-09-30 The State of AI in Software Development]]", "[[Factory Metrics]]", "[[Agent Readiness]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-11-08 What AI Coding Leaders Do Differently]]", "[[McKinsey]]", "[[Code Review Agents]]", "[[Theory of Constraints]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, metrics, developer-experience]
@@ -38,6 +38,7 @@ DX (getdx.com) sells a developer-experience and engineering-productivity data pl
 - [[Justin Reock]] is Deputy CTO.
 - Cited as one of three sources (with Stanford and GitClear) for the leader-laggard gaps on a Factory slide ([[2026-09-27 What It Actually Takes to Build a Software Factory]]). See [[Agent Readiness]].
 - Its findings overlap with and partly conflict with the [[2026-12-06 Faros AI Engineering Report 2026]], another vendor's telemetry study.
+- See also: [[Code Review Agents]], [[Theory of Constraints]].
 
 ## Open Questions
 

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]", "[[raw/assets/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is/00-14-38.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is/00-13-16.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]"]
-related: ["[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Human-in-the-Loop]]", "[[Inner Loop and Outer Loop]]", "[[Taste]]", "[[Cognitive Debt]]", "[[Product Engineer]]", "[[Agent Verification]]", "[[Software Factory]]", "[[Theory of Constraints]]", "[[2026-09-30 The Death of the Code Review]]", "[[Laurie Voss]]", "[[Michelin Kitchen]]", "[[poteto]]", "[[Dark Factory]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]"]
+related: ["[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Human-in-the-Loop]]", "[[Inner Loop and Outer Loop]]", "[[Taste]]", "[[Cognitive Debt]]", "[[Product Engineer]]", "[[Agent Verification]]", "[[Software Factory]]", "[[Theory of Constraints]]", "[[2026-09-30 The Death of the Code Review]]", "[[Laurie Voss]]", "[[Michelin Kitchen]]", "[[poteto]]", "[[Dark Factory]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Loop Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, careers, human-oversight, accountability]
@@ -62,6 +62,7 @@ Answerability, in [[Addy Osmani]]'s framing, is being able to stand behind a pro
 - [[Agent Verification]]: the evidence an agent returns is what the verdict is made on.
 - [[Product Engineer]]: Osmani's stricter "engineer" (reasons about systems, defends trade-offs, manages risk, is reached when things break) sits next to Voss's product engineer who defines "good" ([[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]; [[2026-10-24 AI Writes the Code So What's Left for Engineers]]).
 - [[Theory of Constraints]]: Osmani expects the bottleneck to move to "should this exist and can we answer for it" ([[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]).
+- See also: [[Loop Engineering]].
 
 ## Open Questions
 

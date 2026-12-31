@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/software-factories/ai-engineer/2026-09-27-building-self-improving-agent-software-factories-suraj-gupta]]", "[[raw/software-factories/ai-engineer/2026-11-20-engineer-your-coding-agents-like-any-other-system-zach-lloyd]]"]
-related: ["[[Warp]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Assistance vs Automation]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[2026-11-30 Warp Factories Talk]]", "[[Evaluation Engineering]]", "[[Product Engineer]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Ben Holmes]]", "[[Taste]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Suraj Gupta]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[2026-11-20 Engineer Your Coding Agents Like Any Other System]]"]
+related: ["[[Warp]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Assistance vs Automation]]", "[[Spec-Driven Development]]", "[[Agent Verification]]", "[[2026-11-30 Warp Factories Talk]]", "[[Evaluation Engineering]]", "[[Product Engineer]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Ben Holmes]]", "[[Taste]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Suraj Gupta]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[2026-11-20 Engineer Your Coding Agents Like Any Other System]]", "[[Steve Yegge]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, cloud-agents]
@@ -45,6 +45,7 @@ Zach Lloyd is the founder and CEO of [[Warp]] and a former principal engineer at
 - Colleague [[Ben Holmes]] presented the self-improvement loop and Skill Doctor in more detail at AI Engineer New York (Oct 2026) ([[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]).
 
 - Co-authored (with oz-agent) the commit behind the `issue-triage-loop` demo repo that his colleague [[Suraj Gupta]] presented at the same World's Fair ([[2026-09-27 Building Self-Improving Agent Software Factories]]).
+- See also: [[Steve Yegge]].
 
 ## Open Questions
 

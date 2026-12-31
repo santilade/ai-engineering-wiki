@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]"]
-related: ["[[Addy Osmani Agent Skills]]", "[[Addy Osmani]]", "[[Agent Skills]]", "[[Anti-Rationalization Tables]]", "[[Agent Verification]]", "[[Definition of Done]]", "[[Orchestration Engineering]]", "[[Code Review Agents]]", "[[Spec-Driven Development]]", "[[Constraint-Driven Development]]", "[[Context Engineering]]", "[[Source-Driven Development]]", "[[Doubt-Driven Development]]", "[[Test-Driven Development]]", "[[Grilling]]", "[[Skill Evals]]", "[[Deterministic Agent Guardrails]]", "[[Superpowers]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[OpenCode]]", "[[Kiro]]", "[[Agent Instruction Files]]", "[[Architecture Decision Records]]", "[[Worktree Isolation]]", "[[Prototyping]]", "[[Progressive Disclosure]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Delta Specs]]", "[[Tracer Bullets]]", "[[Wayfinding]]", "[[Ratchet]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]"]
+related: ["[[Addy Osmani Agent Skills]]", "[[Addy Osmani]]", "[[Agent Skills]]", "[[Anti-Rationalization Tables]]", "[[Agent Verification]]", "[[Definition of Done]]", "[[Orchestration Engineering]]", "[[Code Review Agents]]", "[[Spec-Driven Development]]", "[[Constraint-Driven Development]]", "[[Context Engineering]]", "[[Source-Driven Development]]", "[[Doubt-Driven Development]]", "[[Test-Driven Development]]", "[[Grilling]]", "[[Skill Evals]]", "[[Deterministic Agent Guardrails]]", "[[Superpowers]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[OpenCode]]", "[[Kiro]]", "[[Agent Instruction Files]]", "[[Architecture Decision Records]]", "[[Worktree Isolation]]", "[[Prototyping]]", "[[Progressive Disclosure]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Delta Specs]]", "[[Tracer Bullets]]", "[[Wayfinding]]", "[[Ratchet]]", "[[Spec Frameworks Compared]]", "[[Skill Libraries Compared]]", "[[2026-07-14 Don't Ship Skills Without Evals]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, coding-agents, skill-evals, agent-orchestration]

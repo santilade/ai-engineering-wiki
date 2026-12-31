@@ -174,7 +174,8 @@ def load_vocabulary(vault: Path) -> list[str]:
         return []
     terms = []
     for line in path.read_text().splitlines():
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        # split on unescaped pipes; "\|" inside a cell (Obsidian table escape) is a literal pipe
+        cells = [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
         if line.lstrip().startswith("|") and cells and cells[0] and cells[0] != "Term" and not set(cells[0]) <= set("-: "):
             terms.append(cells[0])
     return terms

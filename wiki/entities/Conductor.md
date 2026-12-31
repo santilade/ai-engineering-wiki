@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]", "[[raw/software-factories/ai-engineer/2026-07-24-full-workshop-setting-yourself-up-for-success-jason-liu-open]]", "[[raw/assets/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl/00-01-54.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl/00-10-48.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl/00-14-00.jpg]]"]
-related: ["[[2026-09-27 Orchestras Not Factories]]", "[[Charlie Holtz]]", "[[Claude Code]]", "[[Codex]]", "[[Worktree Isolation]]", "[[Agent Sandboxing]]", "[[Long-Running Agents]]", "[[Orchestration Engineering]]", "[[Orca]]", "[[Software Orchestra]]", "[[2026-07-24 Setting Yourself Up for Success]]"]
+related: ["[[2026-09-27 Orchestras Not Factories]]", "[[Charlie Holtz]]", "[[Claude Code]]", "[[Codex]]", "[[Worktree Isolation]]", "[[Agent Sandboxing]]", "[[Long-Running Agents]]", "[[Orchestration Engineering]]", "[[Orca]]", "[[Software Orchestra]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[AI Slop]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Sampled Review]]", "[[Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, developer-tools, agent-orchestration]
@@ -43,6 +43,7 @@ Conductor (https://www.conductor.build) is "a desktop app for managing a team of
 - Runs [[Claude Code]] and [[Codex]] sessions side by side; [[Orchestration Engineering]] across human-started sessions rather than subagents.
 - Inference: [[Orca]] is a similar worktree-per-task desktop tool in this wiki.
 - [[Jason Liu]] ([[OpenAI]], July 2026) named Conductor as a competitor he had not tried ([[2026-07-24 Setting Yourself Up for Success]]).
+- See also: [[Context Engineering]], [[Sampled Review]], [[Software Factory]].
 
 ## Open Questions
 

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-01-09-spec-driven-development-agentic-coding-at-faang-scale-and-qu]]", "[[raw/software-factories/poteto/transcript.txt]]"]
-related: ["[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Kiro]]", "[[Spec-Driven Development]]", "[[Formal Verification]]", "[[Agent Verification]]", "[[Test-Driven Development]]", "[[Bombadil]]", "[[Grok Bot]]", "[[Cindy Sridharan]]", "[[poteto]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]"]
+related: ["[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Kiro]]", "[[Spec-Driven Development]]", "[[Formal Verification]]", "[[Agent Verification]]", "[[Test-Driven Development]]", "[[Bombadil]]", "[[Grok Bot]]", "[[Cindy Sridharan]]", "[[poteto]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Spec Frameworks Compared]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, verification, testing]
@@ -29,6 +29,7 @@ Property-based testing states an invariant of the system and lets a generator tr
 
 - [[Formal Verification]] proves a property for every case in a scope; property-based testing samples many cases. pstack's formal-verification skill falls back to "generated-input testing if no verifier exists for the language" ([[Formal Verification]]).
 - [[Test-Driven Development]] writes example tests first; Kiro also adds explicit unit test cases to each task, next to the property tests ([[2026-01-09 Spec-Driven Development at FAANG Scale]]).
+- See also: [[Spec Frameworks Compared]].
 
 ## Open Questions
 

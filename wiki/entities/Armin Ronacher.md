@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]"]
-related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Pi Coding Agent]]", "[[Software Atelier]]", "[[Code Mode]]", "[[Durable Execution]]", "[[Factory Metrics]]", "[[Software Factory]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]"]
+related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Pi Coding Agent]]", "[[Software Atelier]]", "[[Code Mode]]", "[[Durable Execution]]", "[[Factory Metrics]]", "[[Software Factory]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Codex]]", "[[AI Slop]]", "[[Bash Is All You Need]]", "[[Bitter Lesson]]", "[[Disposable vs Durable Software]]", "[[Formal Verification]]", "[[Harness Engineering]]", "[[Human-in-the-Loop]]", "[[Long-Running Agents]]", "[[Michelin Kitchen]]", "[[Reward Hacking]]", "[[Theory of Constraints]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, agent-harness]
@@ -27,3 +27,4 @@ Armin Ronacher is CTO of Earendil, the company that builds the [[Pi Coding Agent
 
 - CTO of Earendil, maker of the [[Pi Coding Agent]] ([[2026-11-22 Build the Workshop Before the Software Factory]]).
 - Earendil's harness direction: [[Durable Execution|durable agents]] that suspend and resume, and [[Code Mode]] with classifier models ([[2026-11-22 Build the Workshop Before the Software Factory]]).
+- See also: [[Codex]], [[AI Slop]], [[Bash Is All You Need]], [[Bitter Lesson]], [[Disposable vs Durable Software]], [[Formal Verification]], [[Harness Engineering]], [[Human-in-the-Loop]], [[Long-Running Agents]], [[Michelin Kitchen]], [[Reward Hacking]], [[Theory of Constraints]].

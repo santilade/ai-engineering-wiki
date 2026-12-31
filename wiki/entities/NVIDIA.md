@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]", "[[raw/software-factories/ai-engineer/2026-04-17-state-of-the-claw-peter-steinberger]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-42-18.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-49-20.jpg]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten]]"]
-related: ["[[2026-07-11 State of the Union Why Local Why Now]]", "[[EXO Labs]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Quantization]]", "[[Hermes Agent]]", "[[Revolut]]", "[[OpenClaw]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-04-17 State of the Claw]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Daniel Han]]", "[[GPU Kernels]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[Arcee AI]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Baseten]]", "[[Philip Kiely]]", "[[Speculative Decoding]]"]
+related: ["[[2026-07-11 State of the Union Why Local Why Now]]", "[[EXO Labs]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Quantization]]", "[[Hermes Agent]]", "[[Revolut]]", "[[OpenClaw]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-04-17 State of the Claw]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Daniel Han]]", "[[GPU Kernels]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[Arcee AI]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Baseten]]", "[[Philip Kiely]]", "[[Speculative Decoding]]", "[[Fine-Tuning]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, software-factories, gpu, hardware, company]

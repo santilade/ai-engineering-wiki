@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-09-21-the-dark-arts-of-skill-engineering-paul-bakaus-renaissance-g]]", "[[raw/assets/software-factories/ai-engineer/2026-09-21-the-dark-arts-of-skill-engineering-paul-bakaus-renaissance-g/00-20-24.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-09-21-the-dark-arts-of-skill-engineering-paul-bakaus-renaissance-g/00-04-44.jpg]]"]
-related: ["[[2026-09-21 The Dark Arts of Skill Engineering]]", "[[Paul Bakaus]]", "[[Impeccable]]", "[[AI Slop]]", "[[Agent Skills]]", "[[Taste]]", "[[Prompt Engineering]]"]
+related: ["[[2026-09-21 The Dark Arts of Skill Engineering]]", "[[Paul Bakaus]]", "[[Impeccable]]", "[[AI Slop]]", "[[Agent Skills]]", "[[Taste]]", "[[Prompt Engineering]]", "[[2026-09-10 Design at the Speed of Adjectives]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, design, ai-slop]
@@ -37,6 +37,7 @@ Forced divergence is [[Paul Bakaus]]'s name for techniques that push a model awa
 - [[Multi-Agent Systems]]: the novelty ranker relies on a fresh context, the same reason other sources give for clean-context verifiers.
 - [[Taste]]: Inference: a seed breaks sameness but does not choose well; Bakaus keeps the human as the judge of taste ([[2026-09-21 The Dark Arts of Skill Engineering]]).
 - [[Prompt Engineering]]: the first technique is a pure prompt; the other two move the decision out of the prompt.
+- See also: [[2026-09-10 Design at the Speed of Adjectives]].
 
 ## Open Questions
 

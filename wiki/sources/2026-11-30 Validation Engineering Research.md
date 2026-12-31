@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]"]
-related: ["[[Agent Verification]]", "[[AI Engineering Disciplines]]", "[[LLM-as-Judge]]", "[[Reward Hacking]]", "[[Structured Outputs]]", "[[Deterministic Agent Guardrails]]", "[[Code Review Agents]]", "[[Human-in-the-Loop]]", "[[Evaluation Engineering]]", "[[Loop Engineering]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[Claude Code]]", "[[Spotify Honk]]", "[[OpenAI Agents SDK]]", "[[METR]]", "[[Anthropic]]", "[[OpenAI]]", "[[Codex]]", "[[Formal Verification]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[Agent Instruction Files]]", "[[Agent Benchmarks]]", "[[Definition of Done]]", "[[Validation Engineering]]", "[[Factory Metrics]]", "[[Orchestration Engineering]]", "[[Helios vs Warp Factories]]"]
+related: ["[[Agent Verification]]", "[[AI Engineering Disciplines]]", "[[LLM-as-Judge]]", "[[Reward Hacking]]", "[[Structured Outputs]]", "[[Deterministic Agent Guardrails]]", "[[Code Review Agents]]", "[[Human-in-the-Loop]]", "[[Evaluation Engineering]]", "[[Loop Engineering]]", "[[Harness Engineering]]", "[[Context Engineering]]", "[[Claude Code]]", "[[Spotify Honk]]", "[[OpenAI Agents SDK]]", "[[METR]]", "[[Anthropic]]", "[[OpenAI]]", "[[Codex]]", "[[Formal Verification]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[Agent Instruction Files]]", "[[Agent Benchmarks]]", "[[Definition of Done]]", "[[Validation Engineering]]", "[[Factory Metrics]]", "[[Orchestration Engineering]]", "[[Helios vs Warp Factories]]", "[[Verifier's Law]]"]
 supersedes: ["[[Spotify Honk#Details]]"]
 superseded_by: []
 tags: [software-factories, ai-engineering-disciplines, validation, verification, guardrails, research-notes]

@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-09-26-how-we-built-an-agent-that-improves-itself-zubin-aysola-weig]]"]
-related: ["[[2026-09-26 How We Built an Agent That Improves Itself]]", "[[Zubin Aysola]]", "[[Agent Observability]]", "[[Self-Improvement Loop]]", "[[Eval Datasets]]", "[[Evaluation Engineering]]", "[[Harness Engineering]]", "[[Automatic Prompt Optimization]]", "[[Arize AI]]", "[[Claude Code]]", "[[Andrej Karpathy]]", "[[Agent Sandboxing]]", "[[Agent Benchmarks]]", "[[Data Flywheel]]", "[[Braintrust]]"]
+related: ["[[2026-09-26 How We Built an Agent That Improves Itself]]", "[[Zubin Aysola]]", "[[Agent Observability]]", "[[Self-Improvement Loop]]", "[[Eval Datasets]]", "[[Evaluation Engineering]]", "[[Harness Engineering]]", "[[Automatic Prompt Optimization]]", "[[Arize AI]]", "[[Claude Code]]", "[[Andrej Karpathy]]", "[[Agent Sandboxing]]", "[[Agent Benchmarks]]", "[[Data Flywheel]]", "[[Braintrust]]", "[[2026-06-18 The Production AI Playbook]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, companies, observability]
@@ -34,6 +34,7 @@ Machine-learning experiment-tracking company whose platform includes W&B Weave, 
 
 - [[Zubin Aysola]] is a senior software engineer on Weave ([[2026-09-26 How We Built an Agent That Improves Itself]]).
 - Competes in agent observability and evals with [[Arize AI]] (Inference: both sell trace-based eval platforms; no source compares them).
+- See also: [[2026-06-18 The Production AI Playbook]], [[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]].
 
 ## Open Questions
 

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/software-factories/ai-engineer/2026-01-09-spec-driven-development-agentic-coding-at-faang-scale-and-qu]]"]
-related: ["[[TLA+]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Trust Ladder]]", "[[pstack]]", "[[poteto]]", "[[Grok Bot]]", "[[Cindy Sridharan]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[One-Way and Two-Way Doors]]", "[[Semantic Dependent Typing]]", "[[Forward Pressure and Back Pressure]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Software Atelier]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Property-Based Testing]]", "[[Kiro]]"]
+related: ["[[TLA+]]", "[[Agent Verification]]", "[[Validation Engineering]]", "[[Trust Ladder]]", "[[pstack]]", "[[poteto]]", "[[Grok Bot]]", "[[Cindy Sridharan]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[One-Way and Two-Way Doors]]", "[[Semantic Dependent Typing]]", "[[Forward Pressure and Back Pressure]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Software Atelier]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Property-Based Testing]]", "[[Kiro]]", "[[Bombadil]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, verification]
@@ -42,3 +42,4 @@ Formal verification checks that a property holds in every case within a stated s
 - [[TLA+]]: the default tool in pstack for ordering questions.
 - [[Trust Ladder]]: poteto's pyramid places formal verification in the layer after deterministic checks and before prose.
 - [[Property-Based Testing]]: samples many inputs against an invariant, where formal verification covers every case in a scope.
+- See also: [[Bombadil]].

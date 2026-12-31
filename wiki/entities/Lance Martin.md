@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]"]
-related: ["[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Anthropic]]", "[[LangChain]]", "[[Claude Managed Agents]]", "[[Claude Tag]]", "[[Brain and Hands Separation]]", "[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[Bitter Lesson]]", "[[Graph Engineering]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]"]
+related: ["[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Anthropic]]", "[[LangChain]]", "[[Claude Managed Agents]]", "[[Claude Tag]]", "[[Brain and Hands Separation]]", "[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[Bitter Lesson]]", "[[Graph Engineering]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[Generator-Evaluator Loop]]", "[[Harness Engineering]]", "[[Long-Running Agents]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, anthropic]
@@ -26,6 +26,7 @@ Lance Martin is a Member of Technical Staff at [[Anthropic]] on the Claude Platf
 
 - Works at [[Anthropic]] on [[Claude Managed Agents]] ([[2026-07-22 Claude for Long-Horizon Tasks]]).
 - Formerly early team at [[LangChain]] ([[2026-07-22 Claude for Long-Horizon Tasks]]).
+- See also: [[Harness Engineering]], [[Long-Running Agents]].
 
 ## Open Questions
 

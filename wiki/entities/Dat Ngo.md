@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-06-07-llm-observability-evaluation-experimentation-platform-dat-ng]]", "[[raw/assets/evals/ai-engineer/2026-06-07-llm-observability-evaluation-experimentation-platform-dat-ng/00-00-20.jpg]]"]
-related: ["[[Arize AI]]", "[[Arize Phoenix]]", "[[2026-06-07 LLM Observability Evaluation Experimentation Platform]]", "[[Agent Observability]]", "[[Evaluation Engineering]]", "[[SallyAnn DeLucia]]"]
+related: ["[[Arize AI]]", "[[Arize Phoenix]]", "[[2026-06-07 LLM Observability Evaluation Experimentation Platform]]", "[[Agent Observability]]", "[[Evaluation Engineering]]", "[[SallyAnn DeLucia]]", "[[2026-10-25 How to Write Your First AI Eval]]", "[[Eval Datasets]]", "[[LLM-as-Judge]]", "[[Self-Improvement Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, people]
@@ -24,3 +24,4 @@ Dat Ngo is an AI architect at [[Arize AI]] who works with large enterprises on o
 
 - [[Arize AI]]: employer; presents Arize AX and the open-source [[Arize Phoenix]] ([[2026-06-07 LLM Observability Evaluation Experimentation Platform]]).
 - [[SallyAnn DeLucia]]: Arize colleague whose October 2026 "Types of evals" slide extends his five signal flavors to seven ([[2026-10-25 How to Write Your First AI Eval]]).
+- See also: [[Eval Datasets]], [[LLM-as-Judge]], [[Self-Improvement Loop]].

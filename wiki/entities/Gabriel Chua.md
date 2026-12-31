@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-06-cooking-with-codex-charlie-guo-gabriel-chua-openai]]"]
-related: ["[[2026-10-06 Cooking with Codex]]", "[[Charlie Guo]]", "[[OpenAI]]", "[[Codex]]", "[[Long-Running Agents]]", "[[Computer Use]]", "[[Self-Improvement Loop]]", "[[Prompt Engineering]]", "[[Issue Triage]]", "[[Jason Liu]]", "[[2026-10-09 Building on the Codex Harness]]", "[[Codex App Server]]"]
+related: ["[[2026-10-06 Cooking with Codex]]", "[[Charlie Guo]]", "[[OpenAI]]", "[[Codex]]", "[[Long-Running Agents]]", "[[Computer Use]]", "[[Self-Improvement Loop]]", "[[Prompt Engineering]]", "[[Issue Triage]]", "[[Jason Liu]]", "[[2026-10-09 Building on the Codex Harness]]", "[[Codex App Server]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[Agent Instruction Files]]", "[[OpenAI Agents SDK]]", "[[Agent Permissions]]", "[[Agent Skills]]", "[[Code Review Agents]]", "[[Context Compaction]]", "[[Definition of Done]]", "[[Human-in-the-Loop]]", "[[Leading Words]]", "[[Loop Engineering]]", "[[Memory Engineering]]", "[[Orchestration Engineering]]", "[[Software Factory]]", "[[Worktree Isolation]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, openai]
@@ -25,3 +25,4 @@ Gabriel Chua is on the developer experience team at [[OpenAI]], based in Singapo
 ## Relationships
 
 - Co-presenter: [[Charlie Guo]]; colleague of [[Jason Liu]] ([[2026-10-06 Cooking with Codex]]).
+- See also: [[2026-07-24 Setting Yourself Up for Success]], [[Agent Instruction Files]], [[OpenAI Agents SDK]], [[Agent Permissions]], [[Agent Skills]], [[Code Review Agents]], [[Context Compaction]], [[Definition of Done]], [[Human-in-the-Loop]], [[Leading Words]], [[Loop Engineering]], [[Memory Engineering]], [[Orchestration Engineering]], [[Software Factory]], [[Worktree Isolation]].

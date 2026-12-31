@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: low
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]"]
-related: ["[[2026-11-24 Escape from Trash Mountain]]", "[[Steve Yegge]]", "[[Prompt Engineering]]", "[[Token Efficiency]]", "[[Orchestration Engineering]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[Agent Instruction Files]]"]
+related: ["[[2026-11-24 Escape from Trash Mountain]]", "[[Steve Yegge]]", "[[Prompt Engineering]]", "[[Token Efficiency]]", "[[Orchestration Engineering]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[Agent Instruction Files]]", "[[Fable]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, orchestration, model-welfare]
@@ -31,6 +31,7 @@ Model welfare, as [[Steve Yegge]] uses it for a [[Software Factory]], is the pra
 - [[Prompt Engineering]]: role framing and tone as levers on model behaviour; Yegge's claim is that tone and role continuity change token spend, not just output.
 - [[Token Efficiency]]: "model welfare = money (handoffs cost time and tokens)" on his fuel slide ([[2026-11-24 Escape from Trash Mountain]]).
 - [[Agent Instruction Files]]: the predecessor notes, doctrine and policy that establish an agent's role. Inference: this is persistent role context more than a welfare practice.
+- See also: [[Fable]].
 
 ## Open Questions
 

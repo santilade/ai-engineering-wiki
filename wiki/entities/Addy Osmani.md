@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]"]
-related: ["[[Addy Osmani Agent Skills]]", "[[Matt Pocock]]", "[[poteto]]", "[[Anthropic]]", "[[Agent Verification]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Anti-Rationalization Tables]]", "[[Progressive Disclosure]]", "[[Context Engineering]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Answerability]]", "[[Taste]]", "[[Cognitive Debt]]", "[[Human-in-the-Loop]]", "[[Inner Loop and Outer Loop]]", "[[Loop Engineering]]", "[[Mitchell Hashimoto]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Sonar]]"]
+related: ["[[Addy Osmani Agent Skills]]", "[[Matt Pocock]]", "[[poteto]]", "[[Anthropic]]", "[[Agent Verification]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[pstack]]", "[[Matt Pocock Skills]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Anti-Rationalization Tables]]", "[[Progressive Disclosure]]", "[[Context Engineering]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Answerability]]", "[[Taste]]", "[[Cognitive Debt]]", "[[Human-in-the-Loop]]", "[[Inner Loop and Outer Loop]]", "[[Loop Engineering]]", "[[Mitchell Hashimoto]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Sonar]]", "[[Claude Code]]", "[[Dex Horthy]]", "[[Agent Readiness]]", "[[Dark Factory]]", "[[Long-Running Agents]]", "[[Product Engineer]]", "[[Software Factory]]", "[[Theory of Constraints]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-skills, person]
@@ -42,6 +42,7 @@ Software engineer who created the open-source agent-skills pack ([[Addy Osmani A
 
 - Author of [[Addy Osmani Agent Skills]], which the talk compares with [[Matt Pocock Skills]] and [[pstack]] by [[poteto]] ([[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]).
 - The verification quote ties Osmani to [[Agent Verification]] practice ([[2026-10-13 Modern AI Engineering Workbook]]).
+- See also: [[Claude Code]], [[Dex Horthy]], [[Agent Readiness]], [[Long-Running Agents]], [[Product Engineer]], [[Software Factory]], [[Theory of Constraints]].
 
 ## Open Questions
 

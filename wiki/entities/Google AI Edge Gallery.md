@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-06-22.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-07-04.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-09-58.jpg]]", "[[raw/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor/00-27-04.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor/00-34-04.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor/00-38-36.jpg]]"]
-related: ["[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[LiteRT-LM]]", "[[FunctionGemma]]", "[[Cormac Brick]]", "[[Agent Skills]]", "[[Progressive Disclosure]]", "[[Local Inference]]", "[[Harness Engineering]]", "[[Gemini]]", "[[Gemma]]", "[[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]", "[[Structured Outputs]]"]
+related: ["[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[LiteRT-LM]]", "[[FunctionGemma]]", "[[Cormac Brick]]", "[[Agent Skills]]", "[[Progressive Disclosure]]", "[[Local Inference]]", "[[Harness Engineering]]", "[[Gemini]]", "[[Gemma]]", "[[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]", "[[Structured Outputs]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Small Language Models]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, on-device, agent-skills, google]
@@ -50,6 +50,7 @@ Google's app for iOS and Android that runs LLMs locally: chat, image questions, 
 
 - Reference app for [[LiteRT-LM]]; iOS source to follow with the Swift API ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]).
 - [[Cormac Brick]]'s team builds it ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]).
+- See also: [[Fine-Tuning]], [[Open-Weight Models]], [[Small Language Models]].
 
 ## Open Questions
 

@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]"]
-related: ["[[Context Engineering]]", "[[Prompt Caching]]", "[[Context Failure Modes]]", "[[Harness Engineering]]", "[[Tool Engineering]]", "[[Philipp Schmid]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-09-14 Agents Without Code]]"]
+related: ["[[Context Engineering]]", "[[Prompt Caching]]", "[[Context Failure Modes]]", "[[Harness Engineering]]", "[[Tool Engineering]]", "[[Philipp Schmid]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-09-14 Agents Without Code]]", "[[Bitter Lesson]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
@@ -29,6 +29,7 @@ General-purpose AI agent product. Its July 2025 post "Context Engineering for AI
 - [[Philipp Schmid]] reports that Manus refactored or rebuilt its harness five times in six months, as an example of "build to delete" in [[Harness Engineering]] ([[2026-11-30 Harness Engineering Research]]; [[2026-11-30 Tool Engineering Research]]).
 
 - Schmid repeats the figure on a July 2026 slide: "Refactored harness 5x in 6 months. Biggest gains from removing things" ([[2026-09-14 Agents Without Code]]).
+- See also: [[Bitter Lesson]].
 
 ## Open Questions
 

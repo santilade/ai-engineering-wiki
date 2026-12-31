@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-09-16-if-we-want-them-to-do-knowledge-work-design-them-as-knowledg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-if-we-want-them-to-do-knowledge-work-design-them-as-knowledg/00-09-22.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-if-we-want-them-to-do-knowledge-work-design-them-as-knowledg/00-12-42.jpg]]"]
-related: ["[[2026-09-16 Design Agents as Knowledge Agents]]", "[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[Agentic Search]]", "[[Multi-Agent Systems]]", "[[Agent Benchmarks]]", "[[Document Parsing]]", "[[Hornet]]", "[[LlamaIndex]]"]
+related: ["[[2026-09-16 Design Agents as Knowledge Agents]]", "[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[Agentic Search]]", "[[Multi-Agent Systems]]", "[[Agent Benchmarks]]", "[[Document Parsing]]", "[[Hornet]]", "[[LlamaIndex]]", "[[2026-09-16 The Unreasonable Effectiveness of BM25 for Agentic Search]]", "[[2026-09-23 Building the Document Context Layer for AI Agents]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, company, search-engine, multimodal]

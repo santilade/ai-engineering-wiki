@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-07-22-crabrag-why-automated-assistants-need-graph-memory-not-more]]", "[[raw/assets/retrieval/ai-engineer/2026-07-22-crabrag-why-automated-assistants-need-graph-memory-not-more/00-12-32.jpg]]", "[[raw/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da]]", "[[raw/retrieval/ai-engineer/2026-07-23-ai-on-your-lakehouse-context-comes-in-shapes-not-queries-zac]]", "[[raw/assets/retrieval/ai-engineer/2026-07-23-ai-on-your-lakehouse-context-comes-in-shapes-not-queries-zac/00-23-34.jpg]]"]
-related: ["[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[Graph RAG]]", "[[Memory Engineering]]", "[[Retrieval Engineering]]", "[[Context Graphs]]", "[[OpenClaw]]", "[[Vector Databases]]", "[[2026-07-23 Citation Needed Provenance for LLM-Built Knowledge Graphs]]", "[[Zep]]", "[[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]", "[[Semantic Layer]]", "[[Databricks]]", "[[Text-to-Query]]"]
+related: ["[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[Graph RAG]]", "[[Memory Engineering]]", "[[Retrieval Engineering]]", "[[Context Graphs]]", "[[OpenClaw]]", "[[Vector Databases]]", "[[2026-07-23 Citation Needed Provenance for LLM-Built Knowledge Graphs]]", "[[Zep]]", "[[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]", "[[Semantic Layer]]", "[[Databricks]]", "[[Text-to-Query]]", "[[Agentic Search]]", "[[Hybrid Search]]", "[[Metadata Filtering]]", "[[Ontology Engineering]]", "[[Progressive Disclosure]]", "[[Retrieval-Augmented Generation]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, graph-rag, knowledge-graphs, companies]
@@ -35,6 +35,7 @@ Neo4j is a graph database company ("Graph Intelligence Platform" on its slides) 
 - Backend for Cognee's graph memory in the demo ([[2026-07-22 CrabRAG Graph Memory Not More Tokens]]).
 - Its demo's pgvector seed store is the "extension in the OLTP database" option on [[Vector Databases]] ([[2026-07-22 CrabRAG Graph Memory Not More Tokens]]).
 - One of four graph backends for [[Zep]]'s Graphiti, next to FalkorDB, Amazon Neptune and Zep's Kőnig ([[2026-07-23 Citation Needed Provenance for LLM-Built Knowledge Graphs]]).
+- See also: [[Agentic Search]], [[Hybrid Search]], [[Metadata Filtering]], [[Ontology Engineering]], [[Progressive Disclosure]], [[Retrieval-Augmented Generation]].
 
 ## Open Questions
 

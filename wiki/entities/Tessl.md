@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-29
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-10-06-harness-engineering-how-to-build-a-software-factory-dru-knox]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-01-09-spec-driven-development-agentic-coding-at-faang-scale-and-qu]]"]
-related: ["[[Patrick Debois]]", "[[Software Factory]]", "[[Concurrent Delivery]]", "[[Dark Factory]]", "[[Gardening Loops]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Dru Knox]]", "[[2026-10-06 Harness Engineering How to Build a Software Factory]]", "[[Harness Engineering]]", "[[Agent Skills]]", "[[Self-Improvement Loop]]", "[[Inner Loop and Outer Loop]]", "[[Agent Readiness]]", "[[Code Review Agents]]", "[[2026-05-03 Context Is the New Code]]", "[[Context Development Lifecycle]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]"]
+related: ["[[Patrick Debois]]", "[[Software Factory]]", "[[Concurrent Delivery]]", "[[Dark Factory]]", "[[Gardening Loops]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Dru Knox]]", "[[2026-10-06 Harness Engineering How to Build a Software Factory]]", "[[Harness Engineering]]", "[[Agent Skills]]", "[[Self-Improvement Loop]]", "[[Inner Loop and Outer Loop]]", "[[Agent Readiness]]", "[[Code Review Agents]]", "[[2026-05-03 Context Is the New Code]]", "[[Context Development Lifecycle]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Kiro]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, companies]

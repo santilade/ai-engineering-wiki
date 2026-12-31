@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-04-why-ai-agents-need-million-token-context-thomas-wolf-olive-s]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-04-why-ai-agents-need-million-token-context-thomas-wolf-olive-s/00-02-10.jpg]]"]
-related: ["[[MiniMax]]", "[[Long Context]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[Pretraining]]", "[[Context Rot]]", "[[Context Compaction]]", "[[Prompt Caching]]", "[[GPU Kernels]]", "[[Multi-Agent Systems]]", "[[Fable]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]"]
+related: ["[[MiniMax]]", "[[Long Context]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[Pretraining]]", "[[Context Rot]]", "[[Context Compaction]]", "[[Prompt Caching]]", "[[GPU Kernels]]", "[[Multi-Agent Systems]]", "[[Fable]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[FriendliAI]]", "[[Model Routing]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, open-weight-models, long-context, attention, multimodal, llm-models]

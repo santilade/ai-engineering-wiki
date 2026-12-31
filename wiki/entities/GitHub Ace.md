@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a]]"]
-related: ["[[2026-04-26 Collaborative AI Engineering]]", "[[Maggie Appleton]]", "[[Concurrent Delivery]]", "[[Agent Sandboxing]]", "[[Sandbox Persistence]]", "[[Worktree Isolation]]", "[[Spec-Driven Development]]", "[[Cognitive Debt]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Patrick Debois]]", "[[Claude Tag]]"]
+related: ["[[2026-04-26 Collaborative AI Engineering]]", "[[Maggie Appleton]]", "[[Concurrent Delivery]]", "[[Agent Sandboxing]]", "[[Sandbox Persistence]]", "[[Worktree Isolation]]", "[[Spec-Driven Development]]", "[[Cognitive Debt]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Patrick Debois]]", "[[Claude Tag]]", "[[2026-07-10 Understanding Is the New Bottleneck]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, tools, multiplayer, collaboration, agent-sandboxing]
@@ -30,6 +30,7 @@ GitHub Ace ("Agent Collaboration Environment") is a research prototype from GitH
 - Built by GitHub Next; presented by [[Maggie Appleton]] ([[2026-04-26 Collaborative AI Engineering]]).
 - An audience member at [[Patrick Debois]]'s December 2026 talk names a recent GitHub project "called Ace" as close to his multiplayer factory ([[2026-12-14 Multiplayer Software Factories]]). Inference: this is GitHub Ace; the audience member gives no details.
 - Compared with Debois's [[Concurrent Delivery]] "one board": both put the agent in a team chat; Debois's agent lands state on a ticket and keeps Slack as the chat, while Ace replaces Slack with its own sessions ([[2026-12-14 Multiplayer Software Factories]]; [[2026-04-26 Collaborative AI Engineering]]).
+- See also: [[2026-07-10 Understanding Is the New Bottleneck]].
 
 ## Open Questions
 

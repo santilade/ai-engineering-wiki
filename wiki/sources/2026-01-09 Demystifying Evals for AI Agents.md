@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]"]
-related: ["[[Anthropic]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Harness Engineering]]", "[[LangSmith]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Hamel Husain]]", "[[Agent Benchmarks]]", "[[Error Analysis]]", "[[2026-09-18 AI Evals FAQ]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[Shreya Shankar]]", "[[Agent Observability]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[Eval Datasets]]", "[[Braintrust]]", "[[Arize Phoenix]]", "[[Harbor]]"]
+related: ["[[Anthropic]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Harness Engineering]]", "[[LangSmith]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Hamel Husain]]", "[[Agent Benchmarks]]", "[[Error Analysis]]", "[[2026-09-18 AI Evals FAQ]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[Shreya Shankar]]", "[[Agent Observability]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[Eval Datasets]]", "[[Braintrust]]", "[[Arize Phoenix]]", "[[Harbor]]", "[[2026-06-18 The Production AI Playbook]]", "[[2026-07-14 Don't Ship Skills Without Evals]]", "[[2026-10-05 From Vibes to Production]]", "[[2026-10-17 How to Know If Your AI Agent Is Any Good]]", "[[2026-10-25 How to Write Your First AI Eval]]", "[[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evals, agents, llm-as-judge]

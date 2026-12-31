@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]"]
-related: ["[[2026-08-07 Local Models Trust Control Optimization]]", "[[Open-Weight Models]]", "[[Pretraining]]", "[[Prime Intellect]]", "[[NVIDIA]]", "[[Post-Training]]"]
+related: ["[[2026-08-07 Local Models Trust Control Optimization]]", "[[Open-Weight Models]]", "[[Pretraining]]", "[[Prime Intellect]]", "[[NVIDIA]]", "[[Post-Training]]", "[[Fable]]", "[[Self-Hosted Inference]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, company, open-weight-models, pretraining]
@@ -26,6 +26,7 @@ US open-model lab (arcee.ai) whose CTO Lucas Atkins describes it as building "we
 
 - [[Prime Intellect]]: helps Arcee train frontier open models ([[2026-08-07 Local Models Trust Control Optimization]]).
 - [[NVIDIA]]: pretraining partner; Nemotron is a fellow OpenMDW-licensed family ([[2026-08-07 Local Models Trust Control Optimization]]).
+- See also: [[Fable]], [[Self-Hosted Inference]].
 
 ## Open Questions
 

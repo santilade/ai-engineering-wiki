@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/assets/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock/01-30-50.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock/01-32-30.jpg]]", "[[raw/software-factories/repos/mattpocock-skills]]"]
-related: ["[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[Ralph Loop]]", "[[Orchestration Engineering]]", "[[Worktree Isolation]]", "[[Agent Sandboxing]]", "[[Code Review Agents]]", "[[Multi-Agent Systems]]", "[[Human-in-the-Loop]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[2026-11-27 Matt Pocock Skills Repository]]"]
+related: ["[[Matt Pocock]]", "[[Matt Pocock Skills]]", "[[Ralph Loop]]", "[[Orchestration Engineering]]", "[[Worktree Isolation]]", "[[Agent Sandboxing]]", "[[Code Review Agents]]", "[[Multi-Agent Systems]]", "[[Human-in-the-Loop]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[Claude Code]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, orchestration, tool]
@@ -41,6 +41,7 @@ aliases: [sandcastle, "@ai-hero/sandcastle", mattpocock/sandcastle]
 
 - Author: [[Matt Pocock]]; used with [[Matt Pocock Skills]].
 - An example of [[Worktree Isolation]] plus [[Agent Sandboxing]] for parallel agents, and of deterministic [[Orchestration Engineering]] ([[2026-04-24 Full Walkthrough Workflow for AI Coding]]).
+- See also: [[Claude Code]].
 
 ## Open Questions
 

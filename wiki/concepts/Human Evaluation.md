@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-11-05-how-netflix-evaluates-ai-when-theres-no-right-answer-cameron]]", "[[raw/assets/evals/ai-engineer/2026-11-05-how-netflix-evaluates-ai-when-theres-no-right-answer-cameron/00-04-46.jpg]]", "[[raw/software-factories/web/hamel-ai-evals-faq]]", "[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/evals/ai-engineer/2026-10-18-evals-for-high-stakes-ai-agents-doneyli-de-jesus-annabell-sc]]", "[[raw/evals/ai-engineer/2026-10-05-evals-in-ai-a-deep-dive-tejas-kumar-ibm]]", "[[raw/evals/ai-engineer/2026-10-05-from-vibes-to-production-evaluating-and-shipping-ai-agents-t]]", "[[raw/evals/ai-engineer/2026-05-14-ship-real-agents-hands-on-evals-for-agentic-applications-lau]]", "[[raw/evals/ai-engineer/2026-07-19-build-evals-that-actually-matter-nick-ung-akshay-sharma-lyft]]", "[[raw/evals/ai-engineer/2026-07-24-building-closed-loop-evals-for-a-multimodal-agent-at-scale-s]]", "[[raw/evals/ai-engineer/2026-10-24-your-agent-fix-just-broke-something-else-sofia-jakovcevic-ar]]", "[[raw/evals/ai-engineer/2026-10-05-your-llm-judge-is-a-confident-liar-building-better-verifiers]]", "[[raw/evals/ai-engineer/2026-07-25-from-agent-traces-to-agent-simulations-rustem-feyzkhanov-sno]]"]
-related: ["[[2026-11-05 How Netflix Evaluates AI When There's No Right Answer]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Eval Datasets]]", "[[Error Analysis]]", "[[Human-in-the-Loop]]", "[[Taste]]", "[[Verifier's Law]]", "[[Lyft]]", "[[2026-10-24 Your Agent Fix Just Broke Something Else]]", "[[2026-10-05 Your LLM Judge Is a Confident Liar]]", "[[Universal Verifier]]", "[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[Snorkel AI]]"]
+related: ["[[2026-11-05 How Netflix Evaluates AI When There's No Right Answer]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Eval Datasets]]", "[[Error Analysis]]", "[[Human-in-the-Loop]]", "[[Taste]]", "[[Verifier's Law]]", "[[Lyft]]", "[[2026-10-24 Your Agent Fix Just Broke Something Else]]", "[[2026-10-05 Your LLM Judge Is a Confident Liar]]", "[[Universal Verifier]]", "[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[Snorkel AI]]", "[[Agent Benchmarks]]", "[[Agent Observability]]", "[[Post-Training]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, evaluation, human-evaluation]
@@ -59,6 +59,7 @@ Human evaluation means people rating model or agent outputs against written qual
 - [[Human-in-the-Loop]]: people as approvers at run time, a different role from raters of outputs.
 - [[Taste]]: the least verifiable quality, where human judgment matters most.
 - [[Evaluation Engineering]]: the umbrella method.
+- See also: [[Agent Benchmarks]], [[Agent Observability]], [[Post-Training]].
 
 ## Open Questions
 

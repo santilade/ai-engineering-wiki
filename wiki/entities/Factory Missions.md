@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/web/factory-2-0-from-coding-agents-to-software-factories]]", "[[raw/software-factories/web/factory-inside-the-software-factory]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-06-the-multi-agent-architecture-that-actually-ships-luke-alvoei]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]"]
-related: ["[[Factory AI]]", "[[Tereza Tížková]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-06-15 Factory 2.0]]", "[[2026-07-18 Inside the Software Factory]]", "[[Long-Running Agents]]", "[[Multi-Agent Systems]]", "[[Agent Verification]]", "[[Definition of Done]]", "[[Loop Engineering]]", "[[Progressive Autonomy]]", "[[Validation Engineering]]", "[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]", "[[Luke Alvoeiro]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[Generator-Evaluator Loop]]", "[[Computer Use]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Alexander Embiricos]]"]
+related: ["[[Factory AI]]", "[[Tereza Tížková]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-06-15 Factory 2.0]]", "[[2026-07-18 Inside the Software Factory]]", "[[Long-Running Agents]]", "[[Multi-Agent Systems]]", "[[Agent Verification]]", "[[Definition of Done]]", "[[Loop Engineering]]", "[[Progressive Autonomy]]", "[[Validation Engineering]]", "[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]", "[[Luke Alvoeiro]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Case Harness]]", "[[Generator-Evaluator Loop]]", "[[Computer Use]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Alexander Embiricos]]", "[[Agent Skills]]", "[[Bitter Lesson]]", "[[Model Routing]]", "[[Prompt Caching]]", "[[Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, long-running-agents, multi-agent, product]
@@ -66,6 +66,7 @@ Missions is [[Factory AI|Factory]]'s product for long-running, multi-agent work:
 - Product of [[Factory AI]]; presented by [[Luke Alvoeiro]] (May 2026) and [[Tereza Tížková]] (Sep 2026).
 - Inference: the split of a reviewer that reads code and a black-box tester that never does matches the clean-context verifier that Cognition endorses for generator-verifier loops ([[2026-11-30 Orchestration Engineering Research]]).
 - Inference: the validation contract and validators that did not write the code parallel the sprint contract and separate evaluator in Anthropic's [[Generator-Evaluator Loop]]; neither source compares them.
+- See also: [[Agent Skills]], [[Prompt Caching]], [[Software Factory]].
 
 ## Open Questions
 

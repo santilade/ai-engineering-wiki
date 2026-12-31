@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/00-01-00.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/00-29-02.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-39-24.jpg]]"]
-related: ["[[Daniel Han]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Quantization]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Local Inference]]", "[[GPU Kernels]]", "[[Post-Training]]", "[[Self-Hosted Inference]]", "[[Gemma]]"]
+related: ["[[Daniel Han]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Quantization]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Local Inference]]", "[[GPU Kernels]]", "[[Post-Training]]", "[[Self-Hosted Inference]]", "[[Gemma]]", "[[Reward Hacking]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, company, open-weight-models, quantization, fine-tuning]
@@ -32,6 +32,7 @@ Unsloth is an open-source company that distributes quantized open models on Hugg
 
 - Presented by [[Daniel Han]] ("I'm from Unsloth"; his brother was in the audience); Inference: he is a co-founder, general knowledge not stated in the talk ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]).
 - Works on [[Open-Weight Models]] and [[Gemma]] among many others.
+- See also: [[Reward Hacking]].
 
 ## Open Questions
 

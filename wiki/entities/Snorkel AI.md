@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-07-25-from-agent-traces-to-agent-simulations-rustem-feyzkhanov-sno]]", "[[raw/software-factories/web/orlanski-slopcodebench-paper]]", "[[raw/software-factories/web/orlanski-can-agents-design-libraries-for-agents]]"]
-related: ["[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[Factory Benchmarks]]", "[[Agent Benchmarks]]", "[[Harbor]]", "[[Evaluation Engineering]]", "[[Arize AI]]"]
+related: ["[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[Factory Benchmarks]]", "[[Agent Benchmarks]]", "[[Harbor]]", "[[Evaluation Engineering]]", "[[Arize AI]]", "[[Agent Observability]]", "[[Eval Datasets]]", "[[Harness Engineering]]", "[[Human Evaluation]]", "[[LLM-as-Judge]]", "[[Long-Running Agents]]", "[[Reward Hacking]]", "[[Self-Improvement Loop]]", "[[User Simulation]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, benchmarks, companies]
@@ -26,6 +26,7 @@ Snorkel AI is a data company ("The Frontier AI Data Lab" on its slides) that sel
 
 - Partner tools on its slides: Arize AX as observability and experiment store ([[2026-07-25 From Agent Traces to Agent Simulations]]). See [[Arize AI]].
 - [[Agent Benchmarks]]: it argues public benchmarks orient, private ones ship, while funding public benchmarks through its grants ([[2026-07-25 From Agent Traces to Agent Simulations]]).
+- See also: [[Agent Observability]], [[Eval Datasets]], [[Harness Engineering]], [[Human Evaluation]], [[LLM-as-Judge]], [[Long-Running Agents]], [[Reward Hacking]], [[Self-Improvement Loop]], [[User Simulation]].
 
 ## Open Questions
 

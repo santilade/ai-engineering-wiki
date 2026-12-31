@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-16-04.jpg]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]"]
-related: ["[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Prime Intellect]]", "[[Will Brown]]", "[[prime-rl]]", "[[Post-Training]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Model Context Protocol]]", "[[Reward Hacking]]", "[[Responses API]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[User Simulation]]", "[[Harbor]]"]
+related: ["[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Prime Intellect]]", "[[Will Brown]]", "[[prime-rl]]", "[[Post-Training]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Model Context Protocol]]", "[[Reward Hacking]]", "[[Responses API]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[User Simulation]]", "[[Harbor]]", "[[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, tool, prime-intellect, rl-environments, evaluation]
@@ -44,6 +44,7 @@ aliases: [Verifiers, Verifiers Library, Verifiers V1, verifiers v1, PrimeIntelle
 - Listed in November 2026 as the open-source "environments for evaluation and training" layer under Prime Intellect's hosted platform ([[2026-11-02 Your Company Should Train Its Own AI Models]]).
 
 - Named with NeMo RL and NeMo Gym as tools to build environments from your own traces (July 2026 panel) ([[2026-08-07 Local Models Trust Control Optimization]]).
+- See also: [[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]].
 
 ## Open Questions
 

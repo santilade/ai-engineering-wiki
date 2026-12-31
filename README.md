@@ -8,15 +8,26 @@ I collect sources (blog posts, talks, docs, repositories, my own notes). An LLM 
 
 ## What is in it
 
-The main line of investigation is **software factories**: how to make LLM coding agents reliable and how to scale them from one assistant to a factory of agents. Topics:
+The wiki follows four lines of investigation. Each has a folder in `raw/<line>/`, a tag of the same name on every page that belongs to it, and one or two hub pages to start from. Many pages belong to more than one line.
+
+| Line | Question | Start at |
+| --- | --- | --- |
+| `software-factories` | How to make LLM coding agents reliable and scale them from one assistant to a factory of agents. | Software Factory, Harness Engineering |
+| `self-hosting` | When and how to run models on your own or dedicated GPUs: hardware, serving, latency and throughput, small and open-weight models, fine-tuning. | Self-Hosted Inference |
+| `evals` | How to measure whether an LLM system or agent got better: eval datasets, LLM judges, error analysis, benchmarks, online evals. | Evaluation Engineering |
+| `retrieval` | How agents and LLM apps find the right content: parsing, chunking, indexing, hybrid and agentic search, graph RAG, memory. | Retrieval Engineering |
+
+Topics across the lines:
 
 - **AI engineering disciplines**: prompt, context, tools, memory, loop, harness, validation, graph, orchestration, ontology and evaluation engineering.
 - **Agent harnesses and loops**: Claude Code, Codex, Cursor, Ralph loops, long-running agents, compaction, sandboxing, permissions.
 - **Skills and specs**: agent skill packs (Matt Pocock Skills, pstack, Addy Osmani Agent Skills, Superpowers) and spec-driven development (OpenSpec, Spec Kit, Kiro).
-- **Verification and evals**: agent verification, code review agents, evals for agents, benchmarks.
 - **Software factories**: Warp Factories, Insight Helios, StrongDM, Stripe Minions, and the counter-argument that the bitter lesson makes them obsolete.
+- **Self-hosting**: self-hosted and local inference, open-weight and small language models, quantization, speculative decoding, GPU kernels, post-training and fine-tuning.
+- **Evals**: LLM-as-judge and judge calibration, eval datasets, error analysis, agent benchmarks, agent observability, skill evals, code review agents.
+- **Retrieval**: RAG, agentic search, hybrid search and BM25, chunking, document parsing, metadata filtering, text-to-query, graph RAG, memory engineering.
 
-Size at the time of writing: about 40 source pages, 60 entity pages, 95 concept pages and 3 synthesis pages.
+Most sources are AI Engineer conference talks, captured as transcripts with key frames. Size at the time of writing: 174 source pages, 205 entity pages, 160 concept pages and 3 synthesis pages (544 in all).
 
 ## Layout
 

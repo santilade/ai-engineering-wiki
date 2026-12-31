@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-26-how-to-build-an-ai-code-review-agent-daksh-gupta-greptile]]", "[[raw/software-factories/ai-engineer/2026-09-27-building-self-improving-agent-software-factories-suraj-gupta]]"]
-related: ["[[Greptile]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[Code Review Agents]]", "[[Suraj Gupta]]"]
+related: ["[[Greptile]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[Code Review Agents]]", "[[Suraj Gupta]]", "[[Agentic Search]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-review, people]
@@ -24,3 +24,4 @@ Daksh Gupta is a co-founder of [[Greptile]], an AI code review and testing compa
 
 - Co-founder of [[Greptile]]. See [[Code Review Agents]] for how his advice compares with [[Matt Pocock]]'s and [[Laurie Voss]]'s.
 - Not the same person as [[Suraj Gupta]] ([[Warp]]), who spoke at the AI Engineer World's Fair in July 2026 ([[2026-09-27 Building Self-Improving Agent Software Factories]]).
+- See also: [[Agentic Search]].

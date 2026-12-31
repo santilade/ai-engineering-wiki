@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]"]
-related: ["[[2026-07-25 Loop Engineering from First Principles]]", "[[HumanLayer]]", "[[Dex Horthy]]", "[[Agentic Control Loops]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Human-in-the-Loop]]", "[[2026-05-03 Context Is the New Code]]"]
+related: ["[[2026-07-25 Loop Engineering from First Principles]]", "[[HumanLayer]]", "[[Dex Horthy]]", "[[Agentic Control Loops]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Human-in-the-Loop]]", "[[2026-05-03 Context Is the New Code]]", "[[Geoffrey Huntley]]", "[[Peter Steinberger]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, loop-engineering]
@@ -26,3 +26,4 @@ Kyle Mistele is a co-founder of [[HumanLayer]] (X: @0xblacklight; site blackligh
 
 - Co-founder of [[HumanLayer]] with [[Dex Horthy]] (the talk does not name Horthy; the HumanLayer page does).
 - Published the `design-control-loop` skill in `humanlayer/skills` ([[2026-07-25 Loop Engineering from First Principles]]).
+- See also: [[Geoffrey Huntley]], [[Peter Steinberger]].

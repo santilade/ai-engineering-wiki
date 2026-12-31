@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineer/2026-09-27-building-self-improving-agent-software-factories-suraj-gupta]]"]
-related: ["[[Warp]]", "[[Warp Factories]]", "[[Warp Skill Doctor]]", "[[Self-Improvement Loop]]", "[[Zach Lloyd]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Suraj Gupta]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[Agent Observability]]"]
+related: ["[[Warp]]", "[[Warp Factories]]", "[[Warp Skill Doctor]]", "[[Self-Improvement Loop]]", "[[Zach Lloyd]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Suraj Gupta]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[Agent Observability]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-11-30 Warp Factories Talk]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]
@@ -25,3 +25,4 @@ Ben Holmes (Benjamin Holmes on screen) is DevEx engineering lead at [[Warp]], wh
 
 - Colleague of [[Zach Lloyd]] at Warp, whose talks present the same platform and self-improvement inbox ([[2026-11-30 Warp Factories Talk]]).
 - Colleague of [[Suraj Gupta]], whose July 2026 talk presents Warp's memory stores as traceable, against Holmes' later view that memory is invisible ([[2026-09-27 Building Self-Improving Agent Software Factories]]).
+- See also: [[2026-09-27 Software Engineering Is Becoming Factory Engineering]].

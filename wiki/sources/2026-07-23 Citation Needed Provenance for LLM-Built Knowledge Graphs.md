@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da]]", "[[raw/assets/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da/00-01-54.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da/00-02-56.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da/00-04-12.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da/00-05-00.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da/00-07-20.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da/00-10-18.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da/00-12-00.jpg]]"]
-related: ["[[Zep]]", "[[Graph RAG]]", "[[Memory Engineering]]", "[[Metadata Filtering]]", "[[Retrieval Engineering]]", "[[Neo4j]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[2026-11-30 Memory Engineering Research]]", "[[LLM Wiki]]", "[[Hybrid Search]]"]
+related: ["[[Zep]]", "[[Graph RAG]]", "[[Memory Engineering]]", "[[Metadata Filtering]]", "[[Retrieval Engineering]]", "[[Neo4j]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[2026-11-30 Memory Engineering Research]]", "[[LLM Wiki]]", "[[Hybrid Search]]", "[[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, graph-rag, knowledge-graphs, memory, provenance]

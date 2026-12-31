@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-09-27-building-self-improving-agent-software-factories-suraj-gupta]]"]
-related: ["[[Warp]]", "[[Warp Factories]]", "[[Zach Lloyd]]", "[[Ben Holmes]]", "[[Self-Improvement Loop]]", "[[Memory Engineering]]", "[[Model Routing]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]"]
+related: ["[[Warp]]", "[[Warp Factories]]", "[[Zach Lloyd]]", "[[Ben Holmes]]", "[[Self-Improvement Loop]]", "[[Memory Engineering]]", "[[Model Routing]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Daksh Gupta]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]
@@ -24,3 +24,4 @@ Suraj Gupta leads harness development at [[Warp]] (slide: "AI Engineering Lead @
 ## Relationships
 
 - Colleague of [[Zach Lloyd]] (who co-authored the demo repo's commit) and [[Ben Holmes]] at Warp ([[2026-09-27 Building Self-Improving Agent Software Factories]]; [[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]).
+- See also: [[2026-09-27 Software Engineering Is Becoming Factory Engineering]].

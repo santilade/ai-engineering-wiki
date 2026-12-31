@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-13-36.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-15-44.jpg]]", "[[raw/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor/00-46-26.jpg]]"]
-related: ["[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[Cormac Brick]]", "[[LiteRT-LM]]", "[[Google AI Edge Gallery]]", "[[Fine-Tuning]]", "[[Small Language Models]]", "[[Open-Weight Models]]", "[[Local Inference]]", "[[Gemini]]", "[[Gemma]]", "[[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]"]
+related: ["[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[Cormac Brick]]", "[[LiteRT-LM]]", "[[Google AI Edge Gallery]]", "[[Fine-Tuning]]", "[[Small Language Models]]", "[[Open-Weight Models]]", "[[Local Inference]]", "[[Gemini]]", "[[Gemma]]", "[[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]", "[[2026-04-29 Training Frontier Small Models]]", "[[Liquid AI]]", "[[Post-Training]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, llm-models, small-language-models, fine-tuning, google]
@@ -35,6 +35,7 @@ A 270M-parameter function-calling model from Google (Google AI Edge with Google 
 
 - Built on Gemma 3 technology; see [[Gemma]] for the family ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]).
 - Training data generated with [[Gemini]] Flash ([[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]).
+- See also: [[Post-Training]].
 
 ## Open Questions
 

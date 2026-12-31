@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-09-23-building-the-document-context-layer-for-ai-agents-jerry-liu]]", "[[raw/assets/retrieval/ai-engineer/2026-09-23-building-the-document-context-layer-for-ai-agents-jerry-liu/00-12-14.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-23-building-the-document-context-layer-for-ai-agents-jerry-liu/00-14-10.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-23-building-the-document-context-layer-for-ai-agents-jerry-liu/00-15-06.jpg]]", "[[raw/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm]]", "[[raw/retrieval/ai-engineer/2026-09-16-if-we-want-them-to-do-knowledge-work-design-them-as-knowledg]]", "[[raw/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo]]", "[[raw/retrieval/ai-engineer/2026-09-23-from-ingestion-to-agents-how-ai-teams-build-on-document-inte]]", "[[raw/assets/retrieval/ai-engineer/2026-09-23-from-ingestion-to-agents-how-ai-teams-build-on-document-inte/00-10-28.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-23-from-ingestion-to-agents-how-ai-teams-build-on-document-inte/00-11-32.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-23-from-ingestion-to-agents-how-ai-teams-build-on-document-inte/00-13-32.jpg]]"]
-related: ["[[Retrieval Engineering]]", "[[Retrieval-Augmented Generation]]", "[[LlamaIndex]]", "[[2026-09-23 Building the Document Context Layer for AI Agents]]", "[[Structured Outputs]]", "[[Agent Benchmarks]]", "[[Agentic Search]]", "[[Model Routing]]", "[[IBM]]", "[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[2026-09-16 Design Agents as Knowledge Agents]]", "[[Mixedbread]]", "[[Chunking]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-23 From Ingestion to Agents Document Intelligence]]", "[[Reducto]]", "[[Evaluation Engineering]]"]
+related: ["[[Retrieval Engineering]]", "[[Retrieval-Augmented Generation]]", "[[LlamaIndex]]", "[[2026-09-23 Building the Document Context Layer for AI Agents]]", "[[Structured Outputs]]", "[[Agent Benchmarks]]", "[[Agentic Search]]", "[[Model Routing]]", "[[IBM]]", "[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[2026-09-16 Design Agents as Knowledge Agents]]", "[[Mixedbread]]", "[[Chunking]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-23 From Ingestion to Agents Document Intelligence]]", "[[Reducto]]", "[[Evaluation Engineering]]", "[[Agent Skills]]", "[[Progressive Disclosure]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, document-parsing]
@@ -101,6 +101,7 @@ Source for the table: Liu's "Evolution of Approaches" slide ([[2026-09-23 Buildi
 - [[Agentic Search]]: an agent that can reopen documents lowers the parse accuracy needed at index time ([[2026-09-23 Building the Document Context Layer for AI Agents]]).
 - [[Chunking]]: the next step after parsing in classic RAG; chunks inherit whatever structure the parse kept.
 - [[Model Routing]]: hybrid parsers route pages or elements between cheap and frontier models ([[2026-09-23 Building the Document Context Layer for AI Agents]]).
+- See also: [[Agent Skills]], [[Progressive Disclosure]].
 
 ## Open Questions
 

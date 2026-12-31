@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-05-25-agentic-evaluations-at-scale-for-everybody-nicholas-kang-mic]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]"]
-related: ["[[2026-05-25 Agentic Evaluations at Scale for Everybody]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[OpenClaw]]", "[[Gemma]]"]
+related: ["[[2026-05-25 Agentic Evaluations at Scale for Everybody]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[OpenClaw]]", "[[Gemma]]", "[[Context Compaction]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, benchmarks, companies, community]

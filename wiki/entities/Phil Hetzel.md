@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-05-27-the-maturity-phases-of-running-evals-phil-hetzel-braintrust]]", "[[raw/assets/evals/ai-engineer/2026-05-27-the-maturity-phases-of-running-evals-phil-hetzel-braintrust/00-01-12.jpg]]", "[[raw/evals/ai-engineer/2026-10-06-why-building-an-eval-platform-is-harder-than-it-looks-braint]]"]
-related: ["[[Braintrust]]", "[[2026-05-27 The Maturity Phases of Running Evals]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[2026-10-06 Why Building an Eval Platform Is Harder Than It Looks]]", "[[Hossein Niazmandi]]"]
+related: ["[[Braintrust]]", "[[2026-05-27 The Maturity Phases of Running Evals]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[2026-10-06 Why Building an Eval Platform Is Harder Than It Looks]]", "[[Hossein Niazmandi]]", "[[Agent Observability]]", "[[Agent Sandboxing]]", "[[Error Analysis]]", "[[Eval Datasets]]", "[[Self-Improvement Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, people]
@@ -25,3 +25,4 @@ Phil Hetzel is head of solution engineering at [[Braintrust]], where his team's 
 
 - [[Braintrust]]: employer.
 - [[Hossein Niazmandi]]: Braintrust colleague (solution engineering, West) whose World's Fair talk uses the same flywheel slide ([[2026-10-06 Why Building an Eval Platform Is Harder Than It Looks]]).
+- See also: [[Agent Observability]], [[Agent Sandboxing]], [[Error Analysis]], [[Eval Datasets]], [[Self-Improvement Loop]].

@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-04-why-ai-agents-need-million-token-context-thomas-wolf-olive-s]]", "[[raw/self-hosting/ai-engineer/2026-09-19-the-frontier-ai-inference-cloud-for-agents-byung-gon-gon-chu]]"]
-related: ["[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[Long Context]]", "[[Open-Weight Models]]", "[[Pretraining]]", "[[FriendliAI]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[Self-Hosted Inference]]"]
+related: ["[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[Long Context]]", "[[Open-Weight Models]]", "[[Pretraining]]", "[[FriendliAI]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[Self-Hosted Inference]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[GPU Kernels]]", "[[Model Routing]]", "[[Multi-Agent Systems]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, open-weight-models, company, llm-models, long-context]
@@ -39,6 +39,7 @@ Chinese AI lab that makes open-weight models and consumer AI apps. Its June 2026
 
 - Competes with Z.ai (GLM), Moonshot (Kimi) and DeepSeek among open-weight labs ([[2026-09-04 Why AI Agents Need Million-Token Context]]).
 - Distributes weights through Hugging Face, and its models are served by inference providers such as [[FriendliAI]] ([[2026-09-19 The Frontier AI Inference Cloud for Agents]]).
+- See also: [[GPU Kernels]], [[Model Routing]], [[Multi-Agent Systems]].
 
 ## Open Questions
 

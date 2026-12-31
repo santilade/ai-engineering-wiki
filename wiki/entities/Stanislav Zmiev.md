@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-04
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]"]
-related: ["[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Bitter Lesson]]", "[[Software Factory]]", "[[Dark Factory]]", "[[StrongDM]]", "[[Matt Pocock Skills]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Harness Engineering]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]"]
+related: ["[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[Bitter Lesson]]", "[[Software Factory]]", "[[Dark Factory]]", "[[StrongDM]]", "[[Matt Pocock Skills]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Harness Engineering]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Data Flywheel]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]
@@ -23,6 +23,7 @@ Blogger (zmievsa.org, @zmievsa on X) who argues that AI workflows and software f
 ## Relationships
 
 - Applies the [[Bitter Lesson]] against the [[Software Factory]] approach ([[2026-10-26 The Bitter Lesson Ate Your AI Factory]]).
+- See also: [[Data Flywheel]].
 
 ## Open Questions
 

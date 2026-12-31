@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/05-loop-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]"]
-related: ["[[Graph Engineering]]", "[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Memory Engineering]]", "[[Loop Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Anthropic]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[Multi-Agent Systems]]", "[[Prompt Caching]]", "[[2026-09-14 Agents Without Code]]", "[[Philipp Schmid]]"]
+related: ["[[Graph Engineering]]", "[[Orchestration Engineering]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Memory Engineering]]", "[[Loop Engineering]]", "[[LangGraph]]", "[[Microsoft Agent Framework]]", "[[Anthropic]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-11-30 Loop Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[Multi-Agent Systems]]", "[[Prompt Caching]]", "[[2026-09-14 Agents Without Code]]", "[[Philipp Schmid]]", "[[Harness Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-frameworks, agent-workflows, context-engineering]
@@ -39,6 +39,7 @@ Google ADK (Agent Development Kit) is Google's open agent framework. Its context
 
 - A developer-written graph runtime of 2026, next to [[LangGraph]] and [[Microsoft Agent Framework]] ([[2026-11-30 Graph Engineering Research]]). See [[Graph Engineering]].
 - Its context tiers are a reference design for [[Context Engineering]] and [[Memory Engineering]] ([[2026-11-30 Context Engineering Research]]; [[2026-11-30 Memory Engineering Research]]).
+- See also: [[Harness Engineering]].
 
 ## Open Questions
 

@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]"]
-related: ["[[Unsloth]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Reward Hacking]]", "[[GPU Kernels]]", "[[Agent Benchmarks]]", "[[Quantization]]", "[[Speculative Decoding]]", "[[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]"]
+related: ["[[Unsloth]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Reward Hacking]]", "[[GPU Kernels]]", "[[Agent Benchmarks]]", "[[Quantization]]", "[[Speculative Decoding]]", "[[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]", "[[Andrej Karpathy]]", "[[Anthropic]]", "[[Claude Code]]", "[[Cognition]]", "[[Fable]]", "[[Gemma]]", "[[NVIDIA]]", "[[Context Rot]]", "[[Fine-Tuning]]", "[[Harness Engineering]]", "[[LLM-as-Judge]]", "[[Long Context]]", "[[METR Time Horizon]]", "[[Open-Weight Models]]", "[[Post-Training]]", "[[Self-Hosted Inference]]", "[[Small Language Models]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, person]
@@ -26,6 +26,7 @@ Daniel Han, of [[Unsloth]], gave long advanced workshops at AI Engineer events i
 ## Relationships
 
 - [[Unsloth]] (Inference: co-founder; the talk says only "I'm from Unsloth" and that his brother was there) ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]).
+- See also: [[Andrej Karpathy]], [[Anthropic]], [[Claude Code]], [[Cognition]], [[Fable]], [[Gemma]], [[NVIDIA]], [[Context Rot]], [[Fine-Tuning]], [[Harness Engineering]], [[LLM-as-Judge]], [[Long Context]], [[METR Time Horizon]], [[Open-Weight Models]], [[Post-Training]], [[Small Language Models]].
 
 ## Open Questions
 

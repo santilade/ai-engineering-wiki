@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-07-24-building-closed-loop-evals-for-a-multimodal-agent-at-scale-s]]"]
-related: ["[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[Uber]]", "[[Soumya Gupta]]", "[[Agent Observability]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]"]
+related: ["[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[Uber]]", "[[Soumya Gupta]]", "[[Agent Observability]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Self-Improvement Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, person, uber]
@@ -22,3 +22,4 @@ Product lead on [[Uber]]'s applied AI team, previously at Cruise and several sta
 ## Relationships
 
 - Co-speaker with [[Soumya Gupta]], Uber ([[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]).
+- See also: [[Self-Improvement Loop]].

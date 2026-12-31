@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]"]
-related: ["[[2026-09-27 Orchestras Not Factories]]", "[[Conductor]]", "[[Software Orchestra]]", "[[Software Factory]]", "[[Dark Factory]]", "[[AI Slop]]", "[[Memory Engineering]]", "[[Long-Running Agents]]", "[[Bitter Lesson]]", "[[Charlie Guo]]"]
+related: ["[[2026-09-27 Orchestras Not Factories]]", "[[Conductor]]", "[[Software Orchestra]]", "[[Software Factory]]", "[[Dark Factory]]", "[[AI Slop]]", "[[Memory Engineering]]", "[[Long-Running Agents]]", "[[Bitter Lesson]]", "[[Charlie Guo]]", "[[Agent Instruction Files]]", "[[Agent Sandboxing]]", "[[Context Engineering]]", "[[Frontier Development]]", "[[Human-in-the-Loop]]", "[[Orchestration Engineering]]", "[[Ralph Loop]]", "[[Sampled Review]]", "[[Taste]]", "[[Worktree Isolation]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]
@@ -25,6 +25,7 @@ Charlie Holtz is co-founder and CEO of [[Conductor]], a desktop app for running 
 
 - Founder of [[Conductor]].
 - Takes a side in the factory naming debate with [[poteto]] ([[Michelin Kitchen]]) and [[Armin Ronacher]] ([[Software Atelier]]) against the factory framing used by [[Warp]], [[Matt Pocock]] and others. See [[Software Factory#Open Questions]].
+- See also: [[Agent Instruction Files]], [[Agent Sandboxing]], [[Context Engineering]], [[Frontier Development]], [[Human-in-the-Loop]], [[Orchestration Engineering]], [[Ralph Loop]], [[Sampled Review]], [[Taste]], [[Worktree Isolation]].
 
 ## Open Questions
 

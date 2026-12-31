@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-09-23-building-the-document-context-layer-for-ai-agents-jerry-liu]]", "[[raw/assets/retrieval/ai-engineer/2026-09-23-building-the-document-context-layer-for-ai-agents-jerry-liu/00-17-00.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-16-stop-chunking-like-its-2022-yuval-belfer-ai21-labs]]", "[[raw/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo]]", "[[raw/assets/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo/00-09-00.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-23-from-ingestion-to-agents-how-ai-teams-build-on-document-inte]]"]
-related: ["[[2026-09-23 Building the Document Context Layer for AI Agents]]", "[[Document Parsing]]", "[[Retrieval Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Agent Benchmarks]]", "[[2026-09-14 Agents Without Code]]", "[[2026-05-14 Ship Real Agents]]", "[[Hybrid Search]]", "[[Hornet]]", "[[2026-09-16 Design Agents as Knowledge Agents]]", "[[Mixedbread]]", "[[Chunking]]", "[[2026-09-16 Stop Chunking Like It's 2022]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-23 From Ingestion to Agents Document Intelligence]]", "[[Reducto]]", "[[Vector Databases]]"]
+related: ["[[2026-09-23 Building the Document Context Layer for AI Agents]]", "[[Document Parsing]]", "[[Retrieval Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Agent Benchmarks]]", "[[2026-09-14 Agents Without Code]]", "[[2026-05-14 Ship Real Agents]]", "[[Hybrid Search]]", "[[Hornet]]", "[[2026-09-16 Design Agents as Knowledge Agents]]", "[[Mixedbread]]", "[[Chunking]]", "[[2026-09-16 Stop Chunking Like It's 2022]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-23 From Ingestion to Agents Document Intelligence]]", "[[Reducto]]", "[[Vector Databases]]", "[[Agentic Search]]", "[[Structured Outputs]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, document-parsing, companies]
@@ -41,6 +41,7 @@ LlamaIndex began in 2023 as a RAG framework ("created a lot of techniques around
 
 - Competes most directly with [[Reducto]]: both pitch a hybrid CV/layout plus VLM parser with an agentic verification stage; ParseBench ranks LlamaParse above Reducto, while Reducto's talk argues from end-task gains on GDP.pdf ([[2026-09-23 Building the Document Context Layer for AI Agents]]; [[2026-09-23 From Ingestion to Agents Document Intelligence]]).
 - Its object-storage-first, namespace-per-index store is one of the designs compared on [[Vector Databases]] ([[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]).
+- See also: [[Structured Outputs]].
 
 ## Open Questions
 

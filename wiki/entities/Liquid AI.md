@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-01-00.jpg]]", "[[raw/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]"]
-related: ["[[2026-04-29 Training Frontier Small Models]]", "[[Maxime Labonne]]", "[[Small Language Models]]", "[[Local Inference]]", "[[Post-Training]]", "[[Open-Weight Models]]", "[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[FunctionGemma]]", "[[Gemma]]", "[[2026-04-27 Gemma 4 Deep Dive]]"]
+related: ["[[2026-04-29 Training Frontier Small Models]]", "[[Maxime Labonne]]", "[[Small Language Models]]", "[[Local Inference]]", "[[Post-Training]]", "[[Open-Weight Models]]", "[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[FunctionGemma]]", "[[Gemma]]", "[[2026-04-27 Gemma 4 Deep Dive]]", "[[OpenClaw]]", "[[Agent Benchmarks]]", "[[Doom Loop]]", "[[Fine-Tuning]]", "[[LLM-as-Judge]]", "[[Quantization]]", "[[Self-Hosted Inference]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, company, small-language-models, liquid-ai]
@@ -29,6 +29,7 @@ AI company that builds small open-weight "edge" models for on-device deployment,
 
 - [[Maxime Labonne]] works there.
 - Competes with the small models of Gemma, Qwen and IBM Granite ([[2026-04-29 Training Frontier Small Models]]). See [[Open-Weight Models]].
+- See also: [[OpenClaw]], [[Agent Benchmarks]], [[Doom Loop]], [[Fine-Tuning]], [[LLM-as-Judge]], [[Quantization]], [[Self-Hosted Inference]].
 
 ## Open Questions
 

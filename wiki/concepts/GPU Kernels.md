@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-42-18.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-44-40.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-46-56.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-49-20.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/02-17-36.jpg]]", "[[raw/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten]]", "[[raw/self-hosting/ai-engineer/2026-09-19-the-frontier-ai-inference-cloud-for-agents-byung-gon-gon-chu]]", "[[raw/self-hosting/ai-engineer/2026-09-04-why-ai-agents-need-million-token-context-thomas-wolf-olive-s]]", "[[raw/self-hosting/ai-engineer/2026-09-19-weight-folding-cuda-streams-and-the-bug-that-made-my-model-s]]"]
-related: ["[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Daniel Han]]", "[[Unsloth]]", "[[Quantization]]", "[[Self-Hosted Inference]]", "[[Reward Hacking]]", "[[NVIDIA]]", "[[Post-Training]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Speculative Decoding]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[MiniMax]]", "[[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]", "[[Filip Makraduli]]", "[[Superlinked]]", "[[Gemma]]"]
+related: ["[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Daniel Han]]", "[[Unsloth]]", "[[Quantization]]", "[[Self-Hosted Inference]]", "[[Reward Hacking]]", "[[NVIDIA]]", "[[Post-Training]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Speculative Decoding]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[2026-09-04 Why AI Agents Need Million-Token Context]]", "[[MiniMax]]", "[[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]", "[[Filip Makraduli]]", "[[Superlinked]]", "[[Gemma]]", "[[Fine-Tuning]]", "[[Long Context]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, gpu, inference, training, gpu-kernels, debugging]
@@ -78,6 +78,7 @@ GPU kernels are the programs that run one operation (or a fused group of operati
 - [[Reward Hacking]]: kernel optimization is a favourite target for gaming timers and correctness checks.
 - [[Self-Hosted Inference]]: changing kernels or weights (FlashNorm) needs a serving stack you own, not a rented endpoint ([[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]).
 - [[Speculative Decoding]]: the drafter methods (EAGLE-3, DFlash, DSpark) behind the algorithmic gains, with Baseten's production numbers ([[2026-09-19 What's New in Inference Engineering]]).
+- See also: [[Fine-Tuning]].
 
 ## Open Questions
 

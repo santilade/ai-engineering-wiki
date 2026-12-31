@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-03-26.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-13-32.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu]]"]
-related: ["[[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]", "[[turbopuffer]]", "[[Retrieval Engineering]]", "[[Metadata Filtering]]", "[[Ontology Engineering]]", "[[Agentic Search]]", "[[Eval Datasets]]", "[[Memory Engineering]]", "[[Legora]]", "[[Vector Databases]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]"]
+related: ["[[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]", "[[turbopuffer]]", "[[Retrieval Engineering]]", "[[Metadata Filtering]]", "[[Ontology Engineering]]", "[[Agentic Search]]", "[[Eval Datasets]]", "[[Memory Engineering]]", "[[Legora]]", "[[Vector Databases]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[Hybrid Search]]", "[[Retrieval-Augmented Generation]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, company, enterprise-search, finance]
@@ -30,6 +30,7 @@ Bridgewater Associates is an investment firm whose research process has for 50 y
 
 - Customer of [[turbopuffer]], chosen over pre- and post-filtering approaches for filtered vector search and agent query load ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]).
 - A second enterprise turbopuffer customer in the wiki is [[Legora]] (legal documents, one namespace per project and per jurisdiction) ([[2026-09-16 Connect AI to Billions of Legal Documents]]); see [[Vector Databases]].
+- See also: [[Hybrid Search]], [[Retrieval-Augmented Generation]].
 
 ## Open Questions
 

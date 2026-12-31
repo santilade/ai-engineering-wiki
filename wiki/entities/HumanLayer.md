@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-06
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/horthy-why-software-factories-fail]]", "[[raw/software-factories/web/aie-why-software-factories-fail-talk]]", "[[raw/software-factories/web/humanlayer-show-me-skill]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-09-26-fixing-the-pr-bottleneck-matt-pocock-aihero]]", "[[raw/software-factories/ai-engineer/2026-10-24-ai-writes-the-code-so-whats-left-for-engineers-laurie-voss-a]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]"]
-related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[Factory AI]]", "[[Context Compaction]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-08-12 show-me Skill Post]]", "[[Dark Factory]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Phase Boundaries]]", "[[Matt Pocock]]", "[[2026-09-26 Fixing the PR Bottleneck]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Kyle Mistele]]", "[[Agentic Control Loops]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Research Plan Implement]]"]
+related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[Factory AI]]", "[[Context Compaction]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-08-12 show-me Skill Post]]", "[[Dark Factory]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Phase Boundaries]]", "[[Matt Pocock]]", "[[2026-09-26 Fixing the PR Bottleneck]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Kyle Mistele]]", "[[Agentic Control Loops]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Research Plan Implement]]", "[[Loop Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, context-engineering]
@@ -33,6 +33,7 @@ HumanLayer is the company that [[Dex Horthy]] co-founded and led as CEO, describ
 - [[Dex Horthy]]: co-founder and former CEO.
 - [[Factory AI]]: the company it is now part of.
 - [[Kyle Mistele]]: co-founder ([[2026-07-25 Loop Engineering from First Principles]]).
+- See also: [[Loop Engineering]].
 
 ## Open Questions
 
