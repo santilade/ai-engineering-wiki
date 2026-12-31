@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]"]
-related: ["[[Factory Metrics]]", "[[Inner Loop and Outer Loop]]", "[[Build the Lever]]", "[[Loop Engineering]]", "[[Sampled Review]]", "[[Software Factory]]", "[[Spotify Honk]]", "[[Shopify River]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Helios vs Warp Factories]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[Harvey]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/software-factories/ai-engineer/2026-05-23-the-missing-primitive-for-agent-swarms-lou-bichard-ona]]"]
+related: ["[[Factory Metrics]]", "[[Inner Loop and Outer Loop]]", "[[Build the Lever]]", "[[Loop Engineering]]", "[[Sampled Review]]", "[[Software Factory]]", "[[Spotify Honk]]", "[[Shopify River]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Helios vs Warp Factories]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[Harvey]]", "[[2026-05-23 The Missing Primitive for Agent Swarms]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents]
@@ -21,6 +21,7 @@ Stripe's one-shot, end-to-end coding agents, started from Slack. They produce 1,
 - Trigger: a create-minion emoji reaction on a Slack message starts a run ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Blueprints split a task into deterministic routines or agent loops; "deterministic steps reduce tokens and errors" ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Untraced claims: 40% of daily code AI-generated, and $2,400 per month saved per developer; Stripe's own posts could not be opened, so the workbook relays them through third parties ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Ona's case-study slide (April 2026): "~1,300 PRs/week. Human-reviewed, zero human-written code", consistent with the figure above ([[2026-05-23 The Missing Primitive for Agent Swarms]]).
 
 ## Relationships
 

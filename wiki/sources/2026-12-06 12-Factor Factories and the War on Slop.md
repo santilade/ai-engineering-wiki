@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/dex-horthy]]"]
-related: ["[[Dex Horthy]]", "[[HumanLayer]]", "[[Factory AI]]", "[[SlopCodeBench]]", "[[Anti-Slop Manifesto]]", "[[12-Factor Factories]]", "[[Forward Pressure and Back Pressure]]", "[[AI Slop]]", "[[Software Factory]]", "[[Dark Factory]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Agent Benchmarks]]", "[[Spec-Driven Development]]", "[[One-Way and Two-Way Doors]]", "[[Feedback Loops]]", "[[Ralph Loop]]", "[[Sampled Review]]", "[[Human-in-the-Loop]]", "[[Loop Engineering]]", "[[Context Compaction]]", "[[poteto]]", "[[Matt Pocock Skills]]", "[[OpenCode]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[2026-12-06 anti-slop Oxlint Rules README]]", "[[2026-08-12 show-me Skill Post]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-06-15 Factory 2.0]]"]
+related: ["[[Dex Horthy]]", "[[HumanLayer]]", "[[Factory AI]]", "[[SlopCodeBench]]", "[[Anti-Slop Manifesto]]", "[[12-Factor Factories]]", "[[Forward Pressure and Back Pressure]]", "[[AI Slop]]", "[[Software Factory]]", "[[Dark Factory]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Agent Benchmarks]]", "[[Spec-Driven Development]]", "[[One-Way and Two-Way Doors]]", "[[Feedback Loops]]", "[[Ralph Loop]]", "[[Sampled Review]]", "[[Human-in-the-Loop]]", "[[Loop Engineering]]", "[[Context Compaction]]", "[[poteto]]", "[[Matt Pocock Skills]]", "[[OpenCode]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[2026-12-06 anti-slop Oxlint Rules README]]", "[[2026-08-12 show-me Skill Post]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-06-15 Factory 2.0]]", "[[PostHog]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, talk, ai-slop, benchmarks, code-quality, code-review]

@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]"]
-related: ["[[Agentic AI Foundation]]", "[[Model Context Protocol]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Ontology Engineering]]", "[[Graph Engineering]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineer/2026-11-10-your-sub-agents-are-a-distributed-system-treat-them-like-one]]"]
+related: ["[[Agentic AI Foundation]]", "[[Model Context Protocol]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Ontology Engineering]]", "[[Graph Engineering]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-10 Your Sub-Agents Are a Distributed System]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-standards, orchestration-engineering]
@@ -20,6 +20,7 @@ The A2A (Agent2Agent) Protocol is an open standard for agent discovery, task del
 - On 2026-04-09 the Linux Foundation reported 150+ supporting organizations ([[2026-11-30 Orchestration Engineering Research]]).
 - On 2026-08-17 A2A joined the [[Agentic AI Foundation]] next to MCP, AGENTS.md, goose and agentgateway ([[2026-11-30 Orchestration Engineering Research]]).
 - Scope: agent discovery, task delegation and result exchange ([[2026-11-30 Orchestration Engineering Research]]).
+- A2A task states (completed, failed, canceled, rejected, input-required, auth-required) give sub-agent hand-offs an explicit outcome slot, though an agent can still report completed while its text says otherwise (Girish Konda, November 2026) ([[2026-11-10 Your Sub-Agents Are a Distributed System]]).
 
 ## Relationships
 

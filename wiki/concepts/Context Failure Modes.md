@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]"]
-related: ["[[Context Engineering]]", "[[Context Rot]]", "[[Context Compaction]]", "[[Prompt Engineering]]", "[[Manus]]", "[[Lethal Trifecta]]", "[[LangChain]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Retrieval-Augmented Generation]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-05-18 Build Agents That Run for Hours]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[CJ Avilla]]", "[[Multi-Agent Systems]]", "[[Generator-Evaluator Loop]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-05-18-anthropic-workshop-build-agents-that-run-for-hours]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/software-factories/ai-engineer/2026-08-11-claude-managed-agents-and-evolution-of-agentic-surfaces-gaga]]"]
+related: ["[[Context Engineering]]", "[[Context Rot]]", "[[Context Compaction]]", "[[Prompt Engineering]]", "[[Manus]]", "[[Lethal Trifecta]]", "[[LangChain]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[Retrieval-Augmented Generation]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[2026-05-18 Build Agents That Run for Hours]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[CJ Avilla]]", "[[Multi-Agent Systems]]", "[[Generator-Evaluator Loop]]", "[[2026-08-11 Claude Managed Agents and Evolution of Agentic Surfaces]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
@@ -43,9 +43,14 @@ Later additions:
 - Tool confusion in numbers: DeepSeek-v3 tool selection nearly always failed above 100 tools, and Llama 3.1 8B failed with 46 tools but succeeded with 19 ([[2026-11-30 Context Engineering Research]]).
 - Factory's list of context bloat from tools: every MCP tool schema in every prompt, attention dilution, wrong tool picks between similar tools, and a window that "fills faster -> loss of evidence" through compaction; enterprises use hundreds of tools (Figma, Notion, Gmail, Drive, Slack) ([[2026-09-27 What It Actually Takes to Build a Software Factory]]).
 - Poisoning in practice (Brendan O'Leary, [[Kilo Code]], April 2026; slide "Once bad information enters the context window, the model treats it as ground truth — and builds on it"): task mixing, outdated comments (stale docs and TODOs), massive debug logs and compounding hallucinations. Steering a derailed agent back fails because the wrong turns stay in context and "you see those negative patterns creeping back in"; the fix is "Start a new session ... Don't try to fix it — reset it" ([[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]).
+- Context anxiety, Applied AI slide (June 2026): "Sonnet 4.5 required harness edits to work around context anxiety": the agent rushed and skipped steps near the limit with headroom left; Opus 4.5 no longer showed it, and the context resets became overhead ([[2026-08-11 Claude Managed Agents and Evolution of Agentic Surfaces]]).
 
 ## Related Ideas
 
 - Breunig's fixes ("How to Fix Your Context", 2025-06-26): select (RAG, tool loadout; "RAG is very much alive"), quarantine, prune, summarize, offload ([[2026-11-30 Context Engineering Research]]). These map onto the techniques on [[Context Engineering]].
 - [[Context Rot]] is the general length effect; these modes describe how it shows up. Inference.
 - [[Context Compaction]] fixes distraction but can cause collapse ([[2026-11-30 Context Engineering Research]]).
+
+## Open Questions
+
+- Which model had context anxiety: [[2026-08-11 Claude Managed Agents and Evolution of Agentic Surfaces]] says Sonnet 4.5 had it and Opus 4.5 did not, matching the May slide ("largely gone" with Opus 4.5) but not Ash Prabaker's spoken remark that Opus 4.5 "exhibited really bad context anxiety" ([[2026-05-18 Build Agents That Run for Hours]]). Inference: Prabaker's remark is likely the slip.

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/assets/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h/01-21-14.jpg]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/assets/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic/00-05-20.jpg]]", "[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]"]
-related: ["[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Claude Managed Agents]]", "[[Anthropic]]", "[[Harrison Stall]]", "[[Prompt Injection]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Lance Martin]]", "[[Context Compaction]]", "[[2026-04-29 Training Frontier Small Models]]", "[[Small Language Models]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/assets/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h/01-21-14.jpg]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/assets/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic/00-05-20.jpg]]", "[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]", "[[raw/software-factories/ai-engineer/2026-05-14-make-your-own-event-sourced-agent-harness-using-stream-proce]]", "[[raw/software-factories/ai-engineer/2026-08-11-claude-managed-agents-and-evolution-of-agentic-surfaces-gaga]]"]
+related: ["[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Claude Managed Agents]]", "[[Anthropic]]", "[[Harrison Stall]]", "[[Prompt Injection]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Lance Martin]]", "[[Context Compaction]]", "[[2026-04-29 Training Frontier Small Models]]", "[[Small Language Models]]", "[[2026-05-14 Make Your Own Event-Sourced Agent Harness]]", "[[Agents as Distributed Systems]]", "[[2026-08-11 Claude Managed Agents and Evolution of Agentic Surfaces]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-safety, sandboxing, agent-harness, self-hosting]
@@ -36,6 +36,7 @@ An agent architecture that runs the "brain" (the agent loop and session state) a
 - [[Claude Code]] on the web uses a git proxy: the sandbox holds a scoped credential, and the proxy checks the request and attaches the real token ([[2026-11-30 Harness Engineering Research]]).
 - [[Antigravity]]'s remote agent (Google, July 2026): a network proxy injects per-domain credentials on outbound requests, so "the agent never really sees your credential" ([[2026-09-14 Agents Without Code]]).
 - Harness-side login ([[Tejas Kumar]], May 2026): the harness fills credentials into a login page itself, and the agent only learns it is logged in ([[2026-05-17 Harnesses in AI a Deep Dive]]). Inference: the same idea without a proxy; the harness, not the sandbox, holds the secret.
+- Applied AI's account (Bhat and He, World's Fair 2026): with loop and tools in one container, the first token waited on container setup and either half failing killed the agent; decoupled, reasoning starts at once while the container builds in parallel (or is skipped), 60% faster P50 and 90%+ faster P95 time to first token (vendor-reported); a dead sandbox is retried, a dead brain resumes from the session log; hands can run in a customer's VPC ([[2026-08-11 Claude Managed Agents and Evolution of Agentic Surfaces]]).
 
 ## Related Ideas
 
@@ -45,6 +46,7 @@ An agent architecture that runs the "brain" (the agent loop and session state) a
 - [[Harness Engineering]]: [[Jediah Katz]] calls the harness "the eyes and the hands for the model" ([[2026-10-19 Is the Agent Harness Dead]]); Anthropic's usage puts the harness loop in the brain and only execution in the hands.
 
 - Small models ([[Liquid AI]], April 2026): a recursive language model environment, where the model uses Python over the context, is proposed as the workaround for small models' weak long context, and is one of Liquid's agentic RL environments ([[2026-04-29 Training Frontier Small Models]]). See [[Small Language Models]].
+- [[Agents as Distributed Systems]]: an event-sourced harness makes the append-only log the only interface, so brain, hands and plugins can sit on different servers ([[2026-05-14 Make Your Own Event-Sourced Agent Harness]]).
 
 ## Open Questions
 
