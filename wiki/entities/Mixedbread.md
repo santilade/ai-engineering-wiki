@@ -4,8 +4,8 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/retrieval/ai-engineer/2026-09-16-if-we-want-them-to-do-knowledge-work-design-them-as-knowledg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-if-we-want-them-to-do-knowledge-work-design-them-as-knowledg/00-09-22.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-if-we-want-them-to-do-knowledge-work-design-them-as-knowledg/00-12-42.jpg]]"]
-related: ["[[2026-09-16 Design Agents as Knowledge Agents]]", "[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[Agentic Search]]", "[[Multi-Agent Systems]]", "[[Agent Benchmarks]]", "[[Document Parsing]]", "[[Hornet]]", "[[LlamaIndex]]", "[[2026-09-16 The Unreasonable Effectiveness of BM25 for Agentic Search]]", "[[2026-09-23 Building the Document Context Layer for AI Agents]]"]
+sources: ["[[raw/retrieval/ai-engineer/2026-09-16-if-we-want-them-to-do-knowledge-work-design-them-as-knowledg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-if-we-want-them-to-do-knowledge-work-design-them-as-knowledg/00-09-22.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-if-we-want-them-to-do-knowledge-work-design-them-as-knowledg/00-12-42.jpg]]", "[[raw/retrieval/ai-engineer/2026-11-03-better-search-took-this-ai-agent-from-36-to-98-accuracy-aami]]", "[[raw/assets/retrieval/ai-engineer/2026-11-03-better-search-took-this-ai-agent-from-36-to-98-accuracy-aami/00-10-38.jpg]]"]
+related: ["[[2026-09-16 Design Agents as Knowledge Agents]]", "[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[Agentic Search]]", "[[Multi-Agent Systems]]", "[[Agent Benchmarks]]", "[[Document Parsing]]", "[[Hornet]]", "[[LlamaIndex]]", "[[2026-09-16 The Unreasonable Effectiveness of BM25 for Agentic Search]]", "[[2026-09-23 Building the Document Context Layer for AI Agents]]", "[[2026-11-03 Better Search Took This AI Agent From 36 to 98 Percent Accuracy]]", "[[Token Efficiency]]", "[[Metadata Filtering]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, company, search-engine, multimodal]
@@ -23,6 +23,11 @@ Mixedbread (mixedbread.com) is a retrieval company ("where we do retrieval"). Be
   - MadQA (PDF enterprise QA, from the official leaderboard): Gemini 3.5 Flash with the Searcher Agent 93.4, with the Search Tool 88.9; Gemini 3 Pro + BM25 and a human + BM25 both 82.2; a human with oracle documents 99.4.
 
 ![[raw/assets/retrieval/ai-engineer/2026-09-16-if-we-want-them-to-do-knowledge-work-design-them-as-knowledg/00-12-42.jpg]]
+- **Wholembed** (AI Engineer New York, October 2026): CEO Aamir Shakir presents Mixedbread's own late-interaction embedding models (several contextualized embeddings per document and per query) over page images; on its chart of average nDCG@10, wholembed v3 scores 70.8 and the pre-release Wholembed V4 83.7, against Cohere Embed 5 Pro 73.3, Qwen3-Embedding-8B 67.8 and BM25 46.6 (vendor-reported, benchmark set not named) ([[2026-11-03 Better Search Took This AI Agent From 36 to 98 Percent Accuracy]]).
+- Product claims (same talk): own models and own database, no OCR or ingestion pipeline in the index path, every page indexed "as it looks", one search tool for the agent, bounding boxes for citation, and a trained agentic-search mode for complex queries said to match frontier systems at 40x lower cost and latency (vendor claim); SOC 2, ISO 27001, bring-your-own-bucket, zero data retention ([[2026-11-03 Better Search Took This AI Agent From 36 to 98 Percent Accuracy]]).
+- Customer result (vendor-reported, unpublished case study): a hedge fund's 55-question agent benchmark went from 36% to 98% answer accuracy when only the search backend was swapped; table and chart questions 29% → 100% in the top five, against 58% when Mixedbread searched the customer's own parsed markdown; 3x fewer LLM tokens ([[2026-11-03 Better Search Took This AI Agent From 36 to 98 Percent Accuracy]]).
+
+![[raw/assets/retrieval/ai-engineer/2026-11-03-better-search-took-this-ai-agent-from-36-to-98-accuracy-aami/00-10-38.jpg]]
 
 ## Relationships
 
@@ -32,3 +37,4 @@ Mixedbread (mixedbread.com) is a retrieval company ("where we do retrieval"). Be
 ## Open Questions
 
 - All numbers above put Mixedbread on top and come from the vendor's talk; the BrowseComp-Plus run is its own, and no independent replication is in the wiki.
+- The 36% → 98% customer result is one unpublished, vendor-run study on 55 questions; the 40x searcher claim has no benchmark shown ([[2026-11-03 Better Search Took This AI Agent From 36 to 98 Percent Accuracy]]).

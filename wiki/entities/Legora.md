@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-05-46.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-11-42.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-12-18.jpg]]"]
-related: ["[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[turbopuffer]]", "[[Vector Databases]]", "[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[Metadata Filtering]]", "[[Agentic Search]]", "[[Bridgewater]]", "[[Graph RAG]]", "[[Elastic]]"]
+related: ["[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[turbopuffer]]", "[[Vector Databases]]", "[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[Metadata Filtering]]", "[[Agentic Search]]", "[[Bridgewater]]", "[[Graph RAG]]", "[[Elastic]]", "[[2026-12-03 From Filesystems to Databases]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, company, legal, case-study]

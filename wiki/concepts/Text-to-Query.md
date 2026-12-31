@@ -4,8 +4,8 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/retrieval/ai-engineer/2026-10-10-beyond-rag-a-relational-context-engine-that-cuts-token-burn]]", "[[raw/assets/retrieval/ai-engineer/2026-10-10-beyond-rag-a-relational-context-engine-that-cuts-token-burn/00-08-12.jpg]]", "[[raw/retrieval/ai-engineer/2026-05-08-agentic-search-for-context-engineering-leonie-monigatti-elas]]", "[[raw/retrieval/ai-engineer/2026-07-23-ai-on-your-lakehouse-context-comes-in-shapes-not-queries-zac]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/self-hosting/ai-engineer/2026-10-10-small-models-big-results-training-a-finance-agent-for-under]]"]
-related: ["[[2026-10-10 Beyond RAG A Relational Context Engine]]", "[[2026-05-08 Agentic Search for Context Engineering]]", "[[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Semantic Layer]]", "[[Retrieval Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Tool Engineering]]", "[[Validation Engineering]]", "[[Metadata Filtering]]", "[[Agentic Search]]", "[[Elastic]]", "[[Neo4j]]", "[[Bash Is All You Need]]", "[[Context Engineering]]", "[[2026-10-10 Small Models Big Results Training a Finance Agent for Under 500 Dollars]]"]
+sources: ["[[raw/retrieval/ai-engineer/2026-10-10-beyond-rag-a-relational-context-engine-that-cuts-token-burn]]", "[[raw/assets/retrieval/ai-engineer/2026-10-10-beyond-rag-a-relational-context-engine-that-cuts-token-burn/00-08-12.jpg]]", "[[raw/retrieval/ai-engineer/2026-05-08-agentic-search-for-context-engineering-leonie-monigatti-elas]]", "[[raw/retrieval/ai-engineer/2026-07-23-ai-on-your-lakehouse-context-comes-in-shapes-not-queries-zac]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/self-hosting/ai-engineer/2026-10-10-small-models-big-results-training-a-finance-agent-for-under]]", "[[raw/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs]]"]
+related: ["[[2026-10-10 Beyond RAG A Relational Context Engine]]", "[[2026-05-08 Agentic Search for Context Engineering]]", "[[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Semantic Layer]]", "[[Retrieval Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Tool Engineering]]", "[[Validation Engineering]]", "[[Metadata Filtering]]", "[[Agentic Search]]", "[[Elastic]]", "[[Neo4j]]", "[[Bash Is All You Need]]", "[[Context Engineering]]", "[[2026-10-10 Small Models Big Results Training a Finance Agent for Under 500 Dollars]]", "[[2026-12-03 From Filesystems to Databases]]", "[[Entity Resolution]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, text-to-query, text-to-sql, tools]
@@ -58,6 +58,8 @@ Text-to-query is the structured half of retrieval: the model turns a natural-lan
 - [[Retrieval-Augmented Generation]] and [[Hybrid Search]]: the semantic and lexical halves next to it.
 - [[Agentic Search]]: a query tool is one of the general-purpose, "high ceiling" tools an agent searches with.
 - See also: [[Context Engineering]].
+- Typed tools instead of free queries: Soal Labs exposes each question as one SQL query behind a type signature (company ID, two-hop limit) on MCP, so the same question gives the same rows every run ([[2026-12-03 From Filesystems to Databases]]).
+- [[Entity Resolution]]: identity resolution as a step before querying.
 
 ## Open Questions
 
