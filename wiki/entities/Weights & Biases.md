@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-09-26-how-we-built-an-agent-that-improves-itself-zubin-aysola-weig]]"]
-related: ["[[2026-09-26 How We Built an Agent That Improves Itself]]", "[[Zubin Aysola]]", "[[Agent Observability]]", "[[Self-Improvement Loop]]", "[[Eval Datasets]]", "[[Evaluation Engineering]]", "[[Harness Engineering]]", "[[Automatic Prompt Optimization]]", "[[Arize AI]]", "[[Claude Code]]", "[[Andrej Karpathy]]", "[[Agent Sandboxing]]", "[[Agent Benchmarks]]", "[[Data Flywheel]]"]
+related: ["[[2026-09-26 How We Built an Agent That Improves Itself]]", "[[Zubin Aysola]]", "[[Agent Observability]]", "[[Self-Improvement Loop]]", "[[Eval Datasets]]", "[[Evaluation Engineering]]", "[[Harness Engineering]]", "[[Automatic Prompt Optimization]]", "[[Arize AI]]", "[[Claude Code]]", "[[Andrej Karpathy]]", "[[Agent Sandboxing]]", "[[Agent Benchmarks]]", "[[Data Flywheel]]", "[[Braintrust]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, companies, observability]

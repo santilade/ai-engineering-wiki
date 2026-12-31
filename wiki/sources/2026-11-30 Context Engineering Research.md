@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]"]
-related: ["[[Context Engineering]]", "[[AI Engineering Disciplines]]", "[[Context Rot]]", "[[Context Failure Modes]]", "[[Context Compaction]]", "[[Progressive Disclosure]]", "[[Tool Search]]", "[[Code Mode]]", "[[Prompt Caching]]", "[[Retrieval-Augmented Generation]]", "[[Manus]]", "[[Google ADK]]", "[[Cursor]]", "[[Claude Code]]", "[[Agent Skills]]", "[[Model Context Protocol]]", "[[Lethal Trifecta]]", "[[Simon Willison]]", "[[Prompt Engineering]]", "[[Tool Engineering]]", "[[Memory Engineering]]", "[[Loop Engineering]]", "[[Codex]]", "[[Philipp Schmid]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[Agentic Search]]", "[[Responses API]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Research Plan Implement]]"]
+related: ["[[Context Engineering]]", "[[AI Engineering Disciplines]]", "[[Context Rot]]", "[[Context Failure Modes]]", "[[Context Compaction]]", "[[Progressive Disclosure]]", "[[Tool Search]]", "[[Code Mode]]", "[[Prompt Caching]]", "[[Retrieval-Augmented Generation]]", "[[Manus]]", "[[Google ADK]]", "[[Cursor]]", "[[Claude Code]]", "[[Agent Skills]]", "[[Model Context Protocol]]", "[[Lethal Trifecta]]", "[[Simon Willison]]", "[[Prompt Engineering]]", "[[Tool Engineering]]", "[[Memory Engineering]]", "[[Loop Engineering]]", "[[Codex]]", "[[Philipp Schmid]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[Agentic Search]]", "[[Responses API]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Research Plan Implement]]", "[[2026-10-05 Agentic Search vs Vector Search for Coding Agents]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, context-engineering, ai-engineering-disciplines, research-notes]

@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/web/langgraph-workflows-and-agents]]"]
-related: ["[[LangChain]]", "[[LangGraph]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[LangChain Deep Agents]]"]
+sources: ["[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/evals/ai-engineer/2026-08-12-improving-agents-is-a-data-mining-problem-vivek-trivedy-lang]]"]
+related: ["[[LangChain]]", "[[LangGraph]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Software Factory]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[LangChain Deep Agents]]", "[[2026-08-12 Improving Agents Is a Data Mining Problem]]", "[[Vivek Trivedy]]", "[[Agent Observability]]", "[[Braintrust]]", "[[Langfuse]]", "[[Arize Phoenix]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, evaluation, observability, tools]
+tags: [software-factories, evaluation, observability, tools, evals]
 aliases: []
 ---
 
@@ -23,8 +23,10 @@ LangSmith is [[LangChain]]'s tracing, observability and evaluation platform ([[2
 - Online evaluators can be filtered and sampled (for example 10% of traces) with a weekly cost cap ([[2026-11-30 Evaluation Engineering Research]]).
 - Supports few-shot [[LLM-as-Judge]] calibration from human corrections ([[2026-11-30 Evaluation Engineering Research]]).
 - A 2026 governance paper (secondary) lists LangSmith with online evals, next to Datadog ([[2026-11-30 Evaluation Engineering Research]]).
-- Anthropic's eval guide lists it among eval frameworks with Harbor, Braintrust, Langfuse and Arize Phoenix/AX, noting that frameworks are only as good as the tasks run through them ([[2026-01-09 Demystifying Evals for AI Agents]]).
+- Anthropic's eval guide lists it among eval frameworks with Harbor, Braintrust, [[Langfuse]] and [[Arize Phoenix]]/AX, noting that frameworks are only as good as the tasks run through them ([[2026-01-09 Demystifying Evals for AI Agents]]).
 - Matt Pocock's software-factory skill lists it as one LLM-tracing option for factory observability, with Langfuse, Phoenix and Braintrust ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+- LangSmith Engine (July 2026, vendor description): "Build an agentic system to regularly mine your traces for issues and make evals from them". It reads any volume of trace data, finds issues, searches agentically, generates evals and prepares datasets; the demo issue "Agent stuck in retriever tool-call loop, hitting max_iterations" links about 20 traces from one week, with actions to create an evaluator and copy a fix, and "Engine proposed 3 examples" ([[2026-08-12 Improving Agents Is a Data Mining Problem]]). Presented by [[Vivek Trivedy]].
 
 ## Relationships
 

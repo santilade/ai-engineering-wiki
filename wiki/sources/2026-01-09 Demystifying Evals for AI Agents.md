@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]"]
-related: ["[[Anthropic]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Harness Engineering]]", "[[LangSmith]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Hamel Husain]]", "[[Agent Benchmarks]]", "[[Error Analysis]]", "[[2026-09-18 AI Evals FAQ]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[Shreya Shankar]]", "[[Agent Observability]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[Eval Datasets]]"]
+related: ["[[Anthropic]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Harness Engineering]]", "[[LangSmith]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[Hamel Husain]]", "[[Agent Benchmarks]]", "[[Error Analysis]]", "[[2026-09-18 AI Evals FAQ]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[Shreya Shankar]]", "[[Agent Observability]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[Eval Datasets]]", "[[Braintrust]]", "[[Arize Phoenix]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evals, agents, llm-as-judge]
@@ -40,7 +40,7 @@ Anthropic engineering post (Mikaela Grace, Jeremy Hadfield, Rodrigo Olivares, Ji
 - Read transcripts to confirm graders work, watch for saturation, and give suites clear ownership (an evals team owns infrastructure; domain experts and product teams contribute tasks) ([[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]).
 - The authors recommend [[Evaluation Engineering|Eval-Driven Development]]: build evals for planned capabilities before agents can do them, then iterate ([[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]).
 - Automated evals are one layer next to production monitoring, A/B testing, user feedback, manual transcript review and human studies; like the Swiss Cheese Model, layers catch what one misses ([[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]).
-- Appendix frameworks: Harbor, Braintrust, [[LangSmith]], Langfuse, Arize Phoenix/AX; frameworks are only as good as the tasks run through them ([[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]).
+- Appendix frameworks: Harbor, Braintrust, [[LangSmith]], Langfuse, [[Arize Phoenix]]/AX; frameworks are only as good as the tasks run through them ([[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]).
 
 ## Entities
 

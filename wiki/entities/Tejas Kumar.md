@@ -1,18 +1,18 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm]]", "[[raw/assets/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm/00-18-24.jpg]]", "[[raw/software-factories/ai-engineer/2026-12-03-build-a-coding-agent-harness-from-an-empty-loop-tejas-kumar]]"]
-related: ["[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[IBM]]", "[[Harness Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]", "[[Claude Managed Agents]]", "[[Prompt Caching]]", "[[Context Compaction]]", "[[Multi-Agent Systems]]", "[[Tool Engineering]]", "[[Durable Execution]]", "[[Anthropic]]", "[[2026-10-09 Building on the Codex Harness]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm]]", "[[raw/assets/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm/00-18-24.jpg]]", "[[raw/software-factories/ai-engineer/2026-12-03-build-a-coding-agent-harness-from-an-empty-loop-tejas-kumar]]", "[[raw/evals/ai-engineer/2026-10-05-evals-in-ai-a-deep-dive-tejas-kumar-ibm]]"]
+related: ["[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[IBM]]", "[[Harness Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]", "[[Claude Managed Agents]]", "[[Prompt Caching]]", "[[Context Compaction]]", "[[Multi-Agent Systems]]", "[[Tool Engineering]]", "[[Durable Execution]]", "[[Anthropic]]", "[[2026-10-09 Building on the Codex Harness]]", "[[2026-10-05 Evals in AI a Deep Dive]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Eval Datasets]]", "[[Retrieval-Augmented Generation]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, people, agent-harness]
+tags: [software-factories, people, agent-harness, evals]
 aliases: [Tejas, "@TejasKumar_", tejasq]
 ---
 
-Tejas Kumar is an AI developer advocate at [[IBM]], where, in his words, the lab trains frontier models and builds harnesses ([[2026-05-17 Harnesses in AI a Deep Dive]]). In November 2026 he describes his role as AI research and development at IBM, which builds the Bob coding agent and trains the Granite models ([[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]).
+Tejas Kumar is an AI developer advocate at [[IBM]], where, in his words, the lab trains frontier models and builds harnesses ([[2026-05-17 Harnesses in AI a Deep Dive]]). In November 2026 he describes his role as AI research and development at IBM, which builds the Bob coding agent and trains the Granite models ([[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]). At World's Fair 2026 he called himself an AI engineer on IBM's watsonx.data team and gave an evals deep dive ([[2026-10-05 Evals in AI a Deep Dive]]).
 
 ## Details
 
@@ -26,10 +26,15 @@ Tejas Kumar is an AI developer advocate at [[IBM]], where, in his words, the lab
 - Reports from a side product a 120-step task succeeding 29% of the time in one loop and 85% split into phases of fresh-context sub-agents, as "my own research" ([[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]). See [[Multi-Agent Systems]].
 - Predicts a "super-harness" that picks or creates sub-harnesses (ChatGPT and Codex merged under one), "the path to AGI" ([[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]).
 - Gave an evals workshop at AI Engineer World's Fair; says Code Summit was his third AI Engineer event ([[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]).
+- Talk-workshop "Evals in AI: A Deep Dive" at AI Engineer World's Fair in San Francisco (posted 5 October 2026), where he introduces himself as an AI engineer at IBM on the watsonx.data team: evals are "fuzzy unit tests" for ahead-of-time reliability, the harness's counterpart ("two pedals on a bicycle"); four components (test cases, expected behavior, judge, aggregation); four judge biases (position, sycophancy, self-preference, verbosity); calibrate the judge to 80-85% agreement with human verdicts and gate CI on it ([[2026-10-05 Evals in AI a Deep Dive]]). See [[Evaluation Engineering]] and [[LLM-as-Judge]].
+- In that talk he live-codes the path in Vitest: a `toContain('cannot')` check passes nonsense, a GPT-3.5 Turbo pairwise judge picks its own text, and a pointwise judge on 30 labeled support scenarios reaches 80% (24/30) only after the return policy is added and the model is bumped to GPT-4o mini ([[2026-10-05 Evals in AI a Deep Dive]]).
+- His cost rule for evals: deterministic tests, then pattern matching, then trace checks, and only then a judge, starting with the cheapest model ([[2026-10-05 Evals in AI a Deep Dive]]).
+- He does not write evals for his coding-agent skills: the harness vendor should, and skills "are deterministic because I write them" ([[2026-10-05 Evals in AI a Deep Dive]]). See [[Skill Evals#Open Questions]].
 
 ## Relationships
 
 - Works at [[IBM]] and presents its OpenRAG project as an example of an enterprise harness ([[2026-05-17 Harnesses in AI a Deep Dive]]).
+- Presents OpenRAG as the policy retriever for LLM judges, so the judge and the production agent share one living policy ([[2026-10-05 Evals in AI a Deep Dive]]). See [[Retrieval-Augmented Generation]].
 - Uses [[Claude Code]] as his example of "a harnessed coding agent" ([[2026-05-17 Harnesses in AI a Deep Dive]]).
 - Uses [[Anthropic]]'s SDK and APIs and calls [[Claude Code]] "the greatest harness of all time for now", crediting its caching ([[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]).
 - Ports his workshop harness to [[Claude Managed Agents]] to show the buy option ([[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]).
@@ -38,3 +43,5 @@ Tejas Kumar is an AI developer advocate at [[IBM]], where, in his words, the lab
 
 - His harness definition moved: in May the model was a listed component ([[2026-05-17 Harnesses in AI a Deep Dive]]); in November the model only "answers a request" and the harness is everything else ([[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]). See [[Harness Engineering#Open Questions]].
 - His 29% versus 85% phases figures read like a calculation from 99% per-step success rather than measured runs; see [[2026-12-03 Build a Coding Agent Harness From an Empty Loop#Open Questions]].
+- His job title differs across talks: AI developer advocate ([[2026-05-17 Harnesses in AI a Deep Dive]]), AI engineer on the watsonx.data team ([[2026-10-05 Evals in AI a Deep Dive]]), AI research and development ([[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]).
+- His judge advice (different model family, 80-85% agreement on about 30 labels, 100% as a red flag) differs from other judge guidance in the wiki; see [[LLM-as-Judge#Open Questions]].

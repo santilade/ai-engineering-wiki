@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]", "[[raw/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-15-44.jpg]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo]]", "[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]"]
-related: ["[[2026-04-29 Training Frontier Small Models]]", "[[Post-Training]]", "[[Small Language Models]]", "[[Open-Weight Models]]", "[[Liquid AI]]", "[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[FunctionGemma]]", "[[LiteRT-LM]]", "[[Cormac Brick]]", "[[Local Inference]]", "[[Gemini]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]", "[[LLM-as-Judge]]", "[[Continual Learning]]", "[[2026-05-04 Training an LLM From Scratch Locally]]", "[[Pretraining]]", "[[Gemma]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Prime Intellect]]", "[[Will Brown]]", "[[prime-rl]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]", "[[Google AI Edge Gallery]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Unsloth]]", "[[Daniel Han]]", "[[GPU Kernels]]", "[[2026-08-07 Local Models Trust Control Optimization]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]", "[[raw/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor/00-15-44.jpg]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-05-04-training-an-llm-from-scratch-locally-angelos-perivolaropoulo]]", "[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/self-hosting/ai-engineer/2026-05-03-tlms-tiny-llms-and-agents-on-edge-devices-with-litert-lm-cor]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/evals/ai-engineer/2026-08-12-improving-agents-is-a-data-mining-problem-vivek-trivedy-lang]]"]
+related: ["[[2026-04-29 Training Frontier Small Models]]", "[[Post-Training]]", "[[Small Language Models]]", "[[Open-Weight Models]]", "[[Liquid AI]]", "[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[FunctionGemma]]", "[[LiteRT-LM]]", "[[Cormac Brick]]", "[[Local Inference]]", "[[Gemini]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]", "[[LLM-as-Judge]]", "[[Continual Learning]]", "[[2026-05-04 Training an LLM From Scratch Locally]]", "[[Pretraining]]", "[[Gemma]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Prime Intellect]]", "[[Will Brown]]", "[[prime-rl]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-05-03 Tiny LLMs and Agents on Edge Devices with LiteRT-LM]]", "[[Google AI Edge Gallery]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Unsloth]]", "[[Daniel Han]]", "[[GPU Kernels]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-08-12 Improving Agents Is a Data Mining Problem]]", "[[Vivek Trivedy]]", "[[LangChain]]"]
 supersedes: []
 superseded_by: []
-tags: [self-hosting, fine-tuning, post-training, synthetic-data]
+tags: [self-hosting, fine-tuning, post-training, synthetic-data, evals]
 aliases: [Finetuning, Fine-tuning, LoRA, QLoRA, Supervised Fine-Tuning, SFT, Task-Specific Fine-Tuning, Synthetic Data Fine-Tuning]
 ---
 
@@ -26,6 +26,8 @@ Adapting an open-weight model to one task with your own data, usually by supervi
 - Cost framing: a partner's knowledge-work model for about $300K is "an employee scale investment", the price of hiring one engineer (self-reported) ([[2026-11-02 Your Company Should Train Its Own AI Models]]).
 
 - Narrow beats general for most work (Chris Alexiuk, [[NVIDIA]], July 2026): "most people probably do not need frontier level intelligence for like 90% of their tasks"; pick the one or two things you do and fine-tune for them. Traces kept from an open model in your harness can train a smaller model directly "so you're not spending as much" ([[2026-08-07 Local Models Trust Control Optimization]]).
+
+- After the harness ceiling ([[Vivek Trivedy]], [[LangChain]], July 2026): fine-tune once harness tweaks stop paying, then go back to harness engineering; on a narrow vertical a fine-tuned base model can "reach and then also go beyond frontier performance" (vendor claim, no numbers). It also moves spending from tokens to hardware: "for like very high inference workloads, we find it to be way cheaper just to like run a cluster" ([[2026-08-12 Improving Agents Is a Data Mining Problem]]). See [[Harness Engineering]].
 
 ## Data
 
@@ -68,6 +70,8 @@ Adapting an open-weight model to one task with your own data, usually by supervi
 - Loss choice: logit distillation uses KL divergence against the teacher's token distribution rather than cross-entropy on text ([[2026-05-04 Training an LLM From Scratch Locally]]).
 
 - Topic coverage in distillation: distilling only one domain makes the student "very dumb" elsewhere; [[Daniel Han]]'s fix is many diverse teacher calls, sampling widely (for example about 1% of a pretraining-scale prompt pool) ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]).
+
+- From your own good traces (Trivedy): if GLM 5.2 does a task well, collect its good traces into a dataset and fine-tune a 9B or 13B model "to like mimic behavior" (distillation, SFT); trace mining is how that data is found ([[2026-08-12 Improving Agents Is a Data Mining Problem]]).
 
 ## Why fine-tuning as a service stalled
 

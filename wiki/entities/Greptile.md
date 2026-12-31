@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-26-how-to-build-an-ai-code-review-agent-daksh-gupta-greptile]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]"]
-related: ["[[Daksh Gupta]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[2026-09-30 The Death of the Code Review]]", "[[Code Review Agents]]", "[[Model Routing]]", "[[Agentic Search]]", "[[Computer Use]]", "[[Laurie Voss]]", "[[Eval Datasets]]"]
+related: ["[[Daksh Gupta]]", "[[2026-10-26 How to Build an AI Code Review Agent]]", "[[2026-09-30 The Death of the Code Review]]", "[[Code Review Agents]]", "[[Model Routing]]", "[[Agentic Search]]", "[[Computer Use]]", "[[Laurie Voss]]", "[[Eval Datasets]]", "[[2026-10-05 Agentic Search vs Vector Search for Coding Agents]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-review, companies]
@@ -34,3 +34,4 @@ Greptile is a company that builds agents to review and test pull requests with t
 ## Open Questions
 
 - All figures (1% of GitHub PRs, 10% catch-rate gain from model inversion, –25 per PR for a naive reviewer) are Greptile's own statements, without method ([[2026-10-26 How to Build an AI Code Review Agent]]).
+- Grep cost: Gupta's claim that grep is expensive sits against [[Braintrust]]'s small eval, where vector-only search used about 3x the tokens of agentic search for bug fixing ([[2026-10-05 Agentic Search vs Vector Search for Coding Agents]]). Greptile's index (flows, diagrams, file lists) is not the raw-chunk index Braintrust tested. See [[Agentic Search]].
