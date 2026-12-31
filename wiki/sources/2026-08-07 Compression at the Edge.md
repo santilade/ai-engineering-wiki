@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-08-07-compression-at-the-edge-nvidia-unsloth-huggingface-ollama]]", "[[raw/assets/self-hosting/ai-engineer/2026-08-07-compression-at-the-edge-nvidia-unsloth-huggingface-ollama/00-00-38.jpg]]"]
-related: ["[[Quantization]]", "[[Local Inference]]", "[[Small Language Models]]", "[[Open-Weight Models]]", "[[Model Routing]]", "[[KV Cache]]", "[[Fine-Tuning]]", "[[Agent Benchmarks]]", "[[Self-Hosted Inference]]", "[[Unsloth]]", "[[Daniel Han]]", "[[NVIDIA]]", "[[Hugging Face]]", "[[Ollama]]", "[[OpenClaw]]", "[[Hermes Agent]]", "[[Fable]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-11-21 What Runs Where Local AI in Production]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[2026-05-21 Your Coding Agent Should Do AI System Engineering]]"]
+related: ["[[Quantization]]", "[[Local Inference]]", "[[Small Language Models]]", "[[Open-Weight Models]]", "[[Model Routing]]", "[[KV Cache]]", "[[Fine-Tuning]]", "[[Agent Benchmarks]]", "[[Self-Hosted Inference]]", "[[Unsloth]]", "[[Daniel Han]]", "[[NVIDIA]]", "[[Hugging Face]]", "[[Ollama]]", "[[OpenClaw]]", "[[Hermes Agent]]", "[[Fable]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-11-21 What Runs Where Local AI in Production]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[2026-05-21 Your Coding Agent Should Do AI System Engineering]]", "[[2026-04-10 Running LLMs Locally Practical LLM Performance on DGX Spark]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, quantization, local-inference, open-weight-models, evals]

@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-01-00.jpg]]", "[[raw/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]"]
-related: ["[[2026-04-29 Training Frontier Small Models]]", "[[Maxime Labonne]]", "[[Small Language Models]]", "[[Local Inference]]", "[[Post-Training]]", "[[Open-Weight Models]]", "[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[FunctionGemma]]", "[[Gemma]]", "[[2026-04-27 Gemma 4 Deep Dive]]", "[[OpenClaw]]", "[[Agent Benchmarks]]", "[[Doom Loop]]", "[[Fine-Tuning]]", "[[LLM-as-Judge]]", "[[Quantization]]", "[[Self-Hosted Inference]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l]]", "[[raw/assets/self-hosting/ai-engineer/2026-04-29-everything-i-learned-training-frontier-small-models-maxime-l/00-01-00.jpg]]", "[[raw/self-hosting/ai-engineer/2026-05-20-from-46-to-90-fine-tuning-tiny-llms-for-on-device-agents-cor]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]", "[[raw/self-hosting/ai-engineer/2026-04-08-let-llms-wander-engineering-rl-environments-stefano-fiorucci]]"]
+related: ["[[2026-04-29 Training Frontier Small Models]]", "[[Maxime Labonne]]", "[[Small Language Models]]", "[[Local Inference]]", "[[Post-Training]]", "[[Open-Weight Models]]", "[[2026-05-20 Fine-Tuning Tiny LLMs for On-Device Agents]]", "[[FunctionGemma]]", "[[Gemma]]", "[[2026-04-27 Gemma 4 Deep Dive]]", "[[OpenClaw]]", "[[Agent Benchmarks]]", "[[Doom Loop]]", "[[Fine-Tuning]]", "[[LLM-as-Judge]]", "[[Quantization]]", "[[Self-Hosted Inference]]", "[[2026-04-08 Let LLMs Wander Engineering RL Environments]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, company, small-language-models, liquid-ai]
@@ -24,6 +24,7 @@ AI company that builds small open-weight "edge" models for on-device deployment,
 - Recipe (LFM2.5): pre- and mid-training on 28T tokens, then SFT, on-policy length-normalized DPO and RL; agentic RL over terminal, search, OpenClaw and RLM environments is the next step; LFM3 in progress (April 2026) ([[2026-04-29 Training Frontier Small Models]]). See [[Post-Training]].
 - Vendor-reported results: LFM2.5-350M at 313 decode tok/s and 434 MB on an AMD Ryzen AI Max+ 395 (llama.cpp, 4-bit), and a doom-loop ratio for LFM2.5-1.2B-Thinking cut from 15.74% to 0.36% across post-training ([[2026-04-29 Training Frontier Small Models]]).
 - Blog post cited on a slide: "LFM2.5-1.2B-Thinking: On-Device Reasoning Under 1GB" (January 2026) ([[2026-04-29 Training Frontier Small Models]]).
+- LFM2-2.6B as an RL base (Stefano Fiorucci, April 2026): weak at tic-tac-toe out of the box (27.8% format compliance, 89% losses to an optimal player), it reached 97% draws after SFT plus RL in a [[verifiers]] environment ([[2026-04-08 Let LLMs Wander Engineering RL Environments]]).
 
 ## Relationships
 

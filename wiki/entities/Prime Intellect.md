@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-04-12.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-45-40.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime/00-03-44.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime/00-18-14.jpg]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]"]
-related: ["[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Will Brown]]", "[[verifiers]]", "[[prime-rl]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[Agent Sandboxing]]", "[[Continual Learning]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[Arcee AI]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-04-12.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-45-40.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime/00-03-44.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime/00-18-14.jpg]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/self-hosting/ai-engineer/2026-04-08-let-llms-wander-engineering-rl-environments-stefano-fiorucci]]"]
+related: ["[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Will Brown]]", "[[verifiers]]", "[[prime-rl]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[Agent Sandboxing]]", "[[Continual Learning]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[Arcee AI]]", "[[2026-04-08 Let LLMs Wander Engineering RL Environments]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, company, prime-intellect, post-training]
@@ -63,6 +63,7 @@ Source for the table: [[2026-07-13 Modern Post-Training Deep Dive]] (slide "full
 ### Elsewhere in the wiki
 
 - Runs the Prime RL Residency, credited in Gabriel Orlanski's SlopCodeBench work ([[2026-11-12 Slop Is Moving Up the Stack]]); named in passing in [[2026-04-17 State of the Claw]].
+- Stefano Fiorucci's April 2026 course builds environments with [[verifiers]] and shares them on Prime Intellect's Environments Hub, which he frames as fighting environment fragmentation and keeping open models from lacking "the right playgrounds" ([[2026-04-08 Let LLMs Wander Engineering RL Environments]]).
 
 ## Relationships
 

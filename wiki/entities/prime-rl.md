@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-35-54.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-42-00.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-42-14.jpg]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]"]
-related: ["[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Prime Intellect]]", "[[Will Brown]]", "[[verifiers]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[Prefill-Decode Disaggregation]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-35-54.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-42-00.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-42-14.jpg]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/self-hosting/ai-engineer/2026-11-09-training-your-own-agent-models-with-rl-is-now-practical-jaso]]", "[[raw/self-hosting/ai-engineer/2026-04-08-let-llms-wander-engineering-rl-environments-stefano-fiorucci]]"]
+related: ["[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Prime Intellect]]", "[[Will Brown]]", "[[verifiers]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[Prefill-Decode Disaggregation]]", "[[2026-11-09 Training Your Own Agent Models With RL Is Now Practical]]", "[[2026-04-08 Let LLMs Wander Engineering RL Environments]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, tool, prime-intellect, reinforcement-learning, post-training]
@@ -38,6 +38,7 @@ aliases: [Prime RL, PrimeRL, prime rl]
 ![[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-42-14.jpg]]
 
 ![[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-42-00.jpg]]
+- SFT from environment data (April 2026): a tic-tac-toe SFT warm-up of LFM2-2.6B on 200 filtered gpt-5-mini games ran in minutes on one RTX PRO 6000 96 GB ([[2026-04-08 Let LLMs Wander Engineering RL Environments]]).
 
 ## Relationships
 
@@ -46,3 +47,4 @@ aliases: [Prime RL, PrimeRL, prime rl]
 - Listed in November 2026 as "async RL training at scale" in the open-source half of the stack; the hosted platform's managed RL and nightly continual-learning prototype sit on top ([[2026-11-02 Your Company Should Train Its Own AI Models]]).
 
 - Cited by Lucas Atkins ([[Arcee AI]]) with vLLM and SGLang as open implementations that let anyone read the code running an open model (July 2026) ([[2026-08-07 Local Models Trust Control Optimization]]).
+- Compare Modal's async recipe on Miles and SGLang (masked importance sampling, score centering, top-p mask replay), which gives no staleness bound ([[2026-11-09 Training Your Own Agent Models With RL Is Now Practical]]).

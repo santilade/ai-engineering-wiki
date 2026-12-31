@@ -6,10 +6,31 @@ Add a term once it was misheard or is likely to be: product and company names, p
 
 | Term | Heard as | Notes |
 |---|---|---|
+| a16z | ACC, ACCNC | Andreessen Horowitz; Reducto investor (slide) |
+| adf.h | ADF.h H | AMD NPU programming header GEPA learned to avoid (slide) |
+| ARC-AGI | RKGI | Abstraction and reasoning benchmark (GEPA slide) |
+| Ben Kunkle | Ben Kunkel, Ben Conungle | Zed edit predictions lead; Zeta2 talk (title) |
+| byte-pair encoding | bite parent coding | Tokenization of semantic-ID tokens (Saboo talk) |
+| Charles Dickens | Charles | Snorkel AI research scientist; rLLM-FinQA-4B talk (title slide) |
+| CISPO |  | RL objective named as an improvement over GRPO (Fiorucci talk) |
+| Dan Bjornn | Dan Bjorn | Lease End senior data scientist; calcification tax talk (title) |
 | --dangerously-skip-permissions | dangerously skip permission, dangerously dangerous to skip permissions, dangerously escape permissions | Claude Code flag that bypasses permission prompts |
+| deltaChrF | delta car f | Character n-gram similarity metric in Zed's edit-prediction eval (slide) |
 | --disallowed-tools | disallowed tools flag | Claude Code CLI flag that blocks named tools, e.g. `Grep,Glob` (Jess Wang slide) |
 | .case-tested | dot case tested | Case harness test-marker file the agent faked with `touch` (Nick Nisi) |
+| DoorDash | Door Dash, Gord Dash | Delivery marketplace; LLM distillation for search (Saboo talk) |
 | .env | end file, our.env | Secrets file; target of deny rules |
+| FinQA |  | Snorkel AI financial table-QA dataset and benchmark from 10-K filings |
+| gpt-4o-mini | GPD 40 mini | OpenAI small model; DoorDash's fine-tuned labeler (slide) |
+| gskill | GSkill | GEPA feature that learns agent skills from trajectories (slide) |
+| Jason Mancuso |  | Modal; async agent RL recipe talk (AI Engineer New York 2026) |
+| JFlights | JF flights, Jlights | JMail suite app built on Reducto extraction |
+| JMail | Jmail, Jail | Gmail-style search app over the released Epstein email files (Reducto workshop) |
+| Kobie Crawford | Kobe Crawford, Kobie Crawdord | Snorkel AI developer advocate; task fidelity talk (title slide) |
+| Lakshya Agrawal | Lakshia Agraal | GEPA creator, UC Berkeley Sky Computing Lab (title) |
+| Lease End |  | Auto lease buyout financing company (Bjornn talk) |
+| Levenshtein distance | Levenshtein's distance | Edit distance used to compare predictions with settled edits |
+| LFM2 | LFM-2 | Liquid AI model family; LFM2-2.6B (Fiorucci slide) |
 | .litertlm | lighter TLM file, Light or TLM file | Single-file LLM format for LiteRT-LM, bundles tokenizer; replaced .task for LLMs (Cormac Brick) |
 | /best-of-n | best of 10, best event, passive end | Cursor command that runs one subagent per model in separate worktrees (David Gomes slides) |
 | /ce-doc-review | C do review, dock review | Compound engineering plugin command (slide) |
@@ -41,7 +62,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | AgentCore | agent core, Asian core, bedrock agent core, agent core deploy | AWS agent runtime service (Amazon Bedrock AgentCore); AgentCore Memory (Al Harris Kiro demo); CLI `agentcore create`, `agentcore dev`, `agentcore deploy` (Mike Chambers) |
 | agentic | Agentech, Asantic, aentic, Agente ("Agente AI"), Agilent ("Agilent flows", Latré) | Adjective (McKinsey talk; slides say "agentic PDLC") |
 | Agentic AI Foundation | AI agentic AI Foundation, Aentka Foundation | Linux Foundation body (AAIF); goose, MCP, AGENTS.md (Luke Alvoeiro talk) |
-| agentic coding | gentle coding, agent decoding | Phrase (inferred; Thariq Shihipar) |
+| agentic coding | gentle coding, agent decoding, a genetic coding | Phrase (inferred; Thariq Shihipar) |
 | agentic coding assistant | agent encoding assistant | Phrase (Clare Liguori on Kiro; inferred) |
 | agentic engineering | energetic engineering | Phrase: AI Engineer World's Fair track name (Dominik Kundel talk, slide) |
 | agentic PDLC | agent APDLC | Agentic product development life cycle (McKinsey slides; inferred) |
@@ -131,7 +152,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | axial coding | aial coding, AIAL coding | Grouping open codes into failure categories (Laurie Voss workshop slide) |
 | Axios | XIS | JavaScript HTTP library hit by a supply-chain attack (Steinberger, April 2026) |
 | Azure Blob Storage | Azure BOP stories | Microsoft object storage; with S3 and GCS on turbopuffer slides (Eskildsen) |
-| B200 | | NVIDIA Blackwell GPU; Revolut serves GLM 5.3 on 56 B200s (David Abitbol slide) |
+| B200 | | NVIDIA Blackwell GPU; Revolut serves GLM 5.3 on 56 B200s (David Abitbol slide) |, V 200
 | B300 | beta 100 (inferred) | NVIDIA Blackwell Ultra GPU; 8xB300 Runpod pod serves Kimi K3 |
 | BabyAGI | baby agi | Early autonomous agent loop (2023) |
 | backfill | backfield, back fill | Scheduled workflow that adds tests for existing code (Duolingo) |
@@ -346,7 +367,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Dex Horthy | Dex Hardy, Dex Hadley, Dexter Horty, Dexter Horthy | HumanLayer founder; smart zone / dumb zone |
 | DFlash | Dlash, D flash, deflash, deep flash, the flash | Diffusion drafter for speculative decoding; in Baseten production (slides) |
 | DGX B300 | DGXP300 | NVIDIA data-center system (inferred) |
-| DGX Spark | DJX Spark, Spark, sparks, Spark DGX, Spark TGX, Spark teacher | NVIDIA desk-side Grace Blackwell machine |
+| DGX Spark | DJX Spark, Spark, sparks, Spark DGX, Spark TGX, Spark teacher, Jetson Spark, J uses Spark | NVIDIA desk-side Grace Blackwell machine |
 | DGX Station | DJX station | NVIDIA desk-side workstation; ran GLM 5.2 at the Local AI Summit |
 | DigitalOcean | digital ocean | Cloud provider; Codex plugin for cloud dev environments |
 | Dimillian | Demilyan | X handle of Thomas (inferred), builder of Codex Monitor and Codex for iOS |
@@ -462,7 +483,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Gemma 4 | Java 4, Gemini 4 (inferred, "tiny" model, Alex Cheema), GMA 4, jama | Google open-weight model generation (E2B, E4B), base of Gemini Nano (Cormac Brick); four models E2B, E4B, 26B A4B, 31B (Cassidy Hardin) |
 | Geoffrey Huntley | Jeffrey Huntley, Jeff Huntley | Creator of the Ralph loop |
 | Geoffrey Litt | Jeffrey Litt | Notion design engineer; "Understanding is the new bottleneck" |
-| GEPA | GA, GPA, GDPA, JPA, GAPA, Jeepa, Jeppa | Prompt-optimization method; Monigatti's keyword-search test query |
+| GEPA | GA, GPA, GDPA, JPA, GAPA, Jeepa, Jeppa, JPEA, Japa, Jpa, JEPA, Jeppo, Jepper | Prompt-optimization method; Monigatti's keyword-search test query |
 | Gergely Orosz | Gergo Orosz | The Pragmatic Engineer newsletter; product-minded engineer (inferred) |
 | Ghostty | Ghosti | Mitchell Hashimoto's terminal; non-profit model for the OpenClaw Foundation |
 | GHSA | Gshjp (GHSA-4jpw) | GitHub Security Advisory ID prefix |
@@ -711,6 +732,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Mario Zechner | Zeckner, Zechner | Creator of Pi; "read every line" end of the L–Z spectrum |
 | markdown bloat | markdown plot, plotted | Phrase: harness skill and memory files growing "bloated and useless" (context) |
 | Martin Harrysson | Martin Harrison | McKinsey; AI Engineer New York 2026 leadership talk |
+| masked importance sampling |  | MIS; token-wise off-policy correction in async RL (Modal slide) |
 | Mastra | Master | TypeScript agent framework |
 | Math-Verify | math verify | Hugging Face library for math answer extraction (spelling inferred) |
 | matplotlib | pipe plot lib | Python plotting library (loss curves) |
@@ -751,7 +773,9 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | midwit meming | mid-whip miming, midwit meme | Phrase: over-tuning your workflow instead of working (Charlie Holtz, inferred) |
 | Miguel González Fernández |  | Browserbase tech lead, agent platform; Universal Verifier talk |
 | Mikhail Parakhin | Mikuel Parakin | Led Bing when Sydney emerged (name inferred) |
+| Miles |  | Open-source RL framework Modal's recipe is built on |
 | mini-sglang | mini SGA | Small reference implementation of SGLang (Frye slide) |
+| Mini-SWE-Agent | minisu agent | Minimal SWE-bench agent (GEPA gskill slide) |
 | mini-SWE-agent | Mini Sweep Agent | Minimal research coding-agent harness |
 | MiniMax | Miniax, Min Max | Chinese model provider |
 | MiniMax M3 | Minimax | Open-weight model on FriendliAI's stack slide (July 2026) |
@@ -777,6 +801,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Mooncake | moon cakes | KV-cache-centric disaggregated serving system from Moonshot AI (inferred; CoreWeave talk) |
 | Moonshine | moonshine | Small open ASR model family; LiteRT-Torch example (slide) |
 | Mosaic AI |  | Databricks AI tooling for building and tuning LLMs |
+| Mozhgan Kabiri Chimeh | Moska Gabricima | NVIDIA developer relations manager; DGX Spark benchmarking talk (title slide) |
 | MTEB | MTAB | Massive Text Embedding Benchmark (inferred; Yuval Belfer talk) |
 | MTP |  | Multi-token prediction; SGLang + MTP vs TensorRT-LLM on B200 (SemiAnalysis slide) |
 | multi-agent harness | multimodal harness | Phrase (inferred; Jediah Katz on Cursor's browser run) |
@@ -807,6 +832,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Nemotron 3 Ultra | neatron 3 ultra, Neimatron ultra | NVIDIA 550B open model; 30 tok/s on four DGX Sparks |
 | Neo4j | Neo Forj, Neoraj, near forj | Graph database company; Cypher query language; GraphAcademy |
 | Neocarta | Neoarta, Neo Carter, Neil Carta, NeoAR Carta | Neo4j Labs metadata-graph semantic layer over warehouses (spelling inferred) |
+| neocloud | Neo Clouds | GPU cloud provider outside the hyperscalers |
 | NeurIPS | Nurips, Nurups | ML conference |
 | NFCorpus | NF Corpus | BEIR retrieval benchmark dataset (nutrition and medical) |
 | Nicholas Carlini | Nicholas Carini, Carini | Anthropic researcher; agent-built C compiler (Feb 2026) |
@@ -821,7 +847,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | npm package | NBN package | Phrase (Steinberger talk) |
 | npx skills | MPX skills, impact skills, MPX evals | Installer CLI for skills.sh (vercel-labs/skills); "MPX evals" in the Arize workshop is probably an npx installer of Arize skills |
 | Nsight Systems | NSI systems | NVIDIA system-wide profiler (inferred, Frye) |
-| NVFP4 | VFP4 | NVIDIA 4-bit floating-point format for Blackwell (inferred; David Abitbol) |
+| NVFP4 | VFP4, NVFB4, NV4 | NVIDIA 4-bit floating-point format for Blackwell (inferred; David Abitbol) |
 | NVIDIA OpenShell | Open Shell (inferred) | NVIDIA sandbox project for agents (Arceo) |
 | NVMe | NVME | SSD interface; turbopuffer's disk cache tier (slide) |
 | Nx | NX | Monorepo build platform by Victor Savkin |
@@ -837,6 +863,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Oliver Kennon | Oliver Cannon | SemiAnalysis research analyst (AI Engineer New York, Oct 2026) |
 | Ollama | Volama, Olama, a Lama, Olaf's | Local model runtime (Parth Sareen) |
 | OLTP | OOLTP | Online transaction processing; Legora's Postgres workload (slide) |
+| Omar Alhait |  | Reducto founding engineer (title) |
 | Omni MCP |  | Uber's single MCP that discovers and invokes any MCP behind its gateway |
 | Ona | Owner | Dev-environment and background-agent platform |
 | Online-Mind2Web | online minor web | Web-agent benchmark with LLM judge (slide OM2W) |
@@ -846,7 +873,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | OpenAPI | OpenAI open API | API description format (formerly Swagger) |
 | OpenClaw | Open Claw, open cloud, open claws, open claw craze, open claw (Jason Liu workshop), OpenClow, Open Cloud Foundation, open glove foundation (Steinberger talk) | Open-source personal-assistant agent that runs on your own computer |
 | OpenCode | open code, Open Code, open code model router, Open Codex (unclear, Revolut talk) | Open-source coding agent harness; WorkOS Horizon runtime |
-| OpenEnv | Open Ended | Environment/taskset format integrated by verifiers (slide) |
+| OpenEnv | Open Ended, Open Env | Environment/taskset format integrated by verifiers (slide) |
 | OpenHands | Open Hands | Open-source coding agent and agent platform; Agent Canvas (Robert Brennan) |
 | OpenInference | open inference, imprints (inferred) | Arize's tracing/instrumentation package |
 | OpenMDW | Open MDW, open MDW | Open model, data, weights license adopted by Nemotron and Trinity |
@@ -857,6 +884,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | OpenSpiel | open spiel | Game framework for RL; Kaggle Game Arena harness |
 | OpenTelemetry | open telemetry, Otel, Hotel (OTel) | Observability standard, abbreviated OTel; logs for audits (Revolut) |
 | OPSD | OP SD | On-policy self-distillation (Will Brown slide) |
+| Optuna | Optina | Hyperparameter optimization library (GEPA slide) |
 | Opus 4.5 | Opus 45, Opus 4 5, Obas 4.5 | Claude model (November 2025) |
 | Opus 4.8 | opus 4.8, Opus 4.08, Opus 48, office 4.8 | Claude model in FriendliAI's cost comparison (slide "Anthropic/Opus-4.8") |
 | Opus 5.5 | Opus 55, Opus 5 5, O best 5.5, Ovis 5.5, Obis 5.5 | Claude model (September 2026) |
@@ -875,6 +903,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | packwerk | packwork | Shopify Ruby boundary checker; listed as a loop sensor (Kyle Mistele slide) |
 | PagedAttention | page detention | vLLM's paged KV-cache allocation (slide) |
 | Paige Bailey | Paige | Google DeepMind; author of the Kaggle Benchmarks XKCD-to-SVG task (slide) |
+| Palak Agarwal | Ple | Reducto developer relations lead (title) |
 | Palantir | palunt | Phrase: "a Palantir for my personal life" (inferred) |
 | Pamela Fox |  | Microsoft principal cloud advocate (model-swap workshop, World's Fair 2026) |
 | paralegals | party goals, parallel (inferred) | Law-firm research assistants; Clavié's model for searcher agents (slide) |
@@ -964,7 +993,10 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Qwen 3.6 27B | coins 3.6 6 27 billion, Quince 3.6 27, 6 27 billion parameter | Alibaba model run on RTX 3090s (Ahmad Osman) |
 | Qwen3 8B | quen 38B | Alibaba model in Baseten's DFlash benchmark (inferred) |
 | Qwen3-0.6B | quant 0.6, quen 6b, Qwen 3 6B | Alibaba small model in the LiteRT-Torch export example (slide) |
+| Qwen3-235B-A22B | 3235 | Qwen MoE model; FinQA baseline (Snorkel slide) |
+| Qwen3-8B | Quen 38B | Small Qwen model (GEPA, Snorkel talks) |
 | Qwen3.5 | Gwen 3.5, Gemma 2.5, quen 3.5, quant 3.5 | Alibaba model generation; Qwen3.5-0.8B (Liquid AI slides) |
+| Qwen3.6-35B | Qwen 3.6 35B of the MoE, Clean 3.6 | Qwen MoE model trained with RL by Modal |
 | Qwen3.8-Flash-Next | Quince 3.8 Flash Next | Alibaba MoE, 125B total / 6B active (Osman slides, Nov 2026) |
 | r's in strawberry | hours in strawberry | Phrase: letter-counting test for LLMs (context) |
 | r/LocalLLaMA | local lamb subreddit, local lama | Subreddit for running models locally |
@@ -972,6 +1004,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | radix tree | radics tree, red x tree | Compressed prefix tree; SGLang RadixAttention prefix caching (slide) |
 | RAG | Rock, rag vector database, rug | Retrieval-augmented generation; "RAG applications" (Philipp Schmid talk) |
 | RAG pipeline | web pipeline | Phrase (Lyft flywheel slide) |
+| Raghav Saboo | Ragav | DoorDash staff ML engineer, search and personalization (title) |
 | Ralph loop | RALF loop, rough loop, route loop | Geoffrey Huntley's loop technique |
 | Ramp Inspect | inspect | Ramp's background coding agent |
 | Rashin | Rashene, machine | Name in Werry's identity-resolution example (login rasharab) |
@@ -986,7 +1019,8 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Readwise |  | Highlight and reading-list service; a source connector in the AI research OS |
 | REAP | reap quant | Expert-pruning compression of MoE models (inferred, Compression at the Edge panel) |
 | rebundling | re-bumbling | Phrase: "roles are rebundling around ownership" (Addy Osmani slide) |
-| Reducto | Redducto, Reduct, reductto | Document-processing company; Adit Abraham |
+| RecSys | Rexus | Recommender systems (World's Fair track name) |
+| Reducto | Redducto, Reduct, reductto, Redto | Document-processing company; Adit Abraham |
 | regex | rejects, reax | Phrase: "NER + regex" PII filters (Sandipan Bhaumik slide) |
 | Reiner Pope |  | Lecturer on LLM inference math |
 | Remotion | reotion, their motion (inferred) | React video framework; a skill in OpenAI's curated list (inferred) |
@@ -1002,6 +1036,8 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | RL training | error training (inferred) | Phrase: "use the traces to even do [RL] training" (Snorkel slide "RL / post-training") |
 | RL-pilled | RLP build | Slang: convinced of RL's approach (inferred) |
 | RLHF | RLF, ROF | Reinforcement learning from human feedback |
+| rLLM | RLLM, R LLM, R and | Berkeley Sky Computing Lab framework for post-training language agents (slide) |
+| RLOO | OOO | REINFORCE leave-one-out RL algorithm (rLLM slide) |
 | rm -rf | RM RF, rim raf | Recursive force delete; "Sans Harness" slide |
 | Robert Tibshirani | Robert Tipsarani | Statistician, co-author of the Elastic Net and glmnet |
 | Robinhood | Robin Hood | Brokerage; data-platform PR reviewer agent (Chetas Joshi) |
@@ -1023,6 +1059,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Ryan Lopopolo | Ryan the Populous, Ryan Leuppolo, Lopa Polo | OpenAI; harness engineering post (2026-02-11) |
 | SaaS | SAS | Software as a service; "SaaS MCPs" (Uber slide) |
 | SallyAnn DeLucia | Sally Ann | Head of product, Arize AI |
+| sambal oelek | sambell Ole | Chili paste; query reformulation example (DoorDash slide) |
 | SambaNova | sanova | AI chip company (context) |
 | Samyok | Samuel | Cognition engineer behind the Devin-maintained Android app |
 | Sandipan Bhaumik | Sandy | Databricks technical lead for data and AI; Production AI Playbook talk |
@@ -1032,14 +1069,17 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | scaled-down versions | scaled on versions | Phrase: "small models are not just scaled-down versions" (slide) |
 | scheduler | auler, theuler | Inference-engine process that batches work onto the GPU (Frye slide) |
 | schemaless | schemalist | Database without a fixed schema (document store) |
+| score centering |  | Drift correction in async RL (Modal slide, arXiv 2609.20807) |
 | Scribe v2 | scribe V2 | ElevenLabs speech-to-text model |
 | script validators | script evals or data | `script_validators` in Google DeepMind skill-eval YAML (Philipp Schmid slide) |
 | Sean Grove | Shawn Grove | OpenAI; "whoever writes the spec is now the programmer" |
 | seccomp | set comp | Linux syscall filter (Abhishek Bhardwaj slide) |
 | sed | said | Unix stream editor (slide `cat / sed`) |
+| Seed-Coder | seed coder | ByteDance open code model family; base of Zeta2 (inferred) |
 | Segment Anything 3 | segmented anything 3 | Meta's SAM 3 open-vocabulary segmentation model |
 | Seinfeld | SciFeL, sign for | AI21's in-house trivia dataset over Seinfeld transcripts (Yuval Belfer slide) |
 | self-preference bias | self-reference | LLM judge favoring text from its own model family (Tejas Kumar; description says "self preference") |
+| semantic ID |  | Learned hierarchical item code used as a feature (DoorDash slide) |
 | SemiAnalysis | semi-analysis, Semi Analysis | Semiconductor and AI-infrastructure research firm |
 | semtools | sam tools | LlamaIndex semantic search CLI (inferred; Monigatti) |
 | Sentry | century, Century | Error-monitoring service; Sentry triage agent demo (Suraj Gupta) |
@@ -1070,6 +1110,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | skillbox | skill box | Pattern: skills stored and retrieved from a vector index (Ignacio Martinez slide) |
 | skills.sh | skill set.sh | Vercel's skills directory (inferred) |
 | SkillsBench | Skill Bench, skills bench | Agent-skills benchmark, version 1.1 (Philipp Schmid slide) |
+| SkyRL | Sky RL | RL training framework integrated with verifiers |
 | sleep-time compute | sleep time compute | Offline passes over traces or memory between sessions, with "dreaming" (Vivek Trivedy slide) |
 | slop | sloth, slot, law (Claude's law) | Phrase: "a little bit of slop" (inferred; Dru Knox); "React slop", "Claude's slop" (Kyle Mistele) |
 | slop grenade | slot grenade | AI-generated change, deck or document handed over unreviewed (Featherless slide) |
@@ -1079,6 +1120,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Snorkel AI |  | Data and benchmark company; agent simulation environments (Rustem Feyzkhanov) |
 | Sofia Jakovcevic | Sophia Yakoubovitch | Arize AI forward deployed engineer; agent regression loop talk (AI Engineer New York, October 2026) |
 | SOFR | sofa | Secured Overnight Financing Rate; curve in the OpenProse bank demo |
+| software artifacts | software active X, as of Flo R active base | Fiorucci's framing of environments |
 | solopreneur | soloreneur | Solo founder |
 | Sonar | Solar | Code quality company (SonarQube); acquired Gitar |
 | SonarQube | Sonar cube | Sonar's static analysis product; Agentic Analysis, Remediation Agent |
@@ -1087,7 +1129,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Sonnet 3.5 new | 3 sign of 3.5 new | Claude model (October 2024 upgrade; inferred) |
 | Sonnet 3.7 | Sonic 3.7, Opus 3.7, Sonic 37, Claude 37 | Claude model (February 2025) |
 | Sonnet 4 | Sonic 4 | Claude model (claude-sonnet-4-20250514; Kaggle Benchmarks slide) |
-| Sonnet 4.5 | Sonic 4.5 | Claude model; AgentCore CLI default (Mike Chambers frame) |
+| Sonnet 4.5 | Sonic 4.5, sign at 4.5 | Claude model; AgentCore CLI default (Mike Chambers frame) |
 | Sonnet 4.6 | Sauna, Sonic 46, Sonnet 46 | Claude model (February 2026) |
 | Sonnet 5 | Sonic 5 | Claude model (CL-Bench slide, Lance Martin) |
 | SOUL.md | solved at MD | OpenClaw and Hermes persona file injected every session (Chin slide) |
@@ -1111,6 +1153,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | StampHog | stomp hog | PostHog agent that approves simple PRs (spelling inferred) |
 | Statsig | stat sig | Feature-gate service; "Statsig gates" (inferred) |
 | steer the agent | steal the agent | Phrase (Peter Steinberger) |
+| Stefano Fiorucci |  | deepset AI engineer, Haystack maintainer; RL environments talk (description) |
 | StepFun 5 | step one five | Open model Featherless recommends for finance and agentic work (slide) |
 | Stephen Chin |  | Neo4j VP of Developer Relations; @steveonjava; CrabRAG talk |
 | STILL | still | Baseten research's learned KV-cache compaction, amortized via training (slide) |
@@ -1129,7 +1172,8 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Suraj Gupta | Siraj Gupta | Warp, leads harness development; self-improving factories talk (World's Fair 2026) |
 | Surge AI | Serge | Data lab for frontier labs; GDP.pdf benchmark (Reducto blog text "exactly as Surge did") |
 | SWE-Atlas QnA |  | Coding benchmark in Z.ai's GLM-5.2 agentic average (slide) |
-| SWE-bench | Swebench, SWEBench, SweetBench, Sweebench, su bench, Swedebench, Sweet Bench Pro, STB bench, SweepBench | Coding benchmark; also SWE-bench Pro, SWE-bench Verified |
+| SWE-bench | Swebench, SWEBench, SweetBench, Sweebench, su bench, Swedebench, Sweet Bench Pro, STB bench, SweepBench, we bench | Coding benchmark; also SWE-bench Pro, SWE-bench Verified |
+| SWE-bench Pro | Stable Bench Pro | SWE-bench variant; HARD-51 subset (Modal talk) |
 | SWE-Bench-Lite | SweetBench light | Subset of SWE-bench |
 | swyx | Swix, Swicks, Swyx, Swiss, Sean Wang (real name Shawn Wang), Swee | "The Rise of the AI Engineer" (2023); AI Engineer conference |
 | sycophancy | six-fency, sick of fancy, sick fancy, sophantic (sycophantic) | Model tendency to tell users what they want to hear |
@@ -1158,6 +1202,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Tessl Agent | Tesla Agent | Tessl's harness-engineering agent |
 | Tessl Launch | Tesla Launch | `tessl launch skill`: run a skill as an automated workflow |
 | test262 | test 262 | ECMAScript conformance test suite (Jarred Sumner slide) |
+| TextArena |  | Text-based game environments for LLM RL (slide) |
 | Thariq Shihipar | Tariq, Tarik, Tarik Shaupar, Tariq's, Tariq formerly Cloud Code | Anthropic, Claude Code and Claude Agent SDK; trq212 |
 | the win is | the wind is, the wind isn't moving | Phrase: "the win is not removing people from the loop" (Addy Osmani slide) |
 | Thomas Wolf |  | Hugging Face co-founder and Chief Science Officer |
@@ -1181,6 +1226,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Tool Runner |  | Anthropic SDK harness helper, grouped with the Agent SDK (Lance Martin slide) |
 | ToolLoopAgent | Toolloop agent, tool loop agent | AI SDK v6 agent class |
 | top-k | stop K | Phrase: top-k logit distillation (inferred; Maxime Labonne Q&A) |
+| top-p mask replay | top P sampling with mask replay | Trainer reuses the sampler's top-p mask (Modal slide) |
 | torch.compile | torch compile | PyTorch compiler that generates fused Triton kernels (slide) |
 | TorchTitan | Torch Titan | PyTorch training framework prime-rl is built on |
 | tqdm | take a DM | Python progress-bar library used in training loops |
@@ -1277,6 +1323,7 @@ Add a term once it was misheard or is likely to be: product and company names, p
 | Zed | zed | Code editor; Dioxus ships a Zed extension |
 | Zep | Zap | Agent-memory company built on Graphiti (Daniel Chalef) |
 | Zerobus |  | Databricks ingestion path for OTEL traces into Unity Catalog (slide only) |
+| Zeta2 | Zed 2 | Zed's edit-prediction model (title) |
 | Zhipu |  | Company name behind Z.ai and GLM |
 | Zig | Zigg | Programming language; Bun's Zig-to-Rust port |
 | Zixuan Li | Zishan, Zishan Lee, Zhicheng | Head of Z.ai (GLM-5.2 keynote, World's Fair 2026) |

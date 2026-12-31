@@ -4,11 +4,11 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/evals/ai-engineer/2026-10-26-how-to-test-your-agents-on-real-tasks-with-harbor-xander-son]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/evals/ai-engineer/2026-07-25-from-agent-traces-to-agent-simulations-rustem-feyzkhanov-sno]]"]
-related: ["[[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[Agent Sandboxing]]", "[[Arize Phoenix]]", "[[verifiers]]", "[[Post-Training]]", "[[Reward Hacking]]", "[[Agent Observability]]", "[[Eval Datasets]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]", "[[2026-10-26 Agents That Self-Improve While You Sleep]]", "[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[Snorkel AI]]", "[[Arize AI]]", "[[Modal]]"]
+sources: ["[[raw/evals/ai-engineer/2026-10-26-how-to-test-your-agents-on-real-tasks-with-harbor-xander-son]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/evals/ai-engineer/2026-07-25-from-agent-traces-to-agent-simulations-rustem-feyzkhanov-sno]]", "[[raw/self-hosting/ai-engineer/2026-06-02-task-fidelity-scaling-laws-kobie-crawdord-snorkel]]"]
+related: ["[[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[Agent Sandboxing]]", "[[Arize Phoenix]]", "[[verifiers]]", "[[Post-Training]]", "[[Reward Hacking]]", "[[Agent Observability]]", "[[Eval Datasets]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]", "[[2026-10-26 Agents That Self-Improve While You Sleep]]", "[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[Snorkel AI]]", "[[Arize AI]]", "[[Modal]]", "[[2026-06-02 Task Fidelity Scaling Laws]]"]
 supersedes: []
 superseded_by: []
-tags: [evals, evaluation, benchmarks, sandboxes, tools]
+tags: [evals, evaluation, benchmarks, sandboxes, tools, self-hosting]
 aliases: [Harbor framework, ATIF, Agent Trajectory Interchange Format, harbor.trial]
 ---
 
@@ -45,6 +45,7 @@ Harbor is an open-source framework for evaluating agents on realistic tasks: eac
 
 - [[Snorkel AI]] (July 2026) recommends the Harbor format as one of the most popular and says it "was done by the same team who maintains Terminal Bench"; its "Harbor-style task abstraction" slide packages a task as spec + environment + oracle + verifiers + metadata, "portable · runnable · repeatable · comparable" ([[2026-07-25 From Agent Traces to Agent Simulations]]).
 - See also: [[Arize AI]].
+- [[Snorkel AI]] names Harbor and OpenEnv as the containerized task formats its four task-quality criteria apply to ([[2026-06-02 Task Fidelity Scaling Laws]]).
 
 ## Open Questions
 
