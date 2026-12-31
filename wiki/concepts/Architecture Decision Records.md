@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
-sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/ai-engineer/2026-06-29-building-great-agent-skills-the-missing-manual]]", "[[raw/software-factories/ai-engineer/2026-01-09-spec-driven-development-agentic-coding-at-faang-scale-and-qu]]"]
-related: ["[[Decision Log]]", "[[Ubiquitous Language]]", "[[Grilling]]", "[[One-Way and Two-Way Doors]]", "[[Deep Modules]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[OpenSpec]]", "[[Delta Specs]]", "[[Context Graphs]]", "[[Software Factory]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Ontology Engineering Research]]", "[[pstack]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-06-29 Building Great Agent Skills The Missing Manual]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Kiro]]"]
+sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/fission-ai-openspec]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/ai-engineer/2026-06-29-building-great-agent-skills-the-missing-manual]]", "[[raw/software-factories/ai-engineer/2026-01-09-spec-driven-development-agentic-coding-at-faang-scale-and-qu]]", "[[raw/software-factories/ai-engineer/2026-12-02-closing-the-agentic-loop-kent-c-dodds]]"]
+related: ["[[Decision Log]]", "[[Ubiquitous Language]]", "[[Grilling]]", "[[One-Way and Two-Way Doors]]", "[[Deep Modules]]", "[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[OpenSpec]]", "[[Delta Specs]]", "[[Context Graphs]]", "[[Software Factory]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Pocock vs pstack vs Osmani Skill Packs]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-29 OpenSpec Repo]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 Ontology Engineering Research]]", "[[pstack]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-06-29 Building Great Agent Skills The Missing Manual]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Kiro]]", "[[2026-12-02 Closing the Agentic Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, documentation, architecture]
@@ -41,6 +41,7 @@ Short, durable records of hard-to-reverse decisions and the reasons for them, ke
 - Pocock's `teach` skill keeps learning records that are "the teaching equivalent of ADRs" ([[2026-11-27 Matt Pocock Skills Repository]]).
 - [[OpenSpec]]'s community schema `intent-driven` adds ADRs to its spec workflow ([[2026-11-29 OpenSpec Repo]]).
 - Matt Wynne suggests ADR-conformance loops as one of the small, boring first jobs for a [[Software Factory]] ([[2026-10-13 Modern AI Engineering Workbook]]).
+- [[Kent C. Dodds]]'s Kody (Nov 2026): about 100 ADRs (context, decision, consequences, status accepted or superseded, date), linked from the primitives map. He no longer writes or reads them; they come out of his planning conversation with an agent, and a gardening job is planned to summarize superseded ones ([[2026-12-02 Closing the Agentic Loop]]).
 
 ## Related Ideas
 
@@ -50,3 +51,7 @@ Short, durable records of hard-to-reverse decisions and the reasons for them, ke
 - [[Context Graphs]]: decision traces recorded at decision time are an organizational version of the same idea ([[2026-11-30 Ontology Engineering Research]]).
 - [[Delta Specs]] record behavior changes; ADRs record design choices ([[2026-11-29 OpenSpec Repo]], [[2026-11-27 Matt Pocock Skills Repository]]).
 - Living specs: Al Harris ([[Kiro]]) says a living spec is "not like an ADR because it's not point in time"; it is living documentation of the system ([[2026-01-09 Spec-Driven Development at FAANG Scale]]). See [[Spec-Driven Development]].
+
+## Open Questions
+
+- Whether unread, agent-generated ADRs still stop later agents reopening decisions ([[2026-12-02 Closing the Agentic Loop]]). [[Kent C. Dodds]] no longer reads his.

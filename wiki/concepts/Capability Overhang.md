@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]"]
-related: ["[[2026-07-06 Field Guide to Fable]]", "[[Thariq Shihipar]]", "[[Fable]]", "[[Harness Engineering]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Prompt Engineering]]", "[[Bitter Lesson]]", "[[Data Flywheel]]", "[[Finding Your Unknowns]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Peter Steinberger]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Claude Tag]]", "[[Claude Code]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/software-factories/ai-engineer/2026-11-24-how-to-ship-millions-of-lines-of-agent-written-code-jarred-s]]", "[[raw/software-factories/ai-engineer/2026-11-09-how-one-founder-manages-20-ai-coding-agents-at-once-ryan-car]]", "[[raw/software-factories/ai-engineer/2026-11-25-1000-claude-agents-formalized-fermats-last-theorem-lance-mar]]"]
+related: ["[[2026-07-06 Field Guide to Fable]]", "[[Thariq Shihipar]]", "[[Fable]]", "[[Harness Engineering]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Prompt Engineering]]", "[[Bitter Lesson]]", "[[Data Flywheel]]", "[[Finding Your Unknowns]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Peter Steinberger]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Claude Tag]]", "[[Claude Code]]", "[[2026-11-24 How to Ship Millions of Lines of Agent-Written Code]]", "[[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]", "[[2026-11-25 1000 Claude Agents Formalized Fermat's Last Theorem]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, model-capabilities, harness-engineering]
@@ -33,6 +33,9 @@ All from [[2026-07-06 Field Guide to Fable]]:
 
 - [[Lance Martin]] ([[Anthropic]], June 2026): Claude is a light source and products are windows; as the model's task horizon grows, "the window that you need to actually kind of see the light of the model kind of shifts", from autocomplete and chat to synchronous coding agents to async agents and org-level harnesses such as [[Claude Tag]] ([[2026-07-22 Claude for Long-Horizon Tasks]]).
 - [[Peter Steinberger]] ([[OpenAI]], July 2026): "Models are advancing faster than the harnesses and organizations around them"; the next problem is designing those, including an agent that designs its own loop ([[2026-07-09 The Golden Age of AI Engineering]]). Inference: the same overhang, seen from the organization rather than one harness.
+- Jarred Sumner ([[Bun]], Nov 2026): the opening prompt ended "Be ambitious!", and later prompts said "I don't think you're being nearly ambitious enough … you're not believing in yourself enough, Claude"; without that push "the models will start having 0.1% improvements instead of 10% improvements". Of the ideas Claude sized up, 3,277 were rejected before being built, and he suspects many should be retried ([[2026-11-24 How to Ship Millions of Lines of Agent-Written Code]]).
+- Ryan Carson (Oct 2026), citing an OpenAI speaker: "set up the roles and then unhobble the model"; telling his merge manager "make all this better" works ([[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]).
+- [[Lance Martin]] (Nov 2026): "agents are now sufficiently advanced that they can actually build primitives that they need to solve hard problems": a Fable 5.2 lead invented its own coordination tables for 999 helpers ([[2026-11-25 1000 Claude Agents Formalized Fermat's Last Theorem]]).
 
 ## Related Ideas
 

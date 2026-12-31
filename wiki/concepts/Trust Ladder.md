@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-29
+updated: 2026-12-31
 confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-39-24.jpg]]"]
-related: ["[[Progressive Autonomy]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Formal Verification]]", "[[Retrospective Loop]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Code Review Agents]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[poteto]]", "[[pstack]]", "[[Dune Framework]]", "[[Matt Pocock Skills]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Anti-Rationalization Tables]]", "[[Organic Architecture]]", "[[Human-in-the-Loop]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Don't Automate a Bad Loop]]", "[[Skill Evals]]", "[[LLM-as-Judge]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-39-24.jpg]]", "[[raw/software-factories/ai-engineer/2026-11-10-60-of-our-data-prs-now-merge-with-no-human-review-chetas-jos]]"]
+related: ["[[Progressive Autonomy]]", "[[Encode Lessons in Structure]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Formal Verification]]", "[[Retrospective Loop]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Code Review Agents]]", "[[Michelin Kitchen]]", "[[Software Factory]]", "[[poteto]]", "[[pstack]]", "[[Dune Framework]]", "[[Matt Pocock Skills]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Anti-Rationalization Tables]]", "[[Organic Architecture]]", "[[Human-in-the-Loop]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Don't Automate a Bad Loop]]", "[[Skill Evals]]", "[[LLM-as-Judge]]", "[[2026-11-10 60 Percent of Our Data PRs Merge With No Human Review]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, agent-guardrails]
@@ -48,6 +48,7 @@ aliases: [Agent Trust Pyramid, Inverse Pyramid, Trust Graph, Trust Pyramid, Corr
 - [[Dune Framework]] is the architecture layer in practice: one way to do things, a feature per directory, strict lint ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
 - Pocock's `retro` reaches the same rule: a repo with no guardrail is itself a finding, and `CODING_STANDARDS.md` is for judgement calls only ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Anthropic's steering guidance agrees: facts in CLAUDE.md (under 200 lines), procedures in skills, must-never-happen guardrails in hooks, permissions or managed settings ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Robinhood's hybrid PR reviewer (Nov 2026) orders the same way: scripts for facts first, an agent for judgment, people for protected calls ([[2026-11-10 60 Percent of Our Data PRs Merge With No Human Review]]).
 
 ## Related Ideas
 

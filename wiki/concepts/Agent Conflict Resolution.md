@@ -4,8 +4,8 @@ created: 2026-12-29
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-00.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-07-02.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-09-00.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-09-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-10-14.jpg]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/repos/pstack]]"]
-related: ["[[Concurrent Delivery]]", "[[Merge Queue]]", "[[Worktree Isolation]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Domain-Driven Design]]", "[[Patrick Debois]]", "[[Cognition]]", "[[pstack]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[Software Factory]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-00.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-07-02.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-09-00.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-09-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-10-14.jpg]]", "[[raw/software-factories/web/cognition-dont-build-multi-agents]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/ai-engineer/2026-11-09-how-one-founder-manages-20-ai-coding-agents-at-once-ryan-car]]"]
+related: ["[[Concurrent Delivery]]", "[[Merge Queue]]", "[[Worktree Isolation]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Domain-Driven Design]]", "[[Patrick Debois]]", "[[Cognition]]", "[[pstack]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-11-26 pstack Repository Snapshot]]", "[[Software Factory]]", "[[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, multi-agent, git, coding-agents]
@@ -64,6 +64,7 @@ Five strategies when agent B collides with agent A, from "B stalls or loses its 
 
 - Tools and papers named on the slides: Foremerge, Nool, Nerveplane, lanes, Co-Coder, Concord, agentmesh, Zit, Zed DeltaDB (splitting); CoAgent, ralph-tui, Agensh, Tornhill (adapting); CodeCRDT, Mergiraf, Weave, LayerFS, Keel, Mergify (rerunning); Keel's "declared premises" (read checks) ([[2026-12-14 Multiplayer Software Factories]]).
 - [[pstack]]'s principle "Separate Before Serializing Shared State": give each agent its own worktree, file or key, because "Instructions are not concurrency control" ([[2026-11-26 pstack Repository Snapshot]]).
+- Untangle's merge-queue manager agent (Oct 2026) assigns shared sequence values such as database migration numbers, which builders otherwise "constantly collide" on ([[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]).
 
 ## Related Ideas
 

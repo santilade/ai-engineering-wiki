@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]"]
-related: ["[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Anthropic]]", "[[LangChain]]", "[[Claude Managed Agents]]", "[[Claude Tag]]", "[[Brain and Hands Separation]]", "[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[Bitter Lesson]]", "[[Graph Engineering]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[Generator-Evaluator Loop]]", "[[Harness Engineering]]", "[[Long-Running Agents]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineer/2026-11-25-1000-claude-agents-formalized-fermats-last-theorem-lance-mar]]"]
+related: ["[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Anthropic]]", "[[LangChain]]", "[[Claude Managed Agents]]", "[[Claude Tag]]", "[[Brain and Hands Separation]]", "[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[Bitter Lesson]]", "[[Graph Engineering]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[Generator-Evaluator Loop]]", "[[Harness Engineering]]", "[[Long-Running Agents]]", "[[2026-11-25 1000 Claude Agents Formalized Fermat's Last Theorem]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, anthropic]
@@ -21,6 +21,7 @@ Lance Martin is a Member of Technical Staff at [[Anthropic]] on the Claude Platf
 - Author of Anthropic's post "The components of agent memory" (2026-11-06), which splits agent memory into transcripts, memory notes, memory representations and injected context ([[2026-11-30 Memory Engineering Research]]). See [[Memory Engineering]].
 - Bitter-lesson stance: his 2024 research workflow's fixed structure could not use tool calling or MCP and gave disjoint reports, hence "make structure easy to remove" (blog post, July 2025) ([[2026-11-30 Graph Engineering Research]]); in 2026 he applies the same view to memory: "Don't give it a prescribed memory schema" ([[2026-07-22 Claude for Long-Horizon Tasks]]). See [[Bitter Lesson]].
 - Links: X @RLanceMartin, website rlancemartin.github.io ([[2026-07-22 Claude for Long-Horizon Tasks]]).
+- November 2026 Code Summit keynote "Exploring Claude's frontier": 1,000 [[Fable]] 5.2 agents formalized Fermat's Last Theorem in Lean in about 30 hours with only Git and a database, and memory results (CL-Bench across models, Pokémon memory directories, dreaming that fixes poisoned notes and builds wikis) ([[2026-11-25 1000 Claude Agents Formalized Fermat's Last Theorem]]).
 
 ## Relationships
 

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-07-13-from-fork-to-fleet-designing-an-agent-sandbox-cloud-abhishek]]", "[[raw/assets/software-factories/ai-engineer/2026-07-13-from-fork-to-fleet-designing-an-agent-sandbox-cloud-abhishek/00-35-58.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-13-from-fork-to-fleet-designing-an-agent-sandbox-cloud-abhishek/00-43-14.jpg]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob]]", "[[raw/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a]]", "[[raw/software-factories/ai-engineer/2026-11-18-40x-more-merged-prs-with-27x-the-engineers-walden-yan-cpo-co]]"]
-related: ["[[Agent Sandboxing]]", "[[Durable Execution]]", "[[Long-Running Agents]]", "[[Worktree Isolation]]", "[[Abhishek Bhardwaj]]", "[[OpenAI]]", "[[Codex]]", "[[Patrick Debois]]", "[[2026-07-13 From Fork to Fleet]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-12 Sandboxes Aren't Optional]]", "[[OpenHands]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[GitHub Ace]]", "[[2026-11-18 40x More Merged PRs at Cognition]]", "[[Cognition]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-07-13-from-fork-to-fleet-designing-an-agent-sandbox-cloud-abhishek]]", "[[raw/assets/software-factories/ai-engineer/2026-07-13-from-fork-to-fleet-designing-an-agent-sandbox-cloud-abhishek/00-35-58.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-13-from-fork-to-fleet-designing-an-agent-sandbox-cloud-abhishek/00-43-14.jpg]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob]]", "[[raw/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a]]", "[[raw/software-factories/ai-engineer/2026-11-18-40x-more-merged-prs-with-27x-the-engineers-walden-yan-cpo-co]]", "[[raw/software-factories/ai-engineer/2026-11-10-the-agents-were-fine-everything-around-them-broke-joey-wang]]"]
+related: ["[[Agent Sandboxing]]", "[[Durable Execution]]", "[[Long-Running Agents]]", "[[Worktree Isolation]]", "[[Abhishek Bhardwaj]]", "[[OpenAI]]", "[[Codex]]", "[[Patrick Debois]]", "[[2026-07-13 From Fork to Fleet]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-12 Sandboxes Aren't Optional]]", "[[OpenHands]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[GitHub Ace]]", "[[2026-11-18 40x More Merged PRs at Cognition]]", "[[Cognition]]", "[[2026-11-10 The Agents Were Fine Everything Around Them Broke]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-sandboxing, agent-infrastructure, long-running-agents]
@@ -46,6 +46,7 @@ Sandbox persistence saves an agent sandbox's disk (and sometimes memory) state s
 - [[GitHub Ace]] ([[Maggie Appleton]], April 2026): close the laptop and the session's microVM keeps running while teammates keep prompting; "I don't need to go buy a Mac Mini to keep things available. I just talk to my always-on agent in the cloud" ([[2026-04-26 Collaborative AI Engineering]]).
 
 - [[Cognition]] (Nov 2026) goes the other way: the test VMs are rebuilt every hour from the latest code, Devin is first responder when a rebuild breaks and fixes the VM snapshot, and every agent started from Slack gets a fresh machine on the latest code ([[2026-11-18 40x More Merged PRs at Cognition]]).
+- Spectre ([[Harvey]], Nov 2026): git checkout with submodules averaged 13 s per task (worst 700+ s), the slowest step, slower than the model. Fix: a bare clone of each repo on every node, a background job publishing immutable generations, and tasks that clone by reference and fetch only their branch (about 5 s) ([[2026-11-10 The Agents Were Fine Everything Around Them Broke]]).
 
 ## Related Ideas
 

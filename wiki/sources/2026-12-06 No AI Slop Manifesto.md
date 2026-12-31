@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-06
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/no-ai-slop-manifesto]]"]
-related: ["[[Anti-Slop Manifesto]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Sampled Review]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[poteto]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[Factory Metrics]]", "[[Definition of Done]]", "[[Philip Kiely]]"]
+related: ["[[Anti-Slop Manifesto]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Sampled Review]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[poteto]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[Factory Metrics]]", "[[Definition of Done]]", "[[Philip Kiely]]", "[[Kent C. Dodds]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-slop, manifesto, human-oversight, code-review]

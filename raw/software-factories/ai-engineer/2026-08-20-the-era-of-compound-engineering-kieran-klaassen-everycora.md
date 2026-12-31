@@ -1,0 +1,219 @@
+---
+title: "The Era of Compound Engineering — Kieran Klaassen, Every/Cora"
+url: https://www.youtube.com/watch?v=_ehJyfHg1Vk
+channel: "AI Engineer"
+channel_url: https://www.youtube.com/channel/UCLKPca3kwwd-B59HNr-_lvA
+published: 2026-08-20
+captured: 2026-12-31
+duration: 20:38
+language: en
+transcript_source: auto-captions
+frames: 6
+frames_dir: raw/assets/software-factories/ai-engineer/2026-08-20-the-era-of-compound-engineering-kieran-klaassen-everycora
+marks: 0
+line: software-factories
+generator: video2raw
+---
+
+## Description
+
+> He has not written a line of code this year, and has not read most of it either, yet he ships a full email client that thousands of people trust with their inbox. Kieran Klaassen has been rebuilding Cora alone since January, and the useful part of his account is the sequence of bottlenecks he moved through. Two years ago the code itself was bad, so he layered on review and skills until it got good. Then the plans were the constraint, until those got good too. Then knowing what to build at all. What was left after that was him repeating himself, which is what a memory system exists to fix.
+>
+> That is where compound engineering came from, and the rule attached to it is the demanding one. Spend half your time building the feature and the other half teaching the system whatever it got wrong. His counterintuitive claim is that this ends up cheaper in tokens rather than more expensive, because a stored solution means no correction pass and no research detour the next time around. The loop puts the human at both ends, brain on to decide what the problem actually is, then brain on again at the finish to raise the bar rather than to run QA, with hours of autonomous work in between. The bar he holds it to is that the next feature should be easier to build because this one shipped, which inverts the way complexity normally accumulates.
+>
+> Speaker info:
+> - https://x.com/kieranklaassen
+> - https://www.linkedin.com/in/kieran-klaassen/
+> - https://cora.computer
+>
+> Timestamps:
+> 0:00 - Shipping without writing or reading the code
+> 2:52 - Building an email client alone, on purpose
+> 4:40 - The bottleneck moved from code to plans to judgment
+> 5:30 - Where compound engineering came from
+> 6:25 - The loop, and the human at both ends
+> 8:10 - Half your time teaching the system what it got wrong
+> 9:03 - Why stored solutions are cheaper in tokens
+> 9:55 - The plugin, and building it while building the product
+> 10:45 - Turning a backlog into an argued set of ideas
+> 12:26 - Sharp questions on a document, and only enough of them
+> 15:01 - The overnight loop, and polish as raising the bar
+> 17:33 - Doing this without the plugin
+> 19:14 - The next feature should be easier than this one
+>
+> ---
+>
+> Watch along with the corrected transcript, summary, timestamps and resources on this talk's official AIE page:
+> https://ai.engineer/talks/_ehJyfHg1Vk-the-era-of-compound-engineering
+>
+> Join our upcoming AI Engineer conferences (see https://ai.engineer landing page):
+>
+> - AIEi Shanghai, November 5–6 — the first for meeting top Chinese labs and engineers
+> - AIE CODE in SF, November 10–12 — the top AI Coding conference returns
+> - AIEi Sydney, December 7–8 — the first AIEi run alongside NeurIPS 2026 in Sydney
+>
+> ---
+
+## Chapters
+
+- 00:00 Shipping without writing or reading the code
+- 02:52 Building an email client alone, on purpose
+- 04:40 The bottleneck moved from code to plans to judgment
+- 05:30 Where compound engineering came from
+- 06:25 The loop, and the human at both ends
+- 08:10 Half your time teaching the system what it got wrong
+- 09:03 Why stored solutions are cheaper in tokens
+- 09:55 The plugin, and building it while building the product
+- 10:45 Turning a backlog into an argued set of ideas
+- 12:26 Sharp questions on a document, and only enough of them
+- 15:01 The overnight loop, and polish as raising the bar
+- 17:33 Doing this without the plugin
+- 19:14 The next feature should be easier than this one
+
+> [!info] Auto-generated captions: expect mis-heard words and names. Read for meaning, quote carefully.
+
+## Transcript
+
+### 00:00 Shipping without writing or reading the code
+
+**[00:01](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=1s)** [music] Hello. Hello everyone. Welcome. I want to start with saying
+
+**[00:24](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=24s)** I haven't written a single line of code this year. Um, maybe I haven't even looked at most of it yet. I do ship. Uh, I have a product I built that thousands of people use and trust with their email inbox, which is amazing. I'm actually proud of the code I ship and I'm proud of the product I ship.
+
+**[00:51](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=51s)** I've been doing this
+
+**[00:52](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=52s)** for two years and trying to extract my thinking and my taste into a system that compounds. And I'm going to share you how I do that. Lots of stuff you hear is like, "Oh, you should use this the factory dark factory do that blah blah blah all the new hip cool things." Uh, what I'm trying to do is not that today. I'm going to just show you how I work and hopefully share something that you can bring to your workflow that will outlift trends and really set yourself up for success for newer models, bigger models.
+
+**[01:29](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=89s)** Uh there are two halves in this talk. One is why it's so important to compound how I got here. So this is for people that maybe are not at the end of the the trajectory. It's interesting to see how to get there. And then stuff you can run yourself, you can use uh day-to-day to ship, to build, uh to research, to do knowledge work even.
+
+**[01:55](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=115s)** Hello, I'm Kiran. I work at every is an AI lab for the future of work. And we ask ourselves the question, what's next? And we write about it, we teach about it, we build. And we have a studio se uh studio um where we have mostly single engineering teams that take a problem they really care about and use AI to build a product out and really leverage that and compounded knowledge is a big way we do that lots of loops shipping faster and faster and core as mine is where I invented compound engineering and it's a complete AI email inbox it's agent native.
+
+**[02:40](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=160s)** So that means whatever you can do the agent can do. H it runs on your desktop phone CLI insight codeex like uh MCPS and I'm
+
+### 02:52 Building an email client alone, on purpose
+
+**[02:52](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=172s)** rebuilding it as version two. Uh so soon beta access if you want access just DM me talk
+
+**[02:58](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=178s)** to me. The cool part is it's one engineer and I have support. I have design support. I have some like database hardcore engineering problem support like you need some support. Um but I built a full email client alone and I've only started building this in January this new rebuild.
+
+**[03:23](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=203s)** I use reals on the back end. I love Ruby React on the front end and I own products fully. So I talk to people when something goes down I'm the one responsible and it's set up like this on purpose. I'm an ex VPB of engineer and founder and I know how to hire grow teams all that stuff. But I wanted to do the opposite with sonnet 3.5.
+
+**[03:48](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=228s)** I just felt there was something new that was unlocked and I wanted to see how far can AI go before I actually need to grow the team. And I'm still alone with some support which is cool. So I built Kora and
+
+**[04:02](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=242s)** this is what I learned. Two years ago I started and the bottleneck by then was code. So it kept moving and my job changed over the years but first there was bad code hallucination just stuff that didn't work. I added agents I added skills just reviewing it. So okay code got good. The plan was the bottleneck because I could do things but larger things.
+
+**[04:30](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=270s)** So whenever I have a good plan set out, it would do bigger things than just code changes. Okay, plans got good. Um
+
+### 04:40 The bottleneck moved from code to plans to judgment
+
+**[04:40](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=280s)** the next bottleneck was deciding what to build. Talking with users, really understanding problems you're solving. This is why it's so good that you use your own product. You love what you're building for. And that got really good as well. The scope got bigger. AI could help writing uh plans. And I kept repeating myself and that was annoying.
+
+**[05:06](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=306s)** So I figured out there needs to be some kind of memory system. So every time um I repeat myself, I can say, "Hey, can you make sure to store this knowledge in some way?" I started with storing this in cloth MD, but at some point that became too large. Um, so I built a system that remembers and that's really where compound engineering came from and
+
+### 05:30 Where compound engineering came from
+
+**[05:30](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=330s)** you see me go away from typing more towards judgment
+
+![[raw/assets/software-factories/ai-engineer/2026-08-20-the-era-of-compound-engineering-kieran-klaassen-everycora/00-05-34.jpg]]
+
+**[05:34](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=334s)** and taste and I think implementation is mostly solved even though you see many people that do orchestration dark factories who it kind of works which is cool but the thing that doesn't work is our judgment and our taste. And for me it's really where do I turn my brain on versus when do I leverage the model and it's where you make judgments and it's where you add taste.
+
+**[06:05](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=365s)** So where you think where you iterate where you jam where you brainstorm I extract that into a system and if it's extracted into the system you can move on to bigger problems because the next time the AI will come up with a brainstorm it will already include that thinking so you can
+
+### 06:25 The loop, and the human at both ends
+
+**[06:25](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=385s)** go on for the next one and I see that one engineer with a compounding system just beats teams like full teams that use AI that don't.
+
+**[06:38](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=398s)** This is my loop. It's it there's more to it than this, but this is the overview. Brainstorming, planning, working, reviewing, polishing, compounding, and repeating. And the real trick here is on both ends. It's kind of the human AI sandwich where the human is the bread and the AI is the middle part. And the brain is on on the ends. So the start brainstorming where you have to decide what to work on what the problem is and really understand what you're trying to do and at the end where your taste comes in where you decide this looks very good makes me very happy or we need to raise the bar we need to do better we need to make it more snappy we need to go optimistic or whatever that is like like delight and throughout here especially in the brain on parts it's important to extract the learnings to compound.
+
+**[07:34](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=454s)** So that's basically the loop.
+
+![[raw/assets/software-factories/ai-engineer/2026-08-20-the-era-of-compound-engineering-kieran-klaassen-everycora/00-07-36.jpg]]
+
+**[07:37](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=457s)** You cannot run the middle if it's not set up correctly. And it's very important to be able to let go and let the machine rip overnight for many hours in parallel. And the only way to be able to do that is making sure you spend time on uh on that system. So my rules 50% should go into creating uh the feature just making sure like did it build the feature?
+
+**[08:06](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=486s)** Did it deliver the value you set out to do? But 50% of
+
+### 08:10 Half your time teaching the system what it got wrong
+
+**[08:10](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=490s)** the time should go to um teaching the system for anything that it did wrong. Can we learn something? Can you teach the system something? And this is something that is kind of hard, but it's very important because it will make the next time better. One bonus is because of this extraction um I store all of this knowledge inside my repository as solution documents and people say oh but tokens and in my research it's actually more token efficient because if you have the right answers and the right solutions already within the token you don't need to do review you don't need to correct you don't need to do deep research across the internet because the token's already there so it's actually more token efficient in the long term, which is cool.
+
+**[08:59](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=539s)** Less research, finding things faster.
+
+### 09:03 Why stored solutions are cheaper in tokens
+
+**[09:03](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=543s)** The real reason why this works is my brain is fixed and AI isn't or less fixed. And my philosophy is keep extracting until the complete middle runs itself and is so freaking good that it will surprise you. Um
+
+**[09:24](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=564s)** let me show you how this works. Uh so I have a plugin called the compound engineering plugin that you can install in whatever tool you use codeexcloud code cursor plus 10 others and I just built this while building Kora shared it at some point and now hundreds of thousands of people use it daily. So thank you all for using it if you did. I'm honored. Um, I never decided this should be something like hype.
+
+**[09:52](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=592s)** It's just me using my plug-in shipping code.
+
+### 09:55 The plugin, and building it while building the product
+
+**[09:55](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=595s)** Uh, you can install it wherever. Uh, you can also create your own version of this, which could be just storing information in files. Uh,
+
+**[10:04](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=604s)** however you do it. But let me show you the plug-in. So, compound engineering became compound product as well. Uh I have a lovely uh co-contributor Trevan Chowo who has a very good product sense and product background. So he brought a lot of product thinking and I think compound engineering is really for engineers, PMs, designers, even people that do knowledge work within every love to use compound engineering.
+
+**[10:32](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=632s)** It's such a uh like universal uh concept of compounding knowledge. It doesn't have to be used for engineers but that's where it came from me. So the first demo is um
+
+### 10:45 Turning a backlog into an argued set of ideas
+
+**[10:45](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=645s)** it's it's here to activate your brain. So this is called CE ID8 and you can run it. And here I run it in it's maybe a little bit small but I say hey I have Kora version version one. I want to upgrade people to version two. Um come up with oh no actually this is look at all my open open tickets. Tell me what to do next. It's a great command. It will just go through all your issues and you can link linear open like open source issues on GitHub, Slack, intercom.
+
+**[11:16](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=676s)** What it will do is it will generate uh structure from all this mess and we'll make arguments about what is good to work on versus not good to work on. And the cool part is it will reason about this and the output here is a clean HTML page that you can share with the team that you can be inspired by. So this is generation of ids and the cool part is you can point it to your OKRs you can um get ideiation aligned to your strategy and that's kind of how it compounds.
+
+**[11:48](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=708s)** So if you have past experiments or past learnings in your repository or a strategy document which you can create with CE strategy, it will score these ids against this knowledge already which is really cool. And I've seen people dump this uh document inside cloth design and say create a PowerPoint and you get a beautifully designed PowerPoint with like XY matrix of where the sweet spot is for what to do for your OKRs which is very low effort for you and very impressive to bring to your team.
+
+![[raw/assets/software-factories/ai-engineer/2026-08-20-the-era-of-compound-engineering-kieran-klaassen-everycora/00-12-24.jpg]]
+
+**[12:23](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=743s)** Uh
+
+**[12:24](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=744s)** next one is a very simple one.
+
+### 12:26 Sharp questions on a document, and only enough of them
+
+**[12:26](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=746s)** It's called C do review but is very useful. Um, if someone hands you a PRD or some kind of document, run dock review on it and it comes back with very sharp questions. I always like the questions. I'm like, "Oh, that's a good question. I did not think about it." So, either you relay this to your colleague or you ask them to answer. You can then compound that knowledge after answering with C compound so that the next time um this answer is already baked in and it wouldn't ask you it would already know the answer because it's already embedded in the system.
+
+**[13:02](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=782s)** You can share this with people. You can say oh you can actually run this yourself as well. This runs anywhere. So you can do it in co-work as well. It doesn't need to be in cloth code. Um it's a very simple thing that we spend a lot of effort in to make very good and it's part of our flow.
+
+![[raw/assets/software-factories/ai-engineer/2026-08-20-the-era-of-compound-engineering-kieran-klaassen-everycora/00-13-20.jpg]]
+
+**[13:20](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=800s)** This my most used one u it's when the ID is too big to describe. So this was the example of Kora version one to version two. I say c brainstorm. This is a brain on command. Uh I know I need to get into into the zone. I block off time. I'm not going to multitask or anything like that. Um, and I run this. So, it pulls in compound knowledge. It looks at the difference between Kora one and two and, uh, looks at the personas I've set up.
+
+**[13:51](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=831s)** So, it will see, hey, like certain people need certain things. And it will ask me questions. And it doesn't ask me a lot of questions. It's dialed in to ask you just the right amount of questions it needs to do the work. It's very easy to get 30 questions and feel, "Wow, I did so much." But in the end, the goal is not to answer questions. In the end, it's to get the absolute best work out of it.
+
+**[14:17](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=857s)** And I think other libraries might over question. H I think there's a balance uh to be found there. So out comes a plan, a brainstorm document stored and compounded. And then my favorite, which is SL LFG, which is basically the loop, the the automation loop. And if you like vibe coding/ LFG something is great as well.
+
+**[14:42](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=882s)** It will run for hours. It will do planning work review testing. Opens a PR. It will dog food. It will try fix fix things. It will then do a before and after video screenshot in the pull request. Makes it super easy for you to then see what happens
+
+### 15:01 The overnight loop, and polish as raising the bar
+
+**[15:01](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=901s)** last if it comes back. So this is overnight. You can do parallel. There's polish. This is the brain on again C polish. You give it the pull request and what it will do is it will show you. So I like to run it in cursor and on the left side I like to run this and it will tell me hey this was introduced with this LFG flow and on the right it will show the product. This is important. Sometimes I don't even know what was built because I also have video recordings that I dump into LFG that it will then process and analyze and see what went wrong.
+
+**[15:37](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=937s)** So sometimes I don't even know what it was solving for. So it's a good primer to know, okay, this is what we are here where we are. This is what it's solving. This is how I solved it. And you tell me what do you think? And this is not QA. This is raising the bar like it should work. If it doesn't work here, your LFG flow failed. Um, but you can see here like this works only in this example there is a mark of a logo mark twice which is not technically wrong but I don't want two marks on one page.
+
+**[16:08](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=968s)** So in this case I can say hey there are marks two marks here. Can we just make sure we only ever have one and run C compound. So it will extract that knowledge, make sure next time when I do design work, it's tagged correctly, it will find that file and uh know not to do that. So that's closing the loop. You merge it and you learn something.
+
+![[raw/assets/software-factories/ai-engineer/2026-08-20-the-era-of-compound-engineering-kieran-klaassen-everycora/00-16-34.jpg]]
+
+**[16:34](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=994s)** So why does compound engineering resonate with people? I think it's not a very new concept. It's just something how we do software engineering. is just now instead of working with teams we use with AI we use AI and we leverage that and AI is very good at specific things especially with large amounts of knowledge and doing the right thing especially with latest models so uh if you want to do this yourself if you don't want to use my plug-in uh make sure to extract never repeat if you see yourself repeating yourself make sure to extract it somehow make sure it doesn't happen again make sure that there is a middle that can run without you that does the planning, working, reviewing, and it should be boring.
+
+**[17:16](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=1036s)** It should just work. Uh you should not be needed if you're still needed in the loop. Spend time on the middle. Do it manually. Feel where it's off and like iterate until you can actually let it go. And if if you are at a point where you just run something and runs for three
+
+### 17:33 Doing this without the plugin
+
+**[17:33](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=1053s)** hours and it's always good, you know you're there. [sighs] It's important to document the thinking, not the code. This is also very anti- um developery. It's like yeah but documentation shouldn't mean the code and like the code is the artifact itself but I am of the opinion to generalize you need reasoning behind why you did something and all these traces even though they're bad could lead to things like hey something happened right at postmortem what decision was made by whom or what agent that led to this can we then turn that into a learning so we change that behavior for the next time and I've seen it work very well uh especially with postmortems and again every interaction spend 50% of your time to make it better the next time.
+
+**[18:24](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=1104s)** So, make sure to build the system that will remember uh instead of was this good, make the system better and make the system know. And I know it's hard like it's just hard to do for myself and we all know we need to do it, but it's kind of awkward and it's like h it's it works. It's great. Let's just move on. But it's very important and you can see the system really go if you do that a
+
+**[18:48](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=1128s)** lot. So the bet is implementation is only getting cheaper and judgment is not and the future models and systems need to be set up so they have access to this judgment that we have our taste uh to have more leverage. So that is the bottleneck and remember brain at the ends really activate your brain
+
+### 19:14 The next feature should be easier than this one
+
+**[19:14](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=1154s)** make sure you really understand what you're doing in the start. Don't offload the thinking to the AI. Make sure you truly feel understand what you're doing, the problem. H let the AI go and at the end raise the bar. Make sure you don't fix things. It should be very good at the end, but make sure to raise the bar because we're not shipping shitty code. And your standard should be the next feature should be easier because you ship this one.
+
+**[19:41](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=1181s)** If the next feature is harder because you added complexity, which is normally how engineering works, we're flipping that. The next feature should be easier to build because you ship this one.
+
+![[raw/assets/software-factories/ai-engineer/2026-08-20-the-era-of-compound-engineering-kieran-klaassen-everycora/00-19-52.jpg]]
+
+**[19:53](https://www.youtube.com/watch?v=_ehJyfHg1Vk&t=1193s)** I'm Kiran. Uh, check out the plugin. It's open source. Please um, contribute. PR is welcome. I love PRs from everyone. Go build your orchestration system. Go build your personal uh, knowledge base that compounds. And thank you. I will be hanging around if you have questions and enjoy the rest of your day. [applause]

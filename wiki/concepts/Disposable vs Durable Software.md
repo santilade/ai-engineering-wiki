@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-21-does-code-quality-still-matter-it-depends-on-this-max-kanat]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]", "[[raw/software-factories/ai-engineer/2026-09-11-building-ambitious-software-jonathan-kelley-dioxus-labs-cogn]]"]
-related: ["[[2026-10-21 Does Code Quality Still Matter]]", "[[Max Kanat-Alexander]]", "[[AI Slop]]", "[[Prototyping]]", "[[Deep Modules]]", "[[Deterministic Agent Guardrails]]", "[[Feedback Loops]]", "[[Ratchet]]", "[[Constraint-Driven Development]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Software Atelier]]", "[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Code Explainers]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Steve Yegge]]", "[[2026-09-11 Building Ambitious Software]]", "[[Dioxus]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-21-does-code-quality-still-matter-it-depends-on-this-max-kanat]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]", "[[raw/software-factories/ai-engineer/2026-09-11-building-ambitious-software-jonathan-kelley-dioxus-labs-cogn]]", "[[raw/software-factories/ai-engineer/2026-11-24-how-to-ship-millions-of-lines-of-agent-written-code-jarred-s]]"]
+related: ["[[2026-10-21 Does Code Quality Still Matter]]", "[[Max Kanat-Alexander]]", "[[AI Slop]]", "[[Prototyping]]", "[[Deep Modules]]", "[[Deterministic Agent Guardrails]]", "[[Feedback Loops]]", "[[Ratchet]]", "[[Constraint-Driven Development]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Software Atelier]]", "[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Code Explainers]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Steve Yegge]]", "[[2026-09-11 Building Ambitious Software]]", "[[Dioxus]]", "[[2026-11-24 How to Ship Millions of Lines of Agent-Written Code]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-quality, software-design]
@@ -59,6 +59,7 @@ Kanat-Alexander calls this a new discipline of software engineering ([[2026-10-2
 - [[Armin Ronacher]]'s year of agent work (November 2026): 141 git repositories started, only 10 to 15 that he keeps working on; friends report the same. A friend's open source project, fully automated with an agent, was turned off when he stopped caring about it ([[2026-11-22 Build the Workshop Before the Software Factory]]). Inference: most of what agents make easy to start ends up disposable in practice, whatever was intended.
 - [[Steve Yegge]]'s factory (November 2026): torn down and rebuilt three times, "about every two months"; each new model generation decides the previous one's build has to be burned. He says it still "is really smooth now" ([[2026-11-24 Escape from Trash Mountain]]).
 - Durable: [[Dioxus]], a framework where "the code is the product": Jonathan Kelley contrasts research code and prototypes, where quality matters less, with foundational software where any laziness becomes a worse developer experience for the people who build businesses on it ([[2026-09-11 Building Ambitious Software]]).
+- Jarred Sumner ([[Bun]]): "It's easier for large projects like this that haven't shipped yet to rewrite than it is to refactor"; the AOT compiler was rewritten five times in 46 days ([[2026-11-24 How to Ship Millions of Lines of Agent-Written Code]]).
 
 ## Related Ideas
 

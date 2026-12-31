@@ -4,8 +4,8 @@ created: 2026-12-29
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-38.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-11-40.jpg]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]"]
-related: ["[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Software Factory]]", "[[Steve Yegge]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Uber]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Multi-Agent Systems]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-38.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-11-40.jpg]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]", "[[raw/software-factories/ai-engineer/2026-11-10-the-agents-were-fine-everything-around-them-broke-joey-wang]]", "[[raw/software-factories/ai-engineer/2026-11-09-how-one-founder-manages-20-ai-coding-agents-at-once-ryan-car]]"]
+related: ["[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Software Factory]]", "[[Steve Yegge]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Uber]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Multi-Agent Systems]]", "[[2026-11-10 The Agents Were Fine Everything Around Them Broke]]", "[[Harvey]]", "[[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, git, ci, multi-agent]
@@ -33,6 +33,10 @@ A merge queue lines up approved PRs and tests each one against the main it will 
 
 ![[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-38.jpg]]
 - [[Steve Yegge]] (November 2026) puts the merge queue in the "super mechanical" bottom layer of a factory, with CI/CD, reviews and loops: "Claude can build it for you in an afternoon. I don't think you should buy it" ([[2026-11-24 Escape from Trash Mountain]]).
+- [[Harvey]] (Oct 2026): company-wide PRs jumped about 60% in a month, a merge took over an hour instead of 15–30 minutes, and the merge queue had to be switched off with 80+ PRs waiting. The fallback is rebase on main, rerun CI, merge if green, so "if main breaks, your CI breaks with it"; "we haven't cracked this one yet" ([[2026-11-10 The Agents Were Fine Everything Around Them Broke]]).
+- Untangle (Oct 2026) adds a merge-queue manager agent on top of GitHub merge queues to coordinate what agents collide on, such as database migration numbers; review and QA loops are capped so they don't hold up the queue ([[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-11-09-how-one-founder-manages-20-ai-coding-agents-at-once-ryan-car/00-10-08.jpg]]
 
 ## Related Ideas
 
@@ -45,3 +49,4 @@ A merge queue lines up approved PRs and tests each one against the main it will 
 ## Open Questions
 
 - No source here gives numbers for how much CI cost a speculative queue saves at agent PR volumes.
+- Harvey's queue could not keep up with agent PR volume and was switched off ([[2026-11-10 The Agents Were Fine Everything Around Them Broke]]); what queue design survives a 60% month-on-month jump is open.

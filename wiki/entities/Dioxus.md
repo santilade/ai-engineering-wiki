@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-09-11-building-ambitious-software-jonathan-kelley-dioxus-labs-cogn]]"]
-related: ["[[2026-09-11 Building Ambitious Software]]", "[[Cognition]]", "[[AI Slop]]", "[[Agent Verification]]", "[[Test-Driven Development]]", "[[Gardening Loops]]", "[[Sampled Review]]", "[[Harness Engineering]]", "[[Claude Code]]", "[[Organic Architecture]]", "[[Prompt Engineering]]", "[[Code Review Agents]]", "[[Disposable vs Durable Software]]", "[[Fable]]"]
+related: ["[[2026-09-11 Building Ambitious Software]]", "[[Cognition]]", "[[AI Slop]]", "[[Agent Verification]]", "[[Test-Driven Development]]", "[[Gardening Loops]]", "[[Sampled Review]]", "[[Harness Engineering]]", "[[Claude Code]]", "[[Organic Architecture]]", "[[Prompt Engineering]]", "[[Code Review Agents]]", "[[Disposable vs Durable Software]]", "[[Fable]]", "[[2026-11-11 225000 Lines of Tests Written and Merged by Agents]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, open-source, rust, frameworks]
