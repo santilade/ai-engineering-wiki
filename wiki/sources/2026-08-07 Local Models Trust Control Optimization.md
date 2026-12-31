@@ -1,7 +1,7 @@
 ---
 type: source
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/assets/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid/00-01-04.jpg]]"]
@@ -65,7 +65,7 @@ The capture has no slides: all 18 frames were camera shots or sponsor cards, so 
 |---|---|
 | Weisser | Open models stay very close to the frontier and catch up further as closed progress slows; the shift from chatbots and coding agents to knowledge-work and computer-use agents; "pretty likely" open models with "better than Fable [?]-level capabilities" within 12 months (34:11). GLM 5.2, "literally a month ago", felt "similar to the Opus inflection point" that made Cursor take off |
 | Atkins | "The most consequential year" for how AI is distributed, after the "Fable and GPT-5.6 ... embargo" raised the question of at what capability level intelligence gets "politicized and kept back"; sovereign intelligence matters. Of 1-2 billion AI users, "maybe 0.000001%" have run an open model; he hopes 10-15% of people who have used AI will have run a model locally (36:17) |
-| Alexiuk | No API needed for most daily AI tasks: a "sufficiently capable" model on your MacBook within the year ("already extraordinarily close"); systems or swarms of specialized models rather than one model; large architecture shifts such as text diffusion models suited to home hardware; computers sold with "agent operating systems", like a [[NVIDIA\|DGX Spark]] preloaded with Hermes (38:22) |
+| Alexiuk | No API needed for most daily AI tasks: a "sufficiently capable" model on your MacBook within the year ("already extraordinarily close"); systems or swarms of specialized models rather than one model; large architecture shifts such as text diffusion models suited to home hardware; computers sold with "agent operating systems", like an [[NVIDIA]] DGX Spark preloaded with Hermes (38:22) |
 | Moderator or panelist | The September iPhone's new Siri will bring many people to AI for the first time, a moment like DeepSeek's (39:29) |
 | Weisser | When on-device compute can run today's frontier-class models at decent speed on a phone or laptop "in a year or two", "the majority of humanity will probably run local models", more for consumers than heavy enterprise agents: a platform shift for on-device AI applications (39:56) |
 | Panelist | A 4B-parameter model on a phone is already "way more useful than GPT-4 was when it came out" (40:57) |

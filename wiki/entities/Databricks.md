@@ -4,11 +4,11 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/evals/ai-engineer/2026-06-18-the-production-ai-playbook-deploying-agents-at-enterprise-sc]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]"]
-related: ["[[Sandipan Bhaumik]]", "[[2026-06-18 The Production AI Playbook]]", "[[Agent Observability]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Model Gateway]]", "[[Agent Sandboxing]]", "[[2026-12-14 Multiplayer Software Factories]]"]
+sources: ["[[raw/evals/ai-engineer/2026-06-18-the-production-ai-playbook-deploying-agents-at-enterprise-sc]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/retrieval/ai-engineer/2026-07-23-ai-on-your-lakehouse-context-comes-in-shapes-not-queries-zac]]"]
+related: ["[[Sandipan Bhaumik]]", "[[2026-06-18 The Production AI Playbook]]", "[[Agent Observability]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Model Gateway]]", "[[Agent Sandboxing]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]", "[[Neo4j]]"]
 supersedes: []
 superseded_by: []
-tags: [evals, company, databricks, enterprise, observability]
+tags: [evals, company, databricks, enterprise, observability, retrieval]
 aliases: [Agent Bricks, AgentBricks, MLflow, Unity Catalog, Databricks Genie, Zerobus, Mosaic AI]
 ---
 
@@ -24,6 +24,7 @@ All product descriptions below are the vendor's own, from a Databricks employee'
 - MLflow offers automatic and custom LLM-as-a-judge scorers that run on traces ([[2026-06-18 The Production AI Playbook]]). See [[LLM-as-Judge]].
 - Agent Bricks ("Production AI agents") is its agent platform: contextual reasoning agents (Knowledge Assistant, Supervisor Agent, Documents Agent, AI Functions), a developer platform (agent orchestration, runtime, memory, model capacity across providers) and AI governance (Agent/Skill/MCP registry, AI Gateway, Agent Observability, managed OAuth apps) ([[2026-06-18 The Production AI Playbook]]). Inference: its AI Gateway plays the role described on [[Model Gateway]].
 - Lakebase gives each agent its own copy-on-write database branch, one of the isolation primitives in [[Patrick Debois]]'s multiplayer-factory talk ([[2026-12-14 Multiplayer Software Factories]]). See [[Agent Sandboxing]].
+- Lakehouse comparison target: Blumenfeld's graph shapes (connections, table of contents, themes) are meant to port from BigQuery to Databricks and Snowflake, and his workshop repo has directions to load the data into Databricks and compare with Genie and its AI search, which in his view need many more vector hits for linked questions (Neo4j, vendor view) ([[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]).
 
 ## Relationships
 

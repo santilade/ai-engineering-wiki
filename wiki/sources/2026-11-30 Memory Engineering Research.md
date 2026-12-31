@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]"]
-related: ["[[Memory Engineering]]", "[[AI Engineering Disciplines]]", "[[Offline Memory Consolidation]]", "[[Letta]]", "[[Claude Code]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Google ADK]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Prompt Injection]]", "[[Simon Willison]]", "[[Prompt Engineering]]", "[[Tool Engineering]]", "[[Loop Engineering]]", "[[Harness Engineering]]", "[[OpenAI Agents SDK]]", "[[Anthropic]]", "[[Worktree Isolation]]", "[[Progressive Disclosure]]", "[[LLM Wiki]]", "[[Agent Benchmarks]]", "[[Inner Loop and Outer Loop]]", "[[Context Rot]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Lance Martin]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]"]
+related: ["[[Memory Engineering]]", "[[AI Engineering Disciplines]]", "[[Offline Memory Consolidation]]", "[[Letta]]", "[[Claude Code]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Google ADK]]", "[[Context Engineering]]", "[[Context Compaction]]", "[[Prompt Injection]]", "[[Simon Willison]]", "[[Prompt Engineering]]", "[[Tool Engineering]]", "[[Loop Engineering]]", "[[Harness Engineering]]", "[[OpenAI Agents SDK]]", "[[Anthropic]]", "[[Worktree Isolation]]", "[[Progressive Disclosure]]", "[[LLM Wiki]]", "[[Agent Benchmarks]]", "[[Inner Loop and Outer Loop]]", "[[Context Rot]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Lance Martin]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Zep]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, memory-engineering, agent-memory, ai-engineering-disciplines, research-notes]
@@ -51,7 +51,7 @@ Research notes on the state of [[Memory Engineering]] for LLM agents in 2025-202
 ### Tools, frameworks and benchmarks
 
 - Anthropic: memory tool (client-side, ZDR-eligible), Claude app memory, Claude Code CLAUDE.md and auto memory. OpenAI: ChatGPT saved memories, chat-history reference, project-only memory. Google: Vertex AI Agent Engine Memory Bank ([[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]).
-- [[Letta]] (MemGPT lineage): memory blocks, sleep-time agents, Context-Bench and FrontierMemory. Mem0: fact-extraction memory layer with optional graph memory. Zep / Graphiti: temporal knowledge-graph memory ([[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]).
+- [[Letta]] (MemGPT lineage): memory blocks, sleep-time agents, Context-Bench and FrontierMemory. Mem0: fact-extraction memory layer with optional graph memory. [[Zep]] / Graphiti: temporal knowledge-graph memory ([[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]).
 - No memory-specific standard exists; memory files ride on [[Agent Instruction Files|AGENTS.md]] / CLAUDE.md and [[Agent Skills]]. Inference (by the notes' author): the file system is the de facto interchange format ([[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]).
 - Benchmarks: LoCoMo; LongMemEval (500 questions; five abilities: extraction, multi-session reasoning, temporal reasoning, knowledge updates, abstention); Context-Bench; FrontierMemory ([[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]).
 

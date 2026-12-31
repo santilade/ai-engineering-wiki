@@ -4,11 +4,11 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/evals/ai-engineer/2026-07-26-state-of-data-sean-cai-independent-state-of-data]]", "[[raw/assets/evals/ai-engineer/2026-07-26-state-of-data-sean-cai-independent-state-of-data/00-05-52.jpg]]", "[[raw/assets/evals/ai-engineer/2026-07-26-state-of-data-sean-cai-independent-state-of-data/00-14-16.jpg]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/evals/ai-engineer/2026-11-05-how-netflix-evaluates-ai-when-theres-no-right-answer-cameron]]", "[[raw/assets/evals/ai-engineer/2026-11-05-how-netflix-evaluates-ai-when-theres-no-right-answer-cameron/00-02-58.jpg]]", "[[raw/evals/ai-engineer/2026-10-05-your-llm-judge-is-a-confident-liar-building-better-verifiers]]"]
-related: ["[[2026-07-26 State of Data]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-09-30 The Death of the Code Review]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Validation Engineering]]", "[[Post-Training]]", "[[Agent Benchmarks]]", "[[Reward Hacking]]", "[[Agent Verification]]", "[[Taste]]", "[[Evaluation Engineering]]", "[[2026-11-05 How Netflix Evaluates AI When There's No Right Answer]]", "[[Human Evaluation]]", "[[2026-10-05 Your LLM Judge Is a Confident Liar]]", "[[Universal Verifier]]"]
+sources: ["[[raw/evals/ai-engineer/2026-07-26-state-of-data-sean-cai-independent-state-of-data]]", "[[raw/assets/evals/ai-engineer/2026-07-26-state-of-data-sean-cai-independent-state-of-data/00-05-52.jpg]]", "[[raw/assets/evals/ai-engineer/2026-07-26-state-of-data-sean-cai-independent-state-of-data/00-14-16.jpg]]", "[[raw/software-factories/ai-engineering-disciplines/07-validation-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-30-the-death-of-the-code-review-what-the-data-actually-says-lau]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/evals/ai-engineer/2026-11-05-how-netflix-evaluates-ai-when-theres-no-right-answer-cameron]]", "[[raw/assets/evals/ai-engineer/2026-11-05-how-netflix-evaluates-ai-when-theres-no-right-answer-cameron/00-02-58.jpg]]", "[[raw/evals/ai-engineer/2026-10-05-your-llm-judge-is-a-confident-liar-building-better-verifiers]]", "[[raw/retrieval/ai-engineer/2026-09-16-where-rl-will-take-search-maximilian-david-rumpf-sidai]]"]
+related: ["[[2026-07-26 State of Data]]", "[[2026-11-30 Validation Engineering Research]]", "[[2026-09-30 The Death of the Code Review]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Validation Engineering]]", "[[Post-Training]]", "[[Agent Benchmarks]]", "[[Reward Hacking]]", "[[Agent Verification]]", "[[Taste]]", "[[Evaluation Engineering]]", "[[2026-11-05 How Netflix Evaluates AI When There's No Right Answer]]", "[[Human Evaluation]]", "[[2026-10-05 Your LLM Judge Is a Confident Liar]]", "[[Universal Verifier]]", "[[2026-09-16 Where RL Will Take Search]]"]
 supersedes: []
 superseded_by: []
-tags: [evals, validation, post-training, benchmarks]
+tags: [evals, validation, post-training, benchmarks, retrieval]
 aliases: [Verifiers Law, Verifier Law, Asymmetry of Verification, Three Axes of Verification, Verifiability]
 ---
 
@@ -38,6 +38,7 @@ Verifier's Law is Jason Wei's claim that the ease of training AI on a task is pr
 ![[raw/assets/evals/ai-engineer/2026-11-05-how-netflix-evaluates-ai-when-theres-no-right-answer-cameron/00-02-58.jpg]]
 
 - Browser tasks (Browserbase and Microsoft Research, July 2026): web-agent tasks break deterministic checks three ways, open-ended (many valid paths), no ground truth ("Yesterday's expected answer is today's 404") and a hostile environment (CAPTCHAs, login walls, stock-outs), so "every team reaches for the only tool left: an LLM judge" ([[2026-10-05 Your LLM Judge Is a Confident Liar]]). Browserbase first kept its Stagehand evals deterministic by patching static sites and adding checkpoints, which "just didn't scale" ([[2026-10-05 Your LLM Judge Is a Confident Liar]]). See [[Universal Verifier]].
+- Search (Rumpf, SID.ai, June 2026): document retrieval has a checkable reward (did it find the correct documents?) and can be attempted thousands of times a second, which he calls "an ideal target for RL" ([[2026-09-16 Where RL Will Take Search]]).
 
 ## Related Ideas
 

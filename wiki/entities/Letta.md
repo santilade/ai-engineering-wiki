@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]"]
-related: ["[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[OpenAI Agents SDK]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Oracle]]", "[[Claude Managed Agents]]"]
+related: ["[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[OpenAI Agents SDK]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Oracle]]", "[[Claude Managed Agents]]", "[[Zep]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering, llm-agents]
@@ -25,7 +25,7 @@ Agent-memory company and framework in the MemGPT lineage, known for memory block
 
 - Its filesystem result is the main evidence for the "files are enough" view in [[Memory Engineering]] ([[2026-11-30 Memory Engineering Research]]).
 - Sleep-time agents are an early form of [[Offline Memory Consolidation]] ([[2026-11-30 Memory Engineering Research]]).
-- Zep reported 94.8% vs 93.4% for MemGPT on the DMR benchmark ([[2026-11-30 Memory Engineering Research]]).
+- [[Zep]] reported 94.8% vs 93.4% for MemGPT on the DMR benchmark ([[2026-11-30 Memory Engineering Research]]).
 
 ## Open Questions
 

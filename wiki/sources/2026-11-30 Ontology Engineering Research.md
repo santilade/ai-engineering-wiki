@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]"]
-related: ["[[Ontology Engineering]]", "[[AI Engineering Disciplines]]", "[[Domain-Driven Design]]", "[[Ubiquitous Language]]", "[[Semantic Layer]]", "[[Context Graphs]]", "[[Retrieval-Augmented Generation]]", "[[Matt Pocock Skills]]", "[[A2A Protocol]]", "[[Model Context Protocol]]", "[[Context Engineering]]", "[[Agent Verification]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[Agent Instruction Files]]", "[[Decision Log]]", "[[Architecture Decision Records]]", "[[Orchestration Engineering]]", "[[Validation Engineering]]", "[[Human-in-the-Loop]]", "[[Graph RAG]]"]
+related: ["[[Ontology Engineering]]", "[[AI Engineering Disciplines]]", "[[Domain-Driven Design]]", "[[Ubiquitous Language]]", "[[Semantic Layer]]", "[[Context Graphs]]", "[[Retrieval-Augmented Generation]]", "[[Matt Pocock Skills]]", "[[A2A Protocol]]", "[[Model Context Protocol]]", "[[Context Engineering]]", "[[Agent Verification]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[Agent Instruction Files]]", "[[Decision Log]]", "[[Architecture Decision Records]]", "[[Orchestration Engineering]]", "[[Validation Engineering]]", "[[Human-in-the-Loop]]", "[[Graph RAG]]", "[[Text-to-Query]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-engineering-disciplines, ontology, semantic-layer, domain-driven-design, research-notes]

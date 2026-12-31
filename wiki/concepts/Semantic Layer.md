@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-36-20.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]"]
-related: ["[[Ontology Engineering]]", "[[Context Engineering]]", "[[Validation Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Domain-Driven Design]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Ignacio Martinez]]", "[[Memory Engineering]]", "[[Harness Engineering]]", "[[Oracle]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[WorkOS]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-36-20.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]", "[[raw/retrieval/ai-engineer/2026-07-23-ai-on-your-lakehouse-context-comes-in-shapes-not-queries-zac]]", "[[raw/assets/retrieval/ai-engineer/2026-07-23-ai-on-your-lakehouse-context-comes-in-shapes-not-queries-zac/00-22-52.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-07-23-ai-on-your-lakehouse-context-comes-in-shapes-not-queries-zac/00-23-34.jpg]]", "[[raw/retrieval/ai-engineer/2026-10-10-beyond-rag-a-relational-context-engine-that-cuts-token-burn]]"]
+related: ["[[Ontology Engineering]]", "[[Context Engineering]]", "[[Validation Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Domain-Driven Design]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Ignacio Martinez]]", "[[Memory Engineering]]", "[[Harness Engineering]]", "[[Oracle]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[WorkOS]]", "[[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]", "[[Neo4j]]", "[[Graph RAG]]", "[[Retrieval Engineering]]", "[[2026-10-10 Beyond RAG A Relational Context Engine]]", "[[Text-to-Query]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, ontology, data, text-to-sql]
+tags: [software-factories, ontology, data, text-to-sql, retrieval]
 aliases: [Semantic Model, Metrics Layer, Semantic Layers, Umwelt, The Unsaid]
 ---
 
@@ -25,6 +25,10 @@ A semantic layer is a modeled layer of datasets, keys, relationships, fields and
 - Umwelt: after the biologist Jakob von Uexküll, every organism perceives reality only through its own lens; "the semantic layer is essentially the agent's Umwelt" (35:22). What it must hold is "the unsaid": tribal and institutional knowledge (how data is modeled, how queries run, what metadata means) that colleagues never spell out. "The hard part is not remembering the conversation. It is everything the conversation assumes." (36:20) ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
 
 ![[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-36-20.jpg]]
+- As a graph (Zach Blumenfeld, [[Neo4j]], July 2026): a metadata graph of database, schema, tables, columns, sample values and join paths, built from the information schema's keys, query logs or manual definitions (Neo4j's Neocarta, served over MCP), lets the agent read the join path before writing SQL. "It can write the join — it just guesses the keys"; the graph "does not make the join possible; it makes it deterministic and auditable" ([[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]).
+- His distinction (course table): an ontology lets the agent interpret and reason; a semantic layer maps raw sources to agreed terms, metrics and relationships so it can query accurately; a virtual graph lets it query with traversals and algorithms ([[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]). See [[Ontology Engineering]].
+
+![[raw/assets/retrieval/ai-engineer/2026-07-23-ai-on-your-lakehouse-context-comes-in-shapes-not-queries-zac/00-22-52.jpg]]
 
 ## Examples
 
@@ -39,9 +43,11 @@ A semantic layer is a modeled layer of datasets, keys, relationships, fields and
 - [[Validation Engineering]]: the semantic layer turns a silent wrong answer into a visible error ([[2026-11-30 Ontology Engineering Research]]).
 - [[Context Engineering]]: a semantic document is high-value context ([[2026-11-30 Ontology Engineering Research]]).
 - [[Retrieval-Augmented Generation]]: knowledge graphs and GraphRAG are a different carrier, aimed at retrieval rather than queries ([[2026-11-30 Ontology Engineering Research]]).
+- [[Text-to-Query]]: the raw-query alternative and the scaffolding it needs (schema discovery, identity resolution, validation, retries) ([[2026-10-10 Beyond RAG A Relational Context Engine]]).
 
 ## Open Questions
 
 - Will better models make the semantic layer unnecessary? Raw text-to-SQL roughly doubled from 2023 to 2026, but the semantic layer still led on accuracy-critical questions ([[2026-11-30 Ontology Engineering Research]]).
 - Most evidence is vendor-run (data.world, dbt Labs); only one independent study confirms the gain ([[2026-11-30 Ontology Engineering Research]]).
 - Scope: the research notes define the semantic layer as a modeled metrics layer the LLM queries instead of writing SQL ([[2026-11-30 Ontology Engineering Research]]); [[Ignacio Martinez]] uses it for a broader searchable catalog of schema meaning and organisational knowledge that the agent reads, not a query engine ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+- How bad is raw text-to-SQL on multi-table joins? A Neo4j course page cites "a 78.57% error rate on queries touching four or more tables" on unnamed independent enterprise benchmarks ([[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]); dbt Labs' April 2026 rerun has text-to-SQL at 84–90% on a modeled project and 64.5% on the original schema ([[2026-11-30 Ontology Engineering Research]]). Different benchmarks and table counts; both are cited by vendors of the fix.

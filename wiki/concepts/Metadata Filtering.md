@@ -4,12 +4,12 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-10-20.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-06-24.jpg]]", "[[raw/retrieval/ai-engineer/2026-06-09-rag-is-dead-right-kuba-rogut-turbopuffer]]", "[[raw/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo]]", "[[raw/assets/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo/00-17-24.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-12-18.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-13-26.jpg]]"]
-related: ["[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[turbopuffer]]", "[[Bridgewater]]", "[[Ontology Engineering]]", "[[Agentic Search]]", "[[Retrieval-Augmented Generation]]", "[[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]", "[[2026-06-09 RAG Is Dead Right]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[Legora]]", "[[Vector Databases]]"]
+sources: ["[[raw/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-10-20.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-06-24.jpg]]", "[[raw/retrieval/ai-engineer/2026-06-09-rag-is-dead-right-kuba-rogut-turbopuffer]]", "[[raw/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo]]", "[[raw/assets/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo/00-17-24.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-12-18.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-13-26.jpg]]", "[[raw/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da]]", "[[raw/assets/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da/00-07-20.jpg]]", "[[raw/retrieval/ai-engineer/2026-05-08-agentic-search-for-context-engineering-leonie-monigatti-elas]]", "[[raw/retrieval/ai-engineer/2026-07-23-ai-on-your-lakehouse-context-comes-in-shapes-not-queries-zac]]", "[[raw/retrieval/ai-engineer/2026-10-10-beyond-rag-a-relational-context-engine-that-cuts-token-burn]]", "[[raw/retrieval/ai-engineer/2026-09-16-where-rl-will-take-search-maximilian-david-rumpf-sidai]]"]
+related: ["[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[turbopuffer]]", "[[Bridgewater]]", "[[Ontology Engineering]]", "[[Agentic Search]]", "[[Retrieval-Augmented Generation]]", "[[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]", "[[2026-06-09 RAG Is Dead Right]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[Legora]]", "[[Vector Databases]]", "[[2026-07-23 Citation Needed Provenance for LLM-Built Knowledge Graphs]]", "[[Zep]]", "[[2026-05-08 Agentic Search for Context Engineering]]", "[[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]", "[[Neo4j]]", "[[2026-10-10 Beyond RAG A Relational Context Engine]]", "[[Text-to-Query]]", "[[2026-09-16 Where RL Will Take Search]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, vector-search, search]
-aliases: [Permission-Aware Retrieval, ACL Filtering, Access Control Filtering, Filtered Vector Search, Filtered Search, Pre-filtering, Prefiltering, Post-filtering, Postfiltering, Native Filtering, Metadata Filters, Time-Aware Retrieval]
+aliases: [Permission-Aware Retrieval, ACL Filtering, Access Control Filtering, Filtered Vector Search, Filtered Search, Pre-filtering, Prefiltering, Post-filtering, Postfiltering, Native Filtering, Metadata Filters, Time-Aware Retrieval, Metadata Projection, Trust Filtering]
 ---
 
 Restricting a search to documents whose metadata (date, source, asset, country, author) match a condition, alongside or inside the relevance ranking. In vector search the hard part is combining the filter with approximate nearest-neighbour search without losing recall or speed ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]).
@@ -44,6 +44,7 @@ Linsky's comparison (slide marked "diagram is illustrative") ([[2026-10-24 How B
 - The same mechanism carries ordinary metadata such as year or company, tagged at ingest, "because when you have too many documents, you need to filter by metadata"; multi-tenancy is a namespace per index ([[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]).
 
 ![[raw/assets/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo/00-17-24.jpg]]
+- Keep the model away from the permission fields (Peter Werry, Unblocked, July 2026): in generated queries, tenant IDs and ACL fields are left out of what the model sees and synthesizes, and the server injects them on every query, so a model-written query cannot cross a tenant boundary ([[2026-10-10 Beyond RAG A Relational Context Engine]]).
 
 ### Namespaces as coarse filters
 
@@ -51,10 +52,21 @@ Linsky's comparison (slide marked "diagram is illustrative") ([[2026-10-24 How B
 
 ![[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-13-26.jpg]]
 
+### Inherited trust tags (metadata projection)
+
+- In an LLM-built knowledge graph the metadata has to follow derivation: [[Zep]]'s Graphiti tags a source episode once at ingestion (`source=EHR · verified=true`) and every entity and fact extracted from it inherits the tag, so "if the agent wants to retrieve only facts from verified clinical sources, it's very simple to filter for the appropriate tag as we walk the graph" ([[2026-07-23 Citation Needed Provenance for LLM-Built Knowledge Graphs]]).
+- A fact with several parents can carry mixed tags. Chalef leaves the policy to the agent: for an allergy flag any one source should count, for a consent-on-file fact every source must be verified ([[2026-07-23 Citation Needed Provenance for LLM-Built Knowledge Graphs]]).
+
+![[raw/assets/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da/00-07-20.jpg]]
+
 ## Examples
 
 - Bridgewater's Vault: about 100 million documents, filters by date, source and asset, served at agent scale (100+ queries a second) on turbopuffer after trying it against pre- and post-filtering (self-reported) ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]).
 - LlamaIndex's demo index: 135 Alphabet filings synced from Google Drive with source metadata (checksum, modified time, revision ID) that can be tagged by year or company for the agent to filter ([[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]).
+- Graphiti's patient graph: a `verified` tag on the EHR episode inherited by the allergy fact, against an unverified intake-chat parent ([[2026-07-23 Citation Needed Provenance for LLM-Built Knowledge Graphs]]).
+- Filters and aggregations inside the query tool ([[Elastic]] workshop): "how many sessions are on April 8th?" became an ES|QL filter plus count (27), instead of returning every session and letting the model count, which fills the window and models do badly; metadata fields (day, time, room, speaker) were filterable but not embedded ([[2026-05-08 Agentic Search for Context Engineering]]).
+- Hierarchical IDs as filters ([[Neo4j]] workshop, July 2026): every document and section node carries a URI path (`technical-library/recalls/...`), so "one `STARTS WITH` turns any subtree into a search scope", applied as a post-filter after Lucene full-text search ([[2026-07-23 AI on Your Lakehouse Context Comes in Shapes Not Queries]]).
+- Filters set by a trained searcher: SID-1 "can set metadata filters on the fly" and constrain its search while iterating, a policy learned with RL rather than designed (vendor claim) ([[2026-09-16 Where RL Will Take Search]]).
 
 ## Related Ideas
 
@@ -62,6 +74,7 @@ Linsky's comparison (slide marked "diagram is illustrative") ([[2026-10-24 How B
 - [[Agentic Search]]: the agent decides which filters to set, for example the date window.
 - [[Vector Databases]]: where filters, permissions and namespaces are enforced.
 - [[Retrieval-Augmented Generation]]: stale or missing metadata, like stale embeddings, silently changes what retrieval returns.
+- [[Graph RAG]]: tags inherited along lineage edges, so a filter can follow derivation ([[2026-07-23 Citation Needed Provenance for LLM-Built Knowledge Graphs]]).
 
 ## Open Questions
 
