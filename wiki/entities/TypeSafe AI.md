@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: low
 status: current
-sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]"]
-related: ["[[Diego Almeida]]", "[[Assistance vs Automation]]", "[[Doing the Right Task]]", "[[Smart Software]]", "[[Semantic Dependent Typing]]", "[[AI Slop]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-18 Stop Telling Agents How]]", "[[OpenProse]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]"]
+sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/evals/ai-engineer/2026-10-26-agents-that-self-improve-while-you-sleep-fuad-ali-arize-ai]]"]
+related: ["[[Diego Almeida]]", "[[LLM-as-Judge]]", "[[Assistance vs Automation]]", "[[Doing the Right Task]]", "[[Smart Software]]", "[[Semantic Dependent Typing]]", "[[AI Slop]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-18 Stop Telling Agents How]]", "[[OpenProse]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-10-26 Agents That Self-Improve While You Sleep]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, reliability, automation, self-hosting]
+tags: [software-factories, reliability, automation, self-hosting, evals]
 aliases: [Jev]
 ---
 
@@ -25,6 +25,7 @@ TypeSafe AI is the AI company whose logo is on the slides of the talk "I Love Yo
 - [[OpenProse]] (October 2026) plans to use Jev, which it calls a "general class decision model" or "system one" model, as a fast, cheap verifier that checks a job's real-world state against its contract, as a router for incoming GitHub events, and as a "semantic memoizer" that decides when upstream state changed; not yet built in ([[2026-10-18 Stop Telling Agents How]]).
 
 - [[Will Brown]] ([[Prime Intellect]], November 2026) refers to "the decision model craze ... in the past couple weeks with Jev" (auto-captions; Inference: this Jev) and pairs decision models with routing as the easiest entry point for training on a company's own labels ([[2026-11-02 Your Company Should Train Its Own AI Models]]).
+- Arize slides (Fuad Ali, October 2026) spell it "Jev" ("Jev-as-a-Judge"; "Jev is experimental") and credit "TypeSafe's spam test": a decision model returning typed yes/no, choice or score at $0.045 per 1,000 calls against about $14.30 per 1,000 for a frontier LLM judge on the same benchmark, and confidence scores good enough that routing the 4.6% of cases between 0.3 and 0.7 to people left the rest at 99.5% accuracy (vendor-reported; arize.com/blog/decision-model-benchmark, arize.com/blog/typesafe-jev-llm-judge) ([[2026-10-26 Agents That Self-Improve While You Sleep]]). See [[LLM-as-Judge]].
 
 ## Relationships
 
@@ -34,4 +35,4 @@ TypeSafe AI is the AI company whose logo is on the slides of the talk "I Love Yo
 
 - "Jev" may be a transcription error for the real product name ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
 - The talk gives no numbers or method for the reliability claim ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
-- Spelling: the OpenProse workshop's auto-captions also hear "Jev" (alongside "Jeff") for the same model ([[2026-10-18 Stop Telling Agents How]]). Two independent auto-caption hearings make "Jev" more likely, but no slide shows the name.
+- Spelling: the OpenProse workshop's auto-captions also hear "Jev" (alongside "Jeff") for the same model ([[2026-10-18 Stop Telling Agents How]]). Two independent auto-caption hearings make "Jev" more likely, but no slide shows the name. Resolved (2026-12-31): Arize's slides write "Jev" next to "TypeSafe" ([[2026-10-26 Agents That Self-Improve While You Sleep]]).

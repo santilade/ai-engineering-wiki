@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-31
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineer/2026-01-09-spec-driven-development-agentic-coding-at-faang-scale-and-qu]]", "[[raw/evals/ai-engineer/2026-10-25-how-to-write-your-first-ai-eval-sallyann-delucia-arize-ai]]"]
-related: ["[[LangChain]]", "[[LangSmith]]", "[[Graph Engineering]]", "[[Orchestration Engineering]]", "[[Memory Engineering]]", "[[Context Engineering]]", "[[Durable Execution]]", "[[Human-in-the-Loop]]", "[[Tool Search]]", "[[Microsoft Agent Framework]]", "[[Google ADK]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-11-30 Graph Engineering Research]]", "[[Loop Engineering]]", "[[Structured Outputs]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[2026-10-25 How to Write Your First AI Eval]]"]
+sources: ["[[raw/software-factories/web/langgraph-workflows-and-agents]]", "[[raw/software-factories/web/langchain-memory-overview]]", "[[raw/software-factories/web/langchain-context-engineering-for-agents]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineer/2026-01-09-spec-driven-development-agentic-coding-at-faang-scale-and-qu]]", "[[raw/evals/ai-engineer/2026-10-25-how-to-write-your-first-ai-eval-sallyann-delucia-arize-ai]]", "[[raw/evals/ai-engineer/2026-07-19-build-evals-that-actually-matter-nick-ung-akshay-sharma-lyft]]"]
+related: ["[[LangChain]]", "[[LangSmith]]", "[[Graph Engineering]]", "[[Orchestration Engineering]]", "[[Memory Engineering]]", "[[Context Engineering]]", "[[Durable Execution]]", "[[Human-in-the-Loop]]", "[[Tool Search]]", "[[Microsoft Agent Framework]]", "[[Google ADK]]", "[[2026-11-30 LangGraph Workflows and Agents]]", "[[2026-11-30 LangChain Memory Overview]]", "[[2025-07-02 LangChain Context Engineering for Agents]]", "[[2026-11-30 Graph Engineering Research]]", "[[Loop Engineering]]", "[[Structured Outputs]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[2026-10-25 How to Write Your First AI Eval]]", "[[2026-07-19 Build Evals That Actually Matter]]", "[[Lyft]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-frameworks, agent-workflows, evals]
@@ -26,6 +26,8 @@ LangGraph is [[LangChain]]'s graph-based framework and runtime for agents and wo
 - In the [[Kiro]] workshop demo (November 2025), the spec agent implemented session persistence as a custom S3 checkpointer on LangGraph's `BaseCheckpointSaver` interface, threaded by `thread_id`, for an agent deployed to AWS AgentCore ([[2026-01-09 Spec-Driven Development at FAANG Scale]]).
 
 - The demo travel agent in [[Arize AI]]'s evals workshop (October 2026) is a LangGraph agent of modular sub-agents (research, local, budget) with no supervisor, traced span by span for evals ([[2026-10-25 How to Write Your First AI Eval]]).
+
+- [[Lyft]]'s customer-support multi-agent system is built on LangGraph and evaluated against a simulated user in an offline τ²-Bench-style setup (July 2026) ([[2026-07-19 Build Evals That Actually Matter]]).
 
 ## Relationships
 

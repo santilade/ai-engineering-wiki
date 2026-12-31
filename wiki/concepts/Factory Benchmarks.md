@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
-sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineer/2026-09-27-building-self-improving-agent-software-factories-suraj-gupta]]", "[[raw/software-factories/ai-engineer/2026-11-20-engineer-your-coding-agents-like-any-other-system-zach-lloyd]]"]
-related: ["[[Warp]]", "[[Factory Metrics]]", "[[Agent Benchmarks]]", "[[Diego Almeida]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Skill Evals]]", "[[Self-Improvement Loop]]", "[[Factory as Code]]", "[[Software Factory]]", "[[Warp Factories]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[Model Routing]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[2026-11-20 Engineer Your Coding Agents Like Any Other System]]", "[[Open-Weight Models]]"]
+sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineer/2026-09-27-building-self-improving-agent-software-factories-suraj-gupta]]", "[[raw/software-factories/ai-engineer/2026-11-20-engineer-your-coding-agents-like-any-other-system-zach-lloyd]]", "[[raw/evals/ai-engineer/2026-07-25-from-agent-traces-to-agent-simulations-rustem-feyzkhanov-sno]]", "[[raw/assets/evals/ai-engineer/2026-07-25-from-agent-traces-to-agent-simulations-rustem-feyzkhanov-sno/00-03-52.jpg]]"]
+related: ["[[Warp]]", "[[Factory Metrics]]", "[[Agent Benchmarks]]", "[[Diego Almeida]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Skill Evals]]", "[[Self-Improvement Loop]]", "[[Factory as Code]]", "[[Software Factory]]", "[[Warp Factories]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[Model Routing]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[2026-11-20 Engineer Your Coding Agents Like Any Other System]]", "[[Open-Weight Models]]", "[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[Snorkel AI]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, evals, benchmarks]
@@ -24,6 +24,11 @@ Benchmarks built from a team's own past agent runs or tasks, replayed while one 
 - Results feed a model routing strategy per task type and stack ([[2026-11-30 Warp Factories Talk]]).
 - [[Diego Almeida]] of TypeSafe AI also distrusts benchmarks, because reliability does not show up on them ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
 
+- Outside coding factories ([[Snorkel AI]], July 2026): "every company needs a benchmark", built from its own production traces. "Public benchmark is useful to orient and build your prior, but your private benchmark is useful to ship." Public benchmarks report pass rate; a private one also compares cost per solved task, latency, retries and policy compliance, with the full stack (model, thinking level, prompt, harness, skills, tools) as the variable and environment and evaluators held fixed ([[2026-07-25 From Agent Traces to Agent Simulations]]).
+- Tasks are packaged simulations in a [[Harbor]]-style layout: `instruction.md`, `environment/` (Dockerfile, services, fixtures), `oracle/solve.sh`, `verifiers/` (output and trace checks), `metadata.toml`, `baselines/` ([[2026-07-25 From Agent Traces to Agent Simulations]]). Each task passes CI gates before it joins the benchmark (oracle passes, no-op fails); see [[Eval Datasets]].
+
+![[raw/assets/evals/ai-engineer/2026-07-25-from-agent-traces-to-agent-simulations-rustem-feyzkhanov-sno/00-03-52.jpg]]
+
 ## Examples
 
 - Warp's factory "wilson" has per-agent "Default Model Selection" suites (review, spec, triage, foreman) and warp-bench suites ([[2026-11-30 Warp Factories Talk]]).
@@ -35,6 +40,8 @@ Benchmarks built from a team's own past agent runs or tasks, replayed while one 
 
 - Warp's recipe ([[Zach Lloyd]], Code Summit, Nov 2026, slide "How we improved our own factory"): (1) performance baseline, (2) focused scorers for areas suspected to be suboptimal, (3) benchmark orchestration patterns (subagents vs worker/foreman vs solo agent), (4) benchmark models, (5) custom model routers from the findings, (6) feed results into the factory code, (7) "Profited" ([[2026-11-20 Engineer Your Coding Agents Like Any Other System]]).
 - Benchmarks test more than models: "if I got rid of these skills, does my factory perform better or worse?". A/B testing the factory is part of the "factory engineer toolbelt" ([[2026-11-20 Engineer Your Coding Agents Like Any Other System]]). See [[Skill Evals]].
+
+- Snorkel's two loops: failures found in observability become benchmark cases (benchmark expansion loop); agent config variants run on the benchmark, are recorded as experiments and compared for a ship, hold or iterate decision (agent config loop) ([[2026-07-25 From Agent Traces to Agent Simulations]]). See [[Self-Improvement Loop]].
 
 ## Related Ideas
 

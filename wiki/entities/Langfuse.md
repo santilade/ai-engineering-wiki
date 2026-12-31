@@ -4,8 +4,8 @@ created: 2026-12-31
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/evals/ai-engineer/2026-10-18-evals-for-high-stakes-ai-agents-doneyli-de-jesus-annabell-sc]]", "[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/assets/evals/ai-engineer/2026-10-18-evals-for-high-stakes-ai-agents-doneyli-de-jesus-annabell-sc/00-04-42.jpg]]"]
-related: ["[[2026-10-18 Evals for High-Stakes AI Agents]]", "[[Annabell Schäfer]]", "[[Doneyli De Jesus]]", "[[Agent Observability]]", "[[Evaluation Engineering]]", "[[Eval Datasets]]", "[[LLM-as-Judge]]", "[[Error Analysis]]", "[[Human-in-the-Loop]]", "[[Braintrust]]", "[[LangSmith]]", "[[Arize Phoenix]]"]
+sources: ["[[raw/evals/ai-engineer/2026-10-18-evals-for-high-stakes-ai-agents-doneyli-de-jesus-annabell-sc]]", "[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/assets/evals/ai-engineer/2026-10-18-evals-for-high-stakes-ai-agents-doneyli-de-jesus-annabell-sc/00-04-42.jpg]]", "[[raw/evals/ai-engineer/2026-07-19-build-evals-that-actually-matter-nick-ung-akshay-sharma-lyft]]"]
+related: ["[[2026-10-18 Evals for High-Stakes AI Agents]]", "[[Annabell Schäfer]]", "[[Doneyli De Jesus]]", "[[Agent Observability]]", "[[Evaluation Engineering]]", "[[Eval Datasets]]", "[[LLM-as-Judge]]", "[[Error Analysis]]", "[[Human-in-the-Loop]]", "[[Braintrust]]", "[[LangSmith]]", "[[Arize Phoenix]]", "[[2026-07-19 Build Evals That Actually Matter]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, observability, companies, self-hosting]
@@ -39,6 +39,8 @@ Langfuse is an open-source platform to "continuously trace, monitor and improve"
 
 - [[Anthropic]]'s agent-eval guide lists Langfuse among eval frameworks with Harbor, [[Braintrust]], [[LangSmith]] and [[Arize Phoenix]]/AX ([[2026-01-09 Demystifying Evals for AI Agents]]).
 - [[Matt Pocock]]'s software-factory skill lists it as an LLM-tracing option with Phoenix, LangSmith and Braintrust ([[2026-11-27 Matt Pocock Skills Repository]]).
+
+- [[Lyft]]'s evals talk names it with [[LangSmith]] as a tool to log and view agent traces (July 2026) ([[2026-07-19 Build Evals That Actually Matter]]).
 
 ## Relationships
 

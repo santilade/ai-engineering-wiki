@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/orlanski-can-agents-design-libraries-for-agents]]", "[[raw/software-factories/web/orlanski-library-design-bench-launch]]", "[[raw/software-factories/web/librarydesignbench-site]]"]
-related: ["[[SlopCodeBench]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]"]
+related: ["[[SlopCodeBench]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Harbor]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, paper, benchmarks, library-design, code-quality, ai-slop]
@@ -167,7 +167,7 @@ Paper "Can Agents Design Libraries for Agents?" (arXiv 2609.36730, v1 dated 29 S
 ## Entities
 
 - [[SlopCodeBench]]: the wiki page that also covers LibraryDesignBench and LibraryUseBench. The paper cites the SlopCodeBench work (Orlanski et al., 2026) as related work on long horizons ([[raw/software-factories/web/orlanski-can-agents-design-libraries-for-agents]]). See [[2026-03-25 SlopCodeBench Paper]].
-- Passing mentions: Gabriel Orlanski, Alex L. Zhang, Avi Trost, Vincent Sunn Chen, Frederic Sala, Aws Albarghouthi, Ludwig Schmidt, University of Wisconsin–Madison, MIT, Stanford University, Snorkel AI (Open Benchmarks Grant), DARPA, NSF, Prime Intellect, the SprocketLab GitHub organization, Harbor (runs one Docker image per task), mini-SWE-agent, Codex, Claude Code, and the models named in the tables above.
+- Passing mentions: Gabriel Orlanski, Alex L. Zhang, Avi Trost, Vincent Sunn Chen, Frederic Sala, Aws Albarghouthi, Ludwig Schmidt, University of Wisconsin–Madison, MIT, Stanford University, Snorkel AI (Open Benchmarks Grant), DARPA, NSF, Prime Intellect, the SprocketLab GitHub organization, [[Harbor]] (runs one Docker image per task), mini-SWE-agent, Codex, Claude Code, and the models named in the tables above.
 
 ## Concepts
 

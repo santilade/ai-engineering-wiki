@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-16-04.jpg]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]"]
-related: ["[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Prime Intellect]]", "[[Will Brown]]", "[[prime-rl]]", "[[Post-Training]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Model Context Protocol]]", "[[Reward Hacking]]", "[[Responses API]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-08-07 Local Models Trust Control Optimization]]"]
+related: ["[[2026-07-13 Modern Post-Training Deep Dive]]", "[[Prime Intellect]]", "[[Will Brown]]", "[[prime-rl]]", "[[Post-Training]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Model Context Protocol]]", "[[Reward Hacking]]", "[[Responses API]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[User Simulation]]", "[[Harbor]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, tool, prime-intellect, rl-environments, evaluation]
@@ -18,7 +18,7 @@ aliases: [Verifiers, Verifiers Library, Verifiers V1, verifiers v1, PrimeIntelle
 
 ### Taskset × harness × runtime
 
-- "Any taskset runs under any harness in any runtime → one typed Trace" (slide). Tasksets are data plus scoring and agent-agnostic (HF datasets, Harbor, NeMo Gym, OpenEnv); harnesses drive the model (default system prompt + tools loop, recursive language models, Codex, Claude Code, OpenCode, mini-SWE-agent, LangChain, DSPy); runtimes are where the harness runs (subprocess, Docker, Prime sandbox, Modal/Daytona/E2B) ([[2026-07-13 Modern Post-Training Deep Dive]]).
+- "Any taskset runs under any harness in any runtime → one typed Trace" (slide). Tasksets are data plus scoring and agent-agnostic (HF datasets, [[Harbor]], NeMo Gym, OpenEnv); harnesses drive the model (default system prompt + tools loop, recursive language models, Codex, Claude Code, OpenCode, mini-SWE-agent, LangChain, DSPy); runtimes are where the harness runs (subprocess, Docker, Prime sandbox, Modal/Daytona/E2B) ([[2026-07-13 Modern Post-Training Deep Dive]]).
 
 ![[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-16-04.jpg]]
 

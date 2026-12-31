@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-04-12.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-16-04.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-35-54.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-40-14.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-42-00.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-42-14.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-13-modern-post-training-a-deep-dive-will-brown-prime-intellect/00-45-40.jpg]]"]
-related: ["[[Will Brown]]", "[[Prime Intellect]]", "[[verifiers]]", "[[prime-rl]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Reward Hacking]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[Small Language Models]]", "[[Pretraining]]", "[[Data Flywheel]]", "[[Continual Learning]]", "[[Model Context Protocol]]", "[[Responses API]]", "[[2026-04-29 Training Frontier Small Models]]", "[[2026-05-04 Training an LLM From Scratch Locally]]", "[[2026-07-13 From Fork to Fleet]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]"]
+related: ["[[Will Brown]]", "[[Prime Intellect]]", "[[verifiers]]", "[[prime-rl]]", "[[Post-Training]]", "[[Fine-Tuning]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Reward Hacking]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[Small Language Models]]", "[[Pretraining]]", "[[Data Flywheel]]", "[[Continual Learning]]", "[[Model Context Protocol]]", "[[Responses API]]", "[[2026-04-29 Training Frontier Small Models]]", "[[2026-05-04 Training an LLM From Scratch Locally]]", "[[2026-07-13 From Fork to Fleet]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[User Simulation]]", "[[Harbor]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, post-training, reinforcement-learning, rl-environments, distillation, evaluation, fine-tuning]
@@ -121,7 +121,7 @@ A 47-minute workshop by [[Will Brown]] (applied research lead, [[Prime Intellect
 - [[prime-rl]]: asynchronous RL training framework.
 - Harnesses named (passing mentions): Codex, Claude Code, OpenCode, LangChain, DSPy, mini-SWE-agent, recursive language models.
 - [[Model Context Protocol]] (tools and user simulators), [[Responses API]] (stateful API argument).
-- Passing mentions: swyx, Hugging Face datasets, Harbor, NeMo Gym, OpenEnv, Docker, Modal, Daytona, E2B, `uv`, Pydantic, GLM-5, Kimi K2.5/K2.6, TorchTitan, Megatron, OpenAI harmony and gpt-oss, Thinking Machines Tinker, GPT, Claude Opus, Sonnet, Mythos.
+- Passing mentions: swyx, Hugging Face datasets, [[Harbor]], NeMo Gym, OpenEnv, Docker, Modal, Daytona, E2B, `uv`, Pydantic, GLM-5, Kimi K2.5/K2.6, TorchTitan, Megatron, OpenAI harmony and gpt-oss, Thinking Machines Tinker, GPT, Claude Opus, Sonnet, Mythos.
 
 ## Concepts
 
