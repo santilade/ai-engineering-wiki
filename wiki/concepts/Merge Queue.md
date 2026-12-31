@@ -4,12 +4,12 @@ created: 2026-12-29
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-38.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-11-40.jpg]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]", "[[raw/software-factories/ai-engineer/2026-11-10-the-agents-were-fine-everything-around-them-broke-joey-wang]]", "[[raw/software-factories/ai-engineer/2026-11-09-how-one-founder-manages-20-ai-coding-agents-at-once-ryan-car]]"]
-related: ["[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Software Factory]]", "[[Steve Yegge]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Uber]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Multi-Agent Systems]]", "[[2026-11-10 The Agents Were Fine Everything Around Them Broke]]", "[[Harvey]]", "[[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-03-38.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-11-40.jpg]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]", "[[raw/software-factories/ai-engineer/2026-11-10-the-agents-were-fine-everything-around-them-broke-joey-wang]]", "[[raw/software-factories/ai-engineer/2026-11-09-how-one-founder-manages-20-ai-coding-agents-at-once-ryan-car]]", "[[raw/software-factories/ai-engineer/2026-10-14-rebuilding-ci-for-ai-scale-commit-volume-gautam-korlam-sonar]]", "[[raw/software-factories/ai-engineer/2026-05-13-cicd-is-dead-agents-need-continuous-compute-and-computers-hu]]"]
+related: ["[[Concurrent Delivery]]", "[[Agent Conflict Resolution]]", "[[Patrick Debois]]", "[[Software Factory]]", "[[Steve Yegge]]", "[[Worktree Isolation]]", "[[Orchestration Engineering]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Uber]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Multi-Agent Systems]]", "[[2026-11-10 The Agents Were Fine Everything Around Them Broke]]", "[[Harvey]]", "[[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]", "[[2026-10-14 Rebuilding CI for AI-Scale Commit Volume]]", "[[2026-05-13 CI CD Is Dead Agents Need Continuous Compute]]", "[[2026-12-04 Fighting Slop Aviator]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, git, ci, multi-agent]
-aliases: [Merge Queues, Merge Train, Merge Trains, Speculative Merge Queue, Speculative Queue, Release Train, Submit Queue]
+aliases: [Merge Queues, Merge Train, Merge Trains, Speculative Merge Queue, Speculative Queue, Release Train, Submit Queue, Pre-Merge Queue]
 ---
 
 A merge queue lines up approved PRs and tests each one against the main it will actually land on, so main stays green while many writers merge. A speculative queue (merge train) tests combinations of queued PRs in parallel, so a failure drops only the PR that caused it and the rest land without a new round of rebases ([[2026-12-14 Multiplayer Software Factories]]).
@@ -23,6 +23,9 @@ A merge queue lines up approved PRs and tests each one against the main it will 
 - A green merge can still be wrong: the queue checks what agents wrote, not what they assumed, so Debois pairs it with a check on what each agent read (see [[Agent Conflict Resolution]]) ([[2026-12-14 Multiplayer Software Factories]]).
 
 ![[raw/assets/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl/00-11-40.jpg]]
+- Merging as a database lock (Hugo Santos, Namespace, May 2026): the repository is a single ledger and merging is serialization; humans held the lock long, machines hold it briefly but often, so "high transaction count leads to high rollbacks" and "time to merge matters". His proposal is a **pre-merge queue**: finished agent changes wait there to be reconciled into a serializable order, and humans approve intent plus outcome (a feature video, a security LLM's report), possibly for several semantically grouped changes, before the ledger ([[2026-05-13 CI CD Is Dead Agents Need Continuous Compute]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-05-13-cicd-is-dead-agents-need-continuous-compute-and-computers-hu/00-09-44.jpg]]
 
 ## Examples
 
@@ -37,6 +40,10 @@ A merge queue lines up approved PRs and tests each one against the main it will 
 - Untangle (Oct 2026) adds a merge-queue manager agent on top of GitHub merge queues to coordinate what agents collide on, such as database migration numbers; review and QA loops are capped so they don't hold up the queue ([[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]).
 
 ![[raw/assets/software-factories/ai-engineer/2026-11-09-how-one-founder-manages-20-ai-coding-agents-at-once-ryan-car/00-10-08.jpg]]
+- SubmitQueue first-hand (Gautam Korlam, ex-[[Uber]], now [[Sonar]], Oct 2026): Uber's monorepo took thousands of changes a day; serial merging could take up to 20 days to stay green, free merging left main (the iOS monorepo) "red all the time". SubmitQueue tested likely combinations of incoming commits in parallel, predicted which PR would break and returned it to its author, and let a change onto trunk only if it passed with the combinations; it still runs at Uber ([[2026-10-14 Rebuilding CI for AI-Scale Commit Volume]]).
+- Korlam's wider point: the merge queue is one of several queues built for human speed; review, approval and the audit record also back up under agent PR volume and "break quietly" ([[2026-10-14 Rebuilding CI for AI-Scale Commit Volume]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-10-14-rebuilding-ci-for-ai-scale-commit-volume-gautam-korlam-sonar/00-07-02.jpg]]
 
 ## Related Ideas
 
@@ -50,3 +57,5 @@ A merge queue lines up approved PRs and tests each one against the main it will 
 
 - No source here gives numbers for how much CI cost a speculative queue saves at agent PR volumes.
 - Harvey's queue could not keep up with agent PR volume and was switched off ([[2026-11-10 The Agents Were Fine Everything Around Them Broke]]); what queue design survives a 60% month-on-month jump is open.
+- Korlam gives no figures for SubmitQueue at agent PR rates; his remedy for the queue is mostly upstream (fast incremental CI, checks moved left, AI first-pass review, auto-approval of routine changes) ([[2026-10-14 Rebuilding CI for AI-Scale Commit Volume]]).
+- Pre-merge queue vs PR-based queues: Namespace drops PRs for intent-plus-outcome review ([[2026-05-13 CI CD Is Dead Agents Need Continuous Compute]]), while Qodo and Gitar keep the PR (and the exact tested commit) as the unit to revert, blame and audit ([[2026-12-04 Should This Merge]]; [[2026-10-14 Rebuilding CI for AI-Scale Commit Volume]]).

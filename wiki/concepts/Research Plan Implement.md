@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/faros-ai-engineering-report-2026-acceleration-whiplash.pdf]]"]
-related: ["[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[Kilo Code]]", "[[Context Compaction]]", "[[Context Engineering]]", "[[Phase Boundaries]]", "[[Spec-Driven Development]]", "[[Human-in-the-Loop]]", "[[Model Routing]]", "[[Grilling]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/faros-ai-engineering-report-2026-acceleration-whiplash.pdf]]", "[[raw/software-factories/ai-engineer/2026-05-27-the-ai-skill-i-rely-on-daily-priscila-andre-de-oliveira-sent]]"]
+related: ["[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[Kilo Code]]", "[[Context Compaction]]", "[[Context Engineering]]", "[[Phase Boundaries]]", "[[Spec-Driven Development]]", "[[Human-in-the-Loop]]", "[[Model Routing]]", "[[Grilling]]", "[[2026-05-27 Comprehend First Code Later]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, context-engineering, agent-workflows]
@@ -32,6 +32,9 @@ A three-phase workflow for coding agents: research the code and the problem, wri
 
 - Faros's 2026 report recommends a research, plan, implement sequence for coding agents, with the rule that the plan must give a PR that can deploy alone ([[2026-12-06 Faros AI Engineering Report 2026]]).
 - [[Kilo Code]] maps the three phases onto its Ask, Architect and Code modes ([[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]).
+- An added step (Priscila Andre de Oliveira, Sentry, May 2026): research, then **understand what you found** ("make sure I actually get it, not just read it"), then plan and implement; "the agent can research, but you need to actually understand what it found". She credits the three-phase version to Jake Nations' "Vibe Coding Our Way to Disaster" ([[2026-05-27 Comprehend First Code Later]]).
+
+![[raw/assets/software-factories/ai-engineer/2026-05-27-the-ai-skill-i-rely-on-daily-priscila-andre-de-oliveira-sent/00-14-04.jpg]]
 
 ## Related Ideas
 

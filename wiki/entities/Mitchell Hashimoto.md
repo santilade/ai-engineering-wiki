@@ -4,8 +4,8 @@ created: 2026-11-30
 updated: 2026-12-31
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]"]
-related: ["[[Harness Engineering]]", "[[Encode Lessons in Structure]]", "[[Agent Instruction Files]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Feedback Loops]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Taste]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Steve Yegge]]"]
+sources: ["[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]", "[[raw/software-factories/ai-engineer/2026-05-13-cicd-is-dead-agents-need-continuous-compute-and-computers-hu]]"]
+related: ["[[Harness Engineering]]", "[[Encode Lessons in Structure]]", "[[Agent Instruction Files]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Feedback Loops]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Taste]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Steve Yegge]]", "[[2026-05-13 CI CD Is Dead Agents Need Continuous Compute]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, people]
@@ -24,6 +24,7 @@ Mitchell Hashimoto is a software engineer (Ghostty) whose post "My AI Adoption J
 - Was unsure "harness engineering" is an industry-accepted term; has no financial stake in AI companies; worries about skill formation in junior engineers ([[2026-02-05 My AI Adoption Journey]]).
 
 - Defined taste in a tweet (26 Jun 2026) that [[Addy Osmani]] showed at World's Fair: "the ability to consistently make high-quality qualitative judgments where no objective metric exists"; taste is "hard to create, but its result is very easy to copy" ([[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]). See [[Taste]].
+- His post on what he would do if he ran GitHub (serve agentic users first, evolve for inference at scale) is cited by Madison Faulkner (NEA) as support for replacing CI/CD for agents (May 2026) ([[2026-05-13 CI CD Is Dead Agents Need Continuous Compute]]).
 
 ## Relationships
 

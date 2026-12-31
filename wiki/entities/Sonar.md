@@ -1,15 +1,15 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]", "[[raw/assets/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s/00-03-52.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s/00-12-52.jpg]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]"]
-related: ["[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Addy Osmani]]", "[[Validation Engineering]]", "[[Guides and Sensors]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Factory Metrics]]", "[[Agent Readiness]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[2026-07-06 Field Guide to Fable]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]", "[[raw/assets/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s/00-03-52.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s/00-12-52.jpg]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]", "[[raw/software-factories/ai-engineer/2026-10-14-rebuilding-ci-for-ai-scale-commit-volume-gautam-korlam-sonar]]"]
+related: ["[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Addy Osmani]]", "[[Validation Engineering]]", "[[Guides and Sensors]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Factory Metrics]]", "[[Agent Readiness]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[2026-07-06 Field Guide to Fable]]", "[[2026-10-14 Rebuilding CI for AI-Scale Commit Volume]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-quality, verification, company]
-aliases: [SonarSource, SonarQube, Sonar State of Code]
+aliases: [SonarSource, SonarQube, Sonar State of Code, Gitar]
 ---
 
 Sonar (SonarSource Sàrl, maker of SonarQube) is a code-quality and code-security company. In this wiki it appears as the source of developer surveys on AI code and as an advocate of "zero trust and multilayered" verification of agent output ([[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]).
@@ -22,6 +22,7 @@ Sonar (SonarSource Sàrl, maker of SonarQube) is a code-quality and code-securit
 - **Zero-trust, multi-layered verification** ("Sonar POV" slide): verify agent output in every loop (the agentic loop, the CI loop, code maintenance). A deterministic layer (syntax and style, SCA, data and control flows, taint analysis, structure and architecture, secrets) plus an agentic layer (intent, emergent anomaly detection, business logic, deep semantics, performance, state and environment), and, spoken only, a supply-chain layer (CVEs, malware, malicious packages); "each layer is tuned and optimized to catch a certain type of issue" ([[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]). See [[Validation Engineering]], [[Guides and Sensors]].
 - **"Guiderails"**: Sonar's word for guardrails that guide agents along a specific path and keep them inside the sandbox ([[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]).
 - Kapur's takeaways: "Count what gets merged and stays in production, not what agents generate", and "Autonomy is earned": put independent, automated verification inside the loops before the factory goes dark ([[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]).
+- **Gitar** (acquired by Sonar, 2026): AI code review and CI repair; co-founder and CTO Gautam Korlam (ex-Uber build and merge infrastructure, SubmitQueue) joined Sonar as a principal engineer. Gitar reviews first, commits fixes with the engineer as co-author, and auto-approves routine PRs by plain-English policy rules; vendor-reported: Gitar's own commit rate up almost 10× in three years, reviewed PRs growing about 25% a month, 13% of PRs with a recorded CI failure ([[2026-10-14 Rebuilding CI for AI-Scale Commit Volume]]).
 
 ## Relationships
 

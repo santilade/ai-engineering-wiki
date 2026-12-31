@@ -4,8 +4,8 @@ created: 2026-12-30
 updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]"]
-related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Pi Coding Agent]]", "[[Software Atelier]]", "[[Code Mode]]", "[[Durable Execution]]", "[[Factory Metrics]]", "[[Software Factory]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Codex]]", "[[AI Slop]]", "[[Bash Is All You Need]]", "[[Bitter Lesson]]", "[[Disposable vs Durable Software]]", "[[Formal Verification]]", "[[Harness Engineering]]", "[[Human-in-the-Loop]]", "[[Long-Running Agents]]", "[[Michelin Kitchen]]", "[[Reward Hacking]]", "[[Theory of Constraints]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]", "[[raw/software-factories/ai-engineer/2026-05-27-the-ai-skill-i-rely-on-daily-priscila-andre-de-oliveira-sent]]"]
+related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Pi Coding Agent]]", "[[Software Atelier]]", "[[Code Mode]]", "[[Durable Execution]]", "[[Factory Metrics]]", "[[Software Factory]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Codex]]", "[[AI Slop]]", "[[Bash Is All You Need]]", "[[Bitter Lesson]]", "[[Disposable vs Durable Software]]", "[[Formal Verification]]", "[[Harness Engineering]]", "[[Human-in-the-Loop]]", "[[Long-Running Agents]]", "[[Michelin Kitchen]]", "[[Reward Hacking]]", "[[Theory of Constraints]]", "[[2026-05-27 Comprehend First Code Later]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, agent-harness]
@@ -22,6 +22,7 @@ Armin Ronacher is CTO of Earendil, the company that builds the [[Pi Coding Agent
 - No longer reads the code in many cases; instead prompts the agent for an executive summary and a typeset HTML page before verification ([[2026-11-22 Build the Workshop Before the Software Factory]]).
 - Online: https://x.com/mitsuhiko ([[2026-11-22 Build the Workshop Before the Software Factory]]).
 - Quoted by Brendan O'Leary ([[Kilo Code]], April 2026) as "the creator of Flask": "We are no longer just using machines, we are now working with them" (slide); O'Leary says Ronacher gained "more than 30% of time in his day" because he knows what to hand off and what to keep. No source for the figure is shown ([[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]).
+- Quoted by Priscila Andre de Oliveira (Sentry, May 2026) from his post "The Final Bottleneck": "When more and more people tell me they no longer know what code is in their own codebase, I feel like something is very wrong here"; she introduces him as the creator of Flask and a former Sentry engineer ([[2026-05-27 Comprehend First Code Later]]).
 
 ## Relationships
 

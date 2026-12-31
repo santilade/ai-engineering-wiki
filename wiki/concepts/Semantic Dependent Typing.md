@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/jev]]"]
-related: ["[[Smart Software]]", "[[TypeSafe AI]]", "[[Diego Almeida]]", "[[Ontology Engineering]]", "[[Formal Verification]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]"]
+sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineer/2026-07-31-fighting-slop-with-slop-vaibhav-gupta-boundary]]"]
+related: ["[[Smart Software]]", "[[TypeSafe AI]]", "[[Diego Almeida]]", "[[Ontology Engineering]]", "[[Formal Verification]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-07-31 Fighting Slop With Slop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, type-systems, verification]
@@ -26,6 +26,7 @@ Semantic dependent typing is a proposed type system where types carry semantic p
 - [[Smart Software]]: the talk's wider idea of AI as a fourth, semantic logic gate inside software ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
 - [[Ontology Engineering]]: Inference: semantic types such as NoPII are a code-level vocabulary of meanings, close to an ontology checked at build time.
 - [[Formal Verification]]: Inference: both check properties beyond shape; formal verification proves them, while semantic dependent typing asks a model to judge them.
+- Inferred error types (BAML, July 2026): a nearer-term version of types as contracts; the compiler infers which errors each function can throw through its callees and proves exhaustive handling, so "the type system becomes the absolute center of truth" for agent code ([[2026-07-31 Fighting Slop With Slop]]).
 
 ## Open Questions
 
