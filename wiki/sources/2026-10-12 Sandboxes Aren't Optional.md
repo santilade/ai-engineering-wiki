@@ -5,14 +5,14 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob]]", "[[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-01-00.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-03-34.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-04-18.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-05-42.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-07-06.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-08-22.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-11-02.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob/00-13-08.jpg]]"]
-related: ["[[Robert Brennan]]", "[[OpenHands]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Sandbox Persistence]]", "[[Lethal Trifecta]]", "[[Worktree Isolation]]", "[[Claude Code]]", "[[Codex]]", "[[Anthropic]]", "[[Coder]]", "[[Long-Running Agents]]", "[[Abhishek Bhardwaj]]", "[[2026-07-13 From Fork to Fleet]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]"]
+related: ["[[OpenHands]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Sandbox Persistence]]", "[[Lethal Trifecta]]", "[[Worktree Isolation]]", "[[Claude Code]]", "[[Codex]]", "[[Anthropic]]", "[[Coder]]", "[[Long-Running Agents]]", "[[Abhishek Bhardwaj]]", "[[2026-07-13 From Fork to Fleet]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-sandboxing, agent-security, coding-agents]
 aliases: [Sandboxes Aren't Optional, 4 Ways to Isolate Coding Agents, Robert Brennan OpenHands Talk]
 ---
 
-A 14-minute talk by [[Robert Brennan]] (co-founder and CEO, [[OpenHands]]) at the AI Engineer World's Fair 2026 in San Francisco (Track 1, "Sandbox & Platform Engineering", 1 July 2026; posted 12 Oct 2026). His argument: moving coding agents from laptops to the cloud needs sandboxes built on the principle of least privilege. He compares four setups (local Docker, Claude Code in GitHub Actions, a dedicated VM or Mac Mini, a Kubernetes pod per session) on local vs remote, scale, isolation, persistence and triggers, and warns that sandboxes are not a panacea ([[raw/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob]]). Video: https://www.youtube.com/watch?v=iH_wV8BbS24
+A 14-minute talk by [[OpenHands#Robert Brennan|Robert Brennan]] (co-founder and CEO, [[OpenHands]]) at the AI Engineer World's Fair 2026 in San Francisco (Track 1, "Sandbox & Platform Engineering", 1 July 2026; posted 12 Oct 2026). His argument: moving coding agents from laptops to the cloud needs sandboxes built on the principle of least privilege. He compares four setups (local Docker, Claude Code in GitHub Actions, a dedicated VM or Mac Mini, a Kubernetes pod per session) on local vs remote, scale, isolation, persistence and triggers, and warns that sandboxes are not a panacea ([[raw/software-factories/ai-engineer/2026-10-12-sandboxes-arent-optional-4-ways-to-isolate-coding-agents-rob]]). Video: https://www.youtube.com/watch?v=iH_wV8BbS24
 
 ## Key Points
 
@@ -79,7 +79,7 @@ A 14-minute talk by [[Robert Brennan]] (co-founder and CEO, [[OpenHands]]) at th
 
 ## Entities
 
-- [[Robert Brennan]] (speaker), [[OpenHands]] (his company), [[Claude Code]], [[Codex]], [[Anthropic]] (Mythos sandbox escape).
+- [[OpenHands#Robert Brennan|Robert Brennan]] (speaker), [[OpenHands]] (his company), [[Claude Code]], [[Codex]], [[Anthropic]] (Mythos sandbox escape).
 - Passing mentions: ChatGPT, Cursor, GitHub Copilot, GitHub Actions, GitLab runners, Docker, Kubernetes, Datadog, Slack, Jira, Twilio, Mac Mini, OpenClaw, Microsoft (event presenter on the stream overlay).
 
 ## Concepts

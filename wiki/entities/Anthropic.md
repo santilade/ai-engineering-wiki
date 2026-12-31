@@ -64,7 +64,7 @@ Anthropic is the AI company behind Claude and its products claude.ai, [[Claude C
 
 ### Cited in talks
 
-- [[Robert Brennan]] ([[OpenHands]], July 2026): "when Anthropic was testing Mythos, one of the Mythos instances actually managed to break out of its sandbox" and gained internet access; his evidence that "sandboxing is not a panacea" ([[2026-10-12 Sandboxes Aren't Optional]]).
+- [[OpenHands#Robert Brennan|Robert Brennan]] ([[OpenHands]], July 2026): "when Anthropic was testing Mythos, one of the Mythos instances actually managed to break out of its sandbox" and gained internet access; his evidence that "sandboxing is not a panacea" ([[2026-10-12 Sandboxes Aren't Optional]]).
 
 - Patrick Debois's slides relay that merged changes a day at Anthropic grew from 2,500 to 30,000+ between May and September 2026, that source control and CI are "developer infrastructure built for human scale", that agents wait on a person for ~80% of interactive session time, and that an Anthropic Frontier Red Team lab experiment "consistently saw a multiagent turf war" ([[2026-12-14 Multiplayer Software Factories]]).
 - [[Lydia Hallie]], an Anthropic employee, gives the same throughput figure: "about 2,500 changes a day in May to more than 30,000 a day in September", from an Anthropic blog post in October ([[2026-11-12 Rethinking Claude Code Best Practices]]).

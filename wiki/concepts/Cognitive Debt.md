@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]", "[[raw/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a]]"]
-related: ["[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Geoffrey Litt]]", "[[Code Explainers]]", "[[Microworlds]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[AI Slop]]", "[[2026-07-06 Field Guide to Fable]]", "[[Finding Your Unknowns]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Answerability]]", "[[Long-Running Agents]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[GitHub Ace]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]"]
+related: ["[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Geoffrey Litt]]", "[[Code Explainers]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[AI Slop]]", "[[2026-07-06 Field Guide to Fable]]", "[[Finding Your Unknowns]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Answerability]]", "[[Long-Running Agents]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[GitHub Ace]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, human-oversight, cognitive-debt]
@@ -28,7 +28,7 @@ Cognitive debt is the gap that builds up when code changes faster than the peopl
 Ways to pay it down or avoid it:
 
 - [[Code Explainers]]: an agent writes a background-first explainer of each change, ending in a quiz; Litt will not request team review until he passes it, "a speed regulator" so work moves "not just ... at the speed of correctness, but also of understanding" ([[2026-07-10 Understanding Is the New Bottleneck]]).
-- [[Microworlds]]: agent-built ephemeral tools (a timeline debugger, a step-through migration console) that give "a feel for the machine" ([[2026-07-10 Understanding Is the New Bottleneck]]).
+- [[Code Explainers#Microworlds|Microworlds]]: agent-built ephemeral tools (a timeline debugger, a step-through migration console) that give "a feel for the machine" ([[2026-07-10 Understanding Is the New Bottleneck]]).
 - Shared spaces where a team reads and discusses agent output together ([[2026-07-10 Understanding Is the New Bottleneck]]).
 - [[Armin Ronacher]] moderates his speed "to still work within [his] understanding" and has agents write a summary and an HTML page of what they did ([[2026-11-22 Build the Workshop Before the Software Factory]]).
 

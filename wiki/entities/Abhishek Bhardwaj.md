@@ -28,4 +28,4 @@ Abhishek Bhardwaj works on agent and reinforcement-learning infrastructure at [[
 
 ## Open Questions
 
-- His view that containers leave the security boundary "unresolved" sits beside [[Robert Brennan]]'s rating of Docker and Kubernetes pods as "Full" isolation between agents ([[2026-10-12 Sandboxes Aren't Optional]]); see [[Agent Sandboxing]] Open Questions.
+- His view that containers leave the security boundary "unresolved" sits beside [[OpenHands#Robert Brennan|Robert Brennan]]'s rating of Docker and Kubernetes pods as "Full" isolation between agents ([[2026-10-12 Sandboxes Aren't Optional]]); see [[Agent Sandboxing]] Open Questions.

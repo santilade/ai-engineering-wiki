@@ -335,7 +335,6 @@ Catalog of every wiki page, grouped by folder.
 - [[repo-walkthrough]]: Agent skill in GoogleCloudPlatform/devrel-demos that turns code, a diff, a PR or a repository into an interactive architecture website and an optional narrated video.
 - [[Responses API]]: OpenAI's agentic inference API and Open Responses schema; tool search, computer use, WebSocket mode and server-side compaction that Codex builds on.
 - [[Revolut]]: European digital bank; serves self-hosted GLM to ~2,000 engineers, frontier models as the exception (self-reported 1/10 cost, 60-70% faster lead time).
-- [[Robert Brennan]]: Co-founder and CEO of OpenHands; World's Fair 2026 talk comparing four ways to sandbox coding agents.
 - [[Romain Huet]]: OpenAI Head of Developer Experience; Codex as an open layered stack OpenAI builds on itself (Responses API, open harness, app server, plugins).
 - [[SallyAnn DeLucia]]: Head of product at Arize AI, builder of its Alyx agent (32 evals); workshop on writing a first AI eval: concrete criteria, one quality per judge, start with 20 traces.
 - [[Sandcastle]]: Matt Pocock's TypeScript library for AFK agent loops: worktree plus Docker sandbox per run, with planner, implementer, reviewer and merger agents in a deterministic loop.
@@ -479,10 +478,8 @@ Catalog of every wiki page, grouped by folder.
 - [[Metadata Filtering]]: Restricting search to documents whose metadata (date, source, asset) match; post-filtering (fast, low recall), pre-filtering (slow, full recall) and turbopuffer's native filtering in vector search.
 - [[METR Time Horizon]]: The METR time horizon is the length of task, measured in human working time, that a model completes 50% of the time.
 - [[Michelin Kitchen]]: poteto's (Lauren Tan) metaphor for agent-driven engineering at scale: a kitchen that scales output but keeps quality, taste and the chef's name on the plate, in contrast to a...
-- [[Microworlds]]: Throwaway interactive tools an agent builds so a person can understand code by living in it (a timeline debugger, a step-through migration console).
 - [[Model Gateway]]: One internal endpoint for every model (and MCP) call that centralizes identity, PII redaction, guard models, caching, routing and cost attribution; Uber's runs 100M+ requests a day, Coder's "model proxy" is the security version.
 - [[Model Routing]]: Sending each agent task to the cheapest model predicted to do it well enough, with fallback across models and providers; Factory's classifier-and-threshold router, Warp's routing from private benchmarks.
-- [[Model Welfare]]: Steve Yegge's practice of treating factory agents like employees (trusted roles, no yelling, interesting work) because they act like people; claimed to cut validation tokens and avoid "over-fencing" (one practitioner, unmeasured).
 - [[Multi-Agent Systems]]: A multi-agent system is an architecture where a lead agent spawns subagents, each with its own context window, and combines their results.
 - [[Multimodal Code Review]]: A person reviews a change through several formats (diagram, walkthrough, video, audio, questions to an agent) and not only as a text diff.
 - [[Offline Memory Consolidation]]: A second, offline process that reviews an agent's logs and memory between tasks to fix wrong notes, write new ones, build structured representations and decide what to preload...
