@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/llm-wiki-pattern-notes]]"]
-related: ["[[LLM Wiki]]", "[[Andrej Karpathy]]", "[[Retrieval-Augmented Generation]]", "[[Obsidian]]", "[[qmd]]", "[[Claude Code]]", "[[Codex]]", "[[Agent Instruction Files]]"]
+related: ["[[LLM Wiki]]", "[[Andrej Karpathy]]", "[[Retrieval-Augmented Generation]]", "[[Obsidian]]", "[[qmd]]", "[[Claude Code]]", "[[Codex]]", "[[Agent Instruction Files]]", "[[Hybrid Search]]"]
 supersedes: []
 superseded_by: []
 tags: [knowledge-management, llm, llm-wiki]

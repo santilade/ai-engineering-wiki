@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm]]", "[[raw/assets/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm/00-18-24.jpg]]", "[[raw/software-factories/ai-engineer/2026-12-03-build-a-coding-agent-harness-from-an-empty-loop-tejas-kumar]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/evals/ai-engineer/2026-10-05-evals-in-ai-a-deep-dive-tejas-kumar-ibm]]", "[[raw/assets/evals/ai-engineer/2026-10-05-evals-in-ai-a-deep-dive-tejas-kumar-ibm/00-49-28.jpg]]"]
-related: ["[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[Tejas Kumar]]", "[[Harness Engineering]]", "[[Retrieval-Augmented Generation]]", "[[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[Orchestration Engineering]]", "[[2026-10-05 Evals in AI a Deep Dive]]", "[[LLM-as-Judge]]"]
+related: ["[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[Tejas Kumar]]", "[[Harness Engineering]]", "[[Retrieval-Augmented Generation]]", "[[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[Orchestration Engineering]]", "[[2026-10-05 Evals in AI a Deep Dive]]", "[[LLM-as-Judge]]", "[[Document Parsing]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, companies, evals]

@@ -1,0 +1,71 @@
+---
+type: concept
+created: 2026-12-31
+updated: 2026-12-31
+confidence: medium
+status: current
+sources: ["[[raw/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-10-20.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-06-24.jpg]]", "[[raw/retrieval/ai-engineer/2026-06-09-rag-is-dead-right-kuba-rogut-turbopuffer]]", "[[raw/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo]]", "[[raw/assets/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo/00-17-24.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-12-18.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-13-26.jpg]]"]
+related: ["[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[turbopuffer]]", "[[Bridgewater]]", "[[Ontology Engineering]]", "[[Agentic Search]]", "[[Retrieval-Augmented Generation]]", "[[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]", "[[2026-06-09 RAG Is Dead Right]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[Legora]]", "[[Vector Databases]]"]
+supersedes: []
+superseded_by: []
+tags: [retrieval, vector-search, search]
+aliases: [Permission-Aware Retrieval, ACL Filtering, Access Control Filtering, Filtered Vector Search, Filtered Search, Pre-filtering, Prefiltering, Post-filtering, Postfiltering, Native Filtering, Metadata Filters, Time-Aware Retrieval]
+---
+
+Restricting a search to documents whose metadata (date, source, asset, country, author) match a condition, alongside or inside the relevance ranking. In vector search the hard part is combining the filter with approximate nearest-neighbour search without losing recall or speed ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]).
+
+## Explanation
+
+### Why filters matter
+
+- In [[Bridgewater]]'s production traces a query "almost always" carried a condition: as of a certain date, from a certain source, or about a specific asset ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]).
+- The filter is only as good as the metadata: Bridgewater tags every document with the countries, concepts, markets and, "most importantly", the time period it discusses, aligned to its ontology ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]). See [[Ontology Engineering]].
+- Time as part of the query: connected to the Vault, the agent reasons that a question about current market views needs data from October 1 to 8 and searches that window, where web search had answered from a three-month-old note ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]).
+- Filters are one of the retrieval tools an agent uses, next to vector, BM25, grep, glob and regex, in [[turbopuffer]]'s definition of retrieval ([[2026-06-09 RAG Is Dead Right]]).
+- Graph-like legal retrieval as filtering ([[Legora]], 2026): legal research needs "heavy filtering for graph-like retrieval": authority hierarchy (statutes > federal case law > agency decision), temporal validity (is this overruled, explicitly or implicitly?) and conditional connections (exemptions and pre-conditions stated in other documents); each research question fans out into many filtered queries, up to 1k QPS (slide, self-reported) ([[2026-09-16 Connect AI to Billions of Legal Documents]]). See [[Graph RAG]].
+
+![[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-12-18.jpg]]
+
+### Three ways to filter a vector index
+
+Linsky's comparison (slide marked "diagram is illustrative") ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]):
+
+| Strategy | How | Speed | Recall |
+|---|---|---|---|
+| Post-filtering | Search the whole index, then filter the top n by metadata | Fast | Can be low (slide: "~10%"): the globally nearest results may not match the filter |
+| Pre-filtering | Filter first, then compute distances for every match | Can be very slow | Very good |
+| Native filtering ([[turbopuffer]]) | Look only in the nearest clusters that contain matches, score only those | Fast, like post-filtering | Close to pre-filtering |
+
+![[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-10-20.jpg]]
+
+### Permissions as filters
+
+- "Access control can't be bolted on later" (George He, [[LlamaIndex]], 2026): at ingest the connector reads each document's access list (groups and users) from the source, such as Google Drive or SharePoint; at export the list is written beside the vector as a filterable attribute in the same record; at query time the caller's groups are intersected with `allowed_groups`, and "the filter is pushed into the store, not applied after" (slide) ([[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]).
+- The same mechanism carries ordinary metadata such as year or company, tagged at ingest, "because when you have too many documents, you need to filter by metadata"; multi-tenancy is a namespace per index ([[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]).
+
+![[raw/assets/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo/00-17-24.jpg]]
+
+### Namespaces as coarse filters
+
+- Partitioning by namespace does part of a filter's job before search starts: Legora gives each legal project its own [[turbopuffer]] namespace, so project search never scans another tenant, and each jurisdiction its own namespace (EU, Germany, Bavaria, Munich ...), so hot jurisdictions stay cached and cold ones stay on object storage ([[2026-09-16 Connect AI to Billions of Legal Documents]]). See [[Vector Databases]].
+
+![[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-13-26.jpg]]
+
+## Examples
+
+- Bridgewater's Vault: about 100 million documents, filters by date, source and asset, served at agent scale (100+ queries a second) on turbopuffer after trying it against pre- and post-filtering (self-reported) ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]).
+- LlamaIndex's demo index: 135 Alphabet filings synced from Google Drive with source metadata (checksum, modified time, revision ID) that can be tagged by year or company for the agent to filter ([[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]).
+
+## Related Ideas
+
+- [[Hybrid Search]]: filters apply to the lexical and the vector half alike.
+- [[Agentic Search]]: the agent decides which filters to set, for example the date window.
+- [[Vector Databases]]: where filters, permissions and namespaces are enforced.
+- [[Retrieval-Augmented Generation]]: stale or missing metadata, like stale embeddings, silently changes what retrieval returns.
+
+## Open Questions
+
+- The ~10% recall for post-filtering is illustrative; no measured recall or latency for the three strategies is in the wiki, and "native filtering" is described by a customer, not by turbopuffer ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]).
+- Who sets the filter: the agent from the question (Bridgewater's date window) or the application? The talk does not say how often the agent's chosen window is wrong ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]).
+- Filter or graph for legal relations? Legora describes overruling and exemptions as filtering problems ([[2026-09-16 Connect AI to Billions of Legal Documents]]), the multi-hop relations [[Graph RAG]] sources model as graph edges ([[2026-07-22 CrabRAG Graph Memory Not More Tokens]]); the talk does not show how the relations get into the metadata.
+- ACL changes at scale: George He names pulling permission metadata from Google Drive or SharePoint "without reindexing and reparsing" as a hard production problem; the talk shows the record layout, not how fast an ACL change reaches the index ([[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]).

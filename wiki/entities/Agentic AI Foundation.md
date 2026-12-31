@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-06-the-multi-agent-architecture-that-actually-ships-luke-alvoei]]", "[[raw/software-factories/ai-engineer/2026-09-14-harness-engineering-building-the-production-cage-for-powerfu]]"]
-related: ["[[Model Context Protocol]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[A2A Protocol]]", "[[Anthropic]]", "[[OpenAI]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[Orchestration Engineering]]", "[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]", "[[Luke Alvoeiro]]", "[[2026-09-14 Building the Production Cage for Domain Agents]]", "[[Mike Chambers]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-06-the-multi-agent-architecture-that-actually-ships-luke-alvoei]]", "[[raw/software-factories/ai-engineer/2026-09-14-harness-engineering-building-the-production-cage-for-powerfu]]", "[[raw/retrieval/ai-engineer/2026-07-22-crabrag-why-automated-assistants-need-graph-memory-not-more]]"]
+related: ["[[Model Context Protocol]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[A2A Protocol]]", "[[Anthropic]]", "[[OpenAI]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[Orchestration Engineering]]", "[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]", "[[Luke Alvoeiro]]", "[[2026-09-14 Building the Production Cage for Domain Agents]]", "[[Mike Chambers]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, agent-standards, mcp]
+tags: [software-factories, agent-standards, mcp, retrieval]
 aliases: [AAIF]
 ---
 
@@ -22,6 +22,7 @@ The Agentic AI Foundation (AAIF) is a Linux Foundation body formed on 2025-12-09
 - Anthropic donated [[Agent Skills]] to the AAIF after publishing it as an open standard on 2025-12-18 ([[2026-11-30 Prompt Engineering Research]]).
 - The [[A2A Protocol]] joined on 2026-08-17, next to MCP, AGENTS.md, goose and agentgateway ([[2026-11-30 Orchestration Engineering Research]]).
 - goose began as a project at Block started by [[Luke Alvoeiro]], who calls it "one of the leading coding agents" ([[2026-05-06 The Multi-Agent Architecture That Actually Ships]]).
+- goose's memory (Stephen Chin's slides, July 2026): an open-source agent built in Rust (desktop app, CLI and API, any LLM, 70+ MCP extensions) whose memory is "just another MCP server" with `remember_memory()`, `retrieve_memories()`, `remove_specific_memory()` and `remove_memory_category()`; memories are plain files under `~/.config/goose/memory/`, local or global, and all of them load into every prompt. Chin's catch: "more tokens on every call — and still no relationships", and a forget tool one call away ([[2026-07-22 CrabRAG Graph Memory Not More Tokens]]). See [[Memory Engineering]].
 
 ## Relationships
 

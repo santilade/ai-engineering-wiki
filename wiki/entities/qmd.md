@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-31
 confidence: medium
 status: current
 sources: ["[[raw/llm-wiki-pattern-notes]]"]
-related: ["[[LLM Wiki]]", "[[Obsidian]]", "[[Retrieval-Augmented Generation]]", "[[Model Context Protocol]]", "[[2026-11-28 LLM Wiki Pattern]]"]
+related: ["[[LLM Wiki]]", "[[Obsidian]]", "[[Retrieval-Augmented Generation]]", "[[Model Context Protocol]]", "[[2026-11-28 LLM Wiki Pattern]]", "[[Retrieval Engineering]]", "[[2026-09-16 The Unreasonable Effectiveness of BM25 for Agentic Search]]", "[[Hybrid Search]]"]
 supersedes: []
 superseded_by: []
-tags: [llm-wiki, knowledge-management, tools]
+tags: [llm-wiki, knowledge-management, tools, retrieval]
 aliases: []
 ---
 
@@ -22,5 +22,6 @@ Local, on-device search engine for markdown files by tobi (https://github.com/to
 
 ## Relationships
 
+- An instance of [[Hybrid Search]]: lexical BM25 and vector retrieval fused and reranked ([[2026-11-28 LLM Wiki Pattern]]).
 - It is a retrieval layer over compiled wiki pages, not over raw chunks, so it combines the [[LLM Wiki]] with [[Retrieval-Augmented Generation]]. Inference.
 - Works next to [[Obsidian]] on the same markdown files ([[2026-11-28 LLM Wiki Pattern]]).

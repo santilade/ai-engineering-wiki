@@ -1,0 +1,67 @@
+---
+type: concept
+created: 2026-12-31
+updated: 2026-12-31
+confidence: medium
+status: current
+sources: ["[[raw/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-07-28.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-15-38.jpg]]", "[[raw/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo]]", "[[raw/assets/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo/00-16-44.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa]]", "[[raw/retrieval/ai-engineer/2026-07-22-crabrag-why-automated-assistants-need-graph-memory-not-more]]", "[[raw/retrieval/ai-engineer/2026-06-09-rag-is-dead-right-kuba-rogut-turbopuffer]]"]
+related: ["[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[Metadata Filtering]]", "[[turbopuffer]]", "[[Legora]]", "[[LlamaIndex]]", "[[Oracle]]", "[[Bridgewater]]", "[[Neo4j]]", "[[Retrieval-Augmented Generation]]", "[[Agentic Search]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[2026-06-09 RAG Is Dead Right]]"]
+supersedes: []
+superseded_by: []
+tags: [retrieval, vector-search, infrastructure]
+aliases: [Vector Database, Vector DB, Vector Store, Vector Index, ANN Index, Approximate Nearest Neighbour Search, Object-Storage Search, Object-Storage-Native Search, Multi-Tenant Search, Namespace per Tenant]
+---
+
+The storage and serving layer under retrieval: where embeddings (and, in most 2026 engines, full-text indexes and metadata) live, how approximate nearest-neighbour (ANN) search is run over them, and how many tenants share the hardware. The wiki's sources split on where it belongs (inside a general-purpose database or in a dedicated engine) and on how it is laid out (in memory, or on object storage with caches) ([[2026-09-16 Connect AI to Billions of Legal Documents]]; [[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+
+## Explanation
+
+### Where the index lives
+
+| Option | Example in the wiki | Claimed trade-off |
+|---|---|---|
+| Extension in the OLTP database | Postgres with pgvector (DiskANN) and tsvector at [[Legora]]; pgvector as the seed store in [[Neo4j]]'s CrabRAG demo | "One operational world", isolation "for free"; at Legora it broke when the working set outgrew memory and tsvector is not BM25 ([[2026-09-16 Connect AI to Billions of Legal Documents]]; [[2026-07-22 CrabRAG Graph Memory Not More Tokens]]) |
+| Converged database | [[Oracle]] AI Database 26ai: HNSW, Oracle Text, RRF and rerank in one engine | One engine, one query interface, no synchronisation between stores (vendor workshop) ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]) |
+| Search cluster | Elasticsearch at Legora, per region | Simple at first; "cost prohibitive with huge corpus" because everything must live in the cluster ([[2026-09-16 Connect AI to Billions of Legal Documents]]) |
+| Object-storage-native engine | [[turbopuffer]]; [[LlamaIndex]]'s index store | Every vector in S3 with memory and SSD caches for what is queried; cheap at rest ("~50× less than all-in-memory", LlamaIndex slide), slow writes ([[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]; [[2026-09-16 Connect AI to Billions of Legal Documents]]) |
+
+### Object-storage-native design
+
+- Writes go straight to object storage into a write-ahead log, with no disk replication or consensus; a write takes hundreds of milliseconds, acceptable for search but not for transactions. Indexers build vector and text indexes in the background; stateless query nodes are read replicas with memory and NVMe caches, routed with cache affinity (Simon Eskildsen, [[turbopuffer]]) ([[2026-09-16 Connect AI to Billions of Legal Documents]]).
+- Round trips are the cost model: S3's P99 is about 200 ms for a 1 MB object, so a query should need about three round trips; data is "puffed" up and down the memory hierarchy (registers, CPU caches, DRAM, NVMe, object storage) so the hot part sits high and most data sits on the cheapest tier ([[2026-09-16 Connect AI to Billions of Legal Documents]]).
+
+![[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-07-28.jpg]]
+
+### Graph indexes and cluster trees
+
+- Graph ANN indexes such as HNSW are walked hop by hop from an entry point; that suits memory, but on disk or object storage every hop is a round trip ([[2026-09-16 Connect AI to Billions of Legal Documents]]). [[Oracle]] runs cosine search over HNSW inside its database ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+- A cluster tree (clusters of clusters, "a very very complicated B-tree") keeps root centroids in DRAM and leaves on SSD, so a search touches few objects; Eskildsen calls it "fundamentally the cheapest way that you can run a database" at tens to hundreds of billions of vectors (vendor claim) ([[2026-09-16 Connect AI to Billions of Legal Documents]]).
+- Clusters also make filtering cheap: turbopuffer's native filtering looks only in the nearest clusters that contain matches ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]). See [[Metadata Filtering]].
+
+![[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-15-38.jpg]]
+
+### Multi-tenancy: the namespace as the unit
+
+- Hash-partitioning many tenants into a few thousand shared partitions mixes hot and cold tenants, so every query drags cold data through memory; at Legora that thrashed Postgres's cache and took P99 from about 100 ms to 20 s (self-reported) ([[2026-09-16 Connect AI to Billions of Legal Documents]]).
+- One namespace per tenant, project or jurisdiction ("a directory on S3 that's isolated from everything else") lets an idle namespace cost only storage and a hot one stay cached; LlamaIndex likewise uses one namespace per index, "millions of namespaces all walled off" ([[2026-09-16 Connect AI to Billions of Legal Documents]]; [[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]).
+- Regulated customers: per-namespace encryption keys (customer-managed, revocable), per-namespace buckets (even in the customer's cloud account), and per-region deployment for data residency; caches that hold plaintext (Legora's case: the NVMe cache) have to pass the same isolation review ([[2026-09-16 Connect AI to Billions of Legal Documents]]).
+
+## Examples
+
+- Legora: Elasticsearch → per-region Elasticsearch → partitioned Postgres → one turbopuffer namespace per project; median latencies down by about an order of magnitude (self-reported) ([[2026-09-16 Connect AI to Billions of Legal Documents]]).
+- LlamaIndex's multi-tenant index for millions to tens of millions of documents, object storage first with an SSD/RAM cache, turbopuffer as one pluggable backend (self-reported) ([[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]).
+- Bridgewater's 100-million-document Vault on turbopuffer at 100+ agent queries a second (self-reported) ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]).
+- Cursor's codebase indexes on turbopuffer, with some customers storing "trillions of tokens" (vendor-reported) ([[2026-06-09 RAG Is Dead Right]]).
+
+## Related Ideas
+
+- [[Hybrid Search]]: the lexical and vector indexes most engines now serve together.
+- [[Metadata Filtering]]: filters and permissions pushed into the store.
+- [[Retrieval Engineering]]: hub; this page is the storage part of its indexing layer.
+- [[Agentic Search]]: agents issue tens to hundreds of queries per task, so per-query latency and QPS matter more than for one-shot RAG ([[2026-09-16 Connect AI to Billions of Legal Documents]]).
+
+## Open Questions
+
+- Converged or dedicated? [[Oracle]] argues for one engine for vectors, text and relational data ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]); [[Legora]] moved search into the Postgres it ran for OLTP for the same reason and left it when hot and cold tenants shared partitions ([[2026-09-16 Connect AI to Billions of Legal Documents]]). Legora's failure was its partitioning scheme and working set at hundreds of millions of documents; whether a converged database with per-tenant isolation would have held is not tested in the wiki.
+- Graph or tree index? Eskildsen's case against graph indexes is about object storage and disk ([[2026-09-16 Connect AI to Billions of Legal Documents]]); in-memory HNSW is the default in Oracle's workshop ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]). No source compares recall, latency and cost of the two at one scale.
+- Cost numbers are vendor or customer claims: "~50× less than all-in-memory" is LlamaIndex's slide, the order-of-magnitude latency gain is Legora's dashboard, and "the cheapest way" is turbopuffer's CEO; no independent benchmark is in the wiki.

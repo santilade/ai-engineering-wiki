@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/anthropic-effective-context-engineering]]"]
-related: ["[[Anthropic]]", "[[Context Engineering]]", "[[Prompt Engineering]]", "[[Context Rot]]", "[[Context Compaction]]", "[[Memory Engineering]]", "[[Progressive Disclosure]]", "[[Multi-Agent Systems]]", "[[Tool Engineering]]", "[[Loop Engineering]]", "[[Claude Code]]", "[[Agent Instruction Files]]", "[[Retrieval-Augmented Generation]]", "[[Long-Running Agents]]", "[[2026-05-18 Build Agents That Run for Hours]]"]
+related: ["[[Anthropic]]", "[[Context Engineering]]", "[[Prompt Engineering]]", "[[Context Rot]]", "[[Context Compaction]]", "[[Memory Engineering]]", "[[Progressive Disclosure]]", "[[Multi-Agent Systems]]", "[[Tool Engineering]]", "[[Loop Engineering]]", "[[Claude Code]]", "[[Agent Instruction Files]]", "[[Retrieval-Augmented Generation]]", "[[Long-Running Agents]]", "[[2026-05-18 Build Agents That Run for Hours]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, context-engineering, agents, memory]

@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-20-40.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-30-50.jpg]]"]
-related: ["[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Ignacio Martinez]]", "[[Memory Engineering]]", "[[Context Compaction]]", "[[Retrieval-Augmented Generation]]", "[[Semantic Layer]]", "[[LangChain]]", "[[Model Routing]]", "[[Harness Engineering]]", "[[Offline Memory Consolidation]]", "[[Letta]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-20-40.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-09-18-total-recall-agent-memory-and-harness-engineering-ignacio-ma/00-30-50.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu]]"]
+related: ["[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[Ignacio Martinez]]", "[[Memory Engineering]]", "[[Context Compaction]]", "[[Retrieval-Augmented Generation]]", "[[Semantic Layer]]", "[[LangChain]]", "[[Model Routing]]", "[[Harness Engineering]]", "[[Offline Memory Consolidation]]", "[[Letta]]", "[[Hybrid Search]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[Vector Databases]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, companies, oracle, agent-memory]
+tags: [software-factories, companies, oracle, agent-memory, retrieval]
 aliases: [Oracle AI Database, Oracle AI Database 26ai, OAMP, Oracle AI Agent Memory Package, Oracle Agent Memory Package, DBFS, Oracle Database File System, OCI Generative AI]
 ---
 
@@ -29,7 +29,9 @@ Database and cloud company. In this wiki it appears as a vendor of agent-memory 
 
 - Its answer to the files-versus-database question in [[Memory Engineering]] is a hybrid: a file interface over a database ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
 - Integrates with [[LangChain]] through the LangChain OracleDB package ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
+- Its converged-database argument is one side of [[Vector Databases#Open Questions]]: [[Legora]] put search into the Postgres it already ran for OLTP and left it at scale for a dedicated engine ([[2026-09-16 Connect AI to Billions of Legal Documents]]).
 
 ## Open Questions
 
+- Does one engine hold at hundreds of millions of multi-tenant documents? Legora's "one operational world" in Postgres broke when hot and cold tenants shared partitions ([[2026-09-16 Connect AI to Billions of Legal Documents]]); Oracle's workshop shows no workload at that scale ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).
 - All the claims here come from an Oracle employee's workshop; none of the products is benchmarked against alternatives in the wiki ([[2026-09-18 Total Recall Agent Memory and Harness Engineering]]).

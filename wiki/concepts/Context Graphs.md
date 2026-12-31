@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-09-56.jpg]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]"]
-related: ["[[Ontology Engineering]]", "[[Memory Engineering]]", "[[Decision Log]]", "[[poteto]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Architecture Decision Records]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Patrick Debois]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[Token Efficiency]]", "[[2026-05-03 Context Is the New Code]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-09-56.jpg]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]", "[[raw/retrieval/ai-engineer/2026-07-22-crabrag-why-automated-assistants-need-graph-memory-not-more]]"]
+related: ["[[Ontology Engineering]]", "[[Memory Engineering]]", "[[Decision Log]]", "[[poteto]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[Architecture Decision Records]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[Patrick Debois]]", "[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[Token Efficiency]]", "[[2026-05-03 Context Is the New Code]]", "[[Retrieval Engineering]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[Graph RAG]]", "[[Neo4j]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, ontology, memory, knowledge-graphs]
+tags: [software-factories, ontology, memory, knowledge-graphs, retrieval]
 aliases: [Context Graph, Decision Traces, Systems of Record for Decisions]
 ---
 
@@ -35,6 +35,7 @@ A context graph is a proposed "system of record for decisions": agents in a work
 
 - [[Ontology Engineering]]: entity grounding is the ontology half of a context graph ([[2026-11-30 Ontology Engineering Research]]).
 - [[Memory Engineering]]: the research notes treat decision traces as long-term organizational memory ([[2026-11-30 Ontology Engineering Research]]).
+- [[Graph RAG]]: retrieval and agent memory over an entity graph; [[Neo4j]]'s GraphAcademy teaches context graphs next to agent memory ([[2026-07-22 CrabRAG Graph Memory Not More Tokens]]).
 - [[Decision Log]]: Inference: a project-level decision log is a small, hand-kept form of decision traces.
 - [[Patrick Debois]]'s team ledger records each decision as one appended line that every agent reads at start, and he expects "some kind of new hybrid" infrastructure for it, since tickets are not built for search ([[2026-12-14 Multiplayer Software Factories]]). Inference: a team-scoped decision-trace store.
 

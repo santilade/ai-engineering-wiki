@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/insight-helios]]", "[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]"]
-related: ["[[AI Engineering Disciplines]]", "[[Domain-Driven Design]]", "[[Ubiquitous Language]]", "[[Semantic Layer]]", "[[Context Graphs]]", "[[Retrieval-Augmented Generation]]", "[[Semantic Dependent Typing]]", "[[Matt Pocock Skills]]", "[[Orchestration Engineering]]", "[[Validation Engineering]]", "[[Context Engineering]]", "[[Tool Engineering]]", "[[Memory Engineering]]", "[[Evaluation Engineering]]", "[[Human-in-the-Loop]]", "[[Model Context Protocol]]", "[[A2A Protocol]]", "[[Insight Helios]]", "[[Spec-Driven Development]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Insight Helios Demo]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[Helios vs Warp Factories]]"]
+sources: ["[[raw/software-factories/AI Engineering Disciplines 2026-11-03.pptx]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/insight-helios]]", "[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/retrieval/ai-engineer/2026-07-22-crabrag-why-automated-assistants-need-graph-memory-not-more]]", "[[raw/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa]]"]
+related: ["[[AI Engineering Disciplines]]", "[[Domain-Driven Design]]", "[[Ubiquitous Language]]", "[[Semantic Layer]]", "[[Context Graphs]]", "[[Retrieval-Augmented Generation]]", "[[Semantic Dependent Typing]]", "[[Matt Pocock Skills]]", "[[Orchestration Engineering]]", "[[Validation Engineering]]", "[[Context Engineering]]", "[[Tool Engineering]]", "[[Memory Engineering]]", "[[Evaluation Engineering]]", "[[Human-in-the-Loop]]", "[[Model Context Protocol]]", "[[A2A Protocol]]", "[[Insight Helios]]", "[[Spec-Driven Development]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-11-23 Insight Helios Demo]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[Helios vs Warp Factories]]", "[[Retrieval Engineering]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[Graph RAG]]", "[[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]", "[[Bridgewater]]", "[[Metadata Filtering]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, ai-engineering, llm-agents, ontology, knowledge-graphs]
+tags: [software-factories, ai-engineering, llm-agents, ontology, knowledge-graphs, retrieval]
 aliases: [Ontologies, Ontology, Shared Vocabulary, Ontology Discipline]
 ---
 
@@ -54,12 +54,14 @@ Ontology engineering gives each business term one meaning across an agent system
 - The Modern AI Engineering Workbook routes "two agents return different numbers for the same word" to the ontology discipline; the fix is one schema file for the vocabulary, strict outputs and a glossary ([[2026-10-13 Modern AI Engineering Workbook]]).
 - [[Insight Helios]] is said to use ontology engineering; how is not known. Its rule is that documents can have no conflicts and no contradictions, and a change cannot merge until they are solved ([[2026-11-23 Insight Helios Demo]]). The note writer guesses that a shared project vocabulary lets the agent find contradictions between documents ([[2026-11-23 Insight Helios Demo]]).
 - [[Semantic Dependent Typing]] is a related idea at code level: types that carry meaning (for example NoPII), checked by an AI type checker ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
+- Unstructured data aligned to an investment ontology ([[Bridgewater]], 2026): every Vault document is enriched with the countries, concepts, markets and time period it discusses, aligned to the same internal ontology and world model as the firm's structured data, so searches can filter and agents can ask for a time window (self-reported) ([[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]). See [[Metadata Filtering]].
 
 ## Related Ideas
 
 - [[Domain-Driven Design]] and [[Ubiquitous Language]]: the code-level carrier of meaning. DDD scopes one language to each bounded context, where the deck asks for one meaning for the full system ([[2026-11-30 Ontology Engineering Research]]).
 - [[Semantic Layer]]: the data-level carrier; it turns a wrong answer into an error message ([[2026-11-30 Ontology Engineering Research]]).
 - [[Context Graphs]]: decision traces as organizational memory ([[2026-11-30 Ontology Engineering Research]]).
+- [[Graph RAG]]: knowledge graphs used for retrieval and agent memory; Stephen Chin ([[Neo4j]]) says an agent can build one with Claude writing Cypher and entity extractors "as long as you know the basic kind of model" of the domain ([[2026-07-22 CrabRAG Graph Memory Not More Tokens]]).
 - [[Context Engineering]]: the ontology is high-value context (a 4 KB document added 17-23 points) ([[2026-11-30 Ontology Engineering Research]]).
 - [[Tool Engineering]]: tool names and schemas carry the ontology ([[2026-11-30 Ontology Engineering Research]]).
 - [[Validation Engineering]]: outputs are checked against the ontology ([[2026-11-30 Ontology Engineering Research]]).

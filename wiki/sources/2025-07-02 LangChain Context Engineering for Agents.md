@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/langchain-context-engineering-for-agents]]"]
-related: ["[[LangChain]]", "[[LangGraph]]", "[[LangSmith]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Context Compaction]]", "[[Multi-Agent Systems]]", "[[Retrieval-Augmented Generation]]", "[[Agent Instruction Files]]", "[[Andrej Karpathy]]", "[[Claude Code]]", "[[Cursor]]", "[[Cognition]]", "[[Anthropic]]", "[[Tool Engineering]]", "[[Context Rot]]", "[[OpenAI]]", "[[Philipp Schmid]]", "[[Tool Search]]", "[[Context Failure Modes]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]"]
+related: ["[[LangChain]]", "[[LangGraph]]", "[[LangSmith]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Context Compaction]]", "[[Multi-Agent Systems]]", "[[Retrieval-Augmented Generation]]", "[[Agent Instruction Files]]", "[[Andrej Karpathy]]", "[[Claude Code]]", "[[Cursor]]", "[[Cognition]]", "[[Anthropic]]", "[[Tool Engineering]]", "[[Context Rot]]", "[[OpenAI]]", "[[Philipp Schmid]]", "[[Tool Search]]", "[[Context Failure Modes]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Hybrid Search]]", "[[Graph RAG]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, context-engineering, memory, langgraph]

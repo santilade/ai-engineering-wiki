@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-12-24.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-14-42.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-16-32.jpg]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-39-50.jpg]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]"]
-related: ["[[Self-Hosted Inference]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Philip Kiely]]", "[[Baseten]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[GPU Kernels]]", "[[Quantization]]", "[[Continual Learning]]", "[[Post-Training]]", "[[NVIDIA]]", "[[Daniel Han]]", "[[EXO Labs]]", "[[Local Inference]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-12-24.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-14-42.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-16-32.jpg]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/assets/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel/01-39-50.jpg]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]", "[[raw/retrieval/ai-engineer/2026-09-23-from-ingestion-to-agents-how-ai-teams-build-on-document-inte]]"]
+related: ["[[Self-Hosted Inference]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[Philip Kiely]]", "[[Baseten]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[GPU Kernels]]", "[[Quantization]]", "[[Continual Learning]]", "[[Post-Training]]", "[[NVIDIA]]", "[[Daniel Han]]", "[[EXO Labs]]", "[[Local Inference]]", "[[2026-09-23 From Ingestion to Agents Document Intelligence]]"]
 supersedes: []
 superseded_by: []
-tags: [self-hosting, inference, speculative-decoding]
+tags: [self-hosting, inference, speculative-decoding, retrieval]
 aliases: [Speculation, Spec Dec, Spec Decoding, Draft Models, Speculator, EAGLE-3, EAGLE3, DFlash, DSpark, Medusa, MTP, Multi-Token Prediction, Continuous Speculator Retraining]
 ---
 
@@ -63,6 +63,7 @@ As told by [[Philip Kiely]] ([[Baseten]], July 2026) unless noted ([[2026-09-19 
 - [[Continual Learning]] and [[Post-Training]]: continuous speculator retraining is "training for inference", a small model trained nightly-or-faster on production traffic without touching the target's weights (Inference).
 - [[GPU Kernels]]: Han lists speculative decoding among the algorithmic gains that matter now that FP4 is the end of precision scaling ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]).
 - [[Local Inference]]: diffusion LLMs (diffusion Gemma at about 2,000 tok/s) are a related direction ([[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]).
+- Beyond inference speed: [[Reducto]] borrows the idea of token-level edits (as in Cursor's fast apply) for "agentic OCR", correcting single characters of an OCR draft instead of letting a VLM regenerate the page and drift from the document ([[2026-09-23 From Ingestion to Agents Document Intelligence]]).
 
 ## Open Questions
 
