@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-05-30-how-we-built-zeta2-training-an-edit-prediction-model-in-prod]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-30-how-we-built-zeta2-training-an-edit-prediction-model-in-prod/00-00-32.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-30-how-we-built-zeta2-training-an-edit-prediction-model-in-prod/00-01-24.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-30-how-we-built-zeta2-training-an-edit-prediction-model-in-prod/00-02-16.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-30-how-we-built-zeta2-training-an-edit-prediction-model-in-prod/00-02-26.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-30-how-we-built-zeta2-training-an-edit-prediction-model-in-prod/00-03-54.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-30-how-we-built-zeta2-training-an-edit-prediction-model-in-prod/00-07-54.jpg]]"]
-related: ["[[Fine-Tuning]]", "[[Post-Training]]", "[[Small Language Models]]", "[[Eval Datasets]]", "[[Data Flywheel]]", "[[Evaluation Engineering]]", "[[Self-Hosted Inference]]"]
+related: ["[[Fine-Tuning]]", "[[Post-Training]]", "[[Small Language Models]]", "[[Eval Datasets]]", "[[Data Flywheel]]", "[[Evaluation Engineering]]", "[[Self-Hosted Inference]]", "[[Zed]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, fine-tuning, distillation, small-language-models, evals]
@@ -55,7 +55,7 @@ A 10-minute AI Engineer Europe talk (posted 30 May 2026) by Ben Kunkle, edit pre
 
 ## Entities
 
-- Zed (the editor company; plain mention, no page). The teacher model is not named.
+- [[Zed]] (the editor company). The teacher model is not named.
 
 ## Concepts
 

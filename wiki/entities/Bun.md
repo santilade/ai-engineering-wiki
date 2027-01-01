@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-11-24-how-to-ship-millions-of-lines-of-agent-written-code-jarred-s]]"]
-related: ["[[2026-11-24 How to Ship Millions of Lines of Agent-Written Code]]", "[[Claude Code]]", "[[Anthropic]]", "[[Agent Verification]]", "[[Graph Engineering]]", "[[2026-09-30 The Death of the Code Review]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Laurie Voss]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-11-24-how-to-ship-millions-of-lines-of-agent-written-code-jarred-s]]", "[[raw/product/ai-engineer/2026-08-27-how-anthropic-builds-lessons-from-labs-mike-krieger-anthropi]]"]
+related: ["[[2026-11-24 How to Ship Millions of Lines of Agent-Written Code]]", "[[Claude Code]]", "[[Anthropic]]", "[[Agent Verification]]", "[[Graph Engineering]]", "[[2026-09-30 The Death of the Code Review]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Laurie Voss]]", "[[2026-08-27 How Anthropic Builds Lessons from Labs]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, coding-agents, runtimes]
+tags: [software-factories, coding-agents, runtimes, product]
 aliases: [bun compile, Bun runtime]
 ---
 
@@ -30,6 +30,7 @@ Bun is the JavaScript and TypeScript runtime created by Jarred Sumner, built on 
 ### As an agent runtime
 
 - Thariq Shihipar prototypes agents in Bun because it runs TypeScript without a compile step and has linting built in ([[2026-01-05 Claude Agent SDK Workshop]]).
+- Deployment target: Claude Code's better deployment story with Bun led Mike Krieger to port a Labs project from Python to TypeScript (2026) ([[2026-08-27 How Anthropic Builds Lessons from Labs]]).
 
 ## Relationships
 

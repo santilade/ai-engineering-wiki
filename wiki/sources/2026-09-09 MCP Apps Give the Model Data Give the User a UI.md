@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-09-09-mcp-apps-give-the-model-data-give-the-user-a-ui-dustin-mihal]]"]
-related: ["[[MCP Apps]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Tool Engineering]]", "[[Structured Outputs]]", "[[OpenAI]]", "[[2026-04-19 The Future of MCP]]"]
+related: ["[[MCP Apps]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Tool Engineering]]", "[[Structured Outputs]]", "[[OpenAI]]", "[[2026-04-19 The Future of MCP]]", "[[2026-06-15 Why MCP and ChatGPT Apps Use Double Iframes]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, mcp, generative-ui, tool-engineering]

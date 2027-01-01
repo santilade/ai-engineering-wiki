@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-12-07-one-rule-one-throwaway-skill-agent-migrations-with-ast-grep]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]"]
-related: ["[[2026-12-07 One Rule One Throwaway Skill]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Ratchet]]", "[[Agent Skills]]", "[[Deterministic Agent Guardrails]]", "[[Reward Hacking]]", "[[AI Slop]]", "[[Agentic Control Loops]]", "[[Gardening Loops]]", "[[HumanLayer]]", "[[Kyle Mistele]]", "[[Spotify Honk]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Modern AI Engineering Workbook]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-12-07-one-rule-one-throwaway-skill-agent-migrations-with-ast-grep]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/product/ai-engineer/2026-08-27-how-anthropic-builds-lessons-from-labs-mike-krieger-anthropi]]"]
+related: ["[[2026-12-07 One Rule One Throwaway Skill]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Ratchet]]", "[[Agent Skills]]", "[[Deterministic Agent Guardrails]]", "[[Reward Hacking]]", "[[AI Slop]]", "[[Agentic Control Loops]]", "[[Gardening Loops]]", "[[HumanLayer]]", "[[Kyle Mistele]]", "[[Spotify Honk]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[2026-08-27 How Anthropic Builds Lessons from Labs]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, migrations, lint-rules, agent-skills, ai-slop]
+tags: [software-factories, migrations, lint-rules, agent-skills, ai-slop, product]
 aliases: [Code Migrations, Codebase Migrations, Agent Migrations, Migrations with Agents]
 ---
 
@@ -28,6 +28,7 @@ Moving a codebase from one pattern to another (promises to Effect, oRPC to Effec
 - Poehnelt's Effect migration (Nov 2026): 844 to 0 catch-all error files within four days of the rule, 881 to 61 paths across all ignore lists, 23 PRs shrinking an ignore list in one day ([[2026-12-07 One Rule One Throwaway Skill]]).
 - HumanLayer's oRPC-to-Effect loop (July 2026): an ast-grep sensor finds unmigrated `.handler(...)` procedures, a controller picks the smallest (or the one with the most Sentry errors), an agent with a skill migrates it, and a weekday CI job opens one PR ([[2026-07-25 Loop Engineering from First Principles]]). See [[Agentic Control Loops]] and [[Gardening Loops]].
 - [[Spotify Honk]]'s background-agent throughput is mostly migration-heavy maintenance ([[2026-10-13 Modern AI Engineering Workbook]]).
+- Weekend port (Mike Krieger, Anthropic, 2026): a dynamic workflow ported a Labs project of a couple hundred thousand lines from Python to TypeScript (for Bun deployment), verifying and comparing both code bases until deployable. For product code he suggests production data, as Instagram's MonkeyType captured runtime types, plus segmented tests and an incremental boundary ([[2026-08-27 How Anthropic Builds Lessons from Labs]]).
 
 ## Related Ideas
 

@@ -4,11 +4,11 @@ created: 2026-12-30
 updated: 2027-01-01
 confidence: high
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/assets/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n/00-07-12.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]"]
-related: ["[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Nick Nisi]]", "[[Case Harness]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[Cognition]]", "[[Software Factory]]", "[[Factory Metrics]]", "[[Model Gateway]]", "[[Product Engineer]]", "[[Decision Log]]", "[[Spec-Driven Development]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Issue Triage]]", "[[Semantic Layer]]", "[[Self-Improvement Loop]]", "[[Deterministic Agent Guardrails]]", "[[Memory Engineering]]", "[[Human-in-the-Loop]]", "[[OpenCode]]", "[[Model Context Protocol]]", "[[Cloudflare]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/assets/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n/00-07-12.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]", "[[raw/tools/ai-engineer/2026-04-28-one-login-to-rule-them-all-cross-app-access-for-mcp-garrett]]"]
+related: ["[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Nick Nisi]]", "[[Case Harness]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[Cognition]]", "[[Software Factory]]", "[[Factory Metrics]]", "[[Model Gateway]]", "[[Product Engineer]]", "[[Decision Log]]", "[[Spec-Driven Development]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Issue Triage]]", "[[Semantic Layer]]", "[[Self-Improvement Loop]]", "[[Deterministic Agent Guardrails]]", "[[Memory Engineering]]", "[[Human-in-the-Loop]]", "[[OpenCode]]", "[[Model Context Protocol]]", "[[Cloudflare]]", "[[2026-04-28 Cross-App Access for MCP]]", "[[Cross-App Access]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, companies]
+tags: [software-factories, companies, tools, security]
 aliases: [WorkOS CLI, AuthKit, TARS, Horizon, Work OS]
 ---
 
@@ -34,6 +34,7 @@ WorkOS is a company whose authentication product, AuthKit, ships as SDKs for man
   - Authorization for the factory's agents is unsolved, by Cooke's account ([[2026-09-27 No That's Not a Software Factory]]).
 
 ![[raw/assets/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos/00-03-48.jpg]]
+- Auth for agent clients (Garrett Galow, head of product, April 2026): WorkOS powers login for Anthropic, Cursor and OpenAI and implements the client side of [[Cross-App Access]] (SSO with XAA, ID-JAG request, token exchange) for Cursor and Anthropic; server-side support was "soon" ([[2026-04-28 Cross-App Access for MCP]]).
 
 ## Relationships
 

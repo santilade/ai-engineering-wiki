@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-11-12-rethinking-claude-code-best-practices-lydia-hallie-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-09-21-the-dark-arts-of-skill-engineering-paul-bakaus-renaissance-g]]", "[[raw/software-factories/ai-engineer/2026-12-02-closing-the-agentic-loop-kent-c-dodds]]"]
-related: ["[[Anthropic]]", "[[Claude Agent SDK]]", "[[Claude Code]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Loop Engineering]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Agent Skills]]", "[[Harness Engineering]]", "[[Tool Engineering]]", "[[Code Mode]]", "[[Context Compaction]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Lethal Trifecta]]", "[[Multi-Agent Systems]]", "[[Agent Verification]]", "[[Progressive Disclosure]]", "[[Deterministic Agent Guardrails]]", "[[One-Way and Two-Way Doors]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Agent Instruction Files]]", "[[Prototyping]]", "[[Code Review Agents]]", "[[Bitter Lesson]]", "[[Error Analysis]]", "[[Lydia Hallie]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[2026-07-06 Field Guide to Fable]]", "[[Fable]]", "[[Capability Overhang]]", "[[Finding Your Unknowns]]", "[[Grilling]]", "[[Decision Log]]", "[[Code Explainers]]", "[[Computer Use]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[2026-10-09 Building on the Codex Harness]]", "[[2026-09-21 The Dark Arts of Skill Engineering]]", "[[Human-in-the-Loop]]", "[[Prompt Engineering]]", "[[2026-12-02 Closing the Agentic Loop]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-11-12-rethinking-claude-code-best-practices-lydia-hallie-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-09-21-the-dark-arts-of-skill-engineering-paul-bakaus-renaissance-g]]", "[[raw/software-factories/ai-engineer/2026-12-02-closing-the-agentic-loop-kent-c-dodds]]", "[[raw/product/ai-engineer/2026-08-27-how-anthropic-builds-lessons-from-labs-mike-krieger-anthropi]]"]
+related: ["[[Anthropic]]", "[[Claude Agent SDK]]", "[[Claude Code]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Loop Engineering]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Agent Skills]]", "[[Harness Engineering]]", "[[Tool Engineering]]", "[[Code Mode]]", "[[Context Compaction]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Lethal Trifecta]]", "[[Multi-Agent Systems]]", "[[Agent Verification]]", "[[Progressive Disclosure]]", "[[Deterministic Agent Guardrails]]", "[[One-Way and Two-Way Doors]]", "[[Context Engineering]]", "[[Memory Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Agent Instruction Files]]", "[[Prototyping]]", "[[Code Review Agents]]", "[[Bitter Lesson]]", "[[Error Analysis]]", "[[Lydia Hallie]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[2026-07-06 Field Guide to Fable]]", "[[Fable]]", "[[Capability Overhang]]", "[[Finding Your Unknowns]]", "[[Grilling]]", "[[Decision Log]]", "[[Code Explainers]]", "[[Computer Use]]", "[[2026-07-24 Setting Yourself Up for Success]]", "[[2026-10-09 Building on the Codex Harness]]", "[[2026-09-21 The Dark Arts of Skill Engineering]]", "[[Human-in-the-Loop]]", "[[Prompt Engineering]]", "[[2026-12-02 Closing the Agentic Loop]]", "[[2026-08-27 How Anthropic Builds Lessons from Labs]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, people, anthropic]
+tags: [software-factories, people, anthropic, product]
 aliases: [Thariq, trq212, "@trq212"]
 ---
 
@@ -28,6 +28,7 @@ Thariq Shihipar is a member of technical staff at [[Anthropic]] who works on [[C
 
 - [[Paul Bakaus]] (June 2026) cites "[Thariq]'s" blog post on HTML as a better way than markdown for agents to communicate, and renders `DESIGN.md` as HTML in [[Impeccable]]'s live mode. Inference: this Thariq; the post is not ingested ([[2026-09-21 The Dark Arts of Skill Engineering]]).
 - [[Kent C. Dodds]] (Nov 2026) quotes Thariq on X: eventually "we won't even need AI review of implementations because it will always get it right the first time" ([[2026-12-02 Closing the Agentic Loop]]).
+- His "be unreasonable" advice was picked up by Mike Krieger as a product principle: teach users to ask for more ([[2026-08-27 How Anthropic Builds Lessons from Labs]]).
 
 ## Relationships
 

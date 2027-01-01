@@ -4,8 +4,8 @@ created: 2027-01-01
 updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/tools/ai-engineer/2026-04-25-mcp-mega-context-problem-matt-carey]]", "[[raw/tools/ai-engineer/2026-04-19-the-future-of-mcp-david-soria-parra-anthropic]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]"]
-related: ["[[Code Mode]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Agent Sandboxing]]", "[[Tool Search]]", "[[2026-04-25 MCP Mega Context Problem]]", "[[2026-04-19 The Future of MCP]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[WorkOS]]"]
+sources: ["[[raw/tools/ai-engineer/2026-04-25-mcp-mega-context-problem-matt-carey]]", "[[raw/tools/ai-engineer/2026-04-19-the-future-of-mcp-david-soria-parra-anthropic]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]", "[[raw/software-factories/ai-engineer/2026-01-05-claude-agent-sdk-full-workshop-thariq-shihipar-anthropic]]", "[[raw/tools/ai-engineer/2026-09-16-rebuilding-the-web-for-agents-liad-yosef-mcp-apps]]"]
+related: ["[[Code Mode]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Agent Sandboxing]]", "[[Tool Search]]", "[[2026-04-25 MCP Mega Context Problem]]", "[[2026-04-19 The Future of MCP]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[WorkOS]]", "[[2026-09-16 Rebuilding the Web for Agents]]", "[[Agentic Web]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, mcp, code-mode, software-factories, security]
@@ -26,6 +26,7 @@ Cloudflare is a network and edge-compute company whose Workers platform runs cod
 
 - Dynamic workers execute a worker from a string in a V8 isolate; Carey's demo shows no secrets in `process.env` and network access off until the server allows it or allows only some domains, "a programmable sandbox with programmable guardrails". workerd is the runtime ([[2026-04-25 MCP Mega Context Problem]]). See [[Agent Sandboxing]].
 - Named as a sandbox host next to Modal, AWS and DigitalOcean for Claude Agent SDK agents ([[2026-01-05 Claude Agent SDK Workshop]]); [[WorkOS]] ran its factory on Cloudflare Containers with warm-pooled sandboxes ([[2026-09-27 No That's Not a Software Factory]]).
+- Traffic: Liad Yosef cites a post by Cloudflare CEO Matthew Prince (with Cloudflare Radar data) that bot traffic had passed human traffic on the web (mid-2026) ([[2026-09-16 Rebuilding the Web for Agents]]).
 
 ## Relationships
 

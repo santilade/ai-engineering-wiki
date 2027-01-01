@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-04-19-the-future-of-mcp-david-soria-parra-anthropic]]"]
-related: ["[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[MCP Apps]]", "[[Tool Search]]", "[[Code Mode]]", "[[Agent Skills]]", "[[Computer Use]]", "[[Structured Outputs]]", "[[Anthropic]]", "[[Claude Code]]", "[[Agentic AI Foundation]]", "[[2026-04-25 MCP Mega Context Problem]]", "[[Cloudflare]]", "[[2026-04-27 Gateways Are All You Need]]", "[[MCP Tasks]]", "[[2026-09-09 MCP Apps Give the Model Data Give the User a UI]]", "[[FastMCP]]", "[[2026-01-12 Your MCP Server Is Bad]]"]
+related: ["[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[MCP Apps]]", "[[Tool Search]]", "[[Code Mode]]", "[[Agent Skills]]", "[[Computer Use]]", "[[Structured Outputs]]", "[[Anthropic]]", "[[Claude Code]]", "[[Agentic AI Foundation]]", "[[2026-04-25 MCP Mega Context Problem]]", "[[Cloudflare]]", "[[2026-04-27 Gateways Are All You Need]]", "[[MCP Tasks]]", "[[2026-09-09 MCP Apps Give the Model Data Give the User a UI]]", "[[FastMCP]]", "[[2026-01-12 Your MCP Server Is Bad]]", "[[Cross-App Access]]", "[[2026-04-28 Cross-App Access for MCP]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, mcp, tool-engineering, agent-standards]
@@ -83,7 +83,7 @@ Video: https://www.youtube.com/watch?v=v3Fr2JR47KA
   - Stateless transport: current streamable HTTP is "very hard to scale if you're a large hyperscaler"; a Google proposal makes MCP servers deployable like any stateless REST server (Cloud Run, Kubernetes), due "in June".
   - Improved tasks: the asynchronous task primitive is "a very fancy way to say we just want to have agent-to-agent communication"; the experimental version has very few clients.
   - TypeScript SDK v2 and Python SDK v2; he concedes FastMCP "is just way better than [the] Python SDK that we're shipping ... that's on me because I wrote the Python SDK".
-- Integrate everywhere (15:23–16:13): Cross-App Access, built with identity providers (Google, Okta), so one company login reaches MCP servers without re-login; server discovery via server cards at `.well-known/mcp-server-card/server.json` (slide), so crawlers, browsers and agents can find a site's MCP server, also due with the June specification ([[raw/tools/ai-engineer/2026-04-19-the-future-of-mcp-david-soria-parra-anthropic]]).
+- Integrate everywhere (15:23–16:13): [[Cross-App Access]], built with identity providers (Google, Okta), so one company login reaches MCP servers without re-login; server discovery via server cards at `.well-known/mcp-server-card/server.json` (slide), so crawlers, browsers and agents can find a site's MCP server, also due with the June specification ([[raw/tools/ai-engineer/2026-04-19-the-future-of-mcp-david-soria-parra-anthropic]]).
 - Pushing the boundary (16:13–17:15): extensions some clients support and others do not (MCP Apps only in web-based interfaces, "if you're a CLI, you just have a hard time rendering HTML"); skills over MCP, so a large server ships the domain knowledge for its tools and updates it continuously without plugin mechanisms or registries. Today a load-skills tool approximates it ([[raw/tools/ai-engineer/2026-04-19-the-future-of-mcp-david-soria-parra-anthropic]]).
 - MCP now sits in a foundation and runs as an open-source community (Discord, issues) (17:15–17:38) ([[raw/tools/ai-engineer/2026-04-19-the-future-of-mcp-david-soria-parra-anthropic]]). See [[Agentic AI Foundation]].
 

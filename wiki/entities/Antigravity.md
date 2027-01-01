@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]", "[[raw/software-factories/ai-engineer/2026-07-14-dont-ship-skills-without-evals-philipp-schmid-google-deepmin]]", "[[raw/software-factories/ai-engineer/2026-12-07-i-deleted-90-of-my-harness-and-it-got-better-philipp-schmid]]"]
-related: ["[[Gemini]]", "[[Philipp Schmid]]", "[[2026-09-14 Agents Without Code]]", "[[2026-07-14 Don't Ship Skills Without Evals]]", "[[2026-12-07 I Deleted 90 Percent of My Harness]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Context Compaction]]", "[[Claude Agent SDK]]", "[[Responses API]]", "[[Bash Is All You Need]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt]]", "[[raw/software-factories/ai-engineer/2026-07-14-dont-ship-skills-without-evals-philipp-schmid-google-deepmin]]", "[[raw/software-factories/ai-engineer/2026-12-07-i-deleted-90-of-my-harness-and-it-got-better-philipp-schmid]]", "[[raw/product/ai-engineer/2026-09-27-get-out-of-the-models-way-kevin-hou-google-antigravity]]"]
+related: ["[[Gemini]]", "[[Philipp Schmid]]", "[[2026-09-14 Agents Without Code]]", "[[2026-07-14 Don't Ship Skills Without Evals]]", "[[2026-12-07 I Deleted 90 Percent of My Harness]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[Context Compaction]]", "[[Claude Agent SDK]]", "[[Responses API]]", "[[Bash Is All You Need]]", "[[2026-09-27 Get Out of the Model's Way]]", "[[Generative UI]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-harness, coding-agents, google-deepmind, product]
@@ -23,6 +23,7 @@ Google's agent harness. It powers the Antigravity IDE, a coding agent, and since
 - Server side: the execution loop, tool routing, conversation and session state (multi-turn through the previous interaction ID) and context compaction ([[2026-09-14 Agents Without Code]]). See [[Context Compaction]].
 
 ![[raw/assets/software-factories/ai-engineer/2026-09-14-agents-without-code-skills-yaml-and-filesystems-replaced-pyt/00-08-26.jpg]]
+- Antigravity 2.0 (Kevin Hou, World's Fair, June 2026): launched November 2025; at Google I/O 2026 the agent manager was split from the IDE ("the IDE is to the agent manager what the debugger was to the IDE"). 2026 primitives: dynamic subagents led by Gemini 3.5 Flash via `/teamwork` (public preview), sidecars (a plugin protocol for long-lived listeners: webhooks, cron, SMS, PRs; scheduled tasks run on it) and [[Generative UI]] at almost 900 tokens a second. Hero run: an OS kernel that runs Doom, 93 subagents, 12 hours, 15K+ requests, 2.6B tokens, under $1K (vendor-reported) ([[2026-09-27 Get Out of the Model's Way]]).
 
 ## Relationships
 

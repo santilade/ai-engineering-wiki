@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-09-09-acp-the-universal-remote-control-for-ai-agents-alex-hancock]]"]
-related: ["[[Agent Client Protocol]]", "[[goose]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Agentic AI Foundation]]", "[[Codex App Server]]", "[[MCP Tasks]]", "[[2026-08-02 MCP Tasks Why Aren't Any Agents Supporting Them]]", "[[2026-10-09 Building on the Codex Harness]]"]
+related: ["[[Agent Client Protocol]]", "[[goose]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Agentic AI Foundation]]", "[[Codex App Server]]", "[[MCP Tasks]]", "[[2026-08-02 MCP Tasks Why Aren't Any Agents Supporting Them]]", "[[2026-10-09 Building on the Codex Harness]]", "[[2026-07-08 Building an ACP-Compatible Agent Live]]", "[[Zed]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, agent-standards, agent-harness]
@@ -52,7 +52,7 @@ All captured frames were dropped: the slide frames showed the presenter's local 
 
 ## Entities
 
-- [[goose]] (Block's open-source harness), Block (speaker's company; no page). Zed, JetBrains, Poolside (plain mentions), [[Agentic AI Foundation]] (as the Linux Foundation home of goose), [[Model Context Protocol]].
+- [[goose]] (Block's open-source harness), Block (speaker's company; no page), [[Zed]]. JetBrains, Poolside (plain mentions), [[Agentic AI Foundation]] (as the Linux Foundation home of goose), [[Model Context Protocol]].
 
 ## Concepts
 

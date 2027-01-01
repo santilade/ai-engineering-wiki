@@ -4,11 +4,11 @@ created: 2026-12-30
 updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/software-factories/ai-engineer/2026-10-20-a-bank-built-its-own-coding-agent-it-took-off-felippe-feliso]]", "[[raw/security/ai-engineer/2026-08-22-give-the-agent-a-budget-not-a-token-sachin-malhotra-anthropi]]"]
-related: ["[[Anthropic]]", "[[Lance Martin]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[2026-07-06 Field Guide to Fable]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[Harness Engineering]]", "[[Claude Code]]", "[[Claude Managed Agents]]", "[[Capability Overhang]]", "[[GitHub Ace]]", "[[Long-Running Agents]]", "[[2026-10-20 A Bank Built Its Own Coding Agent]]", "[[2026-08-11 Claude Managed Agents and Evolution of Agentic Surfaces]]", "[[2026-08-22 Give the Agent a Budget Not a Token]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/software-factories/ai-engineer/2026-10-20-a-bank-built-its-own-coding-agent-it-took-off-felippe-feliso]]", "[[raw/security/ai-engineer/2026-08-22-give-the-agent-a-budget-not-a-token-sachin-malhotra-anthropi]]", "[[raw/product/ai-engineer/2026-08-27-how-anthropic-builds-lessons-from-labs-mike-krieger-anthropi]]"]
+related: ["[[Anthropic]]", "[[Lance Martin]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[2026-07-06 Field Guide to Fable]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[Harness Engineering]]", "[[Claude Code]]", "[[Claude Managed Agents]]", "[[Capability Overhang]]", "[[GitHub Ace]]", "[[Long-Running Agents]]", "[[2026-10-20 A Bank Built Its Own Coding Agent]]", "[[2026-08-11 Claude Managed Agents and Evolution of Agentic Surfaces]]", "[[2026-08-22 Give the Agent a Budget Not a Token]]", "[[2026-08-27 How Anthropic Builds Lessons from Labs]]", "[[AI Product Engineering]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, anthropic, products, agent-harness]
+tags: [software-factories, anthropic, products, agent-harness, product]
 aliases: [Org-Level Harness, Org-Level Harnesses, Multiplayer Harness]
 ---
 
@@ -24,6 +24,7 @@ Claude Tag is [[Anthropic]]'s proactive, multiplayer agent, reached through Slac
 - Martin's predictions from it: harnesses that work across organisations and many users on longer time frames, proactive async agents, and one harness steered by many people at once ([[2026-07-22 Claude for Long-Horizon Tasks]]).
 - Monzo's Agent Chip, a Slack agent triggered by an emoji reaction or mention since January 2026, does similar work; its builders joke that they "built Claude Tag 6 months before Anthropic released it" (Oct 2026) ([[2026-10-20 A Bank Built Its Own Coding Agent]]).
 - Used by Anthropic's CI team to own feature-flag rollouts from Slack: it asks clarifying questions, ramps flags on canary and proposes production promotion, with each action stamped with the agent's identity (Sachin Malhotra, July 2026) ([[2026-08-22 Give the Agent a Budget Not a Token]]).
+- How Anthropic uses it (Mike Krieger, 2026): "most usage is actually much more delegating ... via tagging", with Claude Code kept for interactive work; multiplayer visibility raises ambition, as when a colleague made Claude responsible for a part of the code base, a feedback channel and API changes. The host put it at 60-something percent of Anthropic's code (unconfirmed) ([[2026-08-27 How Anthropic Builds Lessons from Labs]]).
 
 ## Relationships
 

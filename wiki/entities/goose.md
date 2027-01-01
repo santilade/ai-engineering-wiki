@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-09-09-acp-the-universal-remote-control-for-ai-agents-alex-hancock]]", "[[raw/software-factories/ai-engineer/2026-05-06-the-multi-agent-architecture-that-actually-ships-luke-alvoei]]", "[[raw/retrieval/ai-engineer/2026-07-22-crabrag-why-automated-assistants-need-graph-memory-not-more]]", "[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/tools/ai-engineer/2026-01-12-your-mcp-server-is-bad-and-you-should-feel-bad-jeremiah-lowi]]"]
-related: ["[[Agent Client Protocol]]", "[[Agentic AI Foundation]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Luke Alvoeiro]]", "[[Memory Engineering]]", "[[2026-09-09 ACP the Universal Remote Control for AI Agents]]", "[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-01-12 Your MCP Server Is Bad]]"]
+related: ["[[Agent Client Protocol]]", "[[Agentic AI Foundation]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Luke Alvoeiro]]", "[[Memory Engineering]]", "[[2026-09-09 ACP the Universal Remote Control for AI Agents]]", "[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-01-12 Your MCP Server Is Bad]]", "[[Zed]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, agent-harness, software-factories, agent-standards]
