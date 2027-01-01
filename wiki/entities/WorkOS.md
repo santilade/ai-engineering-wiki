@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: high
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/assets/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n/00-07-12.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]"]
-related: ["[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Nick Nisi]]", "[[Case Harness]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[Cognition]]", "[[Software Factory]]", "[[Factory Metrics]]", "[[Model Gateway]]", "[[Product Engineer]]", "[[Decision Log]]", "[[Spec-Driven Development]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Issue Triage]]", "[[Semantic Layer]]", "[[Self-Improvement Loop]]", "[[Deterministic Agent Guardrails]]", "[[Memory Engineering]]", "[[Human-in-the-Loop]]", "[[OpenCode]]", "[[Model Context Protocol]]"]
+related: ["[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Nick Nisi]]", "[[Case Harness]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[Cognition]]", "[[Software Factory]]", "[[Factory Metrics]]", "[[Model Gateway]]", "[[Product Engineer]]", "[[Decision Log]]", "[[Spec-Driven Development]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Issue Triage]]", "[[Semantic Layer]]", "[[Self-Improvement Loop]]", "[[Deterministic Agent Guardrails]]", "[[Memory Engineering]]", "[[Human-in-the-Loop]]", "[[OpenCode]]", "[[Model Context Protocol]]", "[[Cloudflare]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, companies]

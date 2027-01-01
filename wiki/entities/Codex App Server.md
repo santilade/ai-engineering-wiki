@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: high
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-09-building-on-the-codex-harness-dominik-kundel-openai]]", "[[raw/software-factories/ai-engineer/2026-08-10-how-codex-works-dominik-kundel-openai]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-10-06-cooking-with-codex-charlie-guo-gabriel-chua-openai]]"]
-related: ["[[Codex]]", "[[OpenAI]]", "[[Dominik Kundel]]", "[[Romain Huet]]", "[[Charlie Guo]]", "[[Gabriel Chua]]", "[[Responses API]]", "[[Claude Code]]", "[[Harness Engineering]]", "[[Tool Search]]", "[[Prompt Engineering]]", "[[Agent Sandboxing]]", "[[2026-10-09 Building on the Codex Harness]]", "[[2026-08-10 How Codex Works]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[2026-10-06 Cooking with Codex]]"]
+related: ["[[Codex]]", "[[OpenAI]]", "[[Dominik Kundel]]", "[[Romain Huet]]", "[[Charlie Guo]]", "[[Gabriel Chua]]", "[[Responses API]]", "[[Claude Code]]", "[[Harness Engineering]]", "[[Tool Search]]", "[[Prompt Engineering]]", "[[Agent Sandboxing]]", "[[2026-10-09 Building on the Codex Harness]]", "[[2026-08-10 How Codex Works]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[2026-10-06 Cooking with Codex]]", "[[Agent Tool Protocols]]", "[[Agent Client Protocol]]", "[[2026-09-09 ACP the Universal Remote Control for AI Agents]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, agent-harness, coding-agents, openai]
+tags: [software-factories, agent-harness, coding-agents, openai, tools]
 aliases: [App Server, Codex app-server, app-server protocol, Codex App Server Protocol]
 ---
 
@@ -53,6 +53,7 @@ The Codex App Server is the open-source JSON-RPC protocol that wraps the [[Codex
 - Part of [[Codex]] by [[OpenAI]]; explained by [[Dominik Kundel]] and [[Romain Huet]]; demoed by [[Charlie Guo]] and [[Gabriel Chua]].
 - Sits above the [[Responses API]] in OpenAI's layered stack (Models, Responses API, Codex Harness, App Server, App, Plugins) ([[2026-07-09 The Golden Age of AI Engineering]]).
 - A "build on a harness" option in the build-versus-buy debate on [[Harness Engineering]].
+- The generic alternative is the [[Agent Client Protocol]], which Block's goose team argues for so one client can drive any harness ([[2026-09-09 ACP the Universal Remote Control for AI Agents]]).
 
 ## Open Questions
 

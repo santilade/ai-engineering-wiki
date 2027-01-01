@@ -5,10 +5,10 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineer/2026-11-10-your-sub-agents-are-a-distributed-system-treat-them-like-one]]", "[[raw/security/ai-engineer/2026-10-23-real-ai-agent-attacks-and-what-would-have-stopped-them-andre]]"]
-related: ["[[Agentic AI Foundation]]", "[[Model Context Protocol]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Ontology Engineering]]", "[[Graph Engineering]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-10 Your Sub-Agents Are a Distributed System]]", "[[2026-10-23 Real AI Agent Attacks and What Would Have Stopped Them]]"]
+related: ["[[Agentic AI Foundation]]", "[[Model Context Protocol]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Ontology Engineering]]", "[[Graph Engineering]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-10 Your Sub-Agents Are a Distributed System]]", "[[2026-10-23 Real AI Agent Attacks and What Would Have Stopped Them]]", "[[Agent Tool Protocols]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, agent-standards, orchestration-engineering, security]
+tags: [software-factories, agent-standards, orchestration-engineering, security, tools]
 aliases: [A2A, Agent2Agent]
 ---
 

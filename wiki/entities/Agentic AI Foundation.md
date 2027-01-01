@@ -4,11 +4,11 @@ created: 2026-11-30
 updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-06-the-multi-agent-architecture-that-actually-ships-luke-alvoei]]", "[[raw/software-factories/ai-engineer/2026-09-14-harness-engineering-building-the-production-cage-for-powerfu]]", "[[raw/retrieval/ai-engineer/2026-07-22-crabrag-why-automated-assistants-need-graph-memory-not-more]]", "[[raw/security/ai-engineer/2026-07-20-agentic-security-permissions-provenance-and-the-agent-supply]]"]
-related: ["[[Model Context Protocol]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[A2A Protocol]]", "[[Anthropic]]", "[[OpenAI]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[Orchestration Engineering]]", "[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]", "[[Luke Alvoeiro]]", "[[2026-09-14 Building the Production Cage for Domain Agents]]", "[[Mike Chambers]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]", "[[Steve Yegge]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineer/2026-05-06-the-multi-agent-architecture-that-actually-ships-luke-alvoei]]", "[[raw/software-factories/ai-engineer/2026-09-14-harness-engineering-building-the-production-cage-for-powerfu]]", "[[raw/retrieval/ai-engineer/2026-07-22-crabrag-why-automated-assistants-need-graph-memory-not-more]]", "[[raw/security/ai-engineer/2026-07-20-agentic-security-permissions-provenance-and-the-agent-supply]]", "[[raw/tools/ai-engineer/2026-04-19-the-future-of-mcp-david-soria-parra-anthropic]]", "[[raw/tools/ai-engineer/2026-08-02-mcp-tasks-async-why-arent-any-agents-supporting-them-corneli]]", "[[raw/tools/ai-engineer/2026-09-09-acp-the-universal-remote-control-for-ai-agents-alex-hancock]]"]
+related: ["[[Model Context Protocol]]", "[[Agent Instruction Files]]", "[[Agent Skills]]", "[[A2A Protocol]]", "[[Anthropic]]", "[[OpenAI]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Prompt Engineering Research]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[Orchestration Engineering]]", "[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]", "[[Luke Alvoeiro]]", "[[2026-09-14 Building the Production Cage for Domain Agents]]", "[[Mike Chambers]]", "[[2026-07-22 CrabRAG Graph Memory Not More Tokens]]", "[[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]", "[[Steve Yegge]]", "[[2026-04-19 The Future of MCP]]", "[[Agent Tool Protocols]]", "[[2026-08-02 MCP Tasks Why Aren't Any Agents Supporting Them]]", "[[2026-09-09 ACP the Universal Remote Control for AI Agents]]", "[[goose]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, agent-standards, mcp, retrieval]
+tags: [software-factories, agent-standards, mcp, retrieval, tools]
 aliases: [AAIF]
 ---
 
@@ -25,6 +25,9 @@ The Agentic AI Foundation (AAIF) is a Linux Foundation body formed on 2025-12-09
 - goose's memory (Stephen Chin's slides, July 2026): an open-source agent built in Rust (desktop app, CLI and API, any LLM, 70+ MCP extensions) whose memory is "just another MCP server" with `remember_memory()`, `retrieve_memories()`, `remove_specific_memory()` and `remove_memory_category()`; memories are plain files under `~/.config/goose/memory/`, local or global, and all of them load into every prompt. Chin's catch: "more tokens on every call — and still no relationships", and a forget tool one call away ([[2026-07-22 CrabRAG Graph Memory Not More Tokens]]). See [[Memory Engineering]].
 
 - [[Steve Yegge]] (June 2026) said he wants to donate Beads, his agent task tracker, to the foundation, with multiple backends ([[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]).
+- Soria Parra (April 2026): MCP has "just created a foundation" and runs as an open-source community ([[2026-04-19 The Future of MCP]]).
+- Angie Jones, responsible for developer experience at the foundation, announced the stateless MCP spec in May 2026 (Cornelia Davis, July 2026) ([[2026-08-02 MCP Tasks Why Aren't Any Agents Supporting Them]]).
+- [[goose]]'s IP now sits with the Linux Foundation while many Block engineers still work on it (Alex Hancock, July 2026) ([[2026-09-09 ACP the Universal Remote Control for AI Agents]]).
 
 ## Relationships
 

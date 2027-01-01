@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/security/ai-engineer/2026-06-01-what-if-the-network-was-the-sandbox-remy-guercio-tailscale]]", "[[raw/security/ai-engineer/2026-08-17-security-firewall-for-agents-ryan-dahl-deno]]", "[[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]"]
-related: ["[[2026-06-01 What If the Network Was the Sandbox]]", "[[2026-08-17 Security Firewall for Agents]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[EXO Labs]]", "[[Model Gateway]]", "[[Agent Identity]]", "[[Agent Sandboxing]]", "[[Deterministic Agent Guardrails]]", "[[Agent Observability]]", "[[Agent Security]]"]
+related: ["[[2026-06-01 What If the Network Was the Sandbox]]", "[[2026-08-17 Security Firewall for Agents]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[EXO Labs]]", "[[Model Gateway]]", "[[Agent Identity]]", "[[Agent Sandboxing]]", "[[Deterministic Agent Guardrails]]", "[[Agent Observability]]", "[[Agent Security]]", "[[2026-04-27 Gateways Are All You Need]]"]
 supersedes: []
 superseded_by: []
 tags: [security, agent-security, identity, self-hosting]

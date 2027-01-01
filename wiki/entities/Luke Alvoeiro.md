@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-05-06-the-multi-agent-architecture-that-actually-ships-luke-alvoei]]", "[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]"]
-related: ["[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]", "[[Factory AI]]", "[[Factory Missions]]", "[[Multi-Agent Systems]]", "[[Agentic AI Foundation]]", "[[Tereza Tížková]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Nick Nisi]]"]
+related: ["[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]", "[[Factory AI]]", "[[Factory Missions]]", "[[Multi-Agent Systems]]", "[[Agentic AI Foundation]]", "[[Tereza Tížková]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Nick Nisi]]", "[[goose]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people]

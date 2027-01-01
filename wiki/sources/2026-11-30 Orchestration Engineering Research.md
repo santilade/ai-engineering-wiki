@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]"]
-related: ["[[Orchestration Engineering]]", "[[AI Engineering Disciplines]]", "[[Graph Engineering]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Context Engineering]]", "[[Harness Engineering]]", "[[Evaluation Engineering]]", "[[Claude Code]]", "[[Cognition]]", "[[OpenAI Agents SDK]]", "[[Codex]]", "[[Microsoft Agent Framework]]", "[[Google ADK]]", "[[LangChain]]", "[[A2A Protocol]]", "[[Model Context Protocol]]", "[[Anthropic]]", "[[OpenAI]]", "[[Agentic AI Foundation]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[LangChain Deep Agents]]", "[[Durable Execution]]", "[[Multi-Agent Systems]]", "[[Agent Sandboxing]]", "[[Deterministic Agent Guardrails]]", "[[Human-in-the-Loop]]", "[[LLM-as-Judge]]", "[[Agent Permissions]]", "[[Ontology Engineering]]", "[[Walden Yan]]", "[[2026-11-18 40x More Merged PRs at Cognition]]"]
+related: ["[[Orchestration Engineering]]", "[[AI Engineering Disciplines]]", "[[Graph Engineering]]", "[[Agent Verification]]", "[[Code Review Agents]]", "[[Context Engineering]]", "[[Harness Engineering]]", "[[Evaluation Engineering]]", "[[Claude Code]]", "[[Cognition]]", "[[OpenAI Agents SDK]]", "[[Codex]]", "[[Microsoft Agent Framework]]", "[[Google ADK]]", "[[LangChain]]", "[[A2A Protocol]]", "[[Model Context Protocol]]", "[[Anthropic]]", "[[OpenAI]]", "[[Agentic AI Foundation]]", "[[2025-06-13 How We Built Our Multi-Agent Research System]]", "[[2025-06-12 Don't Build Multi-Agents]]", "[[2026-11-03 AI Engineering Disciplines Deck]]", "[[LangChain Deep Agents]]", "[[Durable Execution]]", "[[Multi-Agent Systems]]", "[[Agent Sandboxing]]", "[[Deterministic Agent Guardrails]]", "[[Human-in-the-Loop]]", "[[LLM-as-Judge]]", "[[Agent Permissions]]", "[[Ontology Engineering]]", "[[Walden Yan]]", "[[2026-11-18 40x More Merged PRs at Cognition]]", "[[Agent Tool Protocols]]", "[[MCP Tasks]]"]
 supersedes: ["[[Cognition#2025 post: Don't Build Multi-Agents]]", "[[Claude Code#Subagents, agent teams and dynamic workflows]]"]
 superseded_by: []
 tags: [software-factories, ai-engineering-disciplines, orchestration, multi-agent, research-notes]

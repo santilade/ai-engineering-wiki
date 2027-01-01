@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-05-23-the-missing-primitive-for-agent-swarms-lou-bichard-ona]]"]
-related: ["[[Software Factory]]", "[[Agents as Distributed Systems]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Agent Sandboxing]]", "[[Worktree Isolation]]", "[[Harness Engineering]]", "[[Durable Execution]]", "[[Context Rot]]", "[[Stripe Minions]]", "[[Factory Metrics]]", "[[Human-in-the-Loop]]", "[[Phase Boundaries]]"]
+related: ["[[Software Factory]]", "[[Agents as Distributed Systems]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Agent Sandboxing]]", "[[Worktree Isolation]]", "[[Harness Engineering]]", "[[Durable Execution]]", "[[Context Rot]]", "[[Stripe Minions]]", "[[Factory Metrics]]", "[[Human-in-the-Loop]]", "[[Phase Boundaries]]", "[[Agent Client Protocol]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, background-agents, multi-agent, coordination, vendor]
