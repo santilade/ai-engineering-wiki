@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/software-factories/ai-engineering-disciplines/04-memory-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineer/2026-11-25-1000-claude-agents-formalized-fermats-last-theorem-lance-mar]]"]
-related: ["[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Anthropic]]", "[[LangChain]]", "[[Claude Managed Agents]]", "[[Claude Tag]]", "[[Brain and Hands Separation]]", "[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[Bitter Lesson]]", "[[Graph Engineering]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[Generator-Evaluator Loop]]", "[[Harness Engineering]]", "[[Long-Running Agents]]", "[[2026-11-25 1000 Claude Agents Formalized Fermat's Last Theorem]]", "[[2026-08-12 Lessons from Studying Every Memory System]]", "[[Continual Learning Bench]]"]
+related: ["[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Anthropic]]", "[[LangChain]]", "[[Claude Managed Agents]]", "[[Claude Tag]]", "[[Brain and Hands Separation]]", "[[Memory Engineering]]", "[[Offline Memory Consolidation]]", "[[Bitter Lesson]]", "[[Graph Engineering]]", "[[2026-11-30 Memory Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[Generator-Evaluator Loop]]", "[[Harness Engineering]]", "[[Long-Running Agents]]", "[[2026-11-25 1000 Claude Agents Formalized Fermat's Last Theorem]]", "[[2026-08-12 Lessons from Studying Every Memory System]]", "[[Continual Learning Bench]]", "[[2026-08-12 Beyond Static Intelligence Evaluating Continual Learning]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, anthropic]
@@ -28,6 +28,7 @@ Lance Martin is a Member of Technical Staff at [[Anthropic]] on the Claude Platf
 - Works at [[Anthropic]] on [[Claude Managed Agents]] ([[2026-07-22 Claude for Long-Horizon Tasks]]).
 - Formerly early team at [[LangChain]] ([[2026-07-22 Claude for Long-Horizon Tasks]]).
 - See also: [[Harness Engineering]], [[Long-Running Agents]].
+- See also: [[2026-08-12 Beyond Static Intelligence Evaluating Continual Learning]].
 
 ## Open Questions
 

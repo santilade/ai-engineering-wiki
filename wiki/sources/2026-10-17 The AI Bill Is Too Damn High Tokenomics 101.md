@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-10-17-the-ai-bill-is-too-damn-high-tokenomics-101-eugene-cheah-fea]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-17-the-ai-bill-is-too-damn-high-tokenomics-101-eugene-cheah-fea/00-06-32.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-17-the-ai-bill-is-too-damn-high-tokenomics-101-eugene-cheah-fea/00-14-04.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-17-the-ai-bill-is-too-damn-high-tokenomics-101-eugene-cheah-fea/00-31-10.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-17-the-ai-bill-is-too-damn-high-tokenomics-101-eugene-cheah-fea/00-33-04.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-17-the-ai-bill-is-too-damn-high-tokenomics-101-eugene-cheah-fea/00-43-10.jpg]]"]
-related: ["[[Inference Economics]]", "[[Self-Hosted Inference]]", "[[Model Routing]]", "[[Prompt Caching]]", "[[Token Efficiency]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Small Language Models]]", "[[AI Slop]]", "[[Factory Metrics]]", "[[TypeSafe AI]]", "[[Pi Coding Agent]]", "[[Claude Code]]", "[[2026-10-31 When Running Your Own AI Models Beats Paying for APIs]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-09-19 Vertical Mobility Inference from MVP to Trillion-Parameter Workloads]]", "[[2026-10-20 Same GPU 50 Percent More Output]]", "[[2026-10-14 How to Actually Tokenmaxx and Save Millions]]"]
+related: ["[[Inference Economics]]", "[[Self-Hosted Inference]]", "[[Model Routing]]", "[[Prompt Caching]]", "[[Token Efficiency]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Small Language Models]]", "[[AI Slop]]", "[[Factory Metrics]]", "[[TypeSafe AI]]", "[[Pi Coding Agent]]", "[[Claude Code]]", "[[2026-10-31 When Running Your Own AI Models Beats Paying for APIs]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-09-19 Vertical Mobility Inference from MVP to Trillion-Parameter Workloads]]", "[[2026-10-20 Same GPU 50 Percent More Output]]", "[[2026-10-14 How to Actually Tokenmaxx and Save Millions]]", "[[Fable]]", "[[METR]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, inference-economics, agent-cost, model-routing, fine-tuning]

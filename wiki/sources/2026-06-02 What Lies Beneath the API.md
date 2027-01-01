@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-06-02-what-lies-beneath-the-api-benjamin-cowen-modal]]", "[[raw/assets/self-hosting/ai-engineer/2026-06-02-what-lies-beneath-the-api-benjamin-cowen-modal/00-04-12.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-06-02-what-lies-beneath-the-api-benjamin-cowen-modal/00-05-02.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-06-02-what-lies-beneath-the-api-benjamin-cowen-modal/00-07-06.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-06-02-what-lies-beneath-the-api-benjamin-cowen-modal/00-09-54.jpg]]"]
-related: ["[[Modal]]", "[[Fine-Tuning]]", "[[Post-Training]]", "[[Self-Hosted Inference]]", "[[Inference Economics]]", "[[Agent Sandboxing]]", "[[Eval Datasets]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Inference Engines]]", "[[Hugging Face]]", "[[2026-10-06 What Is an Inference Engine Anyway]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]", "[[2026-11-09 Training Your Own Agent Models With RL Is Now Practical]]", "[[2026-08-20 Your Fine-Tuned Model Is Tech Debt]]"]
+related: ["[[Modal]]", "[[Fine-Tuning]]", "[[Post-Training]]", "[[Self-Hosted Inference]]", "[[Inference Economics]]", "[[Agent Sandboxing]]", "[[Eval Datasets]]", "[[Harness Engineering]]", "[[Data Flywheel]]", "[[Inference Engines]]", "[[Hugging Face]]", "[[2026-10-06 What Is an Inference Engine Anyway]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]", "[[2026-11-09 Training Your Own Agent Models With RL Is Now Practical]]", "[[2026-08-20 Your Fine-Tuned Model Is Tech Debt]]", "[[Token Efficiency]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, fine-tuning, post-training, inference-economics]

@@ -9,7 +9,7 @@ related: ["[[2026-05-12 Give Your Agent a Computer]]", "[[Agent Sandboxing]]", "
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-harness, sandboxes, vercel]
-aliases: [AI SDK, Vercel AI SDK, AI Gateway, Vercel Sandbox, Vercel Workflow, ToolLoopAgent]
+aliases: [AI SDK, Vercel AI SDK, Vercel AI Gateway, Vercel Sandbox, Vercel Workflow, ToolLoopAgent]
 ---
 
 Vercel builds the AI SDK (TypeScript, used by [[OpenCode]]), the AI Gateway for model access, Vercel Sandbox and Vercel Workflow, and runs several internal agents on them ([[2026-05-12 Give Your Agent a Computer]]).

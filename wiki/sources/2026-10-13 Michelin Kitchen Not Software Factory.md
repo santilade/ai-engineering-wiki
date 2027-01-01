@@ -1,7 +1,7 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]"]
@@ -90,7 +90,7 @@ The [[Progressive Autonomy|trust ladder]] is the progression from micromanaging 
 ### Inner loop and outer loop
 
 - [[Inner Loop and Outer Loop|Inner loop]]: agent engineers building toward a "snapshot of intent", which goes stale when new information arrives ([[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]).
-- Outer loop: personal agents such as [[Grok Bot|Grokbot]] with connectors (email, calendar, Slack, Linear, X, Plaid) run routines that subscribe to a channel, for example "watch for bug reports about the Grokbot desktop app and send them to my Cursor project". A simpler version is a Slack MCP or subscription in your own harness ([[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]).
+- Outer loop: personal agents such as [[Grok Bot|Grokbot]] with connectors (email, calendar, Slack, Linear, X, Plaid) run routines that subscribe to a channel, for example "watch for bug reports about the [Grok Bot] desktop app and send them to my Cursor project". A simpler version is a Slack MCP or subscription in your own harness ([[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]).
 - Connected: a bug report arrives, an agent triages it, reproduces it with the verification skill, and confirms it exists on main. Guiding question: "where am I the bottleneck, and why do my agents need me to answer this?" poteto finds terms like "company brain" or "context graph" overcomplicated ([[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]).
 - Cursor Projects: a coordinator agent in the cloud with its own computer. It does no implementation; it holds tasks, delegates, spawns and supervises sub-agents. When 30 issues land at once it picks a topology for the team ([[Orchestration Engineering|Agent Orchestration Patterns]]; [[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]).
 - Batch related issues under one coordinator: one agent per bug duplicates work and hides the higher-level problem ([[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]).

@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-06-05-building-agent-interfaces-lessons-from-chrome-devtools-mcp-f]]"]
-related: ["[[Tool Engineering]]", "[[Token Efficiency]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Agent Skills]]", "[[Lethal Trifecta]]", "[[Agent Permissions]]", "[[Computer Use]]", "[[Phase Boundaries]]", "[[Gemini]]", "[[Simon Willison]]", "[[Claude Code]]"]
+related: ["[[Tool Engineering]]", "[[Token Efficiency]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Agent Skills]]", "[[Lethal Trifecta]]", "[[Agent Permissions]]", "[[Computer Use]]", "[[Phase Boundaries]]", "[[Gemini]]", "[[Simon Willison]]", "[[Claude Code]]", "[[Code Mode]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, mcp, tool-engineering, security, evals]

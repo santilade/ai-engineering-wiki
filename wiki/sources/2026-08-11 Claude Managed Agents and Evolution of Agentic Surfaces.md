@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-08-11-claude-managed-agents-and-evolution-of-agentic-surfaces-gaga]]"]
-related: ["[[Claude Managed Agents]]", "[[Anthropic]]", "[[Claude Agent SDK]]", "[[Brain and Hands Separation]]", "[[Harness Engineering]]", "[[Bitter Lesson]]", "[[Context Failure Modes]]", "[[Context Compaction]]", "[[Durable Execution]]", "[[Agent Observability]]", "[[Offline Memory Consolidation]]", "[[Generator-Evaluator Loop]]", "[[Agent Sandboxing]]", "[[Long-Running Agents]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[2026-05-18 Build Agents That Run for Hours]]"]
+related: ["[[Claude Managed Agents]]", "[[Anthropic]]", "[[Claude Agent SDK]]", "[[Brain and Hands Separation]]", "[[Harness Engineering]]", "[[Bitter Lesson]]", "[[Context Failure Modes]]", "[[Context Compaction]]", "[[Durable Execution]]", "[[Agent Observability]]", "[[Offline Memory Consolidation]]", "[[Generator-Evaluator Loop]]", "[[Agent Sandboxing]]", "[[Long-Running Agents]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[2026-05-18 Build Agents That Run for Hours]]", "[[Claude Tag]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-harness, claude-managed-agents, anthropic, vendor]

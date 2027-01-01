@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/enterprise/ai-engineer/2026-11-20-how-to-build-an-agent-that-builds-the-culture-zach-bruggeman]]", "[[raw/software-factories/ai-engineer/2026-05-23-the-missing-primitive-for-agent-swarms-lou-bichard-ona]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]"]
-related: ["[[2026-11-20 How to Build an Agent That Builds the Culture]]", "[[2026-05-23 The Missing Primitive for Agent Swarms]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[Enterprise AI Adoption]]", "[[Factory Metrics]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Stripe Minions]]", "[[Modal]]"]
+related: ["[[2026-11-20 How to Build an Agent That Builds the Culture]]", "[[2026-05-23 The Missing Primitive for Agent Swarms]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[Enterprise AI Adoption]]", "[[Factory Metrics]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Stripe Minions]]", "[[Modal]]", "[[Shadow AI]]"]
 supersedes: []
 superseded_by: []
 tags: [enterprise, software-factories, coding-agents, background-agents]
@@ -25,6 +25,7 @@ Inspect is the background coding agent that Ramp (the corporate card and spend-m
 ## Relationships
 
 - Peers: [[Stripe Minions]] (Stripe), WorkOS Horizon. Discussed on [[Enterprise AI Adoption]] as an adoption-by-default case and on [[Factory Metrics]] for its share figures.
+- See also: [[Shadow AI]].
 
 ## Open Questions
 

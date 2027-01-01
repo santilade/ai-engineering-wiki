@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-01-12-your-mcp-server-is-bad-and-you-should-feel-bad-jeremiah-lowi]]"]
-related: ["[[FastMCP]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Tool Engineering]]", "[[Tool Search]]", "[[Code Mode]]", "[[MCP Tasks]]", "[[Progressive Disclosure]]", "[[Human-in-the-Loop]]", "[[Claude Code]]", "[[2026-04-19 The Future of MCP]]", "[[goose]]"]
+related: ["[[FastMCP]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Tool Engineering]]", "[[Tool Search]]", "[[Code Mode]]", "[[MCP Tasks]]", "[[Progressive Disclosure]]", "[[Human-in-the-Loop]]", "[[Claude Code]]", "[[2026-04-19 The Future of MCP]]", "[[goose]]", "[[2026-09-09 LinkedIn Playbooks 500 Skills Zero Fine-Tuning]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, mcp, tool-engineering, context-engineering]

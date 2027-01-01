@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-04-19-the-future-of-mcp-david-soria-parra-anthropic]]"]
-related: ["[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[MCP Apps]]", "[[Tool Search]]", "[[Code Mode]]", "[[Agent Skills]]", "[[Computer Use]]", "[[Structured Outputs]]", "[[Anthropic]]", "[[Claude Code]]", "[[Agentic AI Foundation]]", "[[2026-04-25 MCP Mega Context Problem]]", "[[Cloudflare]]", "[[2026-04-27 Gateways Are All You Need]]", "[[MCP Tasks]]", "[[2026-09-09 MCP Apps Give the Model Data Give the User a UI]]", "[[FastMCP]]", "[[2026-01-12 Your MCP Server Is Bad]]", "[[Cross-App Access]]", "[[2026-04-28 Cross-App Access for MCP]]"]
+related: ["[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[MCP Apps]]", "[[Tool Search]]", "[[Code Mode]]", "[[Agent Skills]]", "[[Computer Use]]", "[[Structured Outputs]]", "[[Anthropic]]", "[[Claude Code]]", "[[Agentic AI Foundation]]", "[[2026-04-25 MCP Mega Context Problem]]", "[[Cloudflare]]", "[[2026-04-27 Gateways Are All You Need]]", "[[MCP Tasks]]", "[[2026-09-09 MCP Apps Give the Model Data Give the User a UI]]", "[[FastMCP]]", "[[2026-01-12 Your MCP Server Is Bad]]", "[[Cross-App Access]]", "[[2026-04-28 Cross-App Access for MCP]]", "[[2026-08-02 MCP Tasks Why Aren't Any Agents Supporting Them]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, mcp, tool-engineering, agent-standards]

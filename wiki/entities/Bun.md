@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-11-24-how-to-ship-millions-of-lines-of-agent-written-code-jarred-s]]", "[[raw/product/ai-engineer/2026-08-27-how-anthropic-builds-lessons-from-labs-mike-krieger-anthropi]]"]
-related: ["[[2026-11-24 How to Ship Millions of Lines of Agent-Written Code]]", "[[Claude Code]]", "[[Anthropic]]", "[[Agent Verification]]", "[[Graph Engineering]]", "[[2026-09-30 The Death of the Code Review]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Laurie Voss]]", "[[2026-08-27 How Anthropic Builds Lessons from Labs]]"]
+related: ["[[2026-11-24 How to Ship Millions of Lines of Agent-Written Code]]", "[[Claude Code]]", "[[Anthropic]]", "[[Agent Verification]]", "[[Graph Engineering]]", "[[2026-09-30 The Death of the Code Review]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-01-05 Claude Agent SDK Workshop]]", "[[Laurie Voss]]", "[[2026-08-27 How Anthropic Builds Lessons from Labs]]", "[[AI Slop]]", "[[Multi-Agent Systems]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, runtimes, product]
@@ -36,6 +36,7 @@ Bun is the JavaScript and TypeScript runtime created by Jarred Sumner, built on 
 
 - Runtime of [[Claude Code]]; part of [[Anthropic]].
 - Example in [[Agent Verification]] (inherited test suites as the trust anchor) and [[Graph Engineering]] (dynamic workflows).
+- See also: [[AI Slop]], [[Multi-Agent Systems]].
 
 ## Open Questions
 

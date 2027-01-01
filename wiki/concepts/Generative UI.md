@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/product/ai-engineer/2026-09-27-get-out-of-the-models-way-kevin-hou-google-antigravity]]", "[[raw/tools/ai-engineer/2026-09-16-rebuilding-the-web-for-agents-liad-yosef-mcp-apps]]", "[[raw/tools/ai-engineer/2026-06-15-why-mcp-and-chatgpt-apps-use-double-iframes-frédéric-barthel]]"]
-related: ["[[2026-09-27 Get Out of the Model's Way]]", "[[MCP Apps]]", "[[Agentic Web]]", "[[Antigravity]]", "[[AI Product Engineering]]", "[[Agent Tool Protocols]]", "[[2026-09-16 Rebuilding the Web for Agents]]", "[[2026-06-15 Why MCP and ChatGPT Apps Use Double Iframes]]"]
+related: ["[[2026-09-27 Get Out of the Model's Way]]", "[[MCP Apps]]", "[[Agentic Web]]", "[[Antigravity]]", "[[AI Product Engineering]]", "[[Agent Tool Protocols]]", "[[2026-09-16 Rebuilding the Web for Agents]]", "[[2026-06-15 Why MCP and ChatGPT Apps Use Double Iframes]]", "[[Gemini]]", "[[Bitter Lesson]]", "[[Capability Overhang]]", "[[Evaluation Engineering]]", "[[Multi-Agent Systems]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, product, generative-ui]
@@ -28,6 +28,7 @@ Generative UI is interface rendered inside an agent conversation instead of text
 ## Related Ideas
 
 - [[MCP Apps]] (the protocol for server-provided views), [[Agentic Web]], [[AI Product Engineering]], [[Agent Tool Protocols]] (hub).
+- See also: [[Gemini]], [[Bitter Lesson]], [[Capability Overhang]], [[Evaluation Engineering]], [[Multi-Agent Systems]].
 
 ## Open Questions
 

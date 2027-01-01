@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo]]"]
-related: ["[[LLM-as-Judge]]", "[[TypeSafe AI]]", "[[Evaluation Engineering]]", "[[Agent Verification]]", "[[Multi-Agent Systems]]", "[[Human Evaluation]]"]
+related: ["[[LLM-as-Judge]]", "[[TypeSafe AI]]", "[[Evaluation Engineering]]", "[[Agent Verification]]", "[[Multi-Agent Systems]]", "[[Human Evaluation]]", "[[Code Review Agents]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, llm-as-judge, decision-models, production-agents]

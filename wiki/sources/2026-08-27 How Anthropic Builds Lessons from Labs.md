@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/product/ai-engineer/2026-08-27-how-anthropic-builds-lessons-from-labs-mike-krieger-anthropi]]"]
-related: ["[[AI Product Engineering]]", "[[Anthropic]]", "[[Claude Tag]]", "[[Claude Code]]", "[[Fable]]", "[[Capability Overhang]]", "[[Agent-Driven Code Migrations]]", "[[Sampled Review]]", "[[Taste]]", "[[Product Engineer]]", "[[Bun]]", "[[2026-07-06 Field Guide to Fable]]", "[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Chris Lovejoy]]", "[[2026-05-16 How to Leverage Domain Expertise]]"]
+related: ["[[AI Product Engineering]]", "[[Anthropic]]", "[[Claude Tag]]", "[[Claude Code]]", "[[Fable]]", "[[Capability Overhang]]", "[[Agent-Driven Code Migrations]]", "[[Sampled Review]]", "[[Taste]]", "[[Product Engineer]]", "[[Bun]]", "[[2026-07-06 Field Guide to Fable]]", "[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Chris Lovejoy]]", "[[2026-05-16 How to Leverage Domain Expertise]]", "[[2026-09-27 Get Out of the Model's Way]]", "[[Thariq Shihipar]]"]
 supersedes: []
 superseded_by: []
 tags: [product, anthropic, startups, software-factories]

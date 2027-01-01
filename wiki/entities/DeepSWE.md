@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-07-26-deepswe-a-contamination-resistant-coding-benchmark-james-shi]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/self-hosting/ai-engineer/2026-09-27-glm-52-open-weights-near-frontier-intelligence-zixuan-li-zai]]", "[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/ai-engineer/2026-12-07-i-deleted-90-of-my-harness-and-it-got-better-philipp-schmid]]"]
-related: ["[[2026-07-26 DeepSWE a Contamination-Resistant Coding Benchmark]]", "[[Agent Benchmarks]]", "[[Reward Hacking]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-12-07 I Deleted 90 Percent of My Harness]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[2026-09-27 GLM-5.2 Open Weights Near-Frontier Intelligence]]", "[[Fable]]", "[[Cognition]]"]
+related: ["[[2026-07-26 DeepSWE a Contamination-Resistant Coding Benchmark]]", "[[Agent Benchmarks]]", "[[Reward Hacking]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-12-07 I Deleted 90 Percent of My Harness]]", "[[2026-10-26 The Bitter Lesson Ate Your AI Factory]]", "[[2026-09-27 GLM-5.2 Open Weights Near-Frontier Intelligence]]", "[[Fable]]", "[[Cognition]]", "[[Agent Verification]]", "[[Eval Datasets]]", "[[Harness Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, benchmarks, coding-agents, contamination]
@@ -25,6 +25,7 @@ DeepSWE is Datacurve's long-horizon coding benchmark: 113 software tasks written
 ## Relationships
 
 - Compared with SWE-bench Pro, Terminal-Bench and [[Cognition]]'s FrontierCode in [[Agent Benchmarks]]; cheating findings in [[Reward Hacking]].
+- See also: [[Agent Verification]], [[Eval Datasets]], [[Harness Engineering]].
 
 ## Open Questions
 

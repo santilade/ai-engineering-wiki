@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-12-04-should-this-merge-itamar-friedman-qodo]]"]
-related: ["[[Code Review Agents]]", "[[Sampled Review]]", "[[One-Way and Two-Way Doors]]", "[[Human-in-the-Loop]]", "[[Progressive Autonomy]]", "[[LLM-as-Judge]]", "[[Theory of Constraints]]", "[[Software Factory]]", "[[2026-11-10 60 Percent of Our Data PRs Merge With No Human Review]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-14 Rebuilding CI for AI-Scale Commit Volume]]", "[[2026-05-13 CI CD Is Dead Agents Need Continuous Compute]]", "[[2026-12-04 Fighting Slop Aviator]]"]
+related: ["[[Code Review Agents]]", "[[Sampled Review]]", "[[One-Way and Two-Way Doors]]", "[[Human-in-the-Loop]]", "[[Progressive Autonomy]]", "[[LLM-as-Judge]]", "[[Theory of Constraints]]", "[[Software Factory]]", "[[2026-11-10 60 Percent of Our Data PRs Merge With No Human Review]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-14 Rebuilding CI for AI-Scale Commit Volume]]", "[[2026-05-13 CI CD Is Dead Agents Need Continuous Compute]]", "[[2026-12-04 Fighting Slop Aviator]]", "[[2026-12-02 Closing the Agentic Loop]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-review, merge-risk, human-in-the-loop]

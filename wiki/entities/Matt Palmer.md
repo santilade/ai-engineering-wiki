@@ -1,7 +1,7 @@
 ---
 type: entity
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
@@ -17,7 +17,7 @@ Matt Palmer (@mattyp) is a video creator and engineer who hosts live streams on 
 ## Details
 
 - Hosted the 9 Dec 2026 stream on software factories with poteto; an earlier stream was a Grok Bot Q&A (00:00) ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
-- Speaks of Grok Build features in the first person ("we have in Grokbuild webhooks") (27:57) ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
+- Speaks of Grok Build features in the first person ("we have in [Grok Build] webhooks") (27:57) ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
 - Coined "a factory is a trigger in a loop" on the stream and "given enough tokens, all bugs are shallow", after Eric S. Raymond (48:27, 37:55) ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
 - Examples of his own triggers: iOS crash events piped through a Grok Build webhook to an agent with debugging skills for the app, and Cloudflare rules on sensitive paths that start a cloud agent to inspect observability logs (27:57, 48:53) ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
 - "Everything is developer experience": applies the flow state, feedback loops and cognitive load triangle to agents (54:00) ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]). See [[Feedback Loops]].

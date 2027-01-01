@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/product/ai-engineer/2026-01-19-how-metr-measures-long-tasks-and-experienced-open-source-dev]]"]
-related: ["[[METR]]", "[[METR Time Horizon]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[Computer Use]]", "[[Cursor]]", "[[Factory Metrics]]", "[[AI Product Engineering]]", "[[2026-09-30 The State of AI in Software Development]]"]
+related: ["[[METR]]", "[[METR Time Horizon]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[Computer Use]]", "[[Cursor]]", "[[Factory Metrics]]", "[[AI Product Engineering]]", "[[2026-09-30 The State of AI in Software Development]]", "[[Semantic Layer]]"]
 supersedes: []
 superseded_by: []
 tags: [product, evals, benchmarks, developer-productivity]

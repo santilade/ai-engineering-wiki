@@ -1,7 +1,7 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-13-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-15-48.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-16-24.jpg]]", "[[raw/software-factories/ai-engineer/2026-12-02-closing-the-agentic-loop-kent-c-dodds]]"]
@@ -19,7 +19,7 @@ Grok Bot is a desktop agent product (an Electron client built on the [[Dune Fram
 ### Product
 
 - poteto says they work on Grok Bot (transcript: "Grokbot at SpaceX SI") ([[2026-11-30 poteto Talk Turning Slop Into Gold]]). The Michelin report says poteto works on the agents window and Grokbot at Cursor ([[2026-10-13 Michelin Kitchen Not Software Factory]]).
-- A personal agent with connectors to email, calendar, Slack, Linear, X and Plaid; routines subscribe to channels and send findings to a Cursor Project, for example "watch for bug reports about the Grokbot desktop app and send them to my Cursor project" ([[2026-10-13 Michelin Kitchen Not Software Factory]]). The workbook lists connectors to Slack, Sentry, Datadog and PlanetScale that trigger routines which launch cloud agents ([[2026-10-13 Modern AI Engineering Workbook]]).
+- A personal agent with connectors to email, calendar, Slack, Linear, X and Plaid; routines subscribe to channels and send findings to a Cursor Project, for example "watch for bug reports about the [Grok Bot] desktop app and send them to my Cursor project" ([[2026-10-13 Michelin Kitchen Not Software Factory]]). The workbook lists connectors to Slack, Sentry, Datadog and PlanetScale that trigger routines which launch cloud agents ([[2026-10-13 Modern AI Engineering Workbook]]).
 - It offers connectors, routines that start Cursor cloud agents, and projects that orchestrate hundreds or thousands of agents ([[2026-11-30 poteto Talk Turning Slop Into Gold]]). See [[Inner Loop and Outer Loop]].
 - pstack's `/make-bot-ui` builds a local web page whose buttons wake a Grok Bot through a webhook routine (created with `update_state`, URL form `https://api2.cursor.sh/automations/webhook/<id>`). The sender key stays on a local server and never reaches the browser or chat; the page can be exposed on Tailscale ([[2026-11-26 pstack Repository Snapshot]]).
 - Routines and triggers: run on every email, every Slack post, or on a cron schedule, and spawn cloud agents; Grok Bot can also monitor a metric and start agents when an alert fires ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).

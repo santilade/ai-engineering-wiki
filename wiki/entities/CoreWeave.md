@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-vertical-mobility-inference-from-mvp-to-trillion-parameter-w]]", "[[raw/evals/ai-engineer/2026-09-26-how-we-built-an-agent-that-improves-itself-zubin-aysola-weig]]"]
-related: ["[[2026-09-19 Vertical Mobility Inference from MVP to Trillion-Parameter Workloads]]", "[[Weights & Biases]]", "[[2026-09-26 How We Built an Agent That Improves Itself]]", "[[Self-Hosted Inference]]", "[[Inference Engines]]", "[[KV Cache]]", "[[Prefill-Decode Disaggregation]]", "[[Speculative Decoding]]", "[[Inference Economics]]", "[[Baseten]]", "[[FriendliAI]]", "[[Together AI]]", "[[Modal]]", "[[NVIDIA]]", "[[Runpod]]", "[[SemiAnalysis]]", "[[2026-10-20 Same GPU 50 Percent More Output]]"]
+related: ["[[2026-09-19 Vertical Mobility Inference from MVP to Trillion-Parameter Workloads]]", "[[Weights & Biases]]", "[[2026-09-26 How We Built an Agent That Improves Itself]]", "[[Self-Hosted Inference]]", "[[Inference Engines]]", "[[KV Cache]]", "[[Prefill-Decode Disaggregation]]", "[[Speculative Decoding]]", "[[Inference Economics]]", "[[Baseten]]", "[[FriendliAI]]", "[[Together AI]]", "[[Modal]]", "[[NVIDIA]]", "[[Runpod]]", "[[SemiAnalysis]]", "[[2026-10-20 Same GPU 50 Percent More Output]]", "[[Prompt Caching]]", "[[Quantization]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, companies]
@@ -26,3 +26,4 @@ GPU cloud that also runs an inference platform with serverless (per-token) and d
 
 - Owns [[Weights & Biases]]: Gupta says CoreWeave "bought Weights and Biases about a year back", and its OpenRouter listing carries the W&B brand ([[2026-09-19 Vertical Mobility Inference from MVP to Trillion-Parameter Workloads]]); W&B's 2026 slides carry CoreWeave branding and call its agent "CoreWeave ARIA", which ran on CoreWeave H200s ([[2026-09-26 How We Built an Agent That Improves Itself]]).
 - Competes with the inference providers in the wiki: [[Baseten]], [[FriendliAI]], [[Together AI]] and [[Modal]] (Inference: all sell per-token and dedicated serving of open models; no source compares them).
+- See also: [[Prompt Caching]], [[Quantization]].

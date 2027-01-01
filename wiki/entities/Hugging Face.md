@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-08-07-compression-at-the-edge-nvidia-unsloth-huggingface-ollama]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]", "[[raw/self-hosting/ai-engineer/2026-06-02-what-lies-beneath-the-api-benjamin-cowen-modal]]", "[[raw/self-hosting/ai-engineer/2026-09-27-glm-52-open-weights-near-frontier-intelligence-zixuan-li-zai]]", "[[raw/self-hosting/ai-engineer/2026-05-21-your-coding-agent-should-do-ai-system-engineering-ben-burten]]", "[[raw/retrieval/ai-engineer/2026-06-28-structuring-the-unstructured-cedric-clyburn-red-hat]]", "[[raw/security/ai-engineer/2026-10-17-an-ai-agent-got-its-user-banned-from-resy-keycard-jpmorgan-c]]", "[[raw/security/ai-engineer/2026-04-16-1-ai-guardrails-the-unreasonable-effectiveness-of-finetuned]]", "[[raw/security/ai-engineer/2026-11-17-2026-in-llms-simon-willison]]"]
-related: ["[[2026-08-07 Compression at the Edge]]", "[[Unsloth]]", "[[Ollama]]", "[[Quantization]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Local Inference]]", "[[Small Language Models]]", "[[Gemma]]", "[[NVIDIA]]", "[[2026-06-02 What Lies Beneath the API]]", "[[2026-09-27 GLM-5.2 Open Weights Near-Frontier Intelligence]]", "[[Z.ai]]", "[[2026-05-21 Your Coding Agent Should Do AI System Engineering]]", "[[GPU Kernels]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[2026-06-28 Structuring the Unstructured]]", "[[Docling]]", "[[2026-10-17 An AI Agent Got Its User Banned From Resy]]", "[[2026-04-16 1 Dollar AI Guardrails Finetuned ModernBERTs]]", "[[2026-11-17 2026 in LLMs]]", "[[Simon Willison]]"]
+related: ["[[2026-08-07 Compression at the Edge]]", "[[Unsloth]]", "[[Ollama]]", "[[Quantization]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Local Inference]]", "[[Small Language Models]]", "[[Gemma]]", "[[NVIDIA]]", "[[2026-06-02 What Lies Beneath the API]]", "[[2026-09-27 GLM-5.2 Open Weights Near-Frontier Intelligence]]", "[[Z.ai]]", "[[2026-05-21 Your Coding Agent Should Do AI System Engineering]]", "[[GPU Kernels]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[2026-06-28 Structuring the Unstructured]]", "[[Docling]]", "[[2026-10-17 An AI Agent Got Its User Banned From Resy]]", "[[2026-04-16 1 Dollar AI Guardrails Finetuned ModernBERTs]]", "[[2026-11-17 2026 in LLMs]]", "[[Simon Willison]]", "[[2026-04-27 Gemma 4 Deep Dive]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Self-Hosted Inference]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, company, open-weight-models, fine-tuning, security]
@@ -34,6 +34,7 @@ Hugging Face runs the Hub where open model weights and quantized checkpoints are
 ## Relationships
 
 - [[Unsloth]] (distributes on the Hub; Noyan calls its quants "the best quants you will find"), [[Ollama]], [[NVIDIA]], [[Gemma]].
+- See also: [[Self-Hosted Inference]].
 
 ## Open Questions
 

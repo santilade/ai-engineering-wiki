@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-04-28-one-login-to-rule-them-all-cross-app-access-for-mcp-garrett]]", "[[raw/tools/ai-engineer/2026-04-19-the-future-of-mcp-david-soria-parra-anthropic]]"]
-related: ["[[2026-04-28 Cross-App Access for MCP]]", "[[2026-04-19 The Future of MCP]]", "[[Agent Identity]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[WorkOS]]", "[[Model Gateway]]", "[[Agent Security]]", "[[Enterprise AI Adoption]]"]
+related: ["[[2026-04-28 Cross-App Access for MCP]]", "[[2026-04-19 The Future of MCP]]", "[[Agent Identity]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[WorkOS]]", "[[Model Gateway]]", "[[Agent Security]]", "[[Enterprise AI Adoption]]", "[[Claude Code]]", "[[Cursor]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, security, mcp, identity, enterprise]
@@ -33,6 +33,7 @@ Cross-App Access (XAA) is an MCP authorization pattern in which the company iden
 - [[Agent Identity]]: XAA authenticates the agent as the user, one answer to the separate-identity versus run-as-user question.
 - [[Model Gateway]]: plugging the IdP in once at a gateway is the other route to the same goal.
 - [[Model Context Protocol]], [[Agent Tool Protocols]] (hub).
+- See also: [[Cursor]].
 
 ## Open Questions
 

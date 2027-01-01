@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-11-21-what-runs-where-local-ai-in-production-ahmad-osman-osmantic]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]"]
-related: ["[[2026-11-21 What Runs Where Local AI in Production]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Inference Engines]]", "[[Inference Economics]]", "[[Small Language Models]]", "[[Continual Learning]]", "[[Quantization]]", "[[NVIDIA]]", "[[EXO Labs]]", "[[Alex Cheema]]", "[[Guardrail Classifiers]]"]
+related: ["[[2026-11-21 What Runs Where Local AI in Production]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Inference Engines]]", "[[Inference Economics]]", "[[Small Language Models]]", "[[Continual Learning]]", "[[Quantization]]", "[[NVIDIA]]", "[[EXO Labs]]", "[[Alex Cheema]]", "[[Guardrail Classifiers]]", "[[Agent Benchmarks]]", "[[Data Flywheel]]", "[[Fine-Tuning]]", "[[KV Cache]]", "[[Open-Weight Models]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, local-inference, person]
@@ -29,6 +29,7 @@ Founder and CEO of Osmantic and a moderator of r/LocalLLaMA, based on a homelab 
 
 - Founder of Osmantic (ODS, Portal); co-launched an inference engine for NVIDIA's RTX Spark with [[NVIDIA]] and ran Local AI 201 with Hugging Face ([[2026-11-21 What Runs Where Local AI in Production]]).
 - Shared the Local AI Summit panel with [[Alex Cheema]] ([[EXO Labs]]), who also counts easy per-hardware setup (ODS, EXO) as the next step ([[2026-07-11 State of the Union Why Local Why Now]]).
+- See also: [[Data Flywheel]], [[Fine-Tuning]], [[KV Cache]], [[Open-Weight Models]].
 
 ## Open Questions
 

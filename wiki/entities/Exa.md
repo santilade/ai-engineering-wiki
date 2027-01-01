@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-10-19-backtest-your-agent-against-yesterdays-web-ryan-ahern-exa]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]"]
-related: ["[[2026-10-19 Backtest Your Agent Against Yesterday's Web]]", "[[Agentic Search]]", "[[Evaluation Engineering]]", "[[Token Efficiency]]", "[[Cursor]]", "[[OpenProse]]", "[[2026-10-18 Stop Telling Agents How]]", "[[Agent Skills]]"]
+related: ["[[2026-10-19 Backtest Your Agent Against Yesterday's Web]]", "[[Agentic Search]]", "[[Evaluation Engineering]]", "[[Token Efficiency]]", "[[Cursor]]", "[[OpenProse]]", "[[2026-10-18 Stop Telling Agents How]]", "[[Agent Skills]]", "[[Retrieval Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, web-search, companies, evals]
@@ -24,6 +24,7 @@ Exa is a web search engine built for AI agents, serving coding agents and apps (
 
 - Search provider for [[Cursor]]'s documentation lookups, per Ryan Ahern ([[2026-10-19 Backtest Your Agent Against Yesterday's Web]]).
 - Named as a required search skill and CLI in an [[OpenProse]] program ("faster and cheaper for me") ([[2026-10-18 Stop Telling Agents How]]).
+- See also: [[Retrieval Engineering]].
 
 ## Open Questions
 

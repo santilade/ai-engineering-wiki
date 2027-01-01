@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-vertical-mobility-inference-from-mvp-to-trillion-parameter-w]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-vertical-mobility-inference-from-mvp-to-trillion-parameter-w/00-03-20.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-vertical-mobility-inference-from-mvp-to-trillion-parameter-w/00-05-12.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-vertical-mobility-inference-from-mvp-to-trillion-parameter-w/00-11-04.jpg]]"]
-related: ["[[CoreWeave]]", "[[Self-Hosted Inference]]", "[[Inference Engines]]", "[[KV Cache]]", "[[Prompt Caching]]", "[[Prefill-Decode Disaggregation]]", "[[Speculative Decoding]]", "[[Quantization]]", "[[Inference Economics]]", "[[Weights & Biases]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-10-17 The AI Bill Is Too Damn High Tokenomics 101]]"]
+related: ["[[CoreWeave]]", "[[Self-Hosted Inference]]", "[[Inference Engines]]", "[[KV Cache]]", "[[Prompt Caching]]", "[[Prefill-Decode Disaggregation]]", "[[Speculative Decoding]]", "[[Quantization]]", "[[Inference Economics]]", "[[Weights & Biases]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-10-17 The AI Bill Is Too Damn High Tokenomics 101]]", "[[2026-09-26 How We Built an Agent That Improves Itself]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, inference-engines, kv-cache, companies]

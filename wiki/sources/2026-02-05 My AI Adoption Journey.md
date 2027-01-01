@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2027-01-01
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]"]
-related: ["[[Mitchell Hashimoto]]", "[[Harness Engineering]]", "[[Encode Lessons in Structure]]", "[[Agent Verification]]", "[[Agent Instruction Files]]", "[[Loop Engineering]]", "[[Claude Code]]", "[[Codex]]", "[[Ralph Loop]]", "[[Feedback Loops]]"]
+related: ["[[Mitchell Hashimoto]]", "[[Harness Engineering]]", "[[Encode Lessons in Structure]]", "[[Agent Verification]]", "[[Agent Instruction Files]]", "[[Loop Engineering]]", "[[Claude Code]]", "[[Codex]]", "[[Ralph Loop]]", "[[Feedback Loops]]", "[[Amp]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, ai-adoption, agents]

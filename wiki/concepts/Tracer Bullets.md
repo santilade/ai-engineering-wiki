@@ -1,7 +1,7 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/web/anthropic-effective-harnesses-long-running-agents]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-06-29-building-great-agent-skills-the-missing-manual]]"]
@@ -9,7 +9,7 @@ related: ["[[Matt Pocock Skills]]", "[[Addy Osmani Agent Skills]]", "[[Test-Driv
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, planning]
-aliases: [vertical slices, vertical slicing, tracer-bullet tickets, thin vertical slice, prd-to-issues, horizontal slicing, Kanban board of tickets]
+aliases: [vertical slices, vertical slicing, tracer-bullet tickets, thin vertical slice, horizontal slicing, Kanban board of tickets]
 ---
 
 Splitting work into narrow end-to-end slices that cut through every layer (schema, API, UI, tests), each one demoable or verifiable on its own and sized to one fresh agent context ([[2026-11-27 Matt Pocock Skills Repository]]). [[Matt Pocock Skills]] calls them tracer bullets; [[Addy Osmani Agent Skills]] calls them thin vertical slices ([[2026-11-23 Addy Osmani Agent Skills Repo]]).

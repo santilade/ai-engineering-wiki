@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-two-bugs-that-hid-in-plain-sight-a-vllm-debugging-detective]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-two-bugs-that-hid-in-plain-sight-a-vllm-debugging-detective/00-03-48.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-two-bugs-that-hid-in-plain-sight-a-vllm-debugging-detective/00-07-08.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-two-bugs-that-hid-in-plain-sight-a-vllm-debugging-detective/00-10-28.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-two-bugs-that-hid-in-plain-sight-a-vllm-debugging-detective/00-11-04.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-two-bugs-that-hid-in-plain-sight-a-vllm-debugging-detective/00-15-12.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-two-bugs-that-hid-in-plain-sight-a-vllm-debugging-detective/00-17-34.jpg]]"]
-related: ["[[AI21 Labs]]", "[[Inference Engines]]", "[[KV Cache]]", "[[GPU Kernels]]", "[[Post-Training]]", "[[Self-Hosted Inference]]", "[[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[2026-09-08 Deep Dive on LLM Inference at Scale]]", "[[2026-10-06 What Is an Inference Engine Anyway]]"]
+related: ["[[AI21 Labs]]", "[[Inference Engines]]", "[[KV Cache]]", "[[GPU Kernels]]", "[[Post-Training]]", "[[Self-Hosted Inference]]", "[[2026-09-19 Weight Folding CUDA Streams and the Bug That Made My Model Speak Backwards]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[2026-09-08 Deep Dive on LLM Inference at Scale]]", "[[2026-10-06 What Is an Inference Engine Anyway]]", "[[2026-09-16 Stop Chunking Like It's 2022]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, inference-engines, debugging, model-architecture, ai21]

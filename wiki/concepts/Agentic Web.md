@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: low
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-09-16-rebuilding-the-web-for-agents-liad-yosef-mcp-apps]]"]
-related: ["[[2026-09-16 Rebuilding the Web for Agents]]", "[[MCP Apps]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Computer Use]]", "[[Agent Readiness]]", "[[PostHog]]", "[[Cloudflare]]", "[[AI Product Engineering]]", "[[Generative UI]]"]
+related: ["[[2026-09-16 Rebuilding the Web for Agents]]", "[[MCP Apps]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Computer Use]]", "[[Agent Readiness]]", "[[PostHog]]", "[[Cloudflare]]", "[[AI Product Engineering]]", "[[Generative UI]]", "[[A2A Protocol]]", "[[Claude Code]]", "[[OpenClaw]]", "[[Vercel]]", "[[Tool Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, mcp, generative-ui, agentic-web]
@@ -35,6 +35,7 @@ The agentic web is the view that personal assistants, not browser tabs, become t
 - [[MCP Apps]] (the last-mile UI), [[Model Context Protocol]], [[Agent Tool Protocols]] (hub), [[Computer Use]] (the browser-agent alternative it argues against).
 - [[AI Product Engineering]]: what products to build when assistants are the entry point.
 - [[Agent Readiness]] is the same word applied to codebases (Factory's checks); here it means sites and products.
+- See also: [[A2A Protocol]], [[OpenClaw]], [[Vercel]], [[Tool Engineering]].
 
 ## Open Questions
 

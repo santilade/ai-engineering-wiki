@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-07-36.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-08-28.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-14-58.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-16-20.jpg]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]"]
-related: ["[[2026-07-25 Loop Engineering from First Principles]]", "[[Kyle Mistele]]", "[[HumanLayer]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Guides and Sensors]]", "[[Ratchet]]", "[[Deterministic Agent Guardrails]]", "[[Agent Skills]]", "[[Human-in-the-Loop]]", "[[Inner Loop and Outer Loop]]", "[[Gardening Loops]]", "[[Context Engineering]]", "[[Doom Loop]]", "[[Generator-Evaluator Loop]]", "[[Forward Pressure and Back Pressure]]", "[[2026-05-03 Context Is the New Code]]", "[[Patrick Debois]]", "[[Context Development Lifecycle]]", "[[2026-10-18 Stop Telling Agents How]]"]
+related: ["[[2026-07-25 Loop Engineering from First Principles]]", "[[Kyle Mistele]]", "[[HumanLayer]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Guides and Sensors]]", "[[Ratchet]]", "[[Deterministic Agent Guardrails]]", "[[Agent Skills]]", "[[Human-in-the-Loop]]", "[[Inner Loop and Outer Loop]]", "[[Gardening Loops]]", "[[Context Engineering]]", "[[Doom Loop]]", "[[Generator-Evaluator Loop]]", "[[Forward Pressure and Back Pressure]]", "[[2026-05-03 Context Is the New Code]]", "[[Patrick Debois]]", "[[Context Development Lifecycle]]", "[[2026-10-18 Stop Telling Agents How]]", "[[Agent-Driven Code Migrations]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, loop-engineering, agent-loops, coding-agents]
@@ -61,6 +61,7 @@ An agentic control loop is a coding loop designed on the control-theory model: a
 - [[Generator-Evaluator Loop]]: Inference: the sensor plays the evaluator's role across runs, but deterministically and outside the agent.
 - [[Forward Pressure and Back Pressure]]: Inference: the schedule is forward pressure; the sensor, the CI gate and the one-open-PR rule are back pressure.
 - [[Ralph Loop]]: Mistele calls the plain Ralph loop "blind" and not incremental, while saying "the best Ralphs are actually applying control theory" ([[2026-07-25 Loop Engineering from First Principles]]).
+- See also: [[Agent-Driven Code Migrations]].
 
 ## Open Questions
 

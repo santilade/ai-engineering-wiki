@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/product/ai-engineer/2026-05-16-how-to-leverage-domain-expertise-chris-lovejoy-notius-labs]]"]
-related: ["[[2026-05-16 How to Leverage Domain Expertise]]", "[[Chris Lovejoy]]", "[[AI Product Engineering]]", "[[Evaluation Engineering]]", "[[Human Evaluation]]", "[[Self-Improvement Loop]]", "[[Taste]]", "[[Product Engineer]]", "[[Enterprise AI Adoption]]"]
+related: ["[[2026-05-16 How to Leverage Domain Expertise]]", "[[Chris Lovejoy]]", "[[AI Product Engineering]]", "[[Evaluation Engineering]]", "[[Human Evaluation]]", "[[Self-Improvement Loop]]", "[[Taste]]", "[[Product Engineer]]", "[[Enterprise AI Adoption]]", "[[Error Analysis]]"]
 supersedes: []
 superseded_by: []
 tags: [product, evals, vertical-ai, org-design, enterprise]
@@ -34,6 +34,7 @@ A domain-native AI organization builds a vertical AI product around a domain exp
 
 - [[AI Product Engineering]] (hub): Mike Krieger's view that startups win by being "laser obsessed" with a vertical ([[2026-08-27 How Anthropic Builds Lessons from Labs]]).
 - [[Evaluation Engineering]] and [[Human Evaluation]] (the Evaluator's tools), [[Self-Improvement Loop]] (the Architect's), [[Taste]] (why some domains stay with Oracles), [[Product Engineer]].
+- See also: [[Error Analysis]].
 
 ## Open Questions
 

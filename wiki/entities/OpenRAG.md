@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-04-08-openrag-an-open-source-stack-for-rag-phil-nash]]", "[[raw/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm]]", "[[raw/evals/ai-engineer/2026-10-05-evals-in-ai-a-deep-dive-tejas-kumar-ibm]]"]
-related: ["[[2026-04-08 OpenRAG an Open-Source Stack for RAG]]", "[[IBM]]", "[[Docling]]", "[[Retrieval-Augmented Generation]]", "[[Agentic Search]]", "[[Hybrid Search]]", "[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[2026-10-05 Evals in AI a Deep Dive]]", "[[Tejas Kumar]]"]
+related: ["[[2026-04-08 OpenRAG an Open-Source Stack for RAG]]", "[[IBM]]", "[[Docling]]", "[[Retrieval-Augmented Generation]]", "[[Agentic Search]]", "[[Hybrid Search]]", "[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[2026-10-05 Evals in AI a Deep Dive]]", "[[Tejas Kumar]]", "[[Retrieval Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, rag, open-source, tools]
@@ -24,6 +24,7 @@ OpenRAG is IBM's opinionated open-source RAG stack (Apache-2.0, under the langfl
 ## Relationships
 
 - Built by [[IBM]]; parsing by [[Docling]] ([[2026-04-08 OpenRAG an Open-Source Stack for RAG]]).
+- See also: [[Retrieval Engineering]].
 
 ## Open Questions
 

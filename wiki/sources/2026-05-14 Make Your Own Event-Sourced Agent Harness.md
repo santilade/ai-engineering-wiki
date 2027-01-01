@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: low
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-05-14-make-your-own-event-sourced-agent-harness-using-stream-proce]]"]
-related: ["[[Agents as Distributed Systems]]", "[[Harness Engineering]]", "[[Durable Execution]]", "[[Pi Coding Agent]]", "[[Agent Observability]]", "[[Brain and Hands Separation]]", "[[Prompt Caching]]", "[[Claude Managed Agents]]", "[[Deterministic Agent Guardrails]]", "[[2026-11-10 Your Sub-Agents Are a Distributed System]]"]
+related: ["[[Agents as Distributed Systems]]", "[[Harness Engineering]]", "[[Durable Execution]]", "[[Pi Coding Agent]]", "[[Agent Observability]]", "[[Brain and Hands Separation]]", "[[Prompt Caching]]", "[[Claude Managed Agents]]", "[[Deterministic Agent Guardrails]]", "[[2026-11-10 Your Sub-Agents Are a Distributed System]]", "[[2026-08-22 Agent Frameworks Considered Harmful]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-harness, event-sourcing, distributed-systems]

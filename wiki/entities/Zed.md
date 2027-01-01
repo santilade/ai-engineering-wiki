@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-07-08-building-an-acp-compatible-agent-live-bennet-fenner-zed]]", "[[raw/tools/ai-engineer/2026-09-09-acp-the-universal-remote-control-for-ai-agents-alex-hancock]]", "[[raw/self-hosting/ai-engineer/2026-05-30-how-we-built-zeta2-training-an-edit-prediction-model-in-prod]]"]
-related: ["[[Agent Client Protocol]]", "[[2026-07-08 Building an ACP-Compatible Agent Live]]", "[[2026-09-09 ACP the Universal Remote Control for AI Agents]]", "[[2026-05-30 How We Built Zeta2 Training an Edit Prediction Model]]", "[[Small Language Models]]"]
+related: ["[[Agent Client Protocol]]", "[[2026-07-08 Building an ACP-Compatible Agent Live]]", "[[2026-09-09 ACP the Universal Remote Control for AI Agents]]", "[[2026-05-30 How We Built Zeta2 Training an Edit Prediction Model]]", "[[Small Language Models]]", "[[goose]]", "[[Agent Tool Protocols]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, self-hosting, agent-harness]
@@ -23,3 +23,4 @@ Zed is an AI code editor written in Rust. In the wiki it matters for two things:
 ## Relationships
 
 - [[goose]] runs inside Zed over ACP ([[2026-09-09 ACP the Universal Remote Control for AI Agents]]).
+- See also: [[Agent Tool Protocols]].

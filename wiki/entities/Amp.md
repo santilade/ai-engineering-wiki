@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/enterprise/ai-engineer/2026-11-25-how-21-people-built-a-100m-agent-company-quinn-slack-amp]]", "[[raw/software-factories/web/hashimoto-my-ai-adoption-journey]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]", "[[raw/software-factories/dex-horthy/transcript.txt]]", "[[raw/evals/ai-engineer/2026-10-23-dont-trust-your-ai-agents-test-them-like-a-scientist-stephan]]"]
-related: ["[[2026-11-25 How 21 People Built a 100M Agent Company]]", "[[Enterprise AI Adoption]]", "[[Stephanie Jarmak]]", "[[Sampled Review]]", "[[Agent Verification]]", "[[Frontier Development]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2026-05-03 Context Is the New Code]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-10-23 Don't Trust Your AI Agents Test Them Like a Scientist]]"]
+related: ["[[2026-11-25 How 21 People Built a 100M Agent Company]]", "[[Enterprise AI Adoption]]", "[[Stephanie Jarmak]]", "[[Sampled Review]]", "[[Agent Verification]]", "[[Frontier Development]]", "[[2026-02-05 My AI Adoption Journey]]", "[[2026-05-03 Context Is the New Code]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-10-23 Don't Trust Your AI Agents Test Them Like a Scientist]]", "[[AI Product Engineering]]", "[[Disposable vs Durable Software]]", "[[Factory Metrics]]", "[[Human-in-the-Loop]]", "[[Product Engineer]]"]
 supersedes: []
 superseded_by: []
 tags: [enterprise, product, coding-agents, companies]
@@ -26,6 +26,7 @@ Amp is a coding agent and the company that builds it. It started in January 2025
 
 - People: Quinn Slack (CEO), Thorsten Ball (team member) ([[2026-11-25 How 21 People Built a 100M Agent Company]]); [[Stephanie Jarmak]] (former evals lead at Sourcegraph).
 - Concepts: [[Enterprise AI Adoption]], [[Sampled Review]], [[Agent Verification]], [[Frontier Development]].
+- See also: [[AI Product Engineering]], [[Disposable vs Durable Software]], [[Factory Metrics]], [[Human-in-the-Loop]], [[Product Engineer]].
 
 ## Open Questions
 

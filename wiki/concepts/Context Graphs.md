@@ -9,7 +9,7 @@ related: ["[[Ontology Engineering]]", "[[Memory Engineering]]", "[[Decision Log]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ontology, memory, knowledge-graphs, retrieval, self-hosting]
-aliases: [Context Graph, Decision Traces, Systems of Record for Decisions]
+aliases: [Context Graph, Decision Trace, Decision Traces, Systems of Record for Decisions]
 ---
 
 A context graph is a proposed "system of record for decisions": agents in a workflow record why each choice was made, as decision traces, at the moment they decide ([[2026-11-30 Ontology Engineering Research]]). Sources disagree on whether it is a new platform category or a convergence of older practice ([[2026-11-30 Ontology Engineering Research]]).

@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]"]
-related: ["[[EXO Labs]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[Local Inference]]", "[[Prefill-Decode Disaggregation]]", "[[Inference Economics]]", "[[NVIDIA]]", "[[Ahmad Osman]]", "[[2026-08-07 Compression at the Edge]]"]
+related: ["[[EXO Labs]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[Local Inference]]", "[[Prefill-Decode Disaggregation]]", "[[Inference Economics]]", "[[NVIDIA]]", "[[Ahmad Osman]]", "[[2026-08-07 Compression at the Edge]]", "[[Open-Weight Models]]", "[[Self-Hosted Inference]]", "[[Speculative Decoding]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, local-inference, person]
@@ -28,6 +28,7 @@ Co-founder and CEO of [[EXO Labs]], which builds software to run frontier open m
 - Leads [[EXO Labs]]; partner of [[NVIDIA]] on the DGX Spark work.
 - Cites [[Andrej Karpathy]] ("not your weights, not your brain").
 - Shared the July 2026 Local AI Summit panel with [[Ahmad Osman]] (Osmantic) ([[2026-07-11 State of the Union Why Local Why Now]]).
+- See also: [[Self-Hosted Inference]].
 
 ## Open Questions
 

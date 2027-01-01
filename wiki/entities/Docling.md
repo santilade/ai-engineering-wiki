@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-06-28-structuring-the-unstructured-cedric-clyburn-red-hat]]", "[[raw/evals/ai-engineer/2026-10-05-evals-in-ai-a-deep-dive-tejas-kumar-ibm]]", "[[raw/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm]]", "[[raw/retrieval/ai-engineer/2026-04-08-openrag-an-open-source-stack-for-rag-phil-nash]]"]
-related: ["[[2026-06-28 Structuring the Unstructured]]", "[[IBM]]", "[[Document Parsing]]", "[[Agentic Search]]", "[[Model Context Protocol]]", "[[Chunking]]", "[[Structured Outputs]]", "[[Hugging Face]]", "[[2026-10-05 Evals in AI a Deep Dive]]", "[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[2026-04-08 OpenRAG an Open-Source Stack for RAG]]", "[[OpenRAG]]"]
+related: ["[[2026-06-28 Structuring the Unstructured]]", "[[IBM]]", "[[Document Parsing]]", "[[Agentic Search]]", "[[Model Context Protocol]]", "[[Chunking]]", "[[Structured Outputs]]", "[[Hugging Face]]", "[[2026-10-05 Evals in AI a Deep Dive]]", "[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[2026-04-08 OpenRAG an Open-Source Stack for RAG]]", "[[OpenRAG]]", "[[LlamaIndex]]", "[[Reducto]]", "[[Retrieval Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, document-parsing, open-source, tools]
@@ -29,3 +29,4 @@ Docling is an open-source document converter, started as an IBM research project
 - Built at [[IBM]]; the parsing layer of IBM's [[OpenRAG]] distribution with OpenSearch and Langflow ([[2026-05-17 Harnesses in AI a Deep Dive]]; [[2026-10-05 Evals in AI a Deep Dive]]).
 - Used by Red Hat on thousands of product-documentation PDFs ([[2026-06-28 Structuring the Unstructured]]).
 - A local, open alternative to hosted parsers such as [[Reducto]] and LlamaParse from [[LlamaIndex]]; see [[Document Parsing]]. Inference: no source here compares their accuracy.
+- See also: [[Retrieval Engineering]].

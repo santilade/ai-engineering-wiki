@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-04-28-building-your-own-software-factory-eric-zakariasson-cursor]]"]
-related: ["[[Cursor]]", "[[Software Factory]]", "[[Dark Factory]]", "[[Agent Readiness]]", "[[Agent Verification]]", "[[Computer Use]]", "[[Agent Instruction Files]]", "[[Retrospective Loop]]", "[[Continual Learning]]", "[[Code Review Agents]]", "[[Sampled Review]]", "[[Issue Triage]]", "[[Worktree Isolation]]", "[[Agent Sandboxing]]", "[[Human-in-the-Loop]]", "[[Agent Observability]]", "[[Feedback Loops]]", "[[2026-04-30 Replacing 12K LoC With a 200 LoC Skill]]", "[[Linear]]", "[[2026-06-02 How Lovable Self-Improves Every Hour]]", "[[Lovable]]"]
+related: ["[[Cursor]]", "[[Software Factory]]", "[[Dark Factory]]", "[[Agent Readiness]]", "[[Agent Verification]]", "[[Computer Use]]", "[[Agent Instruction Files]]", "[[Retrospective Loop]]", "[[Continual Learning]]", "[[Code Review Agents]]", "[[Sampled Review]]", "[[Issue Triage]]", "[[Worktree Isolation]]", "[[Agent Sandboxing]]", "[[Human-in-the-Loop]]", "[[Agent Observability]]", "[[Feedback Loops]]", "[[2026-04-30 Replacing 12K LoC With a 200 LoC Skill]]", "[[Linear]]", "[[2026-06-02 How Lovable Self-Improves Every Hour]]", "[[Lovable]]", "[[2026-11-09 What Your Coding Agent Can't See in the Code]]", "[[Deterministic Agent Guardrails]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, cursor, cloud-agents, automations, agent-readiness]

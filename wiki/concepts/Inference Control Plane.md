@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-operating-distributed-inference-systems-at-scale-nishant-gup]]", "[[raw/self-hosting/ai-engineer/2026-10-06-what-is-an-inference-engine-anyway-charles-frye-modal]]", "[[raw/self-hosting/ai-engineer/2026-11-09-your-self-hosted-llm-needs-to-say-no-harshul-jain-parv-khatr]]", "[[raw/self-hosting/ai-engineer/2026-12-13-keep-the-harness-own-your-inference-francisco-javier-arceo-b]]", "[[raw/self-hosting/ai-engineer/2026-09-19-the-frontier-ai-inference-cloud-for-agents-byung-gon-gon-chu]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-operating-distributed-inference-systems-at-scale-nishant-gup/00-17-02.jpg]]"]
-related: ["[[2026-09-19 Operating Distributed Inference Systems at Scale]]", "[[Inference Engines]]", "[[Admission Control]]", "[[KV Cache]]", "[[Prefill-Decode Disaggregation]]", "[[Model Routing]]", "[[Prompt Caching]]", "[[Agent Observability]]", "[[Inference Economics]]", "[[Self-Hosted Inference]]", "[[Agents as Distributed Systems]]", "[[FriendliAI]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[2026-10-06 What Is an Inference Engine Anyway]]", "[[2026-11-09 Your Self-Hosted LLM Needs to Say No]]", "[[2026-12-13 Keep the Harness Own Your Inference]]"]
+related: ["[[2026-09-19 Operating Distributed Inference Systems at Scale]]", "[[Inference Engines]]", "[[Admission Control]]", "[[KV Cache]]", "[[Prefill-Decode Disaggregation]]", "[[Model Routing]]", "[[Prompt Caching]]", "[[Agent Observability]]", "[[Inference Economics]]", "[[Self-Hosted Inference]]", "[[Agents as Distributed Systems]]", "[[FriendliAI]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[2026-10-06 What Is an Inference Engine Anyway]]", "[[2026-11-09 Your Self-Hosted LLM Needs to Say No]]", "[[2026-12-13 Keep the Harness Own Your Inference]]", "[[Modal]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, inference-engines, agents]

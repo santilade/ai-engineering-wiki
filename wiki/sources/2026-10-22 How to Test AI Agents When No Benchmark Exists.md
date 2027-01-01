@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-10-22-how-to-test-ai-agents-when-no-benchmark-exists-nathanael-wei]]"]
-related: ["[[Eval Datasets]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Retrieval Engineering]]", "[[Human Evaluation]]", "[[Agent Benchmarks]]", "[[Text-to-Query]]"]
+related: ["[[Eval Datasets]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Retrieval Engineering]]", "[[Human Evaluation]]", "[[Agent Benchmarks]]", "[[Text-to-Query]]", "[[Hybrid Search]]", "[[User Simulation]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, synthetic-data, test-generation, retrieval]

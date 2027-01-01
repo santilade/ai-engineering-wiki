@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-10-10-small-models-big-results-training-a-finance-agent-for-under]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-10-small-models-big-results-training-a-finance-agent-for-under/00-06-28.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-10-small-models-big-results-training-a-finance-agent-for-under/00-08-22.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-10-small-models-big-results-training-a-finance-agent-for-under/00-09-40.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-10-small-models-big-results-training-a-finance-agent-for-under/00-10-20.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-10-small-models-big-results-training-a-finance-agent-for-under/00-11-36.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-10-10-small-models-big-results-training-a-finance-agent-for-under/00-13-14.jpg]]"]
-related: ["[[Snorkel AI]]", "[[Post-Training]]", "[[Small Language Models]]", "[[Fine-Tuning]]", "[[Eval Datasets]]", "[[Agent Benchmarks]]", "[[Text-to-Query]]", "[[LLM-as-Judge]]", "[[Context Failure Modes]]", "[[Inference Economics]]", "[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[2026-06-02 Task Fidelity Scaling Laws]]"]
+related: ["[[Snorkel AI]]", "[[Post-Training]]", "[[Small Language Models]]", "[[Fine-Tuning]]", "[[Eval Datasets]]", "[[Agent Benchmarks]]", "[[Text-to-Query]]", "[[LLM-as-Judge]]", "[[Context Failure Modes]]", "[[Inference Economics]]", "[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[2026-06-02 Task Fidelity Scaling Laws]]", "[[Document Parsing]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, post-training, reinforcement-learning, small-language-models, evals]

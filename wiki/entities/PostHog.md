@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-12-15-our-agents-shipped-6000-prs-now-they-build-features-alex-leb]]", "[[raw/software-factories/dex-horthy]]", "[[raw/security/ai-engineer/2026-09-14-we-let-an-ai-agent-execute-bash-and-lived-to-talk-about-it-s]]", "[[raw/tools/ai-engineer/2026-09-16-rebuilding-the-web-for-agents-liad-yosef-mcp-apps]]"]
-related: ["[[2026-12-15 Our Agents Shipped 6000 PRs PostHog Self-Driving]]", "[[Issue Triage]]", "[[Code Review Agents]]", "[[Memory Engineering]]", "[[Agent Benchmarks]]", "[[Greptile]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-09-14 We Let an AI Agent Execute Bash and Lived to Talk About It]]", "[[Agent Security]]", "[[2026-09-16 Rebuilding the Web for Agents]]", "[[Agentic Web]]"]
+related: ["[[2026-12-15 Our Agents Shipped 6000 PRs PostHog Self-Driving]]", "[[Issue Triage]]", "[[Code Review Agents]]", "[[Memory Engineering]]", "[[Agent Benchmarks]]", "[[Greptile]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-09-14 We Let an AI Agent Execute Bash and Lived to Talk About It]]", "[[Agent Security]]", "[[2026-09-16 Rebuilding the Web for Agents]]", "[[Agentic Web]]", "[[Software Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, posthog, product-analytics, self-driving, security, tools]
@@ -26,3 +26,4 @@ PostHog is an open-source product platform (analytics, session replay, experimen
 ## Relationships
 
 - Former customer of [[Greptile]] (and CodeRabbit), replaced by its own reviewer ([[2026-12-15 Our Agents Shipped 6000 PRs PostHog Self-Driving]]).
+- See also: [[Software Factory]].

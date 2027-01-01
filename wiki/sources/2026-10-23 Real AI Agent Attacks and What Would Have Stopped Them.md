@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/security/ai-engineer/2026-10-23-real-ai-agent-attacks-and-what-would-have-stopped-them-andre]]"]
-related: ["[[Agent Security]]", "[[Agent Identity]]", "[[Prompt Injection]]", "[[Agents Rule of Two]]", "[[Lethal Trifecta]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Deterministic Agent Guardrails]]", "[[Tool Poisoning]]", "[[Model Context Protocol]]", "[[A2A Protocol]]", "[[Human-in-the-Loop]]", "[[Memory Engineering]]", "[[Spec-Driven Development]]", "[[Guardrail Classifiers]]"]
+related: ["[[Agent Security]]", "[[Agent Identity]]", "[[Prompt Injection]]", "[[Agents Rule of Two]]", "[[Lethal Trifecta]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Deterministic Agent Guardrails]]", "[[Tool Poisoning]]", "[[Model Context Protocol]]", "[[A2A Protocol]]", "[[Human-in-the-Loop]]", "[[Memory Engineering]]", "[[Spec-Driven Development]]", "[[Guardrail Classifiers]]", "[[Simon Willison]]", "[[Agent Supply Chain]]"]
 supersedes: []
 superseded_by: []
 tags: [security, agent-security, incidents, defense-in-depth]

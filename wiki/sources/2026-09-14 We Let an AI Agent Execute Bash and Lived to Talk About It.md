@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/security/ai-engineer/2026-09-14-we-let-an-ai-agent-execute-bash-and-lived-to-talk-about-it-s]]"]
-related: ["[[Agent Security]]", "[[PostHog]]", "[[Prompt Injection]]", "[[Deterministic Agent Guardrails]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Agent Skills]]", "[[Model Context Protocol]]", "[[Code Review Agents]]", "[[Reward Hacking]]", "[[Context Engineering]]"]
+related: ["[[Agent Security]]", "[[PostHog]]", "[[Prompt Injection]]", "[[Deterministic Agent Guardrails]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Agent Skills]]", "[[Model Context Protocol]]", "[[Code Review Agents]]", "[[Reward Hacking]]", "[[Context Engineering]]", "[[Agent Supply Chain]]"]
 supersedes: []
 superseded_by: []
 tags: [security, agent-security, supply-chain, vendor]

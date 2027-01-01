@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-05-27-why-rust-is-the-ideal-language-for-vibe-coding-daniel-szoke]]"]
-related: ["[[Deterministic Agent Guardrails]]", "[[Feedback Loops]]", "[[Test-Driven Development]]", "[[Code Review Agents]]", "[[Dioxus]]", "[[Verifier's Law]]"]
+related: ["[[Deterministic Agent Guardrails]]", "[[Feedback Loops]]", "[[Test-Driven Development]]", "[[Code Review Agents]]", "[[Dioxus]]", "[[Verifier's Law]]", "[[Secure by Design]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, programming-languages, rust, feedback-loops, vendor]
