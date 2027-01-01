@@ -129,7 +129,7 @@ An 18-minute expo-session talk by [[Daksh Gupta]], co-founder of [[Greptile]], a
 - 09:18, 12:04 "off bypasses" → "auth bypasses" (context; slide "Auth code")
 - 13:24 "Jira and linear" → "Jira and Linear" (slide "Jira, Linear, docs")
 - 13:24 "MCP gateway" (slide; not spoken)
-- 18:03 "daksh@propel.com" → not reproduced; Inference: probably a Greptile address, left out
+- 18:03 a spoken contact email address (misheard) → not reproduced
 
 ## Open Questions
 
