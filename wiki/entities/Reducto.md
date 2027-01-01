@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-09-23-from-ingestion-to-agents-how-ai-teams-build-on-document-inte]]", "[[raw/assets/retrieval/ai-engineer/2026-09-23-from-ingestion-to-agents-how-ai-teams-build-on-document-inte/00-14-52.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-23-from-ingestion-to-agents-how-ai-teams-build-on-document-inte/00-17-50.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-23-building-the-document-context-layer-for-ai-agents-jerry-liu]]", "[[raw/retrieval/ai-engineer/2026-10-11-parsing-the-epstein-files-for-jmail-palak-agarwal-omar-alhai]]"]
-related: ["[[2026-09-23 From Ingestion to Agents Document Intelligence]]", "[[Document Parsing]]", "[[Retrieval Engineering]]", "[[LlamaIndex]]", "[[Structured Outputs]]", "[[Agent Benchmarks]]", "[[2026-09-23 Building the Document Context Layer for AI Agents]]", "[[Harvey]]", "[[2026-10-11 Parsing the Epstein Files for JMail]]"]
+related: ["[[2026-09-23 From Ingestion to Agents Document Intelligence]]", "[[Document Parsing]]", "[[Retrieval Engineering]]", "[[LlamaIndex]]", "[[Structured Outputs]]", "[[Agent Benchmarks]]", "[[2026-09-23 Building the Document Context Layer for AI Agents]]", "[[Harvey]]", "[[2026-10-11 Parsing the Epstein Files for JMail]]", "[[Docling]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, document-parsing, companies]

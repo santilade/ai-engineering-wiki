@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]"]
-related: ["[[2026-10-18 Stop Telling Agents How]]", "[[TypeSafe AI]]", "[[Spec-Driven Development]]", "[[Agent Skills]]", "[[Code Review Agents]]", "[[Orchestration Engineering]]", "[[Harness Engineering]]", "[[Assistance vs Automation]]", "[[Prompt Engineering]]", "[[Codex]]", "[[Claude Code]]"]
+related: ["[[2026-10-18 Stop Telling Agents How]]", "[[TypeSafe AI]]", "[[Spec-Driven Development]]", "[[Agent Skills]]", "[[Code Review Agents]]", "[[Orchestration Engineering]]", "[[Harness Engineering]]", "[[Assistance vs Automation]]", "[[Prompt Engineering]]", "[[Codex]]", "[[Claude Code]]", "[[Exa]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-orchestration, spec-driven-development]

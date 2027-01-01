@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-08-07-compression-at-the-edge-nvidia-unsloth-huggingface-ollama]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]", "[[raw/self-hosting/ai-engineer/2026-06-02-what-lies-beneath-the-api-benjamin-cowen-modal]]", "[[raw/self-hosting/ai-engineer/2026-09-27-glm-52-open-weights-near-frontier-intelligence-zixuan-li-zai]]", "[[raw/self-hosting/ai-engineer/2026-05-21-your-coding-agent-should-do-ai-system-engineering-ben-burten]]"]
-related: ["[[2026-08-07 Compression at the Edge]]", "[[Unsloth]]", "[[Ollama]]", "[[Quantization]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Local Inference]]", "[[Small Language Models]]", "[[Gemma]]", "[[NVIDIA]]", "[[2026-06-02 What Lies Beneath the API]]", "[[2026-09-27 GLM-5.2 Open Weights Near-Frontier Intelligence]]", "[[Z.ai]]", "[[2026-05-21 Your Coding Agent Should Do AI System Engineering]]", "[[GPU Kernels]]", "[[Agent Skills]]", "[[Skill Evals]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-08-07-compression-at-the-edge-nvidia-unsloth-huggingface-ollama]]", "[[raw/self-hosting/ai-engineer/2026-07-17-special-topics-in-kernels-rl-reward-hacking-in-agents-daniel]]", "[[raw/self-hosting/ai-engineer/2026-04-27-gemma-4-deep-dive-cassidy-hardin-researcher-google-deepmind]]", "[[raw/self-hosting/ai-engineer/2026-06-02-what-lies-beneath-the-api-benjamin-cowen-modal]]", "[[raw/self-hosting/ai-engineer/2026-09-27-glm-52-open-weights-near-frontier-intelligence-zixuan-li-zai]]", "[[raw/self-hosting/ai-engineer/2026-05-21-your-coding-agent-should-do-ai-system-engineering-ben-burten]]", "[[raw/retrieval/ai-engineer/2026-06-28-structuring-the-unstructured-cedric-clyburn-red-hat]]"]
+related: ["[[2026-08-07 Compression at the Edge]]", "[[Unsloth]]", "[[Ollama]]", "[[Quantization]]", "[[Fine-Tuning]]", "[[Open-Weight Models]]", "[[Local Inference]]", "[[Small Language Models]]", "[[Gemma]]", "[[NVIDIA]]", "[[2026-06-02 What Lies Beneath the API]]", "[[2026-09-27 GLM-5.2 Open Weights Near-Frontier Intelligence]]", "[[Z.ai]]", "[[2026-05-21 Your Coding Agent Should Do AI System Engineering]]", "[[GPU Kernels]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[2026-06-28 Structuring the Unstructured]]", "[[Docling]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, company, open-weight-models, fine-tuning]

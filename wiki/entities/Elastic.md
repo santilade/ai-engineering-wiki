@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/retrieval/ai-engineer/2026-05-08-agentic-search-for-context-engineering-leonie-monigatti-elas]]", "[[raw/assets/retrieval/ai-engineer/2026-05-08-agentic-search-for-context-engineering-leonie-monigatti-elas/00-42-24.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu]]"]
-related: ["[[2026-05-08 Agentic Search for Context Engineering]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[Agentic Search]]", "[[Vector Databases]]", "[[Hybrid Search]]", "[[Legora]]", "[[Retrieval Engineering]]", "[[Agent Skills]]", "[[Text-to-Query]]", "[[LangChain]]", "[[Bash Is All You Need]]", "[[Context Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Tool Engineering]]"]
+sources: ["[[raw/retrieval/ai-engineer/2026-05-08-agentic-search-for-context-engineering-leonie-monigatti-elas]]", "[[raw/assets/retrieval/ai-engineer/2026-05-08-agentic-search-for-context-engineering-leonie-monigatti-elas/00-42-24.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu]]", "[[raw/retrieval/ai-engineer/2026-10-11-vector-isnt-enough-hybrid-search-retrieval-jeff-vestal-james]]"]
+related: ["[[2026-05-08 Agentic Search for Context Engineering]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[Agentic Search]]", "[[Vector Databases]]", "[[Hybrid Search]]", "[[Legora]]", "[[Retrieval Engineering]]", "[[Agent Skills]]", "[[Text-to-Query]]", "[[LangChain]]", "[[Bash Is All You Need]]", "[[Context Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Tool Engineering]]", "[[2026-10-11 Vector Isn't Enough Hybrid Search]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, search, companies]
@@ -24,6 +24,7 @@ Elastic is the company behind Elasticsearch, the search engine, and ES|QL, its p
 - Elasticsearch at Legora: one cluster for all tenants, then one per region for data residency, then dropped as "cost prohibitive with huge corpus" because everything must live in the cluster (Legora, self-reported) ([[2026-09-16 Connect AI to Billions of Legal Documents]]). See [[Vector Databases]].
 
 ![[raw/assets/retrieval/ai-engineer/2026-05-08-agentic-search-for-context-engineering-leonie-monigatti-elas/00-42-24.jpg]]
+- Hybrid search workshop (Jeff Vestal, James Williams, World's Fair 2026): Elastic's "core thesis" is BM25 plus dense vectors in one API call, with rerankers on top; inference runs inside Elasticsearch Serverless through the Elastic Inference Service with Jina embedding and reranker models; `semantic_text` defaults to 250-token chunks with one sentence of overlap; HNSW with int8 quantization by default, BBQ and DiskBBQ for less memory; Agent Builder exposes skills, ES|QL and index-search tools, workflows, and an MCP server from Kibana. They position Elasticsearch against graph databases on scale ([[2026-10-11 Vector Isn't Enough Hybrid Search]]).
 
 ## Relationships
 

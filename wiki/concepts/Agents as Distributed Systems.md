@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-05-14-make-your-own-event-sourced-agent-harness-using-stream-proce]]", "[[raw/software-factories/ai-engineer/2026-11-10-your-sub-agents-are-a-distributed-system-treat-them-like-one]]", "[[raw/software-factories/ai-engineer/2026-05-23-the-missing-primitive-for-agent-swarms-lou-bichard-ona]]", "[[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]", "[[raw/self-hosting/ai-engineer/2026-09-19-operating-distributed-inference-systems-at-scale-nishant-gup]]"]
-related: ["[[2026-05-14 Make Your Own Event-Sourced Agent Harness]]", "[[Harness Engineering]]", "[[Durable Execution]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Agent Observability]]", "[[Brain and Hands Separation]]", "[[Claude Managed Agents]]", "[[2026-11-10 Your Sub-Agents Are a Distributed System]]", "[[A2A Protocol]]", "[[Model Context Protocol]]", "[[Agent Verification]]", "[[2026-05-23 The Missing Primitive for Agent Swarms]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[2026-09-19 Operating Distributed Inference Systems at Scale]]", "[[Inference Control Plane]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-05-14-make-your-own-event-sourced-agent-harness-using-stream-proce]]", "[[raw/software-factories/ai-engineer/2026-11-10-your-sub-agents-are-a-distributed-system-treat-them-like-one]]", "[[raw/software-factories/ai-engineer/2026-05-23-the-missing-primitive-for-agent-swarms-lou-bichard-ona]]", "[[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]", "[[raw/self-hosting/ai-engineer/2026-09-19-operating-distributed-inference-systems-at-scale-nishant-gup]]", "[[raw/software-factories/ai-engineer/2026-08-22-agent-frameworks-considered-harmful-rémi-louf-txt]]"]
+related: ["[[2026-05-14 Make Your Own Event-Sourced Agent Harness]]", "[[Harness Engineering]]", "[[Durable Execution]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Agent Observability]]", "[[Brain and Hands Separation]]", "[[Claude Managed Agents]]", "[[2026-11-10 Your Sub-Agents Are a Distributed System]]", "[[A2A Protocol]]", "[[Model Context Protocol]]", "[[Agent Verification]]", "[[2026-05-23 The Missing Primitive for Agent Swarms]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[2026-09-19 Operating Distributed Inference Systems at Scale]]", "[[Inference Control Plane]]", "[[2026-08-22 Agent Frameworks Considered Harmful]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, distributed-systems, agent-harness, multi-agent]
@@ -32,6 +32,7 @@ Treating an agent harness, or a set of agents, with the tools of distributed sys
 - Event sourcing outside agents: [[EXO Labs]] keeps its local inference cluster's state as merged append-only logs per node, so a joining node replays history and requests survive devices coming and going ([[2026-05-26 Run Frontier AI at Home]]).
 
 - Serving-layer counterpart: Meta's speakers treat each inference request as a distributed transaction whose hops can retry, time out or fail, and put reliability in an [[Inference Control Plane]] (July 2026) ([[2026-09-19 Operating Distributed Inference Systems at Scale]]).
+- Background agents as events (Rémi Louf, .txt, World's Fair July 2026): markdown agents declare what events they accept and return and subscribe to them, so there is no graph and fan-in and fan-out are free. Each week-one failure forced one distributed-systems piece: a lost voice note forced an immutable, causally linked event log; a brief posted twice forced a real queue that counts attempts; an unrecoverable prompt edit forced content-addressed artifacts. "If there are distributed or ex-distributed engineers in the room, you probably know this shopping list already" ([[2026-08-22 Agent Frameworks Considered Harmful]]).
 
 ## Related Ideas
 

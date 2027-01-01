@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: high
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm]]", "[[raw/assets/software-factories/ai-engineer/2026-05-17-harnesses-in-ai-a-deep-dive-tejas-kumar-ibm/00-18-24.jpg]]", "[[raw/software-factories/ai-engineer/2026-12-03-build-a-coding-agent-harness-from-an-empty-loop-tejas-kumar]]", "[[raw/evals/ai-engineer/2026-10-05-evals-in-ai-a-deep-dive-tejas-kumar-ibm]]"]
-related: ["[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[IBM]]", "[[Harness Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]", "[[Claude Managed Agents]]", "[[Prompt Caching]]", "[[Context Compaction]]", "[[Multi-Agent Systems]]", "[[Tool Engineering]]", "[[Durable Execution]]", "[[Anthropic]]", "[[2026-10-09 Building on the Codex Harness]]", "[[2026-10-05 Evals in AI a Deep Dive]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Eval Datasets]]", "[[Retrieval-Augmented Generation]]", "[[Codex]]", "[[Pi Coding Agent]]", "[[poteto]]", "[[Agent Permissions]]", "[[Bash Is All You Need]]", "[[Computer Use]]", "[[Context Rot]]", "[[Loop Engineering]]", "[[Model Routing]]", "[[Phase Boundaries]]", "[[Skill Evals]]", "[[Software Factory]]", "[[Token Efficiency]]", "[[Ollama]]"]
+related: ["[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[IBM]]", "[[Harness Engineering]]", "[[Deterministic Agent Guardrails]]", "[[Agent Verification]]", "[[Claude Code]]", "[[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]", "[[Claude Managed Agents]]", "[[Prompt Caching]]", "[[Context Compaction]]", "[[Multi-Agent Systems]]", "[[Tool Engineering]]", "[[Durable Execution]]", "[[Anthropic]]", "[[2026-10-09 Building on the Codex Harness]]", "[[2026-10-05 Evals in AI a Deep Dive]]", "[[Evaluation Engineering]]", "[[LLM-as-Judge]]", "[[Eval Datasets]]", "[[Retrieval-Augmented Generation]]", "[[Codex]]", "[[Pi Coding Agent]]", "[[poteto]]", "[[Agent Permissions]]", "[[Bash Is All You Need]]", "[[Computer Use]]", "[[Context Rot]]", "[[Loop Engineering]]", "[[Model Routing]]", "[[Phase Boundaries]]", "[[Skill Evals]]", "[[Software Factory]]", "[[Token Efficiency]]", "[[Ollama]]", "[[OpenRAG]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, agent-harness, evals]

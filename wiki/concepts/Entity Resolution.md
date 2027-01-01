@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs]]", "[[raw/assets/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs/00-18-14.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs/00-20-42.jpg]]", "[[raw/retrieval/ai-engineer/2026-10-10-beyond-rag-a-relational-context-engine-that-cuts-token-burn]]", "[[raw/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da]]"]
-related: ["[[2026-12-03 From Filesystems to Databases]]", "[[2026-10-10 Beyond RAG A Relational Context Engine]]", "[[2026-07-23 Citation Needed Provenance for LLM-Built Knowledge Graphs]]", "[[Document Parsing]]", "[[Graph RAG]]", "[[Text-to-Query]]", "[[Ontology Engineering]]", "[[Retrieval Engineering]]", "[[Human-in-the-Loop]]"]
+sources: ["[[raw/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs]]", "[[raw/assets/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs/00-18-14.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs/00-20-42.jpg]]", "[[raw/retrieval/ai-engineer/2026-10-10-beyond-rag-a-relational-context-engine-that-cuts-token-burn]]", "[[raw/retrieval/ai-engineer/2026-07-23-citation-needed-provenance-for-llm-built-knowledge-graphs-da]]", "[[raw/retrieval/ai-engineer/2026-10-18-insurance-claims-are-ais-messiest-data-problem-denys-linkov]]", "[[raw/retrieval/ai-engineer/2026-10-11-rag-needs-a-map-using-graphrag-to-retrieve-connected-context]]"]
+related: ["[[2026-12-03 From Filesystems to Databases]]", "[[2026-10-10 Beyond RAG A Relational Context Engine]]", "[[2026-07-23 Citation Needed Provenance for LLM-Built Knowledge Graphs]]", "[[Document Parsing]]", "[[Graph RAG]]", "[[Text-to-Query]]", "[[Ontology Engineering]]", "[[Retrieval Engineering]]", "[[Human-in-the-Loop]]", "[[2026-10-18 Insurance Claims Are AI's Messiest Data Problem]]", "[[2026-10-11 RAG Needs a Map GraphRAG]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, entity-resolution, knowledge-graphs]
@@ -21,6 +21,7 @@ Entity resolution decides which mentions across documents and systems refer to t
 - Joe Zein (Soal Labs) calls it "where most of the work is" when turning 20 years of private-equity folders into a database: GS vs The Goldman Sachs Group, two unrelated companies called Vertex, a fund vs its co-invest vehicle, a company renamed after an acquisition, parent vs child ([[2026-12-03 From Filesystems to Databases]]).
 
 ![[raw/assets/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs/00-18-14.jpg]]
+- Medical claims (Denys Linkov, Wisedocs, October 2026): duplicates can exceed 50% of records in some jurisdictions, partly from claimants resending to chase slow claims; records get commingled with other patients ("Bob Joe and Bob Joe Jr."), a HIPAA violation that can change a decision; and a long-tenured worker's history must be rebuilt across name changes, moves and providers ([[2026-10-18 Insurance Claims Are AI's Messiest Data Problem]]).
 
 ### A classical pipeline
 

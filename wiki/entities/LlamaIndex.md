@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-09-23-building-the-document-context-layer-for-ai-agents-jerry-liu]]", "[[raw/assets/retrieval/ai-engineer/2026-09-23-building-the-document-context-layer-for-ai-agents-jerry-liu/00-17-00.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-16-stop-chunking-like-its-2022-yuval-belfer-ai21-labs]]", "[[raw/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo]]", "[[raw/assets/retrieval/ai-engineer/2026-10-07-grep-or-embeddings-agentic-search-over-company-documents-geo/00-09-00.jpg]]", "[[raw/retrieval/ai-engineer/2026-09-23-from-ingestion-to-agents-how-ai-teams-build-on-document-inte]]"]
-related: ["[[2026-09-23 Building the Document Context Layer for AI Agents]]", "[[Document Parsing]]", "[[Retrieval Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Agent Benchmarks]]", "[[2026-09-14 Agents Without Code]]", "[[2026-05-14 Ship Real Agents]]", "[[Hybrid Search]]", "[[Hornet]]", "[[2026-09-16 Design Agents as Knowledge Agents]]", "[[Mixedbread]]", "[[Chunking]]", "[[2026-09-16 Stop Chunking Like It's 2022]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-23 From Ingestion to Agents Document Intelligence]]", "[[Reducto]]", "[[Vector Databases]]", "[[Agentic Search]]", "[[Structured Outputs]]"]
+related: ["[[2026-09-23 Building the Document Context Layer for AI Agents]]", "[[Document Parsing]]", "[[Retrieval Engineering]]", "[[Retrieval-Augmented Generation]]", "[[Agent Benchmarks]]", "[[2026-09-14 Agents Without Code]]", "[[2026-05-14 Ship Real Agents]]", "[[Hybrid Search]]", "[[Hornet]]", "[[2026-09-16 Design Agents as Knowledge Agents]]", "[[Mixedbread]]", "[[Chunking]]", "[[2026-09-16 Stop Chunking Like It's 2022]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-23 From Ingestion to Agents Document Intelligence]]", "[[Reducto]]", "[[Vector Databases]]", "[[Agentic Search]]", "[[Structured Outputs]]", "[[Docling]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, document-parsing, companies]
