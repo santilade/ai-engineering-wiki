@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]", "[[raw/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a]]", "[[raw/software-factories/ai-engineer/2026-05-27-the-ai-skill-i-rely-on-daily-priscila-andre-de-oliveira-sent]]", "[[raw/software-factories/ai-engineer/2026-12-04-fighting-slop-ankit-jain-aviator]]", "[[raw/software-factories/ai-engineer/2026-11-09-i-let-agents-refactor-my-codebase-for-3-weeks-then-i-read-th]]", "[[raw/software-factories/ai-engineer/2026-04-18-the-friction-is-your-judgment-armin-ronacher-cristina-poncel]]"]
-related: ["[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Geoffrey Litt]]", "[[Code Explainers]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[AI Slop]]", "[[2026-07-06 Field Guide to Fable]]", "[[Finding Your Unknowns]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Answerability]]", "[[Long-Running Agents]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[GitHub Ace]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[2026-05-27 Comprehend First Code Later]]", "[[2026-12-04 Fighting Slop Aviator]]", "[[2026-11-09 I Let Agents Refactor My Codebase for 3 Weeks]]", "[[2026-04-18 The Friction Is Your Judgment]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-07-10-understanding-is-the-new-bottleneck-geoffrey-litt-notion]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-14-the-engineer-of-the-future-is-the-person-who-chooses-what-is]]", "[[raw/software-factories/ai-engineer/2026-04-26-collaborative-ai-engineering-one-dev-two-dozen-agents-zero-a]]", "[[raw/software-factories/ai-engineer/2026-05-27-the-ai-skill-i-rely-on-daily-priscila-andre-de-oliveira-sent]]", "[[raw/software-factories/ai-engineer/2026-12-04-fighting-slop-ankit-jain-aviator]]", "[[raw/software-factories/ai-engineer/2026-11-09-i-let-agents-refactor-my-codebase-for-3-weeks-then-i-read-th]]", "[[raw/software-factories/ai-engineer/2026-04-18-the-friction-is-your-judgment-armin-ronacher-cristina-poncel]]", "[[raw/enterprise/ai-engineer/2026-08-09-velocity-sickness-what-happens-when-your-whole-team-gets-10x]]"]
+related: ["[[2026-07-10 Understanding Is the New Bottleneck]]", "[[Geoffrey Litt]]", "[[Code Explainers]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[Software Factory]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[AI Slop]]", "[[2026-07-06 Field Guide to Fable]]", "[[Finding Your Unknowns]]", "[[2026-07-14 The Engineer of the Future Chooses What Is Worth Doing]]", "[[Addy Osmani]]", "[[Answerability]]", "[[Long-Running Agents]]", "[[2026-04-26 Collaborative AI Engineering]]", "[[GitHub Ace]]", "[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[2026-05-27 Comprehend First Code Later]]", "[[2026-12-04 Fighting Slop Aviator]]", "[[2026-11-09 I Let Agents Refactor My Codebase for 3 Weeks]]", "[[2026-04-18 The Friction Is Your Judgment]]", "[[2026-08-09 Velocity Sickness]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, human-oversight, cognitive-debt]
+tags: [software-factories, human-oversight, cognitive-debt, enterprise]
 aliases: [Codebase Cognitive Debt, Understanding Debt]
 ---
 
@@ -40,6 +40,7 @@ Ways to pay it down or avoid it:
 
 ![[raw/assets/software-factories/ai-engineer/2026-11-09-i-let-agents-refactor-my-codebase-for-3-weeks-then-i-read-th/00-00-34.jpg]]
 - Debt in days (Earendil, April 2026): "with agents, you can accumulate in days the debt that used to take months"; once your understanding drops, cleanup gets harder and the real state of the codebase is hard to judge; Poncela Cubeiro found code she had committed with the agent that failed in production ([[2026-04-18 The Friction Is Your Judgment]]).
+- "Declaring agent bankruptcy": after a day with a dozen agent terminals, the next morning is "walking into just a room of strangers", so engineers discard the sessions and redo the work; letting agents make critical decisions means ceding ownership of the code. Dailey's fix keeps the state in a doc so "you just read the doc" to rebuild context ([[2026-08-09 Velocity Sickness]]).
 
 ## Related Ideas
 

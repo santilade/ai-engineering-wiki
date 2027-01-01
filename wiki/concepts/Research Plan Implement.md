@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/faros-ai-engineering-report-2026-acceleration-whiplash.pdf]]", "[[raw/software-factories/ai-engineer/2026-05-27-the-ai-skill-i-rely-on-daily-priscila-andre-de-oliveira-sent]]"]
-related: ["[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[Kilo Code]]", "[[Context Compaction]]", "[[Context Engineering]]", "[[Phase Boundaries]]", "[[Spec-Driven Development]]", "[[Human-in-the-Loop]]", "[[Model Routing]]", "[[Grilling]]", "[[2026-05-27 Comprehend First Code Later]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]", "[[raw/software-factories/ai-engineering-disciplines/02-context-engineering]]", "[[raw/software-factories/web/faros-ai-engineering-report-2026-acceleration-whiplash.pdf]]", "[[raw/software-factories/ai-engineer/2026-05-27-the-ai-skill-i-rely-on-daily-priscila-andre-de-oliveira-sent]]", "[[raw/enterprise/ai-engineer/2026-08-09-velocity-sickness-what-happens-when-your-whole-team-gets-10x]]", "[[raw/enterprise/ai-engineer/2026-08-28-how-to-get-your-org-to-adopt-coding-agents-without-shipping]]"]
+related: ["[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[Kilo Code]]", "[[Context Compaction]]", "[[Context Engineering]]", "[[Phase Boundaries]]", "[[Spec-Driven Development]]", "[[Human-in-the-Loop]]", "[[Model Routing]]", "[[Grilling]]", "[[2026-05-27 Comprehend First Code Later]]", "[[2026-08-09 Velocity Sickness]]", "[[2026-08-28 How to Get Your Org to Adopt Coding Agents]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, coding-agents, context-engineering, agent-workflows]
+tags: [software-factories, coding-agents, context-engineering, agent-workflows, enterprise]
 aliases: [RPI, Research-Plan-Implement, Research Plan Implement Loop, Research Plan Implement Workflow]
 ---
 
@@ -35,6 +35,8 @@ A three-phase workflow for coding agents: research the code and the problem, wri
 - An added step (Priscila Andre de Oliveira, Sentry, May 2026): research, then **understand what you found** ("make sure I actually get it, not just read it"), then plan and implement; "the agent can research, but you need to actually understand what it found". She credits the three-phase version to Jake Nations' "Vibe Coding Our Way to Disaster" ([[2026-05-27 Comprehend First Code Later]]).
 
 ![[raw/assets/software-factories/ai-engineer/2026-05-27-the-ai-skill-i-rely-on-daily-priscila-andre-de-oliveira-sent/00-14-04.jpg]]
+- Matt Dailey (Ref) puts the plan between plan mode ("a rich chat message", isolated and ephemeral) and full spec-driven development: a durable, shared doc that works as a "portal to the software system", shown to a teammate before an agent; a good sign is people writing plans they never implement, which is prioritization ([[2026-08-09 Velocity Sickness]]).
+- Figma (Eyal Blum): a good plan starts with the "why" as an executive summary the agent may not change (against drift), breaks into parts each the size of a PR he would review in one sitting, and gives each part its own validation gate; he spends up to a week on a plan, aligns with other teams, and lets the agent implement overnight (about 20 PRs, a self-reported 5x) ([[2026-08-28 How to Get Your Org to Adopt Coding Agents]]).
 
 ## Related Ideas
 

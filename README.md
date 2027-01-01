@@ -8,7 +8,7 @@ I collect sources (blog posts, talks, docs, repositories, my own notes). An LLM 
 
 ## What is in it
 
-The wiki follows four lines of investigation. Each has a folder in `raw/<line>/`, a tag of the same name on every page that belongs to it, and one or two hub pages to start from. Many pages belong to more than one line.
+The wiki follows several lines of investigation. Each has a folder in `raw/<line>/`, a tag of the same name on every page that belongs to it, and one or two hub pages to start from. Many pages belong to more than one line.
 
 | Line | Question | Start at |
 | --- | --- | --- |
@@ -16,6 +16,10 @@ The wiki follows four lines of investigation. Each has a folder in `raw/<line>/`
 | `self-hosting` | When and how to run models on your own or dedicated GPUs: hardware, serving, latency and throughput, small and open-weight models, fine-tuning. | Self-Hosted Inference |
 | `evals` | How to measure whether an LLM system or agent got better: eval datasets, LLM judges, error analysis, benchmarks, online evals. | Evaluation Engineering |
 | `retrieval` | How agents and LLM apps find the right content: parsing, chunking, indexing, hybrid and agentic search, graph RAG, memory. | Retrieval Engineering |
+| `security` | How to let agents act on real systems safely: prompt injection, identity, permissions and budgets, sandboxing, egress control, supply-chain and incident lessons. | Agent Security |
+| `tools` | How agents connect to tools, data, other agents and users: MCP and its extensions (apps, tasks, skills over MCP), gateways, tool design and context cost, agent client protocols, generative UI. | Agent Tool Protocols, Model Context Protocol |
+| `product` | How to build AI products and companies: how much freedom to give the model, what users actually adopt, team and org design for fast bets, vertical AI and domain expertise, startups versus the labs. | AI Product Engineering |
+| `enterprise` | How organizations take up agents: why existing companies struggle to change, org design and roles around agents (small teams, no PMs, no review gates), what leaders measure, and the governance large buyers need (gateways, identity, sovereignty). | Enterprise AI Adoption |
 
 Topics across the lines:
 
@@ -26,8 +30,12 @@ Topics across the lines:
 - **Self-hosting**: self-hosted and local inference, open-weight and small language models, quantization, speculative decoding, GPU kernels, post-training and fine-tuning.
 - **Evals**: LLM-as-judge and judge calibration, eval datasets, error analysis, agent benchmarks, agent observability, skill evals, code review agents.
 - **Retrieval**: RAG, agentic search, hybrid search and BM25, chunking, document parsing, metadata filtering, text-to-query, graph RAG, memory engineering.
+- **Security**: agent security, prompt injection and the lethal trifecta, agent identity, permissions and budgets, sandboxing, deterministic guardrails.
+- **Tools**: Model Context Protocol, MCP Apps, tool search and code mode, MCP gateways, agent skills, agent client protocols.
+- **Product**: AI product engineering, unconstrained products and unshipping, persevere-or-pivot bets, vertical AI and domain expertise, feature adoption.
+- **Enterprise**: enterprise AI adoption, AI-native org design, frontier development, enterprise-ready versus frontier products, platform governance and sovereignty.
 
-Most sources are AI Engineer conference talks, captured as transcripts with key frames. Size at the time of writing: 174 source pages, 205 entity pages, 160 concept pages and 3 synthesis pages (544 in all).
+Most sources are AI Engineer conference talks, captured as transcripts with key frames. Size at the time of writing: 329 source pages, 238 entity pages, 186 concept pages and 3 synthesis pages (756 in all).
 
 ## Layout
 

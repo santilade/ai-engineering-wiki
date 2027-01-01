@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/enterprise/ai-engineer/2026-11-20-how-to-build-an-agent-that-builds-the-culture-zach-bruggeman]]"]
-related: ["[[Enterprise AI Adoption]]", "[[Ramp Inspect]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Factory Metrics]]", "[[Shadow AI]]"]
+related: ["[[Enterprise AI Adoption]]", "[[Ramp Inspect]]", "[[Code Review Agents]]", "[[Agent Verification]]", "[[Factory Metrics]]", "[[Shadow AI]]", "[[2026-08-28 How to Get Your Org to Adopt Coding Agents]]"]
 supersedes: []
 superseded_by: []
 tags: [enterprise, software-factories, org-design, coding-agents]

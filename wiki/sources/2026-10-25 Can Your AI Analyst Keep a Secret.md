@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/security/ai-engineer/2026-10-25-can-your-ai-analyst-keep-a-secret-aaron-linsky-bridgewater-n]]"]
-related: ["[[Bridgewater]]", "[[Aaron Linsky]]", "[[turbopuffer]]", "[[Metadata Filtering]]", "[[Vector Databases]]", "[[Retrieval Engineering]]", "[[Agent Security]]", "[[Agent Identity]]", "[[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-03 Tethered Our Agents Are Us]]"]
+related: ["[[Bridgewater]]", "[[Aaron Linsky]]", "[[turbopuffer]]", "[[Metadata Filtering]]", "[[Vector Databases]]", "[[Retrieval Engineering]]", "[[Agent Security]]", "[[Agent Identity]]", "[[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-03 Tethered Our Agents Are Us]]", "[[2026-09-03 Your Company Brain Will Leak Secrets]]"]
 supersedes: []
 superseded_by: []
 tags: [security, retrieval, vector-search, enterprise-search, case-study, finance]

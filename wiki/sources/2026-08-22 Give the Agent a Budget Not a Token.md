@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/security/ai-engineer/2026-08-22-give-the-agent-a-budget-not-a-token-sachin-malhotra-anthropi]]"]
-related: ["[[Agent Security]]", "[[Agent Identity]]", "[[Agent Permissions]]", "[[Deterministic Agent Guardrails]]", "[[Agent Observability]]", "[[Prompt Injection]]", "[[Anthropic]]", "[[Claude Code]]", "[[Claude Tag]]", "[[Human-in-the-Loop]]"]
+related: ["[[Agent Security]]", "[[Agent Identity]]", "[[Agent Permissions]]", "[[Deterministic Agent Guardrails]]", "[[Agent Observability]]", "[[Prompt Injection]]", "[[Anthropic]]", "[[Claude Code]]", "[[Claude Tag]]", "[[Human-in-the-Loop]]", "[[2026-09-03 Your Company Brain Will Leak Secrets]]"]
 supersedes: []
 superseded_by: []
 tags: [security, agent-security, permissions, infrastructure, software-factories]

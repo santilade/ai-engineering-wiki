@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/enterprise/ai-engineer/2026-11-25-how-21-people-built-a-100m-agent-company-quinn-slack-amp]]"]
-related: ["[[Enterprise AI Adoption]]", "[[Amp]]", "[[Frontier Development]]", "[[Sampled Review]]", "[[Agent Verification]]", "[[Factory Metrics]]", "[[Product Engineer]]", "[[AI Product Engineering]]", "[[Human-in-the-Loop]]", "[[Disposable vs Durable Software]]", "[[Taste]]"]
+related: ["[[Enterprise AI Adoption]]", "[[Amp]]", "[[Frontier Development]]", "[[Sampled Review]]", "[[Agent Verification]]", "[[Factory Metrics]]", "[[Product Engineer]]", "[[AI Product Engineering]]", "[[Human-in-the-Loop]]", "[[Disposable vs Durable Software]]", "[[Taste]]", "[[2026-08-29 Which AI Startups Actually Land Enterprise Contracts]]"]
 supersedes: []
 superseded_by: []
 tags: [enterprise, product, org-design, software-factories, talk]

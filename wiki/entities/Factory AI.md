@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-12-06
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/factory-inside-the-software-factory]]", "[[raw/software-factories/web/factory-using-linters-to-direct-agents]]", "[[raw/software-factories/web/factory-eslint-plugin-readme]]", "[[raw/software-factories/web/factory-2-0-from-coding-agents-to-software-factories]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-05-06-the-multi-agent-architecture-that-actually-ships-luke-alvoei]]"]
-related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[12-Factor Factories]]", "[[Software Factory]]", "[[Deterministic Agent Guardrails]]", "[[Context Compaction]]", "[[AI Slop]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-06-15 Factory 2.0]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[Tereza Tížková]]", "[[Factory Missions]]", "[[Model Routing]]", "[[Agent Readiness]]", "[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]", "[[Luke Alvoeiro]]"]
+sources: ["[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/factory-inside-the-software-factory]]", "[[raw/software-factories/web/factory-using-linters-to-direct-agents]]", "[[raw/software-factories/web/factory-eslint-plugin-readme]]", "[[raw/software-factories/web/factory-2-0-from-coding-agents-to-software-factories]]", "[[raw/software-factories/ai-engineer/2026-09-27-what-it-actually-takes-to-build-a-software-factory-tereza-tí]]", "[[raw/software-factories/ai-engineer/2026-05-06-the-multi-agent-architecture-that-actually-ships-luke-alvoei]]", "[[raw/enterprise/ai-engineer/2026-11-03-your-ai-agents-shouldnt-care-where-they-run-nikhil-harithas]]"]
+related: ["[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[12-Factor Factories]]", "[[Software Factory]]", "[[Deterministic Agent Guardrails]]", "[[Context Compaction]]", "[[AI Slop]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-07-18 Inside the Software Factory]]", "[[2026-06-15 Factory 2.0]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[Tereza Tížková]]", "[[Factory Missions]]", "[[Model Routing]]", "[[Agent Readiness]]", "[[2026-05-06 The Multi-Agent Architecture That Actually Ships]]", "[[Luke Alvoeiro]]", "[[2026-11-03 Your AI Agents Shouldn't Care Where They Run]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, coding-agents, agent-harness]
+tags: [software-factories, coding-agents, agent-harness, enterprise]
 aliases: [Factory, Droid, Droids]
 ---
 
@@ -44,6 +44,7 @@ Factory is a company that sells a coding agent harness ("Droids") and a control 
 - Deferred context engine (May 2026): a compact capability index of tools; full schemas load on demand and stay warm in cache; tool-context savings rise from −2.1% (1–5 hidden tools) to 50.8% (100+) ([[2026-09-27 What It Actually Takes to Build a Software Factory]]). See [[Progressive Disclosure]].
 - Plugins are reusable skill packages (prompts, tools, context in one install), listed with `droid plugin list` and a plugin marketplace; Autowiki generates "always-fresh docs from your codebase" ([[2026-09-27 What It Actually Takes to Build a Software Factory]]). See [[Agent Skills]].
 - AI Engineer Europe talk by [[Luke Alvoeiro]] (posted 2026-05-06), who leads Factory's core agent harness: a five-strategy taxonomy of multi-agent systems and the [[Factory Missions|Missions]] architecture (orchestrator, serial workers, adversarial validators, validation contract, structured handoffs, a model per role, logic in prompts and skills). Factory's mission: "bring autonomy to the entire software development life cycle" ([[2026-05-06 The Multi-Agent Architecture That Actually Ships]]).
+- OpenCompute (October 2026, then planned for open source): a compute plane that manages computers, not sessions, in the customer's cloud; a compute gateway sends CreateComputer to drivers (EC2, Kubernetes, sandbox providers), the agent daemon dials out to Factory's relay, and chat traffic never touches OpenCompute; built for Blackstone, where micro-VM 8-hour caps, custom base images, secret injection and Terraform-only operations had to be solved (Nikhil Harithas, head of forward deployed engineering) ([[2026-11-03 Your AI Agents Shouldn't Care Where They Run]]).
 
 ## Relationships
 
