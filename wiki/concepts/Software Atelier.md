@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-00-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-07-58.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-15-00.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]"]
-related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Software Factory]]", "[[Michelin Kitchen]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Theory of Constraints]]", "[[Disposable vs Durable Software]]", "[[Reward Hacking]]", "[[Formal Verification]]", "[[Inner Loop and Outer Loop]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Software Orchestra]]", "[[2026-04-18 The Friction Is Your Judgment]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-00-30.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-07-58.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-15-00.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]", "[[raw/security/ai-engineer/2026-07-12-the-ai-bugpocalypse-is-here-now-what-jack-cable-corridor]]"]
+related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Armin Ronacher]]", "[[Software Factory]]", "[[Michelin Kitchen]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Theory of Constraints]]", "[[Disposable vs Durable Software]]", "[[Reward Hacking]]", "[[Formal Verification]]", "[[Inner Loop and Outer Loop]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Software Orchestra]]", "[[2026-04-18 The Friction Is Your Judgment]]", "[[2026-07-12 The AI Bugpocalypse Is Here Now What]]", "[[Secure by Design]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, code-quality, coding-agents]
+tags: [software-factories, code-quality, coding-agents, security]
 aliases: [Workshop Before the Factory, Atelier, The Software Atelier, Software Workshop]
 ---
 
@@ -37,6 +37,8 @@ aliases: [Workshop Before the Factory, Atelier, The Software Atelier, Software W
 - Closing slide: "We can build anything, but should we?" ([[2026-11-22 Build the Workshop Before the Software Factory]]).
 
 ![[raw/assets/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache/00-15-00.jpg]]
+
+- The security case for the same choice: Jack Cable (Corridor, formerly CISA) argues that one-time rewrites into memory-safe languages beat patching the bugs frontier models find, since 60–70% of vulnerabilities in memory-unsafe code are memory-safety bugs ([[2026-07-12 The AI Bugpocalypse Is Here Now What]]). See [[Secure by Design]].
 
 ## Related Ideas
 

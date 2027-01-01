@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-08-28-your-code-has-bugs-lean4-has-proofs-formal-verification-for]]"]
-related: ["[[Formal Verification]]", "[[Spec-Driven Development]]", "[[Kiro]]", "[[Agent Verification]]", "[[Verifier's Law]]", "[[Property-Based Testing]]", "[[LLM-as-Judge]]", "[[2026-11-25 1000 Claude Agents Formalized Fermat's Last Theorem]]"]
+related: ["[[Formal Verification]]", "[[Spec-Driven Development]]", "[[Kiro]]", "[[Agent Verification]]", "[[Verifier's Law]]", "[[Property-Based Testing]]", "[[LLM-as-Judge]]", "[[2026-11-25 1000 Claude Agents Formalized Fermat's Last Theorem]]", "[[2026-07-13 Never Seen Anything Scarier Than an LLM With Tool Calls]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, verification, formal-verification, specs]

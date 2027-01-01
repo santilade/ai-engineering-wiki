@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-02-14.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-03-26.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-06-24.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-08-18.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-08-44.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-10-20.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-12-40.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-15-28.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa/00-15-44.jpg]]"]
-related: ["[[Bridgewater]]", "[[turbopuffer]]", "[[Retrieval Engineering]]", "[[Metadata Filtering]]", "[[Hybrid Search]]", "[[Agentic Search]]", "[[Retrieval-Augmented Generation]]", "[[Eval Datasets]]", "[[Context Rot]]", "[[Ontology Engineering]]", "[[Memory Engineering]]", "[[2026-09-16 The Unreasonable Effectiveness of BM25 for Agentic Search]]", "[[2026-06-09 RAG Is Dead Right]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[Vector Databases]]"]
+related: ["[[Bridgewater]]", "[[turbopuffer]]", "[[Retrieval Engineering]]", "[[Metadata Filtering]]", "[[Hybrid Search]]", "[[Agentic Search]]", "[[Retrieval-Augmented Generation]]", "[[Eval Datasets]]", "[[Context Rot]]", "[[Ontology Engineering]]", "[[Memory Engineering]]", "[[2026-09-16 The Unreasonable Effectiveness of BM25 for Agentic Search]]", "[[2026-06-09 RAG Is Dead Right]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-09-16 Connect AI to Billions of Legal Documents]]", "[[Vector Databases]]", "[[2026-10-25 Can Your AI Analyst Keep a Secret]]", "[[Aaron Linsky]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, enterprise-search, vector-search, evals, case-study]
@@ -107,7 +107,7 @@ Linsky's starting point is "search is hard", and harder with two consumers (slid
 
 ## Entities
 
-- [[Bridgewater]]: the firm; the Vault, AIA, Pocket Analyst, Researcher, Forecaster and Investor Workbench are its internal systems. Speakers Sam Green and Aaron Linsky are named there, without pages of their own.
+- [[Bridgewater]]: the firm; the Vault, AIA, Pocket Analyst, Researcher, Forecaster and Investor Workbench are its internal systems. Speakers Sam Green and [[Aaron Linsky]] are named there; Linsky has a page since his second talk.
 - [[turbopuffer]]: the vector database they switched to for native filtering and agent-scale query load.
 
 ## Concepts
@@ -142,6 +142,6 @@ Linsky's starting point is "search is hard", and harder with two consumers (slid
 - What were the five improvements that took precision at 10 from about 60% to 90–95%? The slide that listed them was not kept in the capture, and the talk names only agentic search as the last one; how much each step added is not reported.
 - Do agents need precision? Linsky says agents are "far less sensitive to precision" and attend to anything handed to them; the wiki's [[Context Rot]] sources measure degradation as irrelevant input grows, and Stephanie Jarmak found grep-style search pulling in 295 files for 6 relevant ones ([[Agentic Search]]). Inference: his claim may hold for 10-result lists and not for the hundreds of documents an agent swarm reads.
 - Ranked-list metrics: Bridgewater's key metric is precision at 10 ([[raw/retrieval/ai-engineer/2026-10-24-how-bridgewater-turned-100-million-documents-into-an-edge-sa]]), while Bergum calls nDCG@10 "kind of dead" for agents and scores trajectories by task success ([[2026-09-16 The Unreasonable Effectiveness of BM25 for Agentic Search]]). Bridgewater frames precision as the human consumer's need, which may reconcile the two.
-- The talk does not say which retrievers sit under Vault search (BM25, vectors, both) beyond a vector database with filtering, nor how entitlements (permissions per document) are enforced; entitlements were promised for another talk.
+- The talk does not say which retrievers sit under Vault search (BM25, vectors, both) beyond a vector database with filtering, nor how entitlements (permissions per document) are enforced; entitlements were promised for another talk. Update (2027-01-01): that talk is [[2026-10-25 Can Your AI Analyst Keep a Secret]] (Linsky with turbopuffer's CTO): per-document users and groups, filtered on every query with native filtering, 120 ms P90 (vendor-reported).
 - The "~10% recall" for post-filtering is on a slide marked illustrative; no measured recall or latency for the three filtering strategies is given.
 - Possible source for another line: how Bridgewater turns unstructured data into tradable signals and trains custom models over the Vault (13:32) is outside retrieval and only named.

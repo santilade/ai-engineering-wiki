@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-04-58.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-05-46.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-07-28.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-11-42.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-12-18.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-13-26.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-14-18.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-15-38.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-09-16-connect-ai-to-billions-of-legal-documents-simon-eskildsen-tu/00-19-16.jpg]]"]
-related: ["[[Legora]]", "[[turbopuffer]]", "[[Vector Databases]]", "[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[Metadata Filtering]]", "[[Agentic Search]]", "[[Graph RAG]]", "[[Retrieval-Augmented Generation]]", "[[Oracle]]", "[[2026-06-09 RAG Is Dead Right]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[2026-09-16 The Unreasonable Effectiveness of BM25 for Agentic Search]]", "[[Bridgewater]]", "[[Elastic]]"]
+related: ["[[Legora]]", "[[turbopuffer]]", "[[Vector Databases]]", "[[Retrieval Engineering]]", "[[Hybrid Search]]", "[[Metadata Filtering]]", "[[Agentic Search]]", "[[Graph RAG]]", "[[Retrieval-Augmented Generation]]", "[[Oracle]]", "[[2026-06-09 RAG Is Dead Right]]", "[[2026-10-07 Grep or Embeddings Agentic Search Over Company Documents]]", "[[2026-10-24 How Bridgewater Turned 100 Million Documents Into an Edge]]", "[[2026-09-18 Total Recall Agent Memory and Harness Engineering]]", "[[2026-09-16 The Unreasonable Effectiveness of BM25 for Agentic Search]]", "[[Bridgewater]]", "[[Elastic]]", "[[2026-10-25 Can Your AI Analyst Keep a Secret]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, vector-search, hybrid-search, multi-tenancy, case-study]

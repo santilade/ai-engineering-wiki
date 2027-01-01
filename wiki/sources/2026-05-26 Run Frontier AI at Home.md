@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs/00-11-20.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs/00-13-58.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs/00-18-58.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs/00-58-40.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs/01-05-24.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs/01-17-06.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs/01-43-34.jpg]]"]
-related: ["[[Alex Cheema]]", "[[EXO Labs]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Prefill-Decode Disaggregation]]", "[[Inference Economics]]", "[[KV Cache]]", "[[Quantization]]", "[[GPU Kernels]]", "[[Continual Learning]]", "[[Small Language Models]]", "[[Open-Weight Models]]", "[[Harness Engineering]]", "[[Prompt Caching]]", "[[NVIDIA]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[2026-11-21 What Runs Where Local AI in Production]]", "[[2026-08-07 Compression at the Edge]]"]
+related: ["[[Alex Cheema]]", "[[EXO Labs]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Prefill-Decode Disaggregation]]", "[[Inference Economics]]", "[[KV Cache]]", "[[Quantization]]", "[[GPU Kernels]]", "[[Continual Learning]]", "[[Small Language Models]]", "[[Open-Weight Models]]", "[[Harness Engineering]]", "[[Prompt Caching]]", "[[NVIDIA]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-09-19 What's New in Inference Engineering]]", "[[2026-11-21 What Runs Where Local AI in Production]]", "[[2026-08-07 Compression at the Edge]]", "[[Tailscale]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, local-inference, inference, prefill-decode-disaggregation, hardware]
@@ -83,7 +83,7 @@ Most of the session is Q&A and live demo. All speeds are spoken or read from the
 
 ### The EXO app and cluster
 
-- One app per device, running in the background; devices discover each other and form a mesh, and EXO picks how to split the model for the hardware it sees. Each device exposes the same HTTP API and dashboard; EXO uses Tailscale for remote access rather than bundling it (47:23–51:10) ([[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]). See [[EXO Labs]].
+- One app per device, running in the background; devices discover each other and form a mesh, and EXO picks how to split the model for the hardware it sees. Each device exposes the same HTTP API and dashboard; EXO uses [[Tailscale]] for remote access rather than bundling it (47:23–51:10) ([[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]). See [[EXO Labs]].
 - RDMA over Thunderbolt 5 (01:09:06): latency between Macs fell from about 300 µs to single-digit microseconds. Tensor parallelism needs two synchronizations per layer, so about 120 per token for a 60-layer model (Kimi, DeepSeek): about 40 ms of communication per token at 300 µs, under 1 ms with RDMA, which is what makes clustering faster than one device rather than only bigger. Enabling RDMA needs booting the Mac into recovery mode; M3 Ultra, M4 Pro/Max and M5 Pro/Max have Thunderbolt 5 ([[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]).
 - Demo (01:11:18): GLM 5.1 at 4-bit (almost 400 GB; about 112 GB per Mac) runs tensor-parallel with MLX RDMA across four Mac Studios at 100% utilization on all of them; Qwen3.5-35B-A3B (4-bit) on two of them showed 80.5 tok/s and 504 ms TTFT on screen. New models must be converted to MLX: GLM 5.1 needed only a weight conversion because GLM 5's architecture was already supported, while Gemma 4, whose KV cache works "very different[ly] to like any other model", took real work (01:13:21) ([[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]).
 

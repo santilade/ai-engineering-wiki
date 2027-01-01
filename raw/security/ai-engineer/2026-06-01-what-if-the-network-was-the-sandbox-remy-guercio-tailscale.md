@@ -1,0 +1,263 @@
+---
+title: "What if the network was the sandbox? — Remy Guercio, Tailscale"
+url: https://www.youtube.com/watch?v=BM2JX9hqsVQ
+channel: "AI Engineer"
+channel_url: https://www.youtube.com/channel/UCLKPca3kwwd-B59HNr-_lvA
+published: 2026-06-01
+captured: 2027-01-01
+duration: 24:29
+language: en
+transcript_source: auto-captions
+frames: 2
+frames_dir: raw/assets/security/ai-engineer/2026-06-01-what-if-the-network-was-the-sandbox-remy-guercio-tailscale
+marks: 0
+line: security
+generator: video2raw
+---
+
+## Description
+
+> Standard sandboxing puts the API key inside the sandbox. The agent has the key, which it can exfiltrate, misuse, or — if it runs long enough — find creative ways to leverage beyond its intended scope. Remy Guercio from Tailscale argues that sandboxing conflates two separate problems: execution isolation and access control. You can fully isolate a runtime and still have the agent holding credentials it can abuse.
+>
+> Their answer is Aperture, an LLM gateway built on Tailscale's WireGuard identity network. Every connection carries verified identity — user, tag, or group — and the agent gets a placeholder instead of a real key. There is nothing to exfiltrate. Every LLM call has to pass through the network layer, so Aperture sees every tool call, bash command, and MCP request without instrumentation inside the container. Internally at Tailscale, bash dominates over structured tool calls — and now they can actually see that.
+>
+> Speaker info:
+> - https://www.linkedin.com/in/remyguercio/
+>
+> Timestamps:
+> 0:00 - Introduction and the concept of a sandbox
+> 1:15 - Breaking down the components of a sandbox (boundary and permissions)
+> 1:52 - How permissions are typically handled (API keys vs. OIDC)
+> 3:18 - Introducing Tailscale and WireGuard for network-level identity
+> 5:42 - Introduction to Aperture (AI Gateway)
+> 7:28 - Live demo: Viewing usage metrics and logs in Aperture
+> 9:47 - Live demo: Inspecting GitHub Actions PR review bot logs
+> 10:39 - Visibility into tool calls, bash commands, and MCP requests
+> 11:46 - Agent setup and configuration in Aperture
+> 13:59 - Advanced features: Cost controls, quotas, and webhooks
+> 15:35 - Using tsnet to build custom internal identity-aware services
+> 17:03 - Q&A: How to configure permissions (Grants vs. ACLs)
+> 18:46 - Q&A: Network-layer transparency for base URLs
+> 20:25 - Q&A: Permissioning based on users vs. model/provider
+> 21:28 - Q&A: Handling non-tool call agent behaviors (direct code execution)
+>
+> ---
+>
+> Watch along with the corrected transcript, summary, timestamps and resources on this talk's official AIE page:
+> https://ai.engineer/talks/BM2JX9hqsVQ-what-if-the-network-was-the-sandbox
+>
+> Join our upcoming AI Engineer conferences (see https://ai.engineer landing page):
+>
+> - AIEi Shanghai, November 5–6 — the first for meeting top Chinese labs and engineers
+> - AIE CODE in SF, November 10–12 — the top AI Coding conference returns
+> - AIEi Sydney, December 7–8 — the first AIEi run alongside NeurIPS 2026 in Sydney
+>
+> ---
+
+## Chapters
+
+- 00:00 Introduction and the concept of a sandbox
+- 01:15 Breaking down the components of a sandbox (boundary and permissions)
+- 01:52 How permissions are typically handled (API keys vs. OIDC)
+- 03:18 Introducing Tailscale and WireGuard for network-level identity
+- 05:42 Introduction to Aperture (AI Gateway)
+- 07:28 Live demo: Viewing usage metrics and logs in Aperture
+- 09:47 Live demo: Inspecting GitHub Actions PR review bot logs
+- 10:39 Visibility into tool calls, bash commands, and MCP requests
+- 11:46 Agent setup and configuration in Aperture
+- 13:59 Advanced features: Cost controls, quotas, and webhooks
+- 15:35 Using tsnet to build custom internal identity-aware services
+- 17:03 Q&A: How to configure permissions (Grants vs. ACLs)
+- 18:46 Q&A: Network-layer transparency for base URLs
+- 20:25 Q&A: Permissioning based on users vs. model/provider
+- 21:28 Q&A: Handling non-tool call agent behaviors (direct code execution)
+
+> [!info] Auto-generated captions: expect mis-heard words and names. Read for meaning, quote carefully.
+
+## Transcript
+
+### 00:00 Introduction and the concept of a sandbox
+
+**[00:07](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=7s)** [music]
+
+**[00:15](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=15s)** >> Yeah, hi everybody. >> [laughter] >> Thanks for joining. I know we're a little late starting. So, um yeah, I appreciate it. Uh yeah, I'm happy to um excited to talk about uh kind of a both a question that I kind of want to pose and kind of want to, you know, think about. Uh and
+
+**[00:30](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=30s)** then I'll just do a demo of something that uh basically what you can do. Uh a project that we're working on and building uh that you can do if you start to think about the network uh as more of a sandbox environment rather than, you know, just necessarily the network. So,
+
+**[00:44](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=44s)** um yeah, I mean just kind of starting by asking the question, what are the components of a sandbox, right? You know, so I know I say that. You've probably all thought of different things. You probably all thought of probably a VM or a container and the debate between whether that's the case or whether or not the agent should go in the box or outside of the box or, you know, around the box or both or things like that. Um so, uh you know, I'm just going to break it down to something, you know, very simple uh and then kind of
+
+**[01:10](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=70s)** ask, you know, a little bit of an bound, you know, about uh what it might look like at the network layer. So,
+
+### 01:15 Breaking down the components of a sandbox (boundary and permissions)
+
+**[01:15](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=75s)** uh you know, what are the components like at the very, you know, very basic level? Like what are the components of a sandbox? So, first is a boundary, right? So, that's just there's a thing in and there's a thing out. Right? Uh of the sandbox. And the second is a set of permissions.
+
+![[raw/assets/security/ai-engineer/2026-06-01-what-if-the-network-was-the-sandbox-remy-guercio-tailscale/00-01-30.jpg]]
+
+**[01:30](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=90s)** Right? So, if you don't have the set of permissions or identity that's a part of that, you uh you don't have a very fun sandbox, right? It's a sandbox without any toys, right? And they it it's a sandbox, but uh it's not there's not really anything anything there. And so, you know, if we think about that and we think about agents, right? In a particular like what it means to put an agent in a box or something something similar to that. Uh
+
+### 01:52 How permissions are typically handled (API keys vs. OIDC)
+
+**[01:52](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=112s)** you know, we can kind of think about how permissions are typically handled today and what that means. And so, it's one of two ways, right? It's typically one of two ways. It's there's the first way, which I think is what the major model labs uh would really like you to do, which is use API keys, right? So, you pay the full price. Uh um uh and uh you know, that's one. Uh and you know, that doesn't also get at the heart of the true like authN versus authZ, right? It's just like here's an API key. It lets you you know, it lets you have access, right?
+
+**[02:18](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=138s)** To like to to you know, all of the models or some of the models or or things like that. And the other fun part is it's an API key. So,
+
+**[02:26](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=146s)** even if it's a synthetic one, the models are very clever at uh doing things with keys that they maybe
+
+**[02:32](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=152s)** shouldn't necessarily do, uh especially if you run them in a loop for a very long time. Uh and then the other, you know, other way, you know, the maybe the more cost-effective way uh is to use, you know, OAuth or, you know, OIDC in terms of like you know, actually handling the permissions for your agent. So, um
+
+![[raw/assets/security/ai-engineer/2026-06-01-what-if-the-network-was-the-sandbox-remy-guercio-tailscale/00-02-48.jpg]]
+
+**[02:48](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=168s)** but again, both of these things are actually things that happen like you do them in the sandbox, right? So, like your key goes in the sandbox uh or, you know, you've like logged into your agent and it's running over there somewhere, you know, your open claws running over there with your uh you know, your account just kind of hanging out over there in the, you know, in the corner. Um and so, um yeah, so that what that means is like the the um you know, is the agent has access, right? To its kind of own permissions, right?
+
+**[03:14](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=194s)** It's in a box, but it actually actually has access to the thing uh to give it permissions.
+
+### 03:18 Introducing Tailscale and WireGuard for network-level identity
+
+**[03:18](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=198s)** And so, my question is, you know, what if we, you know, again, what if we use the network? What if we thought about the network? And I don't know who's familiar with WireGuard? Like the WireGuard protocol? Okay, almost everyone. Uh um but yeah, so uh you know, what WireGuard lets us do and that's what Tailscale is built on top
+
+**[03:32](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=212s)** of uh is uh WireGuard basically lets us, you know, give a set of keys to all of the, you know, any node on a given network. Uh and then at Tailscale we're actually able to put kind of like the the identity component on top of that. Uh and so, uh you know, here basically we kind of have the question of this is this is effectively what Tailscale is. And uh we're we're sort of kind of asking the question it's like, what if we took the components of like authN and authZ and we just stuck them at the network level?
+
+**[03:58](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=238s)** So, uh at least on a, you know, on a tailnet, right? So, we're using WireGuard to establish these connections. And these are direct connections between anything that you might think. So, a container, uh a GPU server, you know, your laptop, a phone, a whatever. Uh we are able to say um so, in each connection uh we're able to give like the actual identity of what and who might be connecting. So, uh with each connection that happens over Tailscale uh you get a user if that user is logged into the device.
+
+**[04:27](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=267s)** You get all of the groups like in that sense of like if you're skim syncing groups. So, like if you're in the engineering org or or things along those lines, uh you get all of you can get all of those. You can get uh you know, if this is a like an agent, so like a PR review bot maybe that you have running somewhere, right? In a in a GitHub action. Uh it can be a tag or a set of tags. So, this is the PR review bot for this project or this is the PR review bot for this sort of thing. Um and you know, we can take that and apply it to every single network connection.
+
+**[04:54](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=294s)** So, not only can we um uh we can basically govern network access based on that. So, you can't even talk to something if you don't have a certain set of permissions. But the thing on the other side actually also gets all of the information. So, there's a very I mean, if you're used to doing things with networking, you're probably used to doing things with like IP address or like, you know, here's a thing over here and like we're kind of like, you know, connecting things or, you know, it's IP address plus some key, again like an API key that your service is providing.
+
+**[05:21](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=321s)** Uh this is all kind of in one. Uh so, the connections happen, you know, like the connections happen with identity. And
+
+**[05:28](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=328s)** so, what that lets you do is that lets you build some very interesting applications uh on top of that. So, uh I realize this is very dark here on the screen, so I apologize. Um the uh um
+
+### 05:42 Introduction to Aperture (AI Gateway)
+
+**[05:42](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=342s)** let you build some very interesting applications. One of which uh we happen to build is an AI gateway. So, uh what's happening here is um you know, everybody's probably, you know, familiar with kind of your typical LLMs is, you know, LLM gateway, right? Uh Aperture works the same from that perspective. So, you take like a single key from a provider. Uh you know, be it, you know, Anthropic or OpenAI or, you know, Gemini or Vertex or Bedrock or whatever. You can take a single key from any given provider. You can put it on Aperture.
+
+**[06:07](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=367s)** And then on the other side, so Aperture is just a node again on this network. So, it's like a node node that you deployed on this network. So, it is actually able to see all of the identity from everything that's talking to it. So, in the case of an agent in a sandbox, that sandbox has a tag. That sandbox is like uh we can think of in this case, let's think of like get a GitHub action runner uh as sort of a sandbox that your agent is running in. Uh you can use something like the federated OIDC from GitHub.
+
+**[06:34](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=394s)** Uh that will basically when that that runner spins up, that runner will suddenly basically gets the access into the tailnet. It gets a tag on that tailnet. And that tag on the tailnet is what determines uh what it is able to do uh via or through Aperture. Uh because again, it can see that. Uh and I'll show you an example in just a second. Um So, yeah. So, that's that's kind of like where we are. So, we have, you know, single key on Aperture. You can then write all your rules in Aperture.
+
+**[07:01](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=421s)** And then on the other side, there's actually no key. It's just so like that runner connecting from the sandbox has no key to accidentally exfil or share or do something with uh or, you know, kind of go beyond its boundaries. There it's just no key whatsoever in in that sandbox. Um So, yeah. So, that's that's that. And just to kind of show you like live, I I kind of like to I I actually prefer to just show things. Sorry, just show things live.
+
+### 07:28 Live demo: Viewing usage metrics and logs in Aperture
+
+**[07:27](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=447s)** Um so,
+
+**[07:28](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=448s)** this is Aperture. Just kind of like I had the screenshot before. Let me change it to
+
+**[07:32](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=452s)** be We're going to go in light mode just to make things easier to read. Uh so, so this is Aperture again. This is what I was showing you. Um this is my view into like my Aperture instance. So, I am connected here. I'm actually on our corporate tailnet.
+
+**[07:46](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=466s)** Uh so, I'm logged in on our corporate tailnet. Uh I have visited Aperture as a user. It knows who I am. Uh I'm on my laptop, right? So, I I'm just on my laptop. It knows I'm I'm logged in as me. Uh and so, it's
+
+**[07:58](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=478s)** showing me all of my uh like usage metrics on our, you know, kind of like demo instance here. Uh and so, you know, I can see, you know, all the tokens that I've used. I can see the models that I've used. I can see how much money I've spent on the given models uh on any given model. Uh and then I can even see all of the requests uh that have come through the gateway from my particular identity. So, that works for me. That also works for everything else.
+
+**[08:23](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=503s)** Um I can even drill down and see like
+
+**[08:26](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=506s)** uh so, this is me testing it before and I I'll show you live. But I just asked it to say hello. Uh and with all of the context in Claude code, even if you just ask it to say hello, that costs you 20 cents. That's a, you know, uh uh it actually 20 cents. But the the next one is not as is not as expensive. Uh but I can actually even go in here and, you know, see all of the request headers, which request response body, you know, everything here. And if I scroll all the way down, uh there should be uh Oh, yeah.
+
+**[08:54](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=534s)** See, this is everything In case you were wondering, this is everything that Claude code sends at the very beginning. And so, let's see if I say
+
+**[09:02](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=542s)** Uh let's say hello. Oh, no. Maybe I didn't do it. Was it? The uh uh this is literally literally everything that Claude sends right off the like right off the bat as a particular uh request. And then you can see the response in the response body. Uh oh, sorry. I asked it to tell me a 10-word story. So, there we go. Uh um you know, a cat sat on a mat and then simply vanished. But this is the like this is what's actually going through the the gateway
+
+**[09:26](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=566s)** when you make that first like very first request uh from Claude code. Um so, yeah. So, that's that's that. If I wanted to look at me, right? See, that's me here. I can see my my session. This is my Claude code session with two uh >> [clears throat] >> you know, with two requests here. So, there was the haiku thing to tell me, you know, to give you the summary of what was going on and the 20 cents I spent to to get that 10-word story.
+
+### 09:47 Live demo: Inspecting GitHub Actions PR review bot logs
+
+**[09:47](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=587s)** And then I can even also, so you know, I mentioned like GitHub actions runners. So, this is actually a PR review bot uh that we have, you know, it's just a small like simple check uh that we have run on on every PR like update. And so you can even see here, right? So this is it. It has a tag. It's our dog food tag. Uh and you know, you can see everything that the dog food bot has done here over the last 30 days.
+
+**[10:12](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=612s)** And I can open it up. I can take a look. I can see every single request that it's run and I can even take a look at something like this and we can see, you know, here it spent 4 cents. Uh and it ran three commands at the same time. So I'm actually able to see all of the like bash commands and everything along those lines. Uh here. Uh
+
+**[10:32](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=632s)** Yeah, so you know, that's the case there. You know, I you know, I mentioned seeing those bash commands. You can actually extract
+
+### 10:39 Visibility into tool calls, bash commands, and MCP requests
+
+**[10:39](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=639s)** and it's a fun part about working at the LLM layer and having everything at the network layer. There's no
+
+**[10:44](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=644s)** Uh I have a sort of a guarantee uh that I've seen every tool call that this thing has ever like this thing has ever made uh through the instance. This is not happening like from inside the container. This is not happening from the harness or anything along those lines. If it had to make a tool call, it had to go through aperture and we would, you know, we would extract it here and you would you would see it. So if I like go here and you know, uh you can see all of the uh you know, all of the tool calls that it made.
+
+**[11:09](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=669s)** It, you know, requested MCP tool call to update the code review, did some bash, did some grep, you know, and then re-updated the comment on the code review and there's no like uh again, we see everything. So right if you wanted to cut it off or you wanted to stop it, uh it's happening at the network network layer. So the moment you say no, it it's not like it has a key and it can be like, "Oh, I see the key no longer works. Let me go to this other endpoint, right? Or let me try this other thing.
+
+**[11:35](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=695s)** Or let me do this, you know, you know, I would want to be very helpful here, right? It literally is like, "Oh, I key no longer works." It's just it's just a dash. So uh and just to show you that, um we have
+
+### 11:46 Agent setup and configuration in Aperture
+
+**[11:46](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=706s)** our like sort of agent uh agent setup script. This is all you actually have to do. So in like Claude code, it's just, "Hey, you're going to run an API key mode." There's a dash. Like just so you have something so you don't complain that there is no API key for API key mode. And then here is the endpoint that you need to, you know, the base URL that you need to use. And it again, it works across, you know, like Codex or Claude code or Gemini CLI. Uh and here's what you need to use and you know, when you do that, uh you can just again, I can
+
+**[12:12](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=732s)** say, you know, I'm going to say Claude. Uh this is my actual settings.json. You can see the same little same things up here at the top. Uh but you know, I can do that and I can say, you know, again, tell me uh 10-word story. By the way, if I when I asked it to tell me a 10-word story like 3 weeks ago, it was all about robots. And then it became about dogs. And then now it's about cats. So if there's a sort of uh I don't know, model eval suite or something like that.
+
+**[12:39](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=759s)** I don't know. You can tell uh something's happening on the back end. >> [laughter] >> Uh um so you know, in terms of what they do, we got cat you know, cat sat on a mat and then found a home. But Yeah, actually wow. So still can't count. Uh that's fun. Opus 4.6 1 million context. You know, um >> [laughter] [laughter] >> There we go, right?
+
+**[13:11](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=791s)** >> [laughter] >> Uh and then finally found home. So there we go, right? You know, it just forgot the extra bit. Um but again, you know, if we wanted to see that, right? You know, hey, you've got a pipeline that, you know, actually depends on that being 10 words or something, you know, or having a certain structure. Things can easily break like in a PR review bot and you know, that can happen and when it happens in like something like a PR review bot, it's hard to actually know what's going on or you know, what happened or when.
+
+**[13:37](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=817s)** You know, I can go back to my logs, right? Here here's my session, right? With three requests instead. And you know, here they all are, right? Here's the summary thing and then here's the first request with the all, you know, all of the input tokens. Uh you know, that was the 20 cents and then here's the, you know, are you sure about that? Uh and you
+
+**[13:54](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=834s)** know, here's the you're right that was nine. Uh so you know, again, if you're trying to go back and and look at certain
+
+### 13:59 Advanced features: Cost controls, quotas, and webhooks
+
+**[13:59](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=839s)** things, you can do that here as well. Uh and again, there's no hiding it from you cuz it's not like, you know, I'm going to be super helpful and go do this thing and all that sort of stuff and go around. Uh it's, you know, it's it just has to has to be here. Uh one other fun thing that you can do here in the middle is um well, you know, first we can also do like costs and cost controls and you know, all those sorts of things that actually work across providers. So if you want to set a budget or like a like a some sort of budget in in the aperture, you can actually have it work across every provider.
+
+**[14:28](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=868s)** It's not like here's a thousand dollars for everybody. It's here's just a thousand dollars and you can decide to use it how you wish. Um and then the other thing is you can actually do integrations. So we offer webhooks uh on top of this uh where for each of those tool calls or for each of those things, you can actually send a request out to a third party uh to um uh you know, with all of the information about the tool call. Uh and again, there's no hiding it. It just it has to go through here. Uh so you can, you know, these hooks are basically guaranteed to sort of exist, right?
+
+**[14:57](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=897s)** And run uh no matter no matter what. Um so yeah, so so yeah, that's that's uh that's mostly it. If you want to, you know, like again, if you want to set up things like quotas, you can actually, you know, go in say, "Hey, here's, you know, you get $5 a day, you know, all those sorts of things." And um kind of, you know, have as sort of much safe fun, I guess you could say, as you as you as you want to uh in the, you know, through the gateway. And again, it works with pretty much any provider that you can imagine across the board um that supports the major major context.
+
+**[15:26](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=926s)** And so you know, I kind of talked about this at the beginning, but um this is aperture, right? This that, you know, that we have built uh and that you can use.
+
+### 15:35 Using tsnet to build custom internal identity-aware services
+
+**[15:35](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=935s)** Uh it's available on our free plan. However, it is built using the Tailscale identity primitives and those are and that is all available via like a an open source library we have called TS net where you can write your own go program, right? That actually puts itself on the tailnet and can read all of the same identity information, can read everything else. Uh and so you can do things like if you want to build an MCP server, but it's internal to your org or something along those lines or an API endpoint or something that's internal to your org, you don't have to think about OAuth or just think about opening it up to everybody.
+
+**[16:09](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=969s)** You can actually do the exact same thing and be like, "Hey, who made this request? You know, I'm going to, you know, force that into, you know, whatever uh you know, whatever thing I'm proxying on the, you know, on the MCP side or or things along those lines. So you can actually take all of that same uh you know, all that same information and do it yourself. Hilariously, you can actually build aperture yourself if you really wanted to uh using the same things. We had a whole charge here which was uh it had to be built on top of Tailscale.
+
+**[16:36](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=996s)** It couldn't be built like inside like using private API endpoints or anything along those lines. Uh so this is actually built entirely in a way that in theory, you could go build too uh to yourself. So um yeah, I'm, you know, if any ideas have come from this, if you think about, you know, things that you would like to build internally, I would love to, you know, would love to hear and would love to chat. Chat afterwards. So yeah, I think I'm like a minute under here and uh yeah, so I, you know, if there is a question, I'm happy to happy to answer it.
+
+### 17:03 Q&A: How to configure permissions (Grants vs. ACLs)
+
+**[17:03](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1023s)** Uh yeah, yeah. How do you configure the permissions? How do you configure the permissions for like who can ac- So the question is how can you configure the permissions? And are you saying is it like for who can access what or who gets to see sort Yeah, so all of the um so we actually can let you configure them in two places. So there's another fun little feature of like uh how Tailscale identity and how like that sort of stuff gets pushed through the network. First is uh you actually can set them up here in grants.
+
+**[17:30](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1050s)** Uh so you know, you can ask say who this applies to. We're going to be adding like the groups and everything soon here as well. Uh but then you can say like uh we actually also have an MCP server in like MCP proxy in here as well. So you can say model access and quotas, MCP access, hooks, roles, like you know, kind of everything along those lines. Uh you do the grants. You can even also define those. So Tailscale as a whole has a policy file that you can uh that you can use. Um it's how you define who can access what on the network.
+
+**[17:59](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1079s)** Uh you can actually put this sort of these are called application This right here is called like an application capability. Uh you can actually stick that in your main ACL file or your main access control file to send along with the identity. So you not only can you send like the user or the tags or everything else, you can actually send any arbitrary metadata that you want uh guaranteed by the >> [snorts] >> Tailscale control [clears throat] plane as well. Um so yeah, so we we try to, you know, we have the visual editor, but we also have everything is like a possible to do in JSON.
+
+**[18:27](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1107s)** Just, you know, most folks a lot of folks using this at scale are they want to put it in some sort of GitOps workflow. So uh you know, we have that. We have the API as well to if you actually want to like just, you know, put this as part of some sort of GitOps workflow that you have um to do that. Any other any other questions? I think that was Yeah. I
+
+### 18:46 Q&A: Network-layer transparency for base URLs
+
+**[18:46](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1126s)** think I saw you when you were setting up in Claude code, you set the base URL to your aperture node rather than like the default Yes. Is it possible to catch that just like at the network layer and just swap it out? Yeah. Everything that goes to Claude code instead goes to your node. Yeah, so the question is do you have to put the base URL in or is it possible to kind of like capture that at the network layer and just kind of transparent there. Um that is something we could do. That was kind of a big point of discussion when we were first, you know, thinking about this.
+
+**[19:14](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1154s)** And um in reality, it kind of it's not well, we could, it's not really something that we uh um it's not really in the I wouldn't call it the Tailscale way necessarily. The whole point here is we want to make things like really, really easy like like for you to, you know, you want to be able to get, you know, LLM access and or you know, into a sandbox. You want to be able to do, you know, on somebody's computer. We want to make that like super, super easy uh from the outset. I realize, you know, there's some transparency stuff, but you know, when you do that, things can kind of start to break and shift and kind of move.
+
+**[19:45](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1185s)** Yeah, and it gets very confusing and moves out from under you. You know, we just want to make it the easiest way for you to actually, you know, offer this sort of LLM access and not uh necessarily you know, kind of do it hidden under the surface where you're you're kind of doing everything else. So, um it's it's definitely meant for folks who want to build, you know, with AI. And then on the other side, right, is like a security or an IT admin, it's like, "Great, you get easy-to-use controls. You get easy to, you know, like easy to, kind of you get to see all of the tool calls.
+
+**[20:12](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1212s)** You get to see, you know, all of those sorts of things." So, we're really trying to do the best of best of both worlds uh for, you know, both devs and the kind of, you know, IT / security like manager. Yeah.
+
+### 20:25 Q&A: Permissioning based on users vs. model/provider
+
+**[20:25](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1225s)** >> all based like can you say like these users are allowed to use these tools or is it just the model and the provider? Uh so,
+
+**[20:32](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1232s)** it's today it's uh we're yes, we we want to uh work working on that. It's today is model provider. Uh you can think of basically anything that we would put through aperture, you should be able to say, "Hey, this group or this, you know, as defined by my skim provider, as defined by, you know, whatever, gets access to model uh it's not just model and provider, it's also all of the quota stuff, you know, that I kind of that all also has the same sort of uh permissioning system.
+
+**[21:00](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1260s)** So, you can say, "This team gets this big budget, you know, each individual gets this, you know, smaller budget." And then, you know, we kind of do the, you know, the union of the two there or, you know, or even do it where it's like, you know, you can use as much as you want of the internal GPU, you know, like, you know, kind of like the internal GPU endpoints that we're hosting. But, you know, if it's Opus 4.6, you only get, you know, you know, this amount or something along those lines.
+
+### 21:28 Q&A: Handling non-tool call agent behaviors (direct code execution)
+
+**[21:27](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1287s)** Yeah.
+
+**[21:28](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1288s)** How does permissioning work in a world where it doesn't do tool calls? It's it's just writing code. How does permissioning work in a world where it doesn't do tool calls? It's just writing code. >> I think well, a lot of agents are they're somewhat moving away from tool calls and executing code which actually makes So, some network traffic is harder to parse. Yes. Yeah, so uh you know, the question, you know, in a world where people are moving away from MCP and maybe the structured tool calling, what do we, you know, what do we, you know, how does it work?
+
+**[21:59](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1319s)** How does permissioning and things like that work? Uh you're right, that is a little bit more complicated. However, it's the whole reason we chose to do this. We had originally
+
+**[22:06](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1326s)** thought about maybe doing this at the MCP like just the MCP layer uh and we realized it was like, "Hey, it's actually way more valuable to, you know, do the LLM the LLM layer here." And this is where, you know, like if I go to Well, let me just go to the logs. And I you know, I go again to uh not to the chat, but to the you know, a given here, let's see, the given metric. Um you know, this is Right?
+
+**[22:31](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1351s)** So, even with skills and everything else, right, or code, you're still running a like you're typically still running something. Yeah. Uh now, of course, you could write the thing, maybe obfuscate the thing, and then run the thing. Uh you know, one step at a time kind of, you know, kind of thing. Uh um you know, and a lot of folks to be honest, a lot of folks that we talked to were like, "I don't even know what tools people are using. Like, please just tell me like forget about blocking it for a second. I don't even like what are people even doing, right?
+
+**[22:56](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1376s)** You know, it's like cuz MCP was all the rage and it's like, are they using MCPs? Are they just using bash commands?" I can tell you internally, like this is Sorry,
+
+**[23:04](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1384s)** this is just our demo instance, but internally, if you were to look at our actual instance, bash dominates Yeah. everything else. Um but again, we get to see the command uh and we typically, you know, we get to see all the commands and, you know, and everything that's actually being run. Uh and we'll be adding in more guardrails along the lines of like, "Hey, you can you know, this is the bash command. Let's, you know, if it's rm -rf / Right?
+
+**[23:28](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1408s)** Uh maybe not, you know, or you know, you know, or something along those lines. Uh you know, we'll be we'll be adding that in. But, that's the whole reason why we decided to do it at the LLM layer. Um so, yeah, we we had that
+
+**[23:42](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1422s)** whole discussion of like, "Well, and if you can't see everything, then how valuable is it, right?" You know, if you can't see everything. And so, we wanted to be able to see uh um you know, at least from particular agents that you want to put there, you know. Uh yeah. Any other I mean, I was going to say I don't, you know, I don't know exactly what the time is here, but uh um I know we're we're kind of at the end. Uh I'm happy to answer any other questions downstairs if you want to come to the booth or in the hall.
+
+**[24:07](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1447s)** Um but yeah, thank you. >> [applause]
+
+**[24:18](https://www.youtube.com/watch?v=BM2JX9hqsVQ&t=1458s)** [music]

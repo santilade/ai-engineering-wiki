@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/software-factories/ai-engineer/2026-11-24-how-to-ship-millions-of-lines-of-agent-written-code-jarred-s]]", "[[raw/software-factories/ai-engineer/2026-11-09-how-one-founder-manages-20-ai-coding-agents-at-once-ryan-car]]", "[[raw/software-factories/ai-engineer/2026-11-25-1000-claude-agents-formalized-fermats-last-theorem-lance-mar]]"]
-related: ["[[2026-07-06 Field Guide to Fable]]", "[[Thariq Shihipar]]", "[[Fable]]", "[[Harness Engineering]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Prompt Engineering]]", "[[Bitter Lesson]]", "[[Data Flywheel]]", "[[Finding Your Unknowns]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Peter Steinberger]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Claude Tag]]", "[[Claude Code]]", "[[2026-11-24 How to Ship Millions of Lines of Agent-Written Code]]", "[[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]", "[[2026-11-25 1000 Claude Agents Formalized Fermat's Last Theorem]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-07-06-field-guide-to-fable-thariq-shihipar-anthropic]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-07-22-claude-for-long-horizon-tasks-lance-martin-anthropic]]", "[[raw/software-factories/ai-engineer/2026-11-24-how-to-ship-millions-of-lines-of-agent-written-code-jarred-s]]", "[[raw/software-factories/ai-engineer/2026-11-09-how-one-founder-manages-20-ai-coding-agents-at-once-ryan-car]]", "[[raw/software-factories/ai-engineer/2026-11-25-1000-claude-agents-formalized-fermats-last-theorem-lance-mar]]", "[[raw/security/ai-engineer/2026-11-17-2026-in-llms-simon-willison]]"]
+related: ["[[2026-07-06 Field Guide to Fable]]", "[[Thariq Shihipar]]", "[[Fable]]", "[[Harness Engineering]]", "[[Bash Is All You Need]]", "[[Agentic Search]]", "[[Prompt Engineering]]", "[[Bitter Lesson]]", "[[Data Flywheel]]", "[[Finding Your Unknowns]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Peter Steinberger]]", "[[2026-07-22 Claude for Long-Horizon Tasks]]", "[[Claude Tag]]", "[[Claude Code]]", "[[2026-11-24 How to Ship Millions of Lines of Agent-Written Code]]", "[[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]", "[[2026-11-25 1000 Claude Agents Formalized Fermat's Last Theorem]]", "[[2026-11-17 2026 in LLMs]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, model-capabilities, harness-engineering]
+tags: [software-factories, model-capabilities, harness-engineering, security]
 aliases: [Unhobbling, Unhobbling Claude, Spiky Capabilities, Claude Gets Smarter in Spiky Ways]
 ---
 
@@ -36,6 +36,7 @@ All from [[2026-07-06 Field Guide to Fable]]:
 - Jarred Sumner ([[Bun]], Nov 2026): the opening prompt ended "Be ambitious!", and later prompts said "I don't think you're being nearly ambitious enough … you're not believing in yourself enough, Claude"; without that push "the models will start having 0.1% improvements instead of 10% improvements". Of the ideas Claude sized up, 3,277 were rejected before being built, and he suspects many should be retried ([[2026-11-24 How to Ship Millions of Lines of Agent-Written Code]]).
 - Ryan Carson (Oct 2026), citing an OpenAI speaker: "set up the roles and then unhobble the model"; telling his merge manager "make all this better" works ([[2026-11-09 How One Founder Manages 20 AI Coding Agents at Once]]).
 - [[Lance Martin]] (Nov 2026): "agents are now sufficiently advanced that they can actually build primitives that they need to solve hard problems": a Fable 5.2 lead invented its own coordination tables for 999 helpers ([[2026-11-25 1000 Claude Agents Formalized Fermat's Last Theorem]]).
+- Asking for the quality directly ([[Simon Willison]], November 2026): a dull vibe-coded strategy game became fun once he told Opus 5.5 "This game isn't fun enough yet. Make it a LOT more fun"; it ran 12 hours and play-tested 1,000 simulated battles ([[2026-11-17 2026 in LLMs]]).
 
 ## Related Ideas
 

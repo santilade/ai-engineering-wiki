@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-11-22-build-the-workshop-before-the-software-factory-armin-ronache]]", "[[raw/software-factories/ai-engineer/2026-04-07-agentic-engineering-working-with-ai-not-just-using-it-brenda]]", "[[raw/software-factories/ai-engineer/2026-05-27-the-ai-skill-i-rely-on-daily-priscila-andre-de-oliveira-sent]]", "[[raw/software-factories/ai-engineer/2026-04-18-the-friction-is-your-judgment-armin-ronacher-cristina-poncel]]"]
-related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Pi Coding Agent]]", "[[Software Atelier]]", "[[Code Mode]]", "[[Durable Execution]]", "[[Factory Metrics]]", "[[Software Factory]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Codex]]", "[[AI Slop]]", "[[Bash Is All You Need]]", "[[Bitter Lesson]]", "[[Disposable vs Durable Software]]", "[[Formal Verification]]", "[[Harness Engineering]]", "[[Human-in-the-Loop]]", "[[Long-Running Agents]]", "[[Michelin Kitchen]]", "[[Reward Hacking]]", "[[Theory of Constraints]]", "[[2026-05-27 Comprehend First Code Later]]", "[[2026-04-18 The Friction Is Your Judgment]]"]
+related: ["[[2026-11-22 Build the Workshop Before the Software Factory]]", "[[Pi Coding Agent]]", "[[Software Atelier]]", "[[Code Mode]]", "[[Durable Execution]]", "[[Factory Metrics]]", "[[Software Factory]]", "[[2026-04-07 Agentic Engineering Working With AI Not Just Using It]]", "[[Codex]]", "[[AI Slop]]", "[[Bash Is All You Need]]", "[[Bitter Lesson]]", "[[Disposable vs Durable Software]]", "[[Formal Verification]]", "[[Harness Engineering]]", "[[Human-in-the-Loop]]", "[[Long-Running Agents]]", "[[Michelin Kitchen]]", "[[Reward Hacking]]", "[[Theory of Constraints]]", "[[2026-05-27 Comprehend First Code Later]]", "[[2026-04-18 The Friction Is Your Judgment]]", "[[Secure by Design]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, people, agent-harness]

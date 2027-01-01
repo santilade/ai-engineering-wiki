@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/security/ai-engineer/2026-09-03-tethered-our-agents-are-us-shu-fang-two-sigma]]"]
-related: ["[[Agent Security]]", "[[Agent Identity]]", "[[Agent Observability]]", "[[Agent Permissions]]", "[[Prompt Injection]]", "[[Lethal Trifecta]]", "[[Claude Code]]", "[[Gemini]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Agents as Distributed Systems]]"]
+related: ["[[Agent Security]]", "[[Agent Identity]]", "[[Agent Observability]]", "[[Agent Permissions]]", "[[Prompt Injection]]", "[[Lethal Trifecta]]", "[[Claude Code]]", "[[Gemini]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Agents as Distributed Systems]]", "[[2026-10-25 Can Your AI Analyst Keep a Secret]]"]
 supersedes: []
 superseded_by: []
 tags: [security, agent-security, identity, enterprise, self-hosting]

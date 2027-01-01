@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-11-21-what-runs-where-local-ai-in-production-ahmad-osman-osmantic]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]"]
-related: ["[[2026-11-21 What Runs Where Local AI in Production]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Inference Engines]]", "[[Inference Economics]]", "[[Small Language Models]]", "[[Continual Learning]]", "[[Quantization]]", "[[NVIDIA]]", "[[EXO Labs]]", "[[Alex Cheema]]"]
+related: ["[[2026-11-21 What Runs Where Local AI in Production]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Inference Engines]]", "[[Inference Economics]]", "[[Small Language Models]]", "[[Continual Learning]]", "[[Quantization]]", "[[NVIDIA]]", "[[EXO Labs]]", "[[Alex Cheema]]", "[[Guardrail Classifiers]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, local-inference, person]

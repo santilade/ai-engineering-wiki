@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-weight-folding-cuda-streams-and-the-bug-that-made-my-model-s]]"]
-related: ["[[Filip Makraduli]]", "[[Superlinked]]", "[[GPU Kernels]]", "[[Self-Hosted Inference]]", "[[Small Language Models]]", "[[Quantization]]", "[[Gemma]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Daniel Han]]", "[[2026-09-19 Two Bugs That Hid in Plain Sight]]", "[[Modal]]", "[[2026-06-02 What Lies Beneath the API]]"]
+related: ["[[Filip Makraduli]]", "[[Superlinked]]", "[[GPU Kernels]]", "[[Self-Hosted Inference]]", "[[Small Language Models]]", "[[Quantization]]", "[[Gemma]]", "[[2026-07-17 Special Topics in Kernels RL and Reward Hacking]]", "[[Daniel Han]]", "[[2026-09-19 Two Bugs That Hid in Plain Sight]]", "[[Modal]]", "[[2026-06-02 What Lies Beneath the API]]", "[[Guardrail Classifiers]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, gpu-kernels, inference, model-architecture, debugging, superlinked]

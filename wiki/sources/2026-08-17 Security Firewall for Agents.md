@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/security/ai-engineer/2026-08-17-security-firewall-for-agents-ryan-dahl-deno]]"]
-related: ["[[Agent Security]]", "[[Agent Identity]]", "[[Deterministic Agent Guardrails]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Prompt Injection]]", "[[Model Context Protocol]]", "[[Model Gateway]]", "[[OpenClaw]]", "[[Codex]]", "[[LLM-as-Judge]]", "[[Human-in-the-Loop]]"]
+related: ["[[Agent Security]]", "[[Agent Identity]]", "[[Deterministic Agent Guardrails]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Prompt Injection]]", "[[Model Context Protocol]]", "[[Model Gateway]]", "[[OpenClaw]]", "[[Codex]]", "[[LLM-as-Judge]]", "[[Human-in-the-Loop]]", "[[Tailscale]]", "[[2026-06-01 What If the Network Was the Sandbox]]"]
 supersedes: []
 superseded_by: []
 tags: [security, agent-security, egress, incident-response]
@@ -62,7 +62,7 @@ A 19-minute talk at AI Engineer World's Fair (Claws and Personal Agents track, 3
 ![[raw/assets/security/ai-engineer/2026-08-17-security-firewall-for-agents-ryan-dahl-deno/00-14-40.jpg]]
 
 - Credential injection, "agents should never see credentials" (slide): databases (Postgres, ClickHouse), generic HTTP (bearer and header tokens, cookies, mTLS client certs), AI providers (Anthropic, OpenAI and Codex, Gemini), cloud (AWS SigV4, Google GKE, SSH, Tailscale), SaaS APIs (GitHub, Slack, Discord, Telegram, Notion), plus OAuth protocols (14:41–15:28) ([[raw/security/ai-engineer/2026-08-17-security-firewall-for-agents-ryan-dahl-deno]]).
-- Deno runs its agents inside a Tailscale tailnet with Claw Patrol as the exit node, and Tailscale identity also authenticates the dashboard; WireGuard works for others. Claw Patrol holds all the production credentials, "so you have to be very careful with it" (15:28–16:32) ([[raw/security/ai-engineer/2026-08-17-security-firewall-for-agents-ryan-dahl-deno]]).
+- Deno runs its agents inside a [[Tailscale]] tailnet with Claw Patrol as the exit node, and Tailscale identity also authenticates the dashboard; WireGuard works for others. Claw Patrol holds all the production credentials, "so you have to be very careful with it" (15:28–16:32) ([[raw/security/ai-engineer/2026-08-17-security-firewall-for-agents-ryan-dahl-deno]]).
 - Thesis: "agents can't be trusted to police themselves", including security plugins inside the agent software; the boundary has to be elsewhere (16:32–17:16) ([[raw/security/ai-engineer/2026-08-17-security-firewall-for-agents-ryan-dahl-deno]]).
 
 ### Q&A

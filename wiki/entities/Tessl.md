@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-12-29
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-10-06-harness-engineering-how-to-build-a-software-factory-dru-knox]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-01-09-spec-driven-development-agentic-coding-at-faang-scale-and-qu]]"]
-related: ["[[Patrick Debois]]", "[[Software Factory]]", "[[Concurrent Delivery]]", "[[Dark Factory]]", "[[Gardening Loops]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Dru Knox]]", "[[2026-10-06 Harness Engineering How to Build a Software Factory]]", "[[Harness Engineering]]", "[[Agent Skills]]", "[[Self-Improvement Loop]]", "[[Inner Loop and Outer Loop]]", "[[Agent Readiness]]", "[[Code Review Agents]]", "[[2026-05-03 Context Is the New Code]]", "[[Context Development Lifecycle]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Kiro]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-12-14-multiplayer-software-factories-patrick-debois-tessl]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-10-06-harness-engineering-how-to-build-a-software-factory-dru-knox]]", "[[raw/software-factories/ai-engineer/2026-05-03-context-is-the-new-code-patrick-debois-tessl]]", "[[raw/software-factories/ai-engineer/2026-01-09-spec-driven-development-agentic-coding-at-faang-scale-and-qu]]", "[[raw/security/ai-engineer/2026-07-20-agentic-security-permissions-provenance-and-the-agent-supply]]"]
+related: ["[[Patrick Debois]]", "[[Software Factory]]", "[[Concurrent Delivery]]", "[[Dark Factory]]", "[[Gardening Loops]]", "[[2026-12-14 Multiplayer Software Factories]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Dru Knox]]", "[[2026-10-06 Harness Engineering How to Build a Software Factory]]", "[[Harness Engineering]]", "[[Agent Skills]]", "[[Self-Improvement Loop]]", "[[Inner Loop and Outer Loop]]", "[[Agent Readiness]]", "[[Code Review Agents]]", "[[2026-05-03 Context Is the New Code]]", "[[Context Development Lifecycle]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Kiro]]", "[[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, companies]
+tags: [software-factories, companies, security]
 aliases: [Tessl Factory, tessl.io, Tessl Agent, Tessl Launch]
 ---
 
@@ -42,6 +42,7 @@ Tessl is a company that sells skill and context tooling (review, optimization, a
 
 ## Relationships
 
+- [[Steve Yegge]] says he advises Tessl and that it works on agents that watch over other agents ("who's looking over your agent's shoulders") (June 2026) ([[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]).
 - Employer of [[Patrick Debois]] ([[2026-12-14 Multiplayer Software Factories]]) and [[Dru Knox]], head of product and design ([[2026-10-06 Harness Engineering How to Build a Software Factory]]).
 
 ## Open Questions

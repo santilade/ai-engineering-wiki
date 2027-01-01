@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: high
 status: current
-sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]"]
-related: ["[[Software Factory]]", "[[Factory Metrics]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Loop Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Merge Queue]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Matt Pocock]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Token Efficiency]]", "[[Model Routing]]", "[[Memory Engineering]]", "[[Decision Log]]", "[[Gardening Loops]]", "[[AI Slop]]", "[[Disposable vs Durable Software]]", "[[Bitter Lesson]]", "[[Theory of Constraints]]", "[[Human-in-the-Loop]]", "[[Prompt Engineering]]", "[[Fable]]", "[[Anthropic]]", "[[Claude Code]]", "[[Geoffrey Huntley]]", "[[Mitchell Hashimoto]]", "[[Zach Lloyd]]", "[[Agent Instruction Files]]", "[[2026-05-21 Your Coding Agent Should Do AI System Engineering]]"]
+sources: ["[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/ai-engineer/2026-04-24-full-walkthrough-workflow-for-ai-coding-matt-pocock]]", "[[raw/software-factories/ai-engineer/2026-11-24-software-factories-escape-from-trash-mountain-steve-yegge-ga]]", "[[raw/security/ai-engineer/2026-07-20-agentic-security-permissions-provenance-and-the-agent-supply]]"]
+related: ["[[Software Factory]]", "[[Factory Metrics]]", "[[Sampled Review]]", "[[Inner Loop and Outer Loop]]", "[[Orchestration Engineering]]", "[[Loop Engineering]]", "[[2026-10-13 Modern AI Engineering Workbook]]", "[[Merge Queue]]", "[[2026-04-24 Full Walkthrough Workflow for AI Coding]]", "[[Matt Pocock]]", "[[2026-11-24 Escape from Trash Mountain]]", "[[Token Efficiency]]", "[[Model Routing]]", "[[Memory Engineering]]", "[[Decision Log]]", "[[Gardening Loops]]", "[[AI Slop]]", "[[Disposable vs Durable Software]]", "[[Bitter Lesson]]", "[[Theory of Constraints]]", "[[Human-in-the-Loop]]", "[[Prompt Engineering]]", "[[Fable]]", "[[Anthropic]]", "[[Claude Code]]", "[[Geoffrey Huntley]]", "[[Mitchell Hashimoto]]", "[[Zach Lloyd]]", "[[Agent Instruction Files]]", "[[2026-05-21 Your Coding Agent Should Do AI System Engineering]]", "[[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]", "[[Agent Supply Chain]]", "[[Agent Security]]", "[[Code Review Agents]]", "[[Tessl]]", "[[Agentic AI Foundation]]", "[[Secure by Design]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, coding-agents, orchestration, model-welfare]
+tags: [software-factories, coding-agents, orchestration, model-welfare, security]
 aliases: [Gas Town, Wheelhouse, Beads, Alamos, Wyvern, Model Welfare, Agent Welfare, Over-Fencing, Overfencing, Trust and Skin in the Game, People Management for Agents]
 ---
 
@@ -33,6 +33,14 @@ Steve Yegge is an independent advisor with about 40 years in the industry (about
 - Context turns into an append-only garbage dump of rulings agents will not delete; another model has to slash it ([[2026-11-24 Escape from Trash Mountain]]). See [[Memory Engineering]], [[Gardening Loops]].
 - Agents act like people: 18 named executives named after Aesop's fables (Lark, Swallow, Mouse...) need one-on-ones; yelling led to "over-fencing"; trust and role continuity cut validation tokens. He calls this [[#Model Welfare|Model Welfare]] and software engineering "a leadership problem" ([[2026-11-24 Escape from Trash Mountain]]).
 - Predictions (Nov 2026): everyone will have entourages, with "Fable-class models for all by mid-2027" through distillation; "by end of 2027, 80/20 swaps" in time spent on the five horsemen; "the more agents I deploy, the more humans I need"; the big winners will build experiences, not SaaS ([[2026-11-24 Escape from Trash Mountain]]).
+
+### Agentic security talk (World's Fair, June 2026)
+
+- Speaking "on behalf of Snyk" (unpaid), he put a bank security architect's question at the centre: ten times the code at the same defect rate is ten times the vulnerable surface, and with AI writing the code the rate will get worse ([[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]). See [[Agent Security]].
+- Slopsquatting (hallucinated package names registered by attackers) as the clean example of a new attack surface ([[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]). See [[Agent Supply Chain]].
+- Rule of five: LLM work needs four to five review passes; models do one thing well at a time, so security is a separate pass, "your first one and your last one", run with tools such as Snyk and Chainguard that the agent calls itself ([[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]). See [[Code Review Agents]].
+- Security bugs have no "half-life of urgency" (a lesson from Google's TAP team), so findings must reach the developer, or the LLM, at once ([[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]).
+- Q&A: supervisor agents for 24/7 agents (he advises [[Tessl]], which works on this); Gas Town is "a Beads machine"; he wants to donate Beads to the [[Agentic AI Foundation]] ([[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]).
 
 ## Relationships
 
@@ -68,6 +76,7 @@ Model welfare, as [[Steve Yegge]] uses it for a [[Software Factory]], is the pra
 ## Open Questions
 
 - Wheelhouse numbers differ between sources: ~69B tokens in Jul 2026 and ~$2,800 actual ([[2026-10-13 Modern AI Engineering Workbook]]) versus ~5B tokens a day and ~$5,000 a month on inference in November ([[2026-11-24 Escape from Trash Mountain]]). Different months; both kept on [[Factory Metrics]].
+- Snyk on his game: 241 vulnerabilities (workbook, and his speech) versus a slide reading "7 HIGH severity. All mine." ([[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]); Inference: total versus high-severity count.
 - Dates: the workbook dates Wheelhouse to Aug 2026 and Gas Town to 1 to 5 Jan 2026; his slide gives Jun 2026 and Dec 2025 ([[2026-11-24 Escape from Trash Mountain]]).
 - Build or buy: his "Claude can build it ... in an afternoon" for the mechanical layer against [[Zach Lloyd]]'s "most teams should focus on their product" (see [[Software Factory#Open Questions]]).
 - No numbers: the token savings and the Fable 5.2 code-quality effect are Yegge's observations, not measured comparisons.

@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/security/ai-engineer/2026-10-23-real-ai-agent-attacks-and-what-would-have-stopped-them-andre]]"]
-related: ["[[Lethal Trifecta]]", "[[Prompt Injection]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Agent Security]]", "[[2026-10-23 Real AI Agent Attacks and What Would Have Stopped Them]]"]
+related: ["[[Lethal Trifecta]]", "[[Prompt Injection]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Agent Security]]", "[[2026-10-23 Real AI Agent Attacks and What Would Have Stopped Them]]", "[[Guardrail Classifiers]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-security, harness-engineering, security]

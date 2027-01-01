@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/security/ai-engineer/2026-10-27-300-agents-60-people-how-we-secured-our-own-ai-agents-aiden]]"]
-related: ["[[Agent Security]]", "[[Prompt Injection]]", "[[Agent Permissions]]", "[[Agent Observability]]", "[[Model Gateway]]", "[[Shadow AI]]", "[[Code Review Agents]]", "[[Model Context Protocol]]", "[[Model Routing]]", "[[Lethal Trifecta]]"]
+related: ["[[Agent Security]]", "[[Prompt Injection]]", "[[Agent Permissions]]", "[[Agent Observability]]", "[[Model Gateway]]", "[[Shadow AI]]", "[[Code Review Agents]]", "[[Model Context Protocol]]", "[[Model Routing]]", "[[Lethal Trifecta]]", "[[Guardrail Classifiers]]"]
 supersedes: []
 superseded_by: []
 tags: [security, agent-security, observability, vendor]

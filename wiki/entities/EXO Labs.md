@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-05-26-run-frontier-ai-at-home-alex-cheema-exo-labs]]", "[[raw/self-hosting/ai-engineer/2026-11-21-what-runs-where-local-ai-in-production-ahmad-osman-osmantic]]"]
-related: ["[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Quantization]]", "[[Speculative Decoding]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[Alex Cheema]]", "[[Prefill-Decode Disaggregation]]", "[[2026-11-21 What Runs Where Local AI in Production]]", "[[Ahmad Osman]]"]
+related: ["[[2026-07-11 State of the Union Why Local Why Now]]", "[[NVIDIA]]", "[[Local Inference]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Quantization]]", "[[Speculative Decoding]]", "[[2026-05-26 Run Frontier AI at Home]]", "[[Alex Cheema]]", "[[Prefill-Decode Disaggregation]]", "[[2026-11-21 What Runs Where Local AI in Production]]", "[[Ahmad Osman]]", "[[Tailscale]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, local-inference, company]
@@ -24,7 +24,7 @@ Company building software to run large open models on local hardware, co-founded
 ### The EXO app (April 2026 workshop)
 
 - Mission: "drive down the cost of running frontier AI systems locally", working across models, software and hardware; the name comes from exocortex ([[2026-05-26 Run Frontier AI at Home]]).
-- One background app per device; devices discover each other, form a mesh over any connection (Thunderbolt, Ethernet, Wi-Fi), and EXO picks how to split each model "instance" from a live view of the physical topology. Every device serves the same HTTP API and dashboard; remote access goes through Tailscale, not bundled ([[2026-05-26 Run Frontier AI at Home]]).
+- One background app per device; devices discover each other, form a mesh over any connection (Thunderbolt, Ethernet, Wi-Fi), and EXO picks how to split each model "instance" from a live view of the physical topology. Every device serves the same HTTP API and dashboard; remote access goes through [[Tailscale]], not bundled ([[2026-05-26 Run Frontier AI at Home]]).
 - Cluster state is event-sourced: each node writes an append-only log, logs are merged, and a new node replays the history, so requests survive devices joining, sleeping or leaving ([[2026-05-26 Run Frontier AI at Home]]). See [[Agents as Distributed Systems]].
 - RDMA over Thunderbolt 5 cut Mac-to-Mac latency from about 300 µs to single-digit microseconds, which made tensor parallelism (two synchronizations per layer) faster than a single device rather than only bigger (self-reported) ([[2026-05-26 Run Frontier AI at Home]]).
 - Demo: GLM 5.1 (about 1T parameters, 4-bit, almost 400 GB) tensor-parallel over MLX RDMA on four 512 GB Mac Studios; Qwen3.5-35B-A3B at 80.5 tok/s on two of them (on screen). Instances can mix engines: MLX on Macs, vLLM (CUDA) on an NVIDIA box ([[2026-05-26 Run Frontier AI at Home]]).
