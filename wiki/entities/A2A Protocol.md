@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineer/2026-11-10-your-sub-agents-are-a-distributed-system-treat-them-like-one]]"]
-related: ["[[Agentic AI Foundation]]", "[[Model Context Protocol]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Ontology Engineering]]", "[[Graph Engineering]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-10 Your Sub-Agents Are a Distributed System]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/09-orchestration-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/10-ontology-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/software-factories/ai-engineer/2026-11-10-your-sub-agents-are-a-distributed-system-treat-them-like-one]]", "[[raw/security/ai-engineer/2026-10-23-real-ai-agent-attacks-and-what-would-have-stopped-them-andre]]"]
+related: ["[[Agentic AI Foundation]]", "[[Model Context Protocol]]", "[[Orchestration Engineering]]", "[[Multi-Agent Systems]]", "[[Ontology Engineering]]", "[[Graph Engineering]]", "[[2026-11-30 Orchestration Engineering Research]]", "[[2026-11-30 Ontology Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[2026-11-10 Your Sub-Agents Are a Distributed System]]", "[[2026-10-23 Real AI Agent Attacks and What Would Have Stopped Them]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, agent-standards, orchestration-engineering]
+tags: [software-factories, agent-standards, orchestration-engineering, security]
 aliases: [A2A, Agent2Agent]
 ---
 
@@ -21,6 +21,7 @@ The A2A (Agent2Agent) Protocol is an open standard for agent discovery, task del
 - On 2026-08-17 A2A joined the [[Agentic AI Foundation]] next to MCP, AGENTS.md, goose and agentgateway ([[2026-11-30 Orchestration Engineering Research]]).
 - Scope: agent discovery, task delegation and result exchange ([[2026-11-30 Orchestration Engineering Research]]).
 - A2A task states (completed, failed, canceled, rejected, input-required, auth-required) give sub-agent hand-offs an explicit outcome slot, though an agent can still report completed while its text says otherwise (Girish Konda, November 2026) ([[2026-11-10 Your Sub-Agents Are a Distributed System]]).
+- Security view: "A2A scares me a lot" (Andrey Rybka, Bloomberg, October 2026), because a low-privilege agent talked a powerful one into copying data; he asks for agent-to-agent mutual authentication and scoped credentials ([[2026-10-23 Real AI Agent Attacks and What Would Have Stopped Them]]).
 
 ## Relationships
 

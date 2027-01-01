@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]"]
-related: ["[[Harness Engineering]]", "[[AI Engineering Disciplines]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Guides and Sensors]]", "[[Lethal Trifecta]]", "[[Agents Rule of Two]]", "[[Prompt Injection]]", "[[Deterministic Agent Guardrails]]", "[[Claude Code]]", "[[Codex]]", "[[LangChain Deep Agents]]", "[[Cursor]]", "[[Manus]]", "[[Birgitta Böckeler]]", "[[Philipp Schmid]]", "[[Simon Willison]]", "[[METR Time Horizon]]", "[[Tool Engineering]]", "[[Context Engineering]]", "[[Loop Engineering]]", "[[METR]]", "[[Anthropic]]", "[[LangChain]]", "[[Andrej Karpathy]]", "[[Agent Benchmarks]]", "[[Tool Poisoning]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[2026-07-13 From Fork to Fleet]]", "[[Abhishek Bhardwaj]]", "[[2026-10-23 Don't Trust Your AI Agents Test Them Like a Scientist]]", "[[Vivek Trivedy]]", "[[Data Flywheel]]"]
+related: ["[[Harness Engineering]]", "[[AI Engineering Disciplines]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Guides and Sensors]]", "[[Lethal Trifecta]]", "[[Agents Rule of Two]]", "[[Prompt Injection]]", "[[Deterministic Agent Guardrails]]", "[[Claude Code]]", "[[Codex]]", "[[LangChain Deep Agents]]", "[[Cursor]]", "[[Manus]]", "[[Birgitta Böckeler]]", "[[Philipp Schmid]]", "[[Simon Willison]]", "[[METR Time Horizon]]", "[[Tool Engineering]]", "[[Context Engineering]]", "[[Loop Engineering]]", "[[METR]]", "[[Anthropic]]", "[[LangChain]]", "[[Andrej Karpathy]]", "[[Agent Benchmarks]]", "[[Tool Poisoning]]", "[[2026-11-30 Context Engineering Research]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[2026-07-13 From Fork to Fleet]]", "[[Abhishek Bhardwaj]]", "[[2026-10-23 Don't Trust Your AI Agents Test Them Like a Scientist]]", "[[Vivek Trivedy]]", "[[Data Flywheel]]", "[[Agent Security]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, agent-security, ai-engineering-disciplines, research-notes]

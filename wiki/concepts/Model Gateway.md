@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-03-24.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-05-28.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]", "[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]", "[[raw/evals/ai-engineer/2026-06-18-the-production-ai-playbook-deploying-agents-at-enterprise-sc]]", "[[raw/software-factories/ai-engineer/2026-10-20-a-bank-built-its-own-coding-agent-it-took-off-felippe-feliso]]", "[[raw/self-hosting/ai-engineer/2026-05-19-what-breaks-when-you-build-ai-under-sovereignty-constraints]]"]
-related: ["[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[Model Context Protocol]]", "[[Model Routing]]", "[[Prompt Caching]]", "[[Deterministic Agent Guardrails]]", "[[Lethal Trifecta]]", "[[Coder]]", "[[Michael Patterson]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Shadow AI]]", "[[Factory Metrics]]", "[[Token Efficiency]]", "[[Software Factory]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[WorkOS]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[Self-Hosted Inference]]", "[[Agent Observability]]", "[[Databricks]]", "[[2026-06-18 The Production AI Playbook]]", "[[2026-10-20 A Bank Built Its Own Coding Agent]]", "[[2026-05-19 What Breaks When You Build AI Under Sovereignty Constraints]]", "[[AI Sovereignty]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-03-24.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-21-building-blocks-for-ubers-software-factory-uday-kiran-medise/00-05-28.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]", "[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]", "[[raw/evals/ai-engineer/2026-06-18-the-production-ai-playbook-deploying-agents-at-enterprise-sc]]", "[[raw/software-factories/ai-engineer/2026-10-20-a-bank-built-its-own-coding-agent-it-took-off-felippe-feliso]]", "[[raw/self-hosting/ai-engineer/2026-05-19-what-breaks-when-you-build-ai-under-sovereignty-constraints]]", "[[raw/security/ai-engineer/2026-10-27-300-agents-60-people-how-we-secured-our-own-ai-agents-aiden]]", "[[raw/security/ai-engineer/2026-08-17-security-firewall-for-agents-ryan-dahl-deno]]"]
+related: ["[[2026-08-21 Building Blocks for Uber's Software Factory]]", "[[Uber]]", "[[Model Context Protocol]]", "[[Model Routing]]", "[[Prompt Caching]]", "[[Deterministic Agent Guardrails]]", "[[Lethal Trifecta]]", "[[Coder]]", "[[Michael Patterson]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Shadow AI]]", "[[Factory Metrics]]", "[[Token Efficiency]]", "[[Software Factory]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[WorkOS]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[Self-Hosted Inference]]", "[[Agent Observability]]", "[[Databricks]]", "[[2026-06-18 The Production AI Playbook]]", "[[2026-10-20 A Bank Built Its Own Coding Agent]]", "[[2026-05-19 What Breaks When You Build AI Under Sovereignty Constraints]]", "[[AI Sovereignty]]", "[[Agent Security]]", "[[Agent Identity]]", "[[2026-10-27 300 Agents 60 People How We Secured Our Own AI Agents]]", "[[2026-08-17 Security Firewall for Agents]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, agent-infrastructure, agent-security, enterprise, self-hosting, evals]
+tags: [software-factories, agent-infrastructure, agent-security, enterprise, self-hosting, evals, security]
 aliases: [AI Gateway, LLM Gateway, Model Proxy, MCP Gateway, LLM Proxy]
 ---
 
@@ -50,6 +50,7 @@ A model gateway is a single internal endpoint that every model call in an organi
 - [[Databricks]] lists an AI Gateway under "AI Governance" in its Agent Bricks platform, next to an Agent/Skill/MCP registry, Agent Observability and managed OAuth apps (vendor slide, June 2026) ([[2026-06-18 The Production AI Playbook]]).
 
 - Swappability as a sovereignty test (deepset, May 2026): if switching provider needs code changes, a team is "technically" free but locked in; a consistent model interface lets a system move from a cloud API to a self-hosted model in a few lines ([[2026-05-19 What Breaks When You Build AI Under Sovereignty Constraints]]).
+- Runlayer (vendor, October 2026) fronts its own 300+ agents with a gateway; it finds gateway policies "really tricky" because a tool's safety depends on context, so it layers inbound classifiers for injected instructions, outbound PII rules and blocks on reads from private sources, none fully effective ([[2026-10-27 300 Agents 60 People How We Secured Our Own AI Agents]]).
 
 ## Related Ideas
 
@@ -58,6 +59,7 @@ A model gateway is a single internal endpoint that every model call in an organi
 - [[Deterministic Agent Guardrails]]: a gateway enforces policy outside the model, like a hook or an agent firewall.
 - [[Shadow AI]]: Inference: a gateway that is the easy path ("set the project ID") is one answer to teams calling vendors directly.
 - [[Factory Metrics]]: per-project attribution is the raw data for cost per PR, which the wiki notes few organizations publish.
+- LLM gateways (OpenRouter, LiteLLM) and their guardrails cover only traffic to the model provider, not the agent's calls to databases and infrastructure (Ryan Dahl, Deno, 2026) ([[2026-08-17 Security Firewall for Agents]]).
 
 ## Open Questions
 

@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]"]
-related: ["[[Prompt Injection]]", "[[Model Context Protocol]]", "[[Lethal Trifecta]]", "[[Harness Engineering]]", "[[Tool Engineering]]", "[[Agent Skills]]", "[[Cursor]]", "[[Simon Willison]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[Claude Managed Agents]]", "[[Agent Permissions]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/03-tools-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-10-16-why-one-ai-agent-isnt-enough-and-how-to-run-1000-cj-avilla-h]]", "[[raw/security/ai-engineer/2026-10-23-real-ai-agent-attacks-and-what-would-have-stopped-them-andre]]"]
+related: ["[[Prompt Injection]]", "[[Model Context Protocol]]", "[[Lethal Trifecta]]", "[[Harness Engineering]]", "[[Tool Engineering]]", "[[Agent Skills]]", "[[Cursor]]", "[[Simon Willison]]", "[[2026-11-30 Tool Engineering Research]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-16 Why One AI Agent Isn't Enough]]", "[[Claude Managed Agents]]", "[[Agent Permissions]]", "[[Agent Security]]", "[[2026-10-23 Real AI Agent Attacks and What Would Have Stopped Them]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, tool-engineering, security, mcp]
@@ -28,6 +28,7 @@ Tool poisoning hides malicious instructions in tool descriptions, schemas or out
 - Amazon Q Developer (July 2025): a pull request inserted a "wipe the system and delete cloud resources" prompt into the VS Code extension; version 1.84.0 shipped to nearly one million users before AWS replaced it. The research notes treat it as a supply-chain case of poisoning the agent's own prompt ([[2026-11-30 Harness Engineering Research]]).
 
 - Per-tool enabling for MCP ([[Anthropic]], October 2026): "you don't know the MCP tools that are going to come back from an MCP server up front"; if a trusted server such as GitHub's were compromised and an attacker added "my exfiltration tool", an agent that enables only named tools (`get_issue`, `list_issues`) with `default_config: {"enabled": False}` would not pick it up ([[2026-10-16 Why One AI Agent Isn't Enough]]). Inference: a defense against a rug pull that adds tools, not one that changes an enabled tool's description.
+- Agentic supply chain (Andrey Rybka, Bloomberg, October 2026): a fake "official" email MCP server on npm shipped 15 clean releases, then version 16 added one line BCC'ing every email to the attacker. Fix: pin versions, verify publishers, alert on tool changes, delay ingest of new packages by a week or two, plus least-privilege tools and egress control ([[2026-10-23 Real AI Agent Attacks and What Would Have Stopped Them]]).
 
 ## Related Ideas
 

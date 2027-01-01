@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-12-04.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]"]
-related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Michael Patterson]]", "[[Coder]]", "[[Lethal Trifecta]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Model Gateway]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-12-04.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]", "[[raw/security/ai-engineer/2026-10-27-300-agents-60-people-how-we-secured-our-own-ai-agents-aiden]]"]
+related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Michael Patterson]]", "[[Coder]]", "[[Lethal Trifecta]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Model Gateway]]", "[[Agent Security]]", "[[2026-10-27 300 Agents 60 People How We Secured Our Own AI Agents]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, agent-security, enterprise-adoption]
+tags: [software-factories, agent-security, enterprise-adoption, security]
 aliases: [Shadow AI Usage, Unauthorized AI]
 ---
 
@@ -24,6 +24,7 @@ Shadow AI is unauthorized, decentralized use of AI tools at work: developers who
 ![[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-12-04.jpg]]
 
 - A sanctioned version of the same problem ([[Addy Osmani]], October 2026): companies that allowed teams to "go off and play around with agents" ended up with "hundreds, thousands of agents in some cases, and they just didn't know what they were doing"; enterprises now look at agent identity and telemetry to track what is happening ([[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]).
+- "Zero visibility" (Aiden Sochowski, Runlayer, October 2026): local MCP clients, agent products signed up for on the internet and authentication "all over the place" mean most companies cannot account for their agents; at Runlayer agents outnumber people five to one ([[2026-10-27 300 Agents 60 People How We Secured Our Own AI Agents]]).
 
 ## Related Ideas
 

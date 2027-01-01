@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-11-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineering-disciplines/01-prompt-engineering]]"]
-related: ["[[Prompt Engineering]]", "[[AI Engineering Disciplines]]", "[[Agent Skills]]", "[[Agent Instruction Files]]", "[[Agentic AI Foundation]]", "[[Automatic Prompt Optimization]]", "[[Prompt Injection]]", "[[Lethal Trifecta]]", "[[Prompt Caching]]", "[[Progressive Disclosure]]", "[[Claude Code]]", "[[Cursor]]", "[[Simon Willison]]", "[[Context Engineering]]", "[[Tool Engineering]]", "[[Memory Engineering]]", "[[Loop Engineering]]", "[[Harness Engineering]]", "[[Model Context Protocol]]", "[[Codex]]", "[[Context Failure Modes]]", "[[Agent Permissions]]", "[[2026-11-30 Tool Engineering Research]]", "[[Responses API]]", "[[2026-09-26 Beating RL With Reflection GEPA and Optimize Anything]]", "[[Lakshya Agrawal]]"]
+related: ["[[Prompt Engineering]]", "[[AI Engineering Disciplines]]", "[[Agent Skills]]", "[[Agent Instruction Files]]", "[[Agentic AI Foundation]]", "[[Automatic Prompt Optimization]]", "[[Prompt Injection]]", "[[Lethal Trifecta]]", "[[Prompt Caching]]", "[[Progressive Disclosure]]", "[[Claude Code]]", "[[Cursor]]", "[[Simon Willison]]", "[[Context Engineering]]", "[[Tool Engineering]]", "[[Memory Engineering]]", "[[Loop Engineering]]", "[[Harness Engineering]]", "[[Model Context Protocol]]", "[[Codex]]", "[[Context Failure Modes]]", "[[Agent Permissions]]", "[[2026-11-30 Tool Engineering Research]]", "[[Responses API]]", "[[2026-09-26 Beating RL With Reflection GEPA and Optimize Anything]]", "[[Lakshya Agrawal]]", "[[Agent Security]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, prompt-engineering, ai-engineering-disciplines, research-notes]

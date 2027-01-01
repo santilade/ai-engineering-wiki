@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]"]
-related: ["[[Lethal Trifecta]]", "[[Prompt Injection]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]"]
+sources: ["[[raw/software-factories/ai-engineering-disciplines/06-harness-engineering]]", "[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/security/ai-engineer/2026-10-23-real-ai-agent-attacks-and-what-would-have-stopped-them-andre]]"]
+related: ["[[Lethal Trifecta]]", "[[Prompt Injection]]", "[[Harness Engineering]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[Human-in-the-Loop]]", "[[Simon Willison]]", "[[2026-11-30 Harness Engineering Research]]", "[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Agent Security]]", "[[2026-10-23 Real AI Agent Attacks and What Would Have Stopped Them]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, agent-security, harness-engineering]
+tags: [software-factories, agent-security, harness-engineering, security]
 aliases: [Rule of Two]
 ---
 
@@ -26,6 +26,7 @@ The Agents Rule of Two is Meta AI's rule (2025-10-31) that one agent session sho
 - [AB] Travel agent: web content plus private data; a human confirms bookings, so the agent cannot act on its own ([[2026-11-30 Harness Engineering Research]]).
 - [AC] Browsing assistant: web content plus actions; it runs in a sandbox with no session data ([[2026-11-30 Harness Engineering Research]]).
 - [BC] Internal coder: production access plus actions; no untrusted input reaches it ([[2026-11-30 Harness Engineering Research]]).
+- Bloomberg's guiding principle (Andrey Rybka, October 2026): a rule-of-two review on every agent, with human sign-off when a task needs all three; his code-freeze incident had only two of the three and "still went wrong", a reminder that the rule bounds injection, not agent error ([[2026-10-23 Real AI Agent Attacks and What Would Have Stopped Them]]).
 
 ## Related Ideas
 
