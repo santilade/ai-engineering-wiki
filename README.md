@@ -66,7 +66,7 @@ Three layers:
 2. **The wiki** in `wiki/`. The agent writes and maintains every page.
 3. **The schema** in `CLAUDE.md`. It tells the agent how to structure pages, cite sources, link pages and handle outdated or conflicting claims. The agent and I change it as the wiki grows.
 
-Three operations, run as Claude Code slash commands:
+Four operations, run as Claude Code slash commands:
 
 - `/ingest`: read a new source, write its source page, create or update every entity and concept page it touches, update the index and the log. One source often touches 10 or more pages.
 - `/query`: answer a question from the wiki with wikilink citations. Answers worth keeping become synthesis pages, so exploration compounds.
