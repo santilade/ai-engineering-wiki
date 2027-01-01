@@ -1,7 +1,7 @@
 ---
 type: source
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: high
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-07-36.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-13-38.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-11-52.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay/00-16-12.jpg]]"]
@@ -120,7 +120,7 @@ An 18-minute talk by [[Kyle Mistele]], co-founder of [[HumanLayer]], at AI Engin
 
 - Read the code or not? Mistele (July 2026) builds loops so that people keep reading the code and owning it, against Boris Cherny's "I write loops" and the Write-Only Code Summit's thesis (relayed on his slides); [[Peter Steinberger]] the same month calls watching an agent generate "a waste of time" and reviews once per PR ([[2026-07-09 The Golden Age of AI Engineering]]). Inference: Steinberger and Mistele both review the PR; they differ on PR size and on how much the loop should do per run. See [[Human-in-the-Loop#Open Questions]].
 - Is loop engineering over? [[Stanislav Zmiev]] dates the end of the Ralph loop and loop engineering to GPT-5.4 ([[2026-10-26 The Bitter Lesson Ate Your AI Factory]]). Mistele's loops are not in-task scaffolding but scheduled CI workflows with deterministic sensors, which a better model does not remove. See [[Loop Engineering#Open Questions]].
-- "Loops" or pressures? His co-founder [[Dex Horthy]] later (December 2026) says to think in [[Forward Pressure and Back Pressure]] rather than "loops" ([[2026-12-06 12-Factor Factories and the War on Slop]]). Inference: Mistele's schedule is forward pressure and his sensor, CI gate and one-open-PR rule are back pressure, so the two framings describe the same machine.
+- "Loops" or pressures? His co-founder [[Dex Horthy]] later (November 2026) says to think in [[Forward Pressure and Back Pressure]] rather than "loops" ([[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]). Inference: Mistele's schedule is forward pressure and his sensor, CI gate and one-open-PR rule are back pressure, so the two framings describe the same machine.
 - Ralph as "a teaching device" is Mistele's report of what Huntley would say, not Huntley's own words; Huntley's post presents Ralph as a real technique for greenfield work ([[2025-07-14 Ralph Wiggum as a Software Engineer]]).
 - "It'll give you about 50 keys [?] per violation" (10:30): the slide shows the jq filter down to four fields, but not how many fields ast-grep emits.
 - No numbers are given for how many loop PRs were merged versus rejected, or how often `/iterate` was needed.

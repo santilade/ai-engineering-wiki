@@ -64,7 +64,7 @@ Kanat-Alexander calls this a new discipline of software engineering ([[2026-10-2
 
 ## Related Ideas
 
-- [[AI Slop]]: [[Dex Horthy]]'s "Slop is a tool. Not all slop is bad" (vibe coding, prototypes, side projects) agrees with the disposable end ([[2026-12-06 12-Factor Factories and the War on Slop]]); [[Matt Pocock]]'s "bad code is the most expensive it's ever been" describes the durable end ([[2026-04-23 Software Fundamentals Matter More Than Ever]]). Inference: the framework reconciles the two by asking which kind of software is meant.
+- [[AI Slop]]: [[Dex Horthy]]'s "Slop is a tool. Not all slop is bad" (vibe coding, prototypes, side projects) agrees with the disposable end ([[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]); [[Matt Pocock]]'s "bad code is the most expensive it's ever been" describes the durable end ([[2026-04-23 Software Fundamentals Matter More Than Ever]]). Inference: the framework reconciles the two by asking which kind of software is meant.
 - [[Prototyping]]: throwaway prototypes are disposable software by design; their rules (no tests, no polish) match the no-rigor end ([[2026-11-27 Matt Pocock Skills Repository]]).
 - [[Code Explainers#Microworlds|Microworlds]]: [[Geoffrey Litt]] has agents build throwaway tools (a timeline debugger, a step-through migration console) whose only purpose is to help him understand code; "the point isn't building software to ship" ([[2026-07-10 Understanding Is the New Bottleneck]]).
 - [[Deep Modules]]: understandable structure is what durable software needs ([[2026-10-21 Does Code Quality Still Matter]]).

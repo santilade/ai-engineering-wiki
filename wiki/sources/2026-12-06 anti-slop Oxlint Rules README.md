@@ -5,7 +5,7 @@ updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/dmmulroy-anti-slop-readme]]"]
-related: ["[[Deterministic Agent Guardrails]]", "[[AI Slop]]", "[[Agent Skills]]", "[[Dex Horthy]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-08-12 show-me Skill Post]]", "[[12-Factor Factories]]"]
+related: ["[[Deterministic Agent Guardrails]]", "[[AI Slop]]", "[[Agent Skills]]", "[[Dex Horthy]]", "[[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-08-12 show-me Skill Post]]", "[[12-Factor Factories]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-slop, linters, typescript, guardrails, agent-skills]
@@ -20,7 +20,7 @@ README of `dmmulroy/anti-slop`, a set of opinionated Oxlint rules that "reject l
 - The rules are an Oxlint JavaScript plugin (`jsPlugins` in `oxlint.config.ts`), not an ESLint plugin ([[raw/software-factories/web/dmmulroy-anti-slop-readme]]).
 - The author describes it as a personal ruleset: "the ruleset I use with my work, projects, and team. It reflects my preferences and taste rather than attempting to be a universal coding standard" ([[raw/software-factories/web/dmmulroy-anti-slop-readme]]).
 - The README does not use the words "AI" or "agent-written code" to describe what the rules reject. It speaks of low-evidence and low-signal patterns ([[raw/software-factories/web/dmmulroy-anti-slop-readme]]).
-- [[Dex Horthy]] names this repository in practice 6, "fight slop with lint rules" ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- [[Dex Horthy]] names this repository in practice 6, "fight slop with lint rules" ([[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]).
 
 ## Key Points
 
@@ -84,7 +84,7 @@ Grouped by this page; the README gives one flat list ([[raw/software-factories/w
 ## Entities
 
 - dmmulroy: GitHub account that owns the repository. The README gives no full name and no employer ([[raw/software-factories/web/dmmulroy-anti-slop-readme]]). Inference: the same person as "Dillon Mulroy" (`@dillon_mulroy`) in [[2026-08-12 show-me Skill Post]], because the handles match; no source in the wiki states this.
-- [[Dex Horthy]]: cites the repository in a talk ([[2026-12-06 12-Factor Factories and the War on Slop]]).
+- [[Dex Horthy]]: cites the repository in a talk ([[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]).
 - Passing mentions: Cloudflare, the Vite team, Oxlint, Vite+, Effect, Vitest, Jest, Zod, ESLint Stylistic (vendored comment-aware engine, MIT), skills.sh.
 
 ## Concepts
@@ -101,6 +101,6 @@ Grouped by this page; the README gives one flat list ([[raw/software-factories/w
 
 ## Open Questions
 
-- Rule count: the talk says the repository has about 100 rules ([[2026-12-06 12-Factor Factories and the War on Slop]]). The README lists 23 (18 generic and 5 for Effect) ([[raw/software-factories/web/dmmulroy-anti-slop-readme]]). It is not known which count the speaker meant; `cloudflare/oxlint-config` is not in `raw/`.
-- Author and employer: the talk calls the author a principal engineer at Cloudflare ([[2026-12-06 12-Factor Factories and the War on Slop]]). The README does not say this. Its only statement about Cloudflare is that Cloudflare and the Vite team maintain `cloudflare/oxlint-config` ([[raw/software-factories/web/dmmulroy-anti-slop-readme]]).
+- Rule count: the talk says the repository has about 100 rules ([[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]). The README lists 23 (18 generic and 5 for Effect) ([[raw/software-factories/web/dmmulroy-anti-slop-readme]]). It is not known which count the speaker meant; `cloudflare/oxlint-config` is not in `raw/`.
+- Author and employer: the talk calls the author a principal engineer at Cloudflare ([[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]). The README does not say this. Its only statement about Cloudflare is that Cloudflare and the Vite team maintain `cloudflare/oxlint-config` ([[raw/software-factories/web/dmmulroy-anti-slop-readme]]).
 - The README gives no data on the effect of the rules on agent output ([[raw/software-factories/web/dmmulroy-anti-slop-readme]]).

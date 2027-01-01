@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/repos/addyosmani-agent-skills]]", "[[raw/software-factories/addy-osmani/agent-skills-philosophies-and-tips]]", "[[raw/software-factories/repos/mattpocock-skills]]", "[[raw/software-factories/repos/stablyai-orca]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/ai-engineer/2026-10-21-does-code-quality-still-matter-it-depends-on-this-max-kanat]]", "[[raw/software-factories/ai-engineer/2026-07-25-loop-engineering-from-first-principles-kyle-mistele-humanlay]]", "[[raw/software-factories/ai-engineer/2026-12-07-one-rule-one-throwaway-skill-agent-migrations-with-ast-grep]]"]
-related: ["[[Constraint-Driven Development]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Harness Engineering]]", "[[Software Factory]]", "[[Addy Osmani Agent Skills]]", "[[Matt Pocock Skills]]", "[[Orca]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Reward Hacking]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-10-21 Does Code Quality Still Matter]]", "[[Disposable vs Durable Software]]", "[[Max Kanat-Alexander]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Agentic Control Loops]]", "[[2026-12-07 One Rule One Throwaway Skill]]", "[[Agent-Driven Code Migrations]]"]
+related: ["[[Constraint-Driven Development]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[Harness Engineering]]", "[[Software Factory]]", "[[Addy Osmani Agent Skills]]", "[[Matt Pocock Skills]]", "[[Orca]]", "[[2026-11-23 Addy Osmani Agent Skills Repo]]", "[[2026-11-18 Agent Skills Philosophies and Tips]]", "[[2026-11-27 Matt Pocock Skills Repository]]", "[[2026-11-30 Orca Repo]]", "[[2026-11-14 All Code Is Slop Except Mine]]", "[[Reward Hacking]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[2026-10-21 Does Code Quality Still Matter]]", "[[Disposable vs Durable Software]]", "[[Max Kanat-Alexander]]", "[[2026-07-25 Loop Engineering from First Principles]]", "[[Agentic Control Loops]]", "[[2026-12-07 One Rule One Throwaway Skill]]", "[[Agent-Driven Code Migrations]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-verification, lint-rules]
@@ -26,7 +26,7 @@ A ratchet is a check or constraint that only gets stricter over time: it records
 
 - A stricter lint rule applies to all files that already pass; the other files go on an exception list. Matt Pocock's software-factory skill has a ratchet task that runs daily and takes one file off the list ([[2026-11-27 Matt Pocock Skills Repository]], [[Deterministic Agent Guardrails]]).
 - "Ratchet" is one of the four example kinds of Task in that skill, next to review, explore and implement ([[2026-11-27 Matt Pocock Skills Repository]]).
-- poteto gives the same order of work: first a lint rule that blocks new occurrences of an anti-pattern, then clean up the old ones ([[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- poteto gives the same order of work: first a lint rule that blocks new occurrences of an anti-pattern, then clean up the old ones ([[2026-11-14 All Code Is Slop Except Mine]]).
 
 ### Adoption ratchet
 
@@ -44,7 +44,7 @@ A ratchet is a check or constraint that only gets stricter over time: it records
 ## Related Ideas
 
 - [[Constraint-Driven Development]]: the ratchet is its fallback when no target exists, and its watch for weakening moves keeps the ratchet from slipping back ([[2026-11-23 Addy Osmani Agent Skills Repo]]).
-- [[Deterministic Agent Guardrails]]: ratchets are lint rules and scripted checks that run without an agent ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-11-30 poteto Talk Turning Slop Into Gold]]).
+- [[Deterministic Agent Guardrails]]: ratchets are lint rules and scripted checks that run without an agent ([[2026-11-27 Matt Pocock Skills Repository]], [[2026-11-14 All Code Is Slop Except Mine]]).
 - [[Encode Lessons in Structure]]: Inference: a ratchet lets a new rule land on a codebase that does not yet comply with it, so a lesson can become a check at once, without a large cleanup first.
 - [[Harness Engineering]]: Orca puts its ratchets in the single gate command of its harness ([[2026-11-30 Orca Repo]]).
 - Inference: a ratchet blocks one form of [[Reward Hacking]], where an agent loosens a check instead of fixing the code.

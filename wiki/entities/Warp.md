@@ -1,34 +1,34 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: high
 status: current
-sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]", "[[raw/software-factories/ai-engineer/2026-09-27-building-self-improving-agent-software-factories-suraj-gupta]]", "[[raw/software-factories/ai-engineer/2026-11-20-engineer-your-coding-agents-like-any-other-system-zach-lloyd]]"]
-related: ["[[Zach Lloyd]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Factory Metrics]]", "[[Claude Code]]", "[[Codex]]", "[[2026-11-30 Warp Factories Talk]]", "[[Assistance vs Automation]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Ben Holmes]]", "[[Warp Skill Doctor]]", "[[Computer Use]]", "[[Suraj Gupta]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[2026-11-20 Engineer Your Coding Agents Like Any Other System]]", "[[Open-Weight Models]]", "[[Inner Loop and Outer Loop]]", "[[Memory Engineering]]", "[[Model Routing]]", "[[Z.ai]]"]
+sources: ["[[raw/software-factories/warp]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-11-06-your-ai-agent-is-hiding-its-mistakes-from-you-ben-holmes-war]]", "[[raw/software-factories/ai-engineer/2026-09-27-building-self-improving-agent-software-factories-suraj-gupta]]", "[[raw/software-factories/ai-engineer/2026-11-20-engineer-your-coding-agents-like-any-other-system-zach-lloyd]]", "[[raw/software-factories/ai-engineer/2026-11-09-how-to-build-a-software-factory-that-improves-itself-zach-ll]]"]
+related: ["[[Zach Lloyd]]", "[[Warp Factories]]", "[[Software Factory]]", "[[Factory as Code]]", "[[Self-Improvement Loop]]", "[[Factory Benchmarks]]", "[[Factory Metrics]]", "[[Claude Code]]", "[[Codex]]", "[[2026-11-09 How to Build a Software Factory That Improves Itself]]", "[[Assistance vs Automation]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-11-06 Your AI Agent Is Hiding Its Mistakes From You]]", "[[Ben Holmes]]", "[[Warp Skill Doctor]]", "[[Computer Use]]", "[[Suraj Gupta]]", "[[2026-09-27 Building Self-Improving Agent Software Factories]]", "[[2026-11-20 Engineer Your Coding Agents Like Any Other System]]", "[[Open-Weight Models]]", "[[Inner Loop and Outer Loop]]", "[[Memory Engineering]]", "[[Model Routing]]", "[[Z.ai]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, cloud-agents]
 aliases: [Warp Terminal, warpdotdev, Oz]
 ---
 
-Warp is a company in the agentic development space, founded and led by [[Zach Lloyd]]. It makes Warp Terminal and the [[Warp Factories]] platform, and its current focus is helping companies build internal cloud software factories ([[2026-11-30 Warp Factories Talk]]).
+Warp is a company in the agentic development space, founded and led by [[Zach Lloyd]]. It makes Warp Terminal and the [[Warp Factories]] platform, and its current focus is helping companies build internal cloud software factories ([[2026-11-09 How to Build a Software Factory That Improves Itself]]).
 
 ## Details
 
-- Warp Terminal is an open-source agentic terminal with about 65,000 GitHub stars and almost a million active developers ([[2026-11-30 Warp Factories Talk]]).
-- Current focus: internal [[Software Factory|software factories]] for companies, built with Warp Factories ([[2026-11-30 Warp Factories Talk]]).
-- Warp runs its own development through an internal factory named "wilson" ("Autonomous software-development factory for Warp repositories"), defined in the repo `warpdotdev/factory-dev` and covering about 11 repositories ([[2026-11-30 Warp Factories Talk]]). See [[Factory as Code]].
-- Engineers feed wilson through Slack, Linear and GitHub PR comments; all work lands in one place ([[2026-11-30 Warp Factories Talk]]).
-- wilson's 7-day dashboard in the demo: 310 PRs opened, 175 merged, 16.6 human interactions per PR, median kickoff to merge 13 hours, cost per PR $17.63 ([[2026-11-30 Warp Factories Talk]]). See [[Factory Metrics]].
-- Most larger enterprises Warp works with want "AI sovereignty": own data, own compute, own inference ([[2026-11-30 Warp Factories Talk]]).
+- Warp Terminal is an open-source agentic terminal with about 65,000 GitHub stars and almost a million active developers ([[2026-11-09 How to Build a Software Factory That Improves Itself]]).
+- Current focus: internal [[Software Factory|software factories]] for companies, built with Warp Factories ([[2026-11-09 How to Build a Software Factory That Improves Itself]]).
+- Warp runs its own development through an internal factory named "wilson" ("Autonomous software-development factory for Warp repositories"), defined in the repo `warpdotdev/factory-dev` and covering about 11 repositories ([[2026-11-09 How to Build a Software Factory That Improves Itself]]). See [[Factory as Code]].
+- Engineers feed wilson through Slack, Linear and GitHub PR comments; all work lands in one place ([[2026-11-09 How to Build a Software Factory That Improves Itself]]).
+- wilson's 7-day dashboard in the demo: 310 PRs opened, 175 merged, 16.6 human interactions per PR, median kickoff to merge 13 hours, cost per PR $17.63 ([[2026-11-09 How to Build a Software Factory That Improves Itself]]). See [[Factory Metrics]].
+- Most larger enterprises Warp works with want "AI sovereignty": own data, own compute, own inference ([[2026-11-09 How to Build a Software Factory That Improves Itself]]).
 
 ### Open source and the public factory (Sep 2026 talk)
 
 - Warp built closed for five years, then open-sourced its terminal "a couple months" before the World's Fair 2026 talk (posted 2026-09-27) ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 - The stated main reason: to build a public factory. build.warp.dev shows every issue flowing through Warp's system, its state and which agents and contributors work on it, "a proto-factory done at scale" that is "not working perfectly, but it is working" ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 - What made Warp decide was that a set of automations ("really a software factory") could absorb the usual pain of open source: noisy issues, sloppy PRs, code review and verification ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
-- Numbers over time: at the Sep 2026 talk, over 60,000 GitHub stars (slide: 62K), a couple hundred contributors and over 800,000 active developers ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]); in the later talk (on or before 2026-11-12), about 65,000 stars and almost a million active developers ([[2026-11-30 Warp Factories Talk]]).
+- Numbers over time: at the Sep 2026 talk, over 60,000 GitHub stars (slide: 62K), a couple hundred contributors and over 800,000 active developers ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]); in the later talk (AI Engineer New York, 14 Oct 2026), about 65,000 stars and almost a million active developers ([[2026-11-09 How to Build a Software Factory That Improves Itself]]).
 - Warp's own factory writes a product spec and a tech spec for hard issues; the factory primitives slide names product surfaces Terminal, Oz Web, Warp Drive and Warp Hosted Cloud ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 - Published a starter repo, "Cloud Factory Demo": agent skills and GitHub Actions workflows that move work from an incoming issue to a verified change ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 - Lloyd says Warp is "hiring more people than we've ever hired" ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
@@ -52,10 +52,10 @@ Warp is a company in the agentic development space, founded and led by [[Zach Ll
 
 ## Relationships
 
-- Founder and CEO: [[Zach Lloyd]]. Product: [[Warp Factories]]. Its factory stack supports [[Claude Code]] and [[Codex]] as harnesses next to Warp's own ([[2026-11-30 Warp Factories Talk]]).
+- Founder and CEO: [[Zach Lloyd]]. Product: [[Warp Factories]]. Its factory stack supports [[Claude Code]] and [[Codex]] as harnesses next to Warp's own ([[2026-11-09 How to Build a Software Factory That Improves Itself]]).
 - See also: [[Inner Loop and Outer Loop]].
 
 ## Open Questions
 
-- The demo shows only Warp's own internal factory on a staging host; the talk gives no numbers from other customers ([[2026-11-30 Warp Factories Talk]]).
-- Active users: Gupta says "about a million" ([[2026-09-27 Building Self-Improving Agent Software Factories]]), while Lloyd's talk at the same event (World's Fair, July 2026) says over 800,000 ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]), and the November talk almost a million ([[2026-11-30 Warp Factories Talk]]). Inference: rounding, not a real conflict.
+- The demo shows only Warp's own internal factory on a staging host; the talk gives no numbers from other customers ([[2026-11-09 How to Build a Software Factory That Improves Itself]]).
+- Active users: Gupta says "about a million" ([[2026-09-27 Building Self-Improving Agent Software Factories]]), while Lloyd's talk at the same event (World's Fair, July 2026) says over 800,000 ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]), and the October 2026 New York talk almost a million ([[2026-11-09 How to Build a Software Factory That Improves Itself]]). Inference: rounding, not a real conflict.

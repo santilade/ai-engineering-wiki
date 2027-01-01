@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/factory-using-linters-to-direct-agents]]", "[[raw/software-factories/web/factory-eslint-plugin-readme]]"]
-related: ["[[Factory AI]]", "[[Deterministic Agent Guardrails]]", "[[Agent Instruction Files]]", "[[Encode Lessons in Structure]]", "[[Feedback Loops]]", "[[Definition of Done]]", "[[Architecture Decision Records]]", "[[Forward Pressure and Back Pressure]]", "[[Ratchet]]", "[[AI Slop]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-12-06 anti-slop Oxlint Rules README]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[Anti-Slop Manifesto]]", "[[Agent Readiness]]"]
+related: ["[[Factory AI]]", "[[Deterministic Agent Guardrails]]", "[[Agent Instruction Files]]", "[[Encode Lessons in Structure]]", "[[Feedback Loops]]", "[[Definition of Done]]", "[[Architecture Decision Records]]", "[[Forward Pressure and Back Pressure]]", "[[Ratchet]]", "[[AI Slop]]", "[[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]", "[[2026-12-06 anti-slop Oxlint Rules README]]", "[[2026-12-06 No AI Slop Manifesto]]", "[[Anti-Slop Manifesto]]", "[[Agent Readiness]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, linters, guardrails, agent-instructions, code-quality, typescript]
@@ -106,7 +106,7 @@ Five steps ([[raw/software-factories/web/factory-using-linters-to-direct-agents]
 - [[Feedback Loops]] and [[Forward Pressure and Back Pressure]]: automatic feedback that the agent uses to correct itself.
 - [[Definition of Done]]: "lint green".
 - [[Ratchet]]: rules that start as warnings and become errors, and stop regressions.
-- [[AI Slop]]: the talk [[2026-12-06 12-Factor Factories and the War on Slop]] names this plugin under "fight slop with lint rules". Neither raw file uses the word "slop".
+- [[AI Slop]]: the talk [[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]] names this plugin under "fight slop with lint rules". Neither raw file uses the word "slop".
 - Compare [[2026-12-06 anti-slop Oxlint Rules README]]: also meant to be adapted, not imported.
 
 ## Notable Quotes

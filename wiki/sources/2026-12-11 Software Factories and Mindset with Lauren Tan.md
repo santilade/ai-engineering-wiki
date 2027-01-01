@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-29
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: high
 status: current
 sources: ["[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-05-52.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-19-52.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-21-20.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-24-18.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-31-50.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-32-36.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-34-26.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-37-22.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-39-24.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-48-02.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-50-16.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-54-06.jpg]]"]
-related: ["[[poteto]]", "[[Matt Palmer]]", "[[Grok Bot]]", "[[Cursor]]", "[[Dune Framework]]", "[[Bombadil]]", "[[pstack]]", "[[Software Factory]]", "[[Don't Automate a Bad Loop]]", "[[Trust Ladder]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[Feedback Loops]]", "[[Agent Verification]]", "[[Formal Verification]]", "[[Harness Engineering]]", "[[Gardening Loops]]", "[[LLM-as-Judge]]", "[[Michelin Kitchen]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[Product Engineer]]", "[[Taste]]", "[[Property-Based Testing]]", "[[SpaceX AI]]", "[[AI Slop]]", "[[Factory Metrics]]", "[[Inner Loop and Outer Loop]]", "[[Progressive Autonomy]]"]
+related: ["[[poteto]]", "[[Matt Palmer]]", "[[Grok Bot]]", "[[Cursor]]", "[[Dune Framework]]", "[[Bombadil]]", "[[pstack]]", "[[Software Factory]]", "[[Don't Automate a Bad Loop]]", "[[Trust Ladder]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[Feedback Loops]]", "[[Agent Verification]]", "[[Formal Verification]]", "[[Harness Engineering]]", "[[Gardening Loops]]", "[[LLM-as-Judge]]", "[[Michelin Kitchen]]", "[[2026-11-14 All Code Is Slop Except Mine]]", "[[Product Engineer]]", "[[Taste]]", "[[Property-Based Testing]]", "[[SpaceX AI]]", "[[AI Slop]]", "[[Factory Metrics]]", "[[Inner Loop and Outer Loop]]", "[[Progressive Autonomy]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, agent-trust, verification, feedback-loops]
@@ -128,7 +128,7 @@ The tweet's list, shown on screen (31:50–37:22, slides) ([[raw/software-factor
 - 25:15, 41:48 "pros" → "prose" (slide).
 - 26:39 "the good boot" → "the good loop" (Inference: context and slide "don't automate a bad loop").
 - 27:07 "Grokbuild", 28:52 "drop build", 32:21 "Grock build", 1:16:53 "Groq build" → "Grok Build" (Inference: context; speaker says it was formerly Cursor; no slide or description spells it).
-- 45:31 "SpaceX SI" → "SpaceX AI" (Inference: same mishearing noted on [[Grok Bot]]; 55:27 also says "SpaceX").
+- 45:31 "SpaceX SI" → "SpaceX AI" (Inference: 55:27 also says "SpaceX"). Note: poteto's own title slide writes "SpaceXSI" ([[2026-11-14 All Code Is Slop Except Mine]]), so the spoken "SpaceX SI" may be the name itself.
 - 49:54 "Automate Anything with Grafana" → "Automate Anything with Grok Bot" (slide 50:16).
 - 54:35 "potato in in P-stack" → "[[pstack]]" (wiki page).
 - 21:20 "TLDraw" → "tldraw" (product name).

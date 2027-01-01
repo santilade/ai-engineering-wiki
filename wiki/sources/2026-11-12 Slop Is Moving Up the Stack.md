@@ -5,7 +5,7 @@ updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/orlanski-slop-is-moving-up-the-stack]]"]
-related: ["[[SlopCodeBench]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[Factory AI]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[Deterministic Agent Guardrails]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]"]
+related: ["[[SlopCodeBench]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[Factory AI]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[Deterministic Agent Guardrails]]", "[[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, blog-post, ai-slop, benchmarks, code-quality]
@@ -27,7 +27,7 @@ Blog post by Gabriel Orlanski, published 2026-11-12. It reviews about one year o
 | Now | Using the code | Rewriting libraries instead of using them | "The core issue" | LibraryDesignBench |
 
 - The post groups its results as "The Good", "The Bad" and "The Ugly" ([[raw/software-factories/web/orlanski-slop-is-moving-up-the-stack]]).
-- The [[2026-12-06 12-Factor Factories and the War on Slop]] talk shows slides from this post. This page is the primary source for those numbers.
+- The [[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]] talk shows slides from this post. This page is the primary source for those numbers.
 
 ## Key Points
 
@@ -150,7 +150,7 @@ Blog post by Gabriel Orlanski, published 2026-11-12. It reviews about one year o
 
 - The post uses "40%" for two measures on agent-written libraries: the share of solutions with redundant functionality (text), and the share of solutions that work around a broken or ill-fitting library (chart). For human libraries the text gives about 17% reimplementation and the chart gives 27% worked around. It is not clear if the two 40% figures are the same measurement ([[raw/software-factories/web/orlanski-slop-is-moving-up-the-stack]]).
 - The text says erosion "has trended the same" as line-level slop, "with some slight regressions", but the chart trend is +0.014 per month. Inference: by the definition given, a higher erosion value is worse, so the chart shows a small rise, not a fall ([[raw/software-factories/web/orlanski-slop-is-moving-up-the-stack]]).
-- The post counts 137 AST-grep rules. The [[2026-12-06 12-Factor Factories and the War on Slop]] talk says about 200 custom rules. The post does not explain the difference ([[raw/software-factories/web/orlanski-slop-is-moving-up-the-stack]]).
+- The post counts 137 AST-grep rules. The [[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]] talk says about 200 custom rules. The post does not explain the difference ([[raw/software-factories/web/orlanski-slop-is-moving-up-the-stack]]).
 - The takeaway says "over 73%" of every agent's programs contain a reimplementation; the chart gives exactly 73% for the four best models ([[raw/software-factories/web/orlanski-slop-is-moving-up-the-stack]]).
 - LUB and the workaround rates use one problem per task (15 problems) and judgments by subagents. The post gives no error bars and no human check of these judgments ([[raw/software-factories/web/orlanski-slop-is-moving-up-the-stack]]).
 - The charts are interactive and not captured, so per-setup values other than the labelled ones are missing from the raw file ([[raw/software-factories/web/orlanski-slop-is-moving-up-the-stack]]).

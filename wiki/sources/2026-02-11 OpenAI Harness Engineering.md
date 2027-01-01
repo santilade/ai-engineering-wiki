@@ -5,7 +5,7 @@ updated: 2026-12-30
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/openai-harness-engineering]]"]
-related: ["[[2026-09-30 The Death of the Code Review]]", "[[OpenAI]]", "[[Codex]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[Progressive Disclosure]]", "[[Encode Lessons in Structure]]", "[[Gardening Loops]]", "[[Deterministic Agent Guardrails]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[AI Slop]]", "[[Context Engineering]]", "[[Context Rot]]", "[[Long-Running Agents]]", "[[Feedback Loops]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]"]
+related: ["[[2026-09-30 The Death of the Code Review]]", "[[OpenAI]]", "[[Codex]]", "[[Harness Engineering]]", "[[Agent Instruction Files]]", "[[Progressive Disclosure]]", "[[Encode Lessons in Structure]]", "[[Gardening Loops]]", "[[Deterministic Agent Guardrails]]", "[[Ralph Loop]]", "[[Agent Verification]]", "[[Decision Log]]", "[[Worktree Isolation]]", "[[AI Slop]]", "[[Context Engineering]]", "[[Context Rot]]", "[[Long-Running Agents]]", "[[Feedback Loops]]", "[[2025-07-14 Ralph Wiggum as a Software Engineer]]", "[[2026-07-23 Harness Engineering Is Not Enough Why Software Factories Fail]]", "[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, harness-engineering, codex, agent-legibility]

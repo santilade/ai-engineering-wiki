@@ -33,7 +33,7 @@ Notion is a collaborative workspace for documents and databases. In mid-2026 it 
 ## Relationships
 
 - Employer of [[Geoffrey Litt]] ([[2026-07-10 Understanding Is the New Bottleneck]]).
-- Elsewhere in the wiki Notion appears as one of the places where plans, specs and decisions scatter away from the code ([[2026-12-06 12-Factor Factories and the War on Slop]]; see [[12-Factor Factories]]) and as a "general work tool" ticket tracker type ([[2026-11-27 Matt Pocock Skills Repository]]).
+- Elsewhere in the wiki Notion appears as one of the places where plans, specs and decisions scatter away from the code ([[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]; see [[12-Factor Factories]]) and as a "general work tool" ticket tracker type ([[2026-11-27 Matt Pocock Skills Repository]]).
 
 ## Open Questions
 

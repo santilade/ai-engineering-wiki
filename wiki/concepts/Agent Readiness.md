@@ -48,7 +48,7 @@ Agent readiness is how well a codebase is set up for agents to work in it: repro
 
 ## Related Ideas
 
-- [[Software Factory]] prerequisites in other sources make the same argument without the name: poteto's "fix the codebase" and strong verification before a factory, pstack's preconditions for autonomous loops, and Armin Ronacher's workshop before the factory ([[2026-11-30 poteto Talk Turning Slop Into Gold]]; [[2026-11-26 pstack Repository Snapshot]]; [[2026-11-22 Build the Workshop Before the Software Factory]]).
+- [[Software Factory]] prerequisites in other sources make the same argument without the name: poteto's "fix the codebase" and strong verification before a factory, pstack's preconditions for autonomous loops, and Armin Ronacher's workshop before the factory ([[2026-11-14 All Code Is Slop Except Mine]]; [[2026-11-26 pstack Repository Snapshot]]; [[2026-11-22 Build the Workshop Before the Software Factory]]).
 - [[AI Slop]]: the degradation that an unready codebase invites.
 - [[Factory Metrics]]: the leader-laggard gaps are adoption metrics, not factory throughput.
 - Site-level readiness: the [[Agentic Web]] uses the same phrase for websites and products (discovery, identity, auth, integration, UX), a different scope from codebase readiness.

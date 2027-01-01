@@ -5,7 +5,7 @@ updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/horthy-slopcodebench-update-2026-10]]"]
-related: ["[[SlopCodeBench]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Factory Metrics]]"]
+related: ["[[SlopCodeBench]]", "[[Dex Horthy]]", "[[HumanLayer]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]", "[[Factory Metrics]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, blog-post, benchmarks, ai-slop, code-quality, reasoning-effort]

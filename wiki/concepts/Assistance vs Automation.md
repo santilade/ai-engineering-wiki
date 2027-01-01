@@ -1,32 +1,32 @@
 ---
 type: concept
 created: 2026-11-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: high
 status: current
 sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/warp]]", "[[raw/software-factories/insight-helios]]", "[[raw/software-factories/ai-engineer/2026-09-27-software-engineering-is-becoming-factory-engineering-zach-ll]]", "[[raw/software-factories/ai-engineer/2026-07-09-the-golden-age-of-ai-engineering-alexander-embiricos-romain]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]", "[[raw/software-factories/ai-engineer/2026-11-20-engineer-your-coding-agents-like-any-other-system-zach-lloyd]]"]
-related: ["[[Warp]]", "[[Smart Software]]", "[[Doing the Right Task]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[AI Slop]]", "[[Diego Almeida]]", "[[TypeSafe AI]]", "[[Insight Helios]]", "[[Warp Factories]]", "[[Claude Code]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-11-30 Warp Factories Talk]]", "[[2026-11-23 Insight Helios Demo]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Alexander Embiricos]]", "[[2026-10-18 Stop Telling Agents How]]", "[[OpenProse]]", "[[2026-11-20 Engineer Your Coding Agents Like Any Other System]]"]
+related: ["[[Warp]]", "[[Smart Software]]", "[[Doing the Right Task]]", "[[Software Factory]]", "[[Human-in-the-Loop]]", "[[AI Slop]]", "[[Diogo Almeida]]", "[[TypeSafe AI]]", "[[Insight Helios]]", "[[Warp Factories]]", "[[Claude Code]]", "[[2026-11-15 Where Is All the Automation]]", "[[2026-11-09 How to Build a Software Factory That Improves Itself]]", "[[2026-11-23 Insight Helios Demo]]", "[[Zach Lloyd]]", "[[Helios vs Warp Factories]]", "[[2026-09-27 Software Engineering Is Becoming Factory Engineering]]", "[[2026-07-09 The Golden Age of AI Engineering]]", "[[Alexander Embiricos]]", "[[2026-10-18 Stop Telling Agents How]]", "[[OpenProse]]", "[[2026-11-20 Engineer Your Coding Agents Like Any Other System]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, reliability]
 aliases: [Human in the Loop vs Machine Only, Interactive Prompting vs Automated Development]
 ---
 
-The split between AI that helps a human who stays in the loop (assistance) and AI that does work unattended and so must be reliable (automation). [[Diego Almeida]] of [[TypeSafe AI]] argues current LLMs are built for assistance; [[Warp]] argues companies want to move from assistance to automation.
+The split between AI that helps a human who stays in the loop (assistance) and AI that does work unattended and so must be reliable (automation). [[Diogo Almeida]] of [[TypeSafe AI]] argues current LLMs are built for assistance; [[Warp]] argues companies want to move from assistance to automation.
 
 ## Explanation
 
-- TypeSafe slide "The Sane View of AI" has two columns ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]):
+- TypeSafe slide "The Sane View of AI" has two columns ([[2026-11-15 Where Is All the Automation]]):
   - Assistance, "too good to be true", human in the loop: instruction following, ChatGPT, copilots, coding agents and [[Claude Code]], NotebookLM, DeepResearch, voice agents, customer service without decisions, slop and spam.
   - Automation, "too bad to be useful", ideally machine only: customer service, drive-thrus, accounting and taxes, QA, insurance, data entry, anything requiring reliability.
-- Diego Almeida: all LLMs are optimised for assistance through RLHF, which puts the human in by design; RLVR models are bad to interact with unless also RLHF-trained ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
-- Pleasing a human is not the same as doing the task. For automation, make the decision and then return control to code: "code is the language of automation" ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
-- "Einstein 95% of the time, Mr. Bean 5%": unreliable intelligence cannot automate ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
-- [[AI Slop]] arises because unreliable AI cannot be trusted with decisions that cost the user, so the costs get pushed onto others ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]).
+- [[Diogo Almeida]]: all LLMs are optimised for assistance through RLHF, which puts the human in by design; RLVR models are bad to interact with unless also RLHF-trained ([[2026-11-15 Where Is All the Automation]]).
+- Pleasing a human is not the same as doing the task. For automation, make the decision and then return control to code: "code is the language of automation" ([[2026-11-15 Where Is All the Automation]]).
+- "Einstein 95% of the time, Mr. Bean 5%": unreliable intelligence cannot automate ([[2026-11-15 Where Is All the Automation]]).
+- [[AI Slop]] arises because unreliable AI cannot be trusted with decisions that cost the user, so the costs get pushed onto others ([[2026-11-15 Where Is All the Automation]]).
 
 ## Examples
 
-- Warp: most companies are at "interactive prompting" (Claude Code or Codex on laptops) and want "automated development"; interactive local agents bottleneck on a person per agent, are hard to cost-control, can act as the signed-in user if compromised, and cannot be audited ([[2026-11-30 Warp Factories Talk]]).
+- Warp: most companies are at "interactive prompting" (Claude Code or Codex on laptops) and want "automated development"; interactive local agents bottleneck on a person per agent, are hard to cost-control, can act as the signed-in user if compromised, and cannot be audited ([[2026-11-09 How to Build a Software Factory That Improves Itself]]).
 - [[Insight Helios]] deliberately keeps coding as AI assistance on the developer's laptop, not unattended cloud loops ([[2026-11-23 Insight Helios Demo]]).
 - Lloyd's "evolution of agentic development" (Sep 2026): Chat → AI Autocomplete → Interactive Agents ("today") → Automated Agents, with the move to automation expected within six months to a year ([[2026-09-27 Software Engineering Is Becoming Factory Engineering]]).
 
@@ -44,5 +44,5 @@ The split between AI that helps a human who stays in the loop (assistance) and A
 
 ## Open Questions
 
-- Warp treats cloud coding agents as automation, while TypeSafe lists coding agents under assistance. Whether coding agents can move to the automation column without the reliability TypeSafe asks for is not settled by either source ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]; [[2026-11-30 Warp Factories Talk]]).
-- Code or prose as the language of automation? [[Diego Almeida]] says "code is the language of automation": make the AI decision, then return control to code ([[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]). [[OpenProse]] puts the whole workflow, compiler and VM in Markdown ("let everything be in fuzzy land"), yet plans to add TypeSafe's Jev as a cheap verifier at the end of jobs ([[2026-10-18 Stop Telling Agents How]]). Both kept.
+- Warp treats cloud coding agents as automation, while TypeSafe lists coding agents under assistance. Whether coding agents can move to the automation column without the reliability TypeSafe asks for is not settled by either source ([[2026-11-15 Where Is All the Automation]]; [[2026-11-09 How to Build a Software Factory That Improves Itself]]).
+- Code or prose as the language of automation? [[Diogo Almeida]] says "code is the language of automation": make the AI decision, then return control to code ([[2026-11-15 Where Is All the Automation]]). [[OpenProse]] puts the whole workflow, compiler and VM in Markdown ("let everything be in fuzzy land"), yet plans to add TypeSafe's Jev as a cheap verifier at the end of jobs ([[2026-10-18 Stop Telling Agents How]]). Both kept.

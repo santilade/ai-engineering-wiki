@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/factory-inside-the-software-factory]]"]
-related: ["[[Factory AI]]", "[[Software Factory]]", "[[Agent Verification]]", "[[Encode Lessons in Structure]]", "[[Feedback Loops]]", "[[Factory Metrics]]", "[[Agent Sandboxing]]", "[[Human-in-the-Loop]]", "[[Decision Log]]", "[[Multi-Agent Systems]]", "[[2026-06-15 Factory 2.0]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[Factory Missions]]", "[[Agent Observability]]", "[[2026-11-03 Your AI Agents Shouldn't Care Where They Run]]"]
+related: ["[[Factory AI]]", "[[Software Factory]]", "[[Agent Verification]]", "[[Encode Lessons in Structure]]", "[[Feedback Loops]]", "[[Factory Metrics]]", "[[Agent Sandboxing]]", "[[Human-in-the-Loop]]", "[[Decision Log]]", "[[Multi-Agent Systems]]", "[[2026-06-15 Factory 2.0]]", "[[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]", "[[2026-09-27 What It Actually Takes to Build a Software Factory]]", "[[Factory Missions]]", "[[Agent Observability]]", "[[2026-11-03 Your AI Agents Shouldn't Care Where They Run]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-verification, deployment, vendor-article, history]
@@ -91,6 +91,6 @@ Article by [[Factory AI|Factory]], dated 2026-07-18, "Inside the software factor
 
 ## Open Questions
 
-- The talk [[2026-12-06 12-Factor Factories and the War on Slop]] quotes a Factory post on a factory mindset that standardizes the process, not only the output. This article does not contain that sentence. The nearest text is the definition ("repeatable inputs, standardized tooling, measurable output") ([[raw/software-factories/web/factory-inside-the-software-factory]]). The source of the quote is not identified.
+- The talk [[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]] quotes a Factory post on a factory mindset that standardizes the process, not only the output. This article does not contain that sentence. The nearest text is the definition ("repeatable inputs, standardized tooling, measurable output") ([[raw/software-factories/web/factory-inside-the-software-factory]]). The source of the quote is not identified.
 - The article gives no results from Factory's own use, and its customer accounts are not controlled measurements ([[raw/software-factories/web/factory-inside-the-software-factory]]).
 - The linked architecture guide, the Missions and QA documentation and the case studies are not in `raw/`.

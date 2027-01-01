@@ -1,11 +1,11 @@
 ---
 type: concept
 created: 2026-12-29
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-21-20.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-48-02.jpg]]"]
-related: ["[[Software Factory]]", "[[Trust Ladder]]", "[[Agent Verification]]", "[[Feedback Loops]]", "[[Inner Loop and Outer Loop]]", "[[Progressive Autonomy]]", "[[AI Slop]]", "[[Michelin Kitchen]]", "[[poteto]]", "[[Matt Palmer]]", "[[Grok Bot]]", "[[Cursor]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Factory Metrics]]"]
+sources: ["[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-21-20.jpg]]", "[[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-48-02.jpg]]", "[[raw/software-factories/ai-engineer/2026-11-14-all-code-is-slop-except-mine-lauren-tan-spacexsi]]"]
+related: ["[[Software Factory]]", "[[Trust Ladder]]", "[[Agent Verification]]", "[[Feedback Loops]]", "[[Inner Loop and Outer Loop]]", "[[Progressive Autonomy]]", "[[AI Slop]]", "[[Michelin Kitchen]]", "[[poteto]]", "[[Matt Palmer]]", "[[Grok Bot]]", "[[Cursor]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Factory Metrics]]", "[[2026-11-14 All Code Is Slop Except Mine]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, coding-agents, agent-trust, feedback-loops]
@@ -24,6 +24,7 @@ The slide "don't automate a bad loop" shows three stages ([[2026-12-11 Software 
 
 ![[raw/assets/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit/00-21-20.jpg]]
 
+- The same slide closes poteto's Code Summit talk (published 14 Nov 2026), which introduces it with "should i build a software factory? (aka should i automate writing, shipping, deploying code?)" and the line "if your inner coding loop produces slop, then automating that loop just produces more slop" (15:38–16:02); the next slide, "grok bot as your outer loop", lists triggers: feedback on X, a Linear ticket, a new Slack message, cron, a Datadog or Sentry alert (16:10) ([[2026-11-14 All Code Is Slop Except Mine]]).
 - Automating the low-trust loop only gives you "a thousand pull requests that are all crap" to review, plus the wasted tokens ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
 - The readiness signal: projects become "very low touch"; you prompt a little, walk away, and the agent merges its own PR. Only then add triggers ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
 - Quality before throughput: no one should automate a factory making t-shirts that fall apart ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).

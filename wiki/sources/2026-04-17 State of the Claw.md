@@ -173,7 +173,7 @@ A 44-minute session from AI Engineer Europe (posted 17 April 2026): an 18-minute
 - 17:00 "Dave" → "Dave Morin" (slide); 17:08 "Ghosti" → "Ghostty" (slide)
 - 19:22 "Swiss", "Swix" → "swyx" (description, VOCABULARY.md)
 - 19:53 "open air", 24:20 "open" → "OpenAI" (context)
-- 20:10 "Symfony" → "Symphony" (wiki page [[2026-12-06 Why Software Factories Fail]], context: OpenAI orchestration layer)
+- 20:10 "Symfony" → "Symphony" (wiki page [[2026-07-23 Harness Engineering Is Not Enough Why Software Factories Fail]], context: OpenAI orchestration layer)
 - 21:21 "Miniax" → "MiniMax" (context: model providers)
 - 24:09 "GBTOSS" → "gpt-oss" (context)
 - 27:58 "sinking", 42:48 "syncing" → "thinking" (context)

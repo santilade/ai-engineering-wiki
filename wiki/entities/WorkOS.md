@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: high
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n]]", "[[raw/assets/software-factories/ai-engineer/2026-05-30-how-i-deleted-95-of-my-agent-skills-and-got-better-results-n/00-07-12.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-no-thats-not-a-software-factory-ryan-cooke-workos]]", "[[raw/tools/ai-engineer/2026-04-28-one-login-to-rule-them-all-cross-app-access-for-mcp-garrett]]"]
-related: ["[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Nick Nisi]]", "[[Case Harness]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[Cognition]]", "[[Software Factory]]", "[[Factory Metrics]]", "[[Model Gateway]]", "[[Product Engineer]]", "[[Decision Log]]", "[[Spec-Driven Development]]", "[[2026-12-06 Why Software Factories Fail]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Issue Triage]]", "[[Semantic Layer]]", "[[Self-Improvement Loop]]", "[[Deterministic Agent Guardrails]]", "[[Memory Engineering]]", "[[Human-in-the-Loop]]", "[[OpenCode]]", "[[Model Context Protocol]]", "[[Cloudflare]]", "[[2026-04-28 Cross-App Access for MCP]]", "[[Cross-App Access]]"]
+related: ["[[2026-05-30 How I Deleted 95 Percent of My Agent Skills]]", "[[Nick Nisi]]", "[[Case Harness]]", "[[Agent Skills]]", "[[Skill Evals]]", "[[2026-09-27 No That's Not a Software Factory]]", "[[Cognition]]", "[[Software Factory]]", "[[Factory Metrics]]", "[[Model Gateway]]", "[[Product Engineer]]", "[[Decision Log]]", "[[Spec-Driven Development]]", "[[2026-07-23 Harness Engineering Is Not Enough Why Software Factories Fail]]", "[[Agent Permissions]]", "[[Agent Sandboxing]]", "[[Issue Triage]]", "[[Semantic Layer]]", "[[Self-Improvement Loop]]", "[[Deterministic Agent Guardrails]]", "[[Memory Engineering]]", "[[Human-in-the-Loop]]", "[[OpenCode]]", "[[Model Context Protocol]]", "[[Cloudflare]]", "[[2026-04-28 Cross-App Access for MCP]]", "[[Cross-App Access]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, companies, tools, security]
@@ -44,5 +44,5 @@ WorkOS is a company whose authentication product, AuthKit, ships as SDKs for man
 
 ## Open Questions
 
-- Horthy's essay lists WorkOS among companies whose agent factories ship "on the order of 75%" of their code ([[2026-12-06 Why Software Factories Fail]]); Cooke's talk gives no share and argues such output numbers are the wrong measure ([[2026-09-27 No That's Not a Software Factory]]).
+- Horthy's essay lists WorkOS among companies whose agent factories ship "on the order of 75%" of their code ([[2026-07-23 Harness Engineering Is Not Enough Why Software Factories Fail]]); Cooke's talk gives no share and argues such output numbers are the wrong measure ([[2026-09-27 No That's Not a Software Factory]]).
 - Nisi's [[Case Harness|Case]] (developer experience) and Cooke's TARS (product engineering) are both internal WorkOS agent systems; neither source says whether they share infrastructure.

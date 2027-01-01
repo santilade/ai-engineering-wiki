@@ -5,7 +5,7 @@ updated: 2026-12-31
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/orlanski-can-agents-design-libraries-for-agents]]", "[[raw/software-factories/web/orlanski-library-design-bench-launch]]", "[[raw/software-factories/web/librarydesignbench-site]]"]
-related: ["[[SlopCodeBench]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[Harbor]]"]
+related: ["[[SlopCodeBench]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-03-25 SlopCodeBench Paper]]", "[[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]", "[[Harbor]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, paper, benchmarks, library-design, code-quality, ai-slop]
@@ -173,7 +173,7 @@ Paper "Can Agents Design Libraries for Agents?" (arXiv 2609.36730, v1 dated 29 S
 
 - [[Agent Benchmarks]]: a benchmark that scores an artifact only through downstream agent use, with no-library and production-library baselines and rerun confidence intervals.
 - [[AI Slop]]: reimplementation instead of reuse grows "the codebases later agents must work in" ([[raw/software-factories/web/orlanski-can-agents-design-libraries-for-agents]]). The later post [[2026-11-12 Slop Is Moving Up the Stack]] calls this the newest form of slop.
-- Inference: the prompt study is evidence, on one model (GPT-5.6 Luna), that instructions decide how much of a library an agent uses, and that reasoning effort decides correctness. The [[2026-12-06 12-Factor Factories and the War on Slop]] talk cites the LDB and LUB numbers from the later post, not from this paper.
+- Inference: the prompt study is evidence, on one model (GPT-5.6 Luna), that instructions decide how much of a library an agent uses, and that reasoning effort decides correctness. The [[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]] talk cites the LDB and LUB numbers from the later post, not from this paper.
 
 ## Notable Quotes
 

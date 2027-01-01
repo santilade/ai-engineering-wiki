@@ -5,7 +5,7 @@ updated: 2026-12-06
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/orlanski-slopcodebench-paper]]", "[[raw/software-factories/web/slopcodebench-site]]"]
-related: ["[[SlopCodeBench]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[Deterministic Agent Guardrails]]", "[[Prompt Engineering]]", "[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[OpenCode]]", "[[Dex Horthy]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]"]
+related: ["[[SlopCodeBench]]", "[[AI Slop]]", "[[Agent Benchmarks]]", "[[Deterministic Agent Guardrails]]", "[[Prompt Engineering]]", "[[Claude Code]]", "[[Codex]]", "[[Cursor]]", "[[OpenCode]]", "[[Dex Horthy]]", "[[2026-10-15 SlopCodeBench Update October 2026]]", "[[2026-11-12 Slop Is Moving Up the Stack]]", "[[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, paper, benchmarks, ai-slop, code-quality]
@@ -140,7 +140,7 @@ Research paper "SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-
 | 9 | GPT 5.4 (H / Codex) | 25.5% | 0.280 | 0.237 |
 | 10 | GLM 5.3 (XH / OpenCode) | 24.0% | 0.561 | 0.316 |
 
-- Inference: the site ranks by isolated solve rate, while the [[2026-10-15 SlopCodeBench Update October 2026]] and the talk [[2026-12-06 12-Factor Factories and the War on Slop]] rank by strict rate. This explains why GPT 5.6 SOL XHigh is first on the site and sixth in those tables.
+- Inference: the site ranks by isolated solve rate, while the [[2026-10-15 SlopCodeBench Update October 2026]] and the talk [[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]] rank by strict rate. This explains why GPT 5.6 SOL XHigh is first on the site and sixth in those tables.
 - Inference: the GPT 5.4 row on the site (25.5%, erosion 0.280, verbosity 0.237) matches the `anti-slop` run of GPT 5.4 in the paper (25.5, 0.28, 0.24), not its `just-solve` run (23.5, 0.51, 0.33).
 
 ## Entities
@@ -170,6 +170,6 @@ Research paper "SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-
 - The research questions section says prompts reduce initial erosion "by up to 62.3%" and verbosity "by up to 34.8%"; the results section gives maximums of 57.6% and 35.6%; the abstract says "up to a third" ([[raw/software-factories/web/orlanski-slopcodebench-paper]]).
 - Verbosity growth compared with humans is given as 6.6 times in the contributions and "roughly 7×" in the results ([[raw/software-factories/web/orlanski-slopcodebench-paper]]).
 - The paper counts 15 models; its harness table lists 13 (Opus 4.7 and GPT 5.5 are missing there); the site counts 22 models. The captured HTML is a later version than the March 2026 one, so the first version probably had fewer models and a lower best score ([[raw/software-factories/web/orlanski-slopcodebench-paper]]; [[raw/software-factories/web/slopcodebench-site]]).
-- The paper gives 137 AST-Grep rules. The talk [[2026-12-06 12-Factor Factories and the War on Slop]] says about 200 custom rules and the [[2026-10-15 SlopCodeBench Update October 2026]] says "200+ linters". The raw files do not say which benchmark version has which number of rules.
+- The paper gives 137 AST-Grep rules. The talk [[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]] says about 200 custom rules and the [[2026-10-15 SlopCodeBench Update October 2026]] says "200+ linters". The raw files do not say which benchmark version has which number of rules.
 - All results are for Python and one run for each configuration. The paper gives no run-to-run variance for solve rates ([[raw/software-factories/web/orlanski-slopcodebench-paper]]).
 - Erosion does not predict the pass rate of the next checkpoint (correlation -0.018). The paper does not show that eroded code causes later failures; it shows a weak link with later cost ([[raw/software-factories/web/orlanski-slopcodebench-paper]]).

@@ -5,7 +5,7 @@ updated: 2026-11-30
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/insight-helios]]", "[[raw/software-factories/warp]]"]
-related: ["[[Software Factory]]", "[[Spec-Driven Development]]", "[[Ontology Engineering]]", "[[Orchestration Engineering]]", "[[Assistance vs Automation]]", "[[Kiro]]", "[[Warp Factories]]", "[[Human-in-the-Loop]]", "[[2026-11-23 Insight Helios Demo]]", "[[2026-11-30 Warp Factories Talk]]", "[[Spec Frameworks Compared]]", "[[Helios vs Warp Factories]]"]
+related: ["[[Software Factory]]", "[[Spec-Driven Development]]", "[[Ontology Engineering]]", "[[Orchestration Engineering]]", "[[Assistance vs Automation]]", "[[Kiro]]", "[[Warp Factories]]", "[[Human-in-the-Loop]]", "[[2026-11-23 Insight Helios Demo]]", "[[2026-11-09 How to Build a Software Factory That Improves Itself]]", "[[Spec Frameworks Compared]]", "[[Helios vs Warp Factories]]"]
 supersedes: []
 superseded_by: ["[[2026-11-23 Insight Helios Demo#Status as of 2026-11-30]]"]
 tags: [software-factories, spec-driven-development, multi-agent, product-management]
@@ -52,7 +52,7 @@ Insight Helios is the internal software factory prototype of Insight (www.insigh
 ## Relationships
 
 - An example of a document-first [[Software Factory]] close to [[Spec-Driven Development]] (Inference, as on the source page).
-- Contrast with [[Warp Factories]]: Warp moves implementation into sandboxed cloud agents, while Helios keeps implementation on the laptop with a [[Human-in-the-Loop]] (Inference from [[2026-11-30 Warp Factories Talk]] and [[2026-11-23 Insight Helios Demo]]).
+- Contrast with [[Warp Factories]]: Warp moves implementation into sandboxed cloud agents, while Helios keeps implementation on the laptop with a [[Human-in-the-Loop]] (Inference from [[2026-11-09 How to Build a Software Factory That Improves Itself]] and [[2026-11-23 Insight Helios Demo]]).
 
 ## Open Questions
 

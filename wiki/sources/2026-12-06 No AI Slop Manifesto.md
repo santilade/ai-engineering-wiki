@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-06
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: high
 status: current
 sources: ["[[raw/software-factories/web/no-ai-slop-manifesto]]"]
-related: ["[[Anti-Slop Manifesto]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Sampled Review]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[poteto]]", "[[2026-12-06 12-Factor Factories and the War on Slop]]", "[[2026-12-06 Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[Factory Metrics]]", "[[Definition of Done]]", "[[Philip Kiely]]", "[[Kent C. Dodds]]"]
+related: ["[[Anti-Slop Manifesto]]", "[[Dex Horthy]]", "[[AI Slop]]", "[[Human-in-the-Loop]]", "[[Sampled Review]]", "[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Encode Lessons in Structure]]", "[[poteto]]", "[[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]", "[[2026-07-23 Harness Engineering Is Not Enough Why Software Factories Fail]]", "[[2025-09-05 Using Linters to Direct Agents]]", "[[Factory Metrics]]", "[[Definition of Done]]", "[[Philip Kiely]]", "[[Kent C. Dodds]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, ai-slop, manifesto, human-oversight, code-review]
@@ -21,7 +21,7 @@ Full text of "No AI Slop: A Manifesto" from slopmanifesto.com, the published for
 - The site had 1068 signatures at fetch time. The raw file omits the list on purpose ([[raw/software-factories/web/no-ai-slop-manifesto]]).
 - The text takes the Agile Manifesto as its model: in 2001, 17 software engineers and leaders met in Snowbird, Utah, against "heavyweight, documentation-driven software development processes", and produced four values and twelve principles ([[raw/software-factories/web/no-ai-slop-manifesto]]).
 - Starting point: AI helps to write code, docs, plans and messages. "We've all been on the receiving end of slop, and most of us have sent some too" ([[raw/software-factories/web/no-ai-slop-manifesto]]).
-- The talk that announced it is [[2026-12-06 12-Factor Factories and the War on Slop]].
+- The talk that announced it is [[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]].
 
 ## Key Points
 
@@ -73,7 +73,7 @@ Stated goal of the resolutions: "to embrace our important human role in harnessi
 
 - "No More Slop": swyx declares war on slop, AIE Code Summit, November 2025 ([[raw/software-factories/web/no-ai-slop-manifesto]]).
 - "Please stop the slop" by Tejas Kumar; "Vibe Coding Our Way to Disaster" by Jake Nations; the Ghostty AI Usage Policy by the Ghostty maintainers ([[raw/software-factories/web/no-ai-slop-manifesto]]).
-- "Why Software Factories Fail", in the repository `humanlayer/advanced-context-engineering-for-coding-agents`: "Dex begs us to please keep reading at least some of the code" ([[raw/software-factories/web/no-ai-slop-manifesto]]). See [[2026-12-06 Why Software Factories Fail]].
+- "Why Software Factories Fail", in the repository `humanlayer/advanced-context-engineering-for-coding-agents`: "Dex begs us to please keep reading at least some of the code" ([[raw/software-factories/web/no-ai-slop-manifesto]]). See [[2026-07-23 Harness Engineering Is Not Enough Why Software Factories Fail]].
 
 ## Entities
 
@@ -100,6 +100,6 @@ Stated goal of the resolutions: "to embrace our important human role in harnessi
 
 ## Open Questions
 
-- The written text differs from the spoken reading in [[2026-12-06 12-Factor Factories and the War on Slop]]. The fifth value is "Improving the system over patching the output" in the text and "over dispatching outputs" in the transcript. The first belief says "than a person can review in our lifetime" in the text and "in their entire career" in the transcript. Inference: the written text is the reference, because the transcript is auto-generated and the text can also have changed after the talk.
+- The written text differs from the spoken reading in [[2026-11-23 12 Rules for a Software Factory That Doesn't Ship Slop]]. The fifth value is "Improving the system over patching the output" in the text and "over dispatching outputs" in the transcript. The first belief says "than a person can review in our lifetime" in the text and "in their entire career" in the transcript; the talk's own slide already reads "than a person can review in our lifetime" (15:36). Inference: the written text is the reference, because the transcript is auto-generated and the text can also have changed after the talk.
 - Resolution 12 (improve the system when a mistake shows up twice) and resolution 2 are not in the wiki's record of the spoken reading. The text also adds "tokens spent" to the list of weak measures ([[raw/software-factories/web/no-ai-slop-manifesto]]).
 - The publication date and the version history of the text are unknown ([[raw/software-factories/web/no-ai-slop-manifesto]]).
