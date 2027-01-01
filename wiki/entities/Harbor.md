@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/evals/ai-engineer/2026-10-26-how-to-test-your-agents-on-real-tasks-with-harbor-xander-son]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/evals/ai-engineer/2026-07-25-from-agent-traces-to-agent-simulations-rustem-feyzkhanov-sno]]", "[[raw/self-hosting/ai-engineer/2026-06-02-task-fidelity-scaling-laws-kobie-crawdord-snorkel]]"]
-related: ["[[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[Agent Sandboxing]]", "[[Arize Phoenix]]", "[[verifiers]]", "[[Post-Training]]", "[[Reward Hacking]]", "[[Agent Observability]]", "[[Eval Datasets]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]", "[[2026-10-26 Agents That Self-Improve While You Sleep]]", "[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[Snorkel AI]]", "[[Arize AI]]", "[[Modal]]", "[[2026-06-02 Task Fidelity Scaling Laws]]"]
+sources: ["[[raw/evals/ai-engineer/2026-10-26-how-to-test-your-agents-on-real-tasks-with-harbor-xander-son]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/evals/ai-engineer/2026-07-25-from-agent-traces-to-agent-simulations-rustem-feyzkhanov-sno]]", "[[raw/self-hosting/ai-engineer/2026-06-02-task-fidelity-scaling-laws-kobie-crawdord-snorkel]]", "[[raw/evals/ai-engineer/2026-07-24-everything-is-a-rollout-alex-shaw-ryan-marten-terminal-bench]]"]
+related: ["[[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]", "[[Agent Benchmarks]]", "[[Evaluation Engineering]]", "[[Agent Sandboxing]]", "[[Arize Phoenix]]", "[[verifiers]]", "[[Post-Training]]", "[[Reward Hacking]]", "[[Agent Observability]]", "[[Eval Datasets]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-07-13 Modern Post-Training Deep Dive]]", "[[2026-09-30 LibraryDesignBench Paper and Launch Post]]", "[[2026-10-26 Agents That Self-Improve While You Sleep]]", "[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[Snorkel AI]]", "[[Arize AI]]", "[[Modal]]", "[[2026-06-02 Task Fidelity Scaling Laws]]", "[[2026-07-24 Everything Is a Rollout]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, evaluation, benchmarks, sandboxes, tools, self-hosting]
@@ -36,6 +36,14 @@ Harbor is an open-source framework for evaluating agents on realistic tasks: eac
 - Canonical verifiers are black-box: they grade side effects in the environment, not the agent's path, like integration tests that are agnostic of the implementation, so the agent can be "refactored under green". Trajectory-peeking verifiers are possible and useful for optimizing a metric (tool calls, skill firing), at the cost of coupling ([[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]). See [[Evaluation Engineering]].
 - Canonical use is evaluating coding agents; Arize uses it for a hybrid unit, a coding agent plus its own MCP server, skills, CLI and APIs ([[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]).
 - Hard case: systems that do not fit one container (distributed services, S3) push you back toward mocks; the only speaker on this has no tested answer ([[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]).
+### From its creator (July 2026)
+
+- [[2026-07-24 Everything Is a Rollout|Alex Shaw]] of the Laude Institute, who created Harbor, describes it as three things: a format for specifying agentic environments (instruction, sandbox, verifier as a directory layout that "has become relatively standard"), an open-source framework for rollouts in parallel "using any agent with any model in any sandbox on any task", and a registry of popular training and eval environment sets (about 300–400 eval sets by July 2026); "a common language for environments" ([[2026-07-24 Everything Is a Rollout]]).
+- The rollout: start the sandbox, hand it to the agent (outside, executing commands in, or inside), collect the trajectory, hand the sandbox to the verifier, stop it, aggregate rewards across the dataset. Variants: multi-step, verifier in a separate sandbox, artifact collection, a simulated user ([[2026-07-24 Everything Is a Rollout]]).
+- Uses: evals (`harbor run` on Terminal-Bench 2.1 with Codex and GPT-5.5 at 64 in parallel; a launch command to run 10,000 rollouts on Harbor's servers, upcoming); tasks sold to labs as data; "prod rollouts" or agentic map-reduce (Harbor Exec, described as going away soon); SFT on trajectories, RL on rewards (Tinker integration), and GEPA-style text optimization ([[2026-07-24 Everything Is a Rollout]]).
+- Built on it, per Shaw: Frontier Suite, Handshake's BankerToolBench, Cognition's evals and FrontierCode, RuneBench, Scale's SWE-Atlas, Poolside's training evals, Kevin Gu's AutoAgent, LangChain Deep Agents sandboxes, Snorkel's Senior SWE-Bench; AfterQuery reports raising Terminal-Bench 2.0 scores over 5x with Tinker and Harbor (vendor claim) ([[2026-07-24 Everything Is a Rollout]]).
+
+![[raw/assets/evals/ai-engineer/2026-07-24-everything-is-a-rollout-alex-shaw-ryan-marten-terminal-bench/00-14-16.jpg]]
 
 ## Relationships
 
@@ -53,3 +61,4 @@ Harbor is an open-source framework for evaluating agents on realistic tasks: eac
 - How Harbor's hosted web service, multi-image environments and RL-rollout use work is not described in detail by any source.
 - Maintainers, a later voice: Rustem Feyzkhanov ([[Snorkel AI]]) states that the Terminal-Bench team made the Harbor format ([[2026-07-25 From Agent Traces to Agent Simulations]]), which supports the inference above; he is not a maintainer either.
 - File names: Snorkel's "Harbor-style" slide shows `oracle/solve.sh`, `verifiers/test_outputs.py` and `trace_checks.py`, `metadata.toml` and `baselines/model_results.json` ([[2026-07-25 From Agent Traces to Agent Simulations]]), where Song describes `solution/`, `tests/test.sh`, `task.toml` and `reward.txt` ([[2026-10-26 How to Test Your Agents on Real Tasks With Harbor]]). Inference: Snorkel shows its own variant of the abstraction, not Harbor's literal layout.
+- Maintainers, answered (July 2026): Alex Shaw (Laude Institute) presents himself as Harbor's creator, and Ryan Marten (Laude Institute) builds Harbor and works on Terminal-Bench and OpenThoughts-Agent ([[2026-07-24 Everything Is a Rollout]]).

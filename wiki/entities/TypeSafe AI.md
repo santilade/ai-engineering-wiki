@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: low
 status: current
-sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/evals/ai-engineer/2026-10-26-agents-that-self-improve-while-you-sleep-fuad-ali-arize-ai]]", "[[raw/software-factories/ai-engineer/2026-11-11-225000-lines-of-tests-written-and-merged-by-agents-kush-agra]]", "[[raw/self-hosting/ai-engineer/2026-10-17-the-ai-bill-is-too-damn-high-tokenomics-101-eugene-cheah-fea]]"]
-related: ["[[Diego Almeida]]", "[[LLM-as-Judge]]", "[[Assistance vs Automation]]", "[[Doing the Right Task]]", "[[Smart Software]]", "[[Semantic Dependent Typing]]", "[[AI Slop]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-18 Stop Telling Agents How]]", "[[OpenProse]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-10-26 Agents That Self-Improve While You Sleep]]", "[[2026-11-11 225000 Lines of Tests Written and Merged by Agents]]", "[[2026-10-17 The AI Bill Is Too Damn High Tokenomics 101]]"]
+sources: ["[[raw/software-factories/jev]]", "[[raw/software-factories/ai-engineer/2026-10-18-stop-telling-agents-how]]", "[[raw/self-hosting/ai-engineer/2026-11-02-your-company-should-train-its-own-ai-models-will-brown-prime]]", "[[raw/evals/ai-engineer/2026-10-26-agents-that-self-improve-while-you-sleep-fuad-ali-arize-ai]]", "[[raw/software-factories/ai-engineer/2026-11-11-225000-lines-of-tests-written-and-merged-by-agents-kush-agra]]", "[[raw/self-hosting/ai-engineer/2026-10-17-the-ai-bill-is-too-damn-high-tokenomics-101-eugene-cheah-fea]]", "[[raw/evals/ai-engineer/2026-11-28-your-llm-judge-is-hallucinating-too-brian-kennedy-zoominfo]]"]
+related: ["[[Diego Almeida]]", "[[LLM-as-Judge]]", "[[Assistance vs Automation]]", "[[Doing the Right Task]]", "[[Smart Software]]", "[[Semantic Dependent Typing]]", "[[AI Slop]]", "[[2026-11-30 TypeSafe AI Reliable Intelligence Talk]]", "[[2026-10-18 Stop Telling Agents How]]", "[[OpenProse]]", "[[2026-11-02 Your Company Should Train Its Own AI Models]]", "[[2026-10-26 Agents That Self-Improve While You Sleep]]", "[[2026-11-11 225000 Lines of Tests Written and Merged by Agents]]", "[[2026-10-17 The AI Bill Is Too Damn High Tokenomics 101]]", "[[2026-11-28 Your LLM Judge Is Hallucinating Too]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, reliability, automation, self-hosting, evals]
@@ -29,6 +29,7 @@ TypeSafe AI is the AI company whose logo is on the slides of the talk "I Love Yo
 - Kush Agrawal (Duolingo, Nov 2026) names Jev as a fast general-purpose classifier that could replace a hand-written PR lifecycle decision tree, taking PR state in and an action out in milliseconds (a thought experiment) ([[2026-11-11 225000 Lines of Tests Written and Merged by Agents]]).
 
 - As a cost lever (Eugene Cheah, Featherless AI, October 2026): Jev-style one-shot classifiers are "a new class" of models that only make decisions, commonly 10x cheaper and faster than generating text but unable to chat; Featherless's open-source Simple Jev replicates the Jev API on open models, and Qwen 27B proved good at the task ([[2026-10-17 The AI Bill Is Too Damn High Tokenomics 101]]). Inference: this confirms "Jev" as the spelling (Featherless slide "Simple Jev", "Jev-style").
+- In production at ZoomInfo (Brian Kennedy, November 2026): Jev replaced the LLM step judge in ZoomInfo's Agent Teams for confident cases. One call takes the step's instructions, input, tool results and agent report and returns probabilities for accept, redo or stop plus seven yes/no answers; accept ≥ 0.30 accepts, ≤ 0.05 redoes or stops, the rest goes to the LLM judge. Reported: about 0.2 s against 2.5 s per verdict, 40x cheaper, and in 37,000 shadow-mode verdicts 623 of 728 failed tool steps caught against the LLM judge's 294 (ZoomInfo-reported). The slides spell it "Jev" ([[2026-11-28 Your LLM Judge Is Hallucinating Too]]).
 
 ## Relationships
 

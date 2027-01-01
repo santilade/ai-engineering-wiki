@@ -1,14 +1,14 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: high
 status: current
-sources: ["[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/software-factories/web/hamel-ai-evals-faq]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/self-hosting/ai-engineer/2026-10-19-the-model-swap-workshop-gpt-55-vs-kimi-vs-deepseek-vs-mistra]]"]
-related: ["[[Evaluation Engineering]]", "[[Error Analysis]]", "[[LLM-as-Judge]]", "[[Graph Engineering]]", "[[Validation Engineering]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[Context Rot]]", "[[Shreya Shankar]]", "[[Peter Steinberger]]", "[[2026-10-19 The Model Swap Workshop]]"]
+sources: ["[[raw/software-factories/web/anthropic-demystifying-evals-for-ai-agents]]", "[[raw/software-factories/web/hamel-ai-evals-faq]]", "[[raw/software-factories/ai-engineering-disciplines/11-evaluation-engineering]]", "[[raw/software-factories/ai-engineering-disciplines/08-graph-engineering]]", "[[raw/self-hosting/ai-engineer/2026-10-19-the-model-swap-workshop-gpt-55-vs-kimi-vs-deepseek-vs-mistra]]", "[[raw/evals/ai-engineer/2026-04-10-judge-the-judge-building-llm-evaluators-that-actually-work-w]]"]
+related: ["[[Evaluation Engineering]]", "[[Error Analysis]]", "[[LLM-as-Judge]]", "[[Graph Engineering]]", "[[Validation Engineering]]", "[[2026-01-09 Demystifying Evals for AI Agents]]", "[[2026-09-18 AI Evals FAQ]]", "[[2026-11-30 Evaluation Engineering Research]]", "[[2026-11-30 Graph Engineering Research]]", "[[Context Rot]]", "[[Shreya Shankar]]", "[[Peter Steinberger]]", "[[2026-10-19 The Model Swap Workshop]]", "[[2026-04-10 Judge the Judge Building LLM Evaluators with GEPA]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, evaluation, people]
+tags: [software-factories, evaluation, people, evals]
 aliases: [Hamel]
 ---
 
@@ -23,6 +23,7 @@ Hamel Husain is an AI evals practitioner who co-wrote, with [[Shreya Shankar]], 
 - On 2026-07-18, about 4.5 hours after [[Peter Steinberger]] asked "Are we still talking loops or did we shift to graphs yet?", Hamel Husain published the X Article "Loop Engineering Is Dead. Enter Graph Engineering." ([[2026-11-30 Graph Engineering Research]]).
 
 - Recommended by Pamela Fox (June 2026) as the evals resource (hamel.dev, courses) for building and calibrating LLM judges ([[2026-10-19 The Model Swap Workshop]]).
+- His error-analysis field guide is the workflow Mahmoud Mabrouk (Agenta) follows to derive judge metrics before optimizing them with GEPA (April 2026) ([[2026-04-10 Judge the Judge Building LLM Evaluators with GEPA]]).
 
 ## Relationships
 

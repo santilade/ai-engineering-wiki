@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-04
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/web/zmievsa-bitter-lesson-ate-your-ai-factory]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]"]
-related: ["[[Stanislav Zmiev]]", "[[Bitter Lesson]]", "[[Software Factory]]", "[[Dark Factory]]", "[[Harness Engineering]]", "[[Spec-Driven Development]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Prompt Engineering]]", "[[Test-Driven Development]]", "[[Agent Skills]]", "[[Grilling]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[Codex]]", "[[Model Context Protocol]]", "[[StrongDM]]", "[[Kiro]]", "[[Geoffrey Huntley]]", "[[Graph Engineering]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Data Flywheel]]", "[[2026-09-27 Orchestras Not Factories]]", "[[2026-10-18 Stop Telling Agents How]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]"]
+related: ["[[Stanislav Zmiev]]", "[[Bitter Lesson]]", "[[Software Factory]]", "[[Dark Factory]]", "[[Harness Engineering]]", "[[Spec-Driven Development]]", "[[Loop Engineering]]", "[[Ralph Loop]]", "[[Prompt Engineering]]", "[[Test-Driven Development]]", "[[Agent Skills]]", "[[Grilling]]", "[[Matt Pocock Skills]]", "[[Claude Code]]", "[[Codex]]", "[[Model Context Protocol]]", "[[StrongDM]]", "[[Kiro]]", "[[Geoffrey Huntley]]", "[[Graph Engineering]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Data Flywheel]]", "[[2026-09-27 Orchestras Not Factories]]", "[[2026-10-18 Stop Telling Agents How]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[DeepSWE]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, bitter-lesson, opinion, agents]

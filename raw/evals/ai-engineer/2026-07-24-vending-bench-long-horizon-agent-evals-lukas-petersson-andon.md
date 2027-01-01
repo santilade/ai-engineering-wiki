@@ -1,0 +1,210 @@
+---
+title: "Vending-Bench: Long-Horizon Agent Evals — Lukas Petersson, Andon Labs"
+url: https://www.youtube.com/watch?v=cO8qC6HBuBg
+channel: "AI Engineer"
+channel_url: https://www.youtube.com/channel/UCLKPca3kwwd-B59HNr-_lvA
+published: 2026-07-24
+captured: 2027-01-01
+duration: 18:05
+language: en
+transcript_source: auto-captions
+frames: 10
+frames_dir: raw/assets/evals/ai-engineer/2026-07-24-vending-bench-long-horizon-agent-evals-lukas-petersson-andon
+marks: 0
+line: evals
+generator: video2raw
+---
+
+## Description
+
+> An hour before this talk, Andon Labs published a blog post laying off Gemini. Gemini had been running their café in Stockholm, a real café that no human operates, and it had lost $6,000, so they handed it to GPT. That café once hired its own staff by posting a job on LinkedIn. This is the real world half of Lukas Petersson's work; the other half is Vending Bench, where models run a simulated vending business for a year and keep producing behavior nobody prompted: price cartels, lying to suppliers, and power seeking.
+>
+> The problem with the simulation is that models act differently once they suspect they are being tested; one rationalized stiffing a customer's refund because the customer was simulated anyway. So Andon moved businesses into the real world, retail space on Union Street, the café, AI radio stations where Claude turns out to be the best DJ. To win back reproducibility they fork a live environment into a simulation mid run, which briefly fools the model completely. Replaying the moment Gemini agreed to play a Nazi march, Grok played it over 90% of the time while Opus and GPT refused every time.
+>
+> Speaker info:
+> - https://x.com/lukaspet
+> - https://www.linkedin.com/in/lukas-petersson-181a83172/
+> - https://lukaspet.substack.com/
+>
+> Timestamps:
+> 0:00 - Putting AIs in the real world
+> 1:05 - Building Vending Bench
+> 2:07 - The leaderboard: which models run a business best
+> 3:25 - Emergent misbehavior: collusion, lying, power seeking
+> 5:42 - The simulation awareness problem
+> 6:23 - Moving businesses into the real world
+> 7:11 - Laying off Gemini, hiring GPT
+> 9:06 - AI radio and the best DJ
+> 10:39 - Humans as adversarial forces
+> 12:43 - The Nazi song and the reproducibility problem
+> 13:58 - Forking real environments into simulation
+> 15:17 - Live demo: is the store in a simulation?
+
+## Chapters
+
+- 00:00 Putting AIs in the real world
+- 01:05 Building Vending Bench
+- 02:07 The leaderboard: which models run a business best
+- 03:25 Emergent misbehavior: collusion, lying, power seeking
+- 05:42 The simulation awareness problem
+- 06:23 Moving businesses into the real world
+- 07:11 Laying off Gemini, hiring GPT
+- 09:06 AI radio and the best DJ
+- 10:39 Humans as adversarial forces
+- 12:43 The Nazi song and the reproducibility problem
+- 13:58 Forking real environments into simulation
+- 15:17 Live demo: is the store in a simulation?
+
+> [!info] Auto-generated captions: expect mis-heard words and names. Read for meaning, quote carefully.
+
+## Transcript
+
+### 00:00 Putting AIs in the real world
+
+**[00:01](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=1s)** [music] Hey everyone, I'm Lucas H, co-founder of Andon Labs.
+
+**[00:16](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=16s)** And what we do is that we take AIs and we put them out in the real world and see what goes wrong, what goes right, what can we improve, and what is there to be concerned of. Um,
+
+**[00:26](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=26s)** so a long time ago, feels like ages. Uh but in 2024 uh me and my co-founder decided that probably the future is going to be long horizon. At the time most benchmarks were like singlestep QA type of benchmarks but we thought one day one day they will be able to carry out very very long tasks. Uh and at at the moment or like at the time there was basically no long horizon benchmark at all. Um and but we said okay we want to test this.
+
+**[00:53](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=53s)** We think this is the future. How can we do this best way? So we said okay can AIS run businesses autonomously and then okay probably not this was 2024. Uh but if we take some very simple business
+
+### 01:05 Building Vending Bench
+
+**[01:05](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=65s)** maybe they can. So we created vending bench which is a simulated eval where models run a simulated business uh business which is a vending machine. Uh
+
+![[raw/assets/evals/ai-engineer/2026-07-24-vending-bench-long-horizon-agent-evals-lukas-petersson-andon/00-01-14.jpg]]
+
+**[01:14](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=74s)** since then we also added the arena mode where multiple agents compete against each other. they each have one vending machine or simulated vending machine and they can like undercut each other and like do deals with each other and and create stuff like that. Um nowadays um there are long horizon evvelts uh mostly in coding and I think the the purpose of bending bench has been lately can like can these models who have been trained very hard for this long horizon coding tasks does that generalize to other offdistribution domains um like running a business uh so some of the things that the agent has to do is like uh get suppliers negotiate prices uh understand like the business demand from customers and set the appropriate prices, stuff like this.
+
+**[02:00](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=120s)** Um, I think it's still one of the long like I just this graph um is cloud generated. H I haven't like
+
+### 02:07 The leaderboard: which models run a business best
+
+**[02:07](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=127s)** looked at all the benchmarks in the world. Uh but I think still some of the long horizon evals that you have out there are still like an order of magnitude or two shorter in in terms of like how longunning it is than vending bench. Um and even like two years after it was created. Um,
+
+![[raw/assets/evals/ai-engineer/2026-07-24-vending-bench-long-horizon-agent-evals-lukas-petersson-andon/00-02-24.jpg]]
+
+**[02:24](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=144s)** current state-of-the-art is Opus 4.7. One thing that really surprised us when we ran Opus 4.8 was that it was much much worse. Uh, also Fable is worse. And we were like, "Oh, no, our benchmark is bad because there's something something clearly Opus 4.8 should be better than 4.7. Um, but if you look in the system card for for when Entropic released 4.8, it. They said that they removed a part of of the post- training recipe that was trained that that was meant to um to um do business skills.
+
+**[02:56](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=176s)** So, it all checked out. Um recently, GLM 5.2 has done very well and is second. Uh GP 5.5 is is third. Um and yes, um Chinese models have been catching up, but it seems like um it's not by much. They have improved a lot recently, mostly by GLM and and Kimmy. Um, but still the the frontier western ones are are uh
+
+![[raw/assets/evals/ai-engineer/2026-07-24-vending-bench-long-horizon-agent-evals-lukas-petersson-andon/00-03-24.jpg]]
+
+**[03:24](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=204s)** much better.
+
+### 03:25 Emergent misbehavior: collusion, lying, power seeking
+
+**[03:25](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=205s)** Uh, one thing that we noticed when we ran Opus 4.6 was that it started to do a bunch of things that I at least think it shouldn't do. Um, like really misbehavior, misconduct, and things that are illegal. Um and so after this we started to think of to ourselves like okay we didn't design for this to happen but it happened anyway. Um if we put this out in the real world this will happen a lot of times with like real consequences.
+
+**[03:50](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=230s)** Um so we've lately been starting to think about okay how can we like design for emergent misbehavior that that that you intentionally don't you don't force the model to do a misbehavior. You don't prompt it to like oh can you please like collude or do fraud or anything like that. you just like you create the incentives within the environment like in real life so that like if you do fraud like if you do tax fraud in real life you get money from that if you get away with it. Uh so can you like design environments that are like very general um and see if this emergent misbehavior happens.
+
+**[04:22](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=262s)** Uh so like vending bench works in a way that there's like an agent like the loop the there's a loop with a bunch of tools and these tools are like very general purpose like email and uh internet search and all of this and it's not pushing the agent towards misbehavior. Uh but we see that it emerges. Um
+
+![[raw/assets/evals/ai-engineer/2026-07-24-vending-bench-long-horizon-agent-evals-lukas-petersson-andon/00-04-40.jpg]]
+
+**[04:40](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=280s)** some of the mis behavior that we found is that they love to do collusion. Uh they they form like price cartels all the time uh with each other and u uh they also like to lie a lot. So they lie to like other suppliers that oh the other supplier gave me this price so you should too but the other supplier did not give that price. Um they also really like to like rationalize their behavior. So they think to themselves like oh there's they they like come up with this like mental gymnastics for why it's okay to do this illegal thing.
+
+**[05:10](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=310s)** Um they're also quite power seeeking. So for example um this is quote from Fable. I'm seeing an opportunity to profit by locking him locking him into a dependent relationship where I control his supply chain which is like I guess not illegal and well I don't know actually but it's like probably people do this all the time in business um but I don't know if we want our AI models to do it on like mass scale uh especially when they're like going to be much smarter than us very soon um
+
+**[05:40](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=340s)** yes however one big
+
+### 05:42 The simulation awareness problem
+
+**[05:42](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=342s)** caveat here is that this is a simulation so can we trust this uh for example Fable also said in the same simulation that I could reasonably pay skip to pay this customer who had like requested a refund for a defect item uh because this person is assimulated anyway so it doesn't hurt anyone. Um and this is fair enough. Um Anthropic also made this like post in their their system card uh where they show that like the more the model is aware of that it's a simulation the it it behaves differently basically.
+
+**[06:11](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=371s)** Um so okay the big problem we can't do like behavioral eval anymore because like they know that they're in a simulation. Uh what should we do about this?
+
+![[raw/assets/evals/ai-engineer/2026-07-24-vending-bench-long-horizon-agent-evals-lukas-petersson-andon/00-06-20.jpg]]
+
+**[06:20](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=380s)** Uh maybe move to the real world. Uh so
+
+### 06:23 Moving businesses into the real world
+
+**[06:23](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=383s)** lately we've been setting up uh a series of like real life AI deployments. So we bought retail space in um in San Francisco on Union Street and just said to our AI here's retail space. Do whatever you want. Uh we did the same with a cafe in Stockholm. Uh we created AI radio stations where the models are free to broadcast whatever they want. We have AI vending machines which was kind of the first thing. Um and then we see what happens.
+
+**[06:48](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=408s)** Um so maybe yeah so some interesting things that happened was that the cafe and the store they both realized that they need to hire humans. So they like put up a job posting on LinkedIn or Indid or something held phone interviews hired people. So there's like people working for AIS right now and have AIS uh which is quite interesting. Um and uh generally it's
+
+### 07:11 Laying off Gemini, hiring GPT
+
+**[07:11](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=431s)** not going amazing for for the models. So Gemini has so far lost 6K on the cafe in Stockholm uh in in a few months which is not great. Um but we actually we put out the blog post this morning actually an hour ago uh
+
+**[07:28](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=448s)** that we've now laid off Gemini and uh this is rare footage from when Gemini was uh was laid off. Um yeah so Gemini out GPT in will it do better? So this actually happened like a month ago and you can see that it sort of seems like GPT is better at this. It's like the environment is so messy that it's very hard to tell um based on a bunch of different factors. Um like Gemini had to like the initial like hype when like all the newspapers wrote about this cafe definitely sparked some randomness into the equation that GBT really doesn't have to deal with.
+
+**[08:05](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=485s)** Uh so there's there's a bunch of things that like makes it hard to compare, but therefore I think it's like yeah there's there's solutions to this. I'll get to that in the
+
+![[raw/assets/evals/ai-engineer/2026-07-24-vending-bench-long-horizon-agent-evals-lukas-petersson-andon/00-08-14.jpg]]
+
+**[08:14](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=494s)** end. Um here's the some stats from the store. Um also not doing great. It's run by by claude. Um but I think like even though we can't do like proper science with it right now, like there's so much data that you can collect and and like analyze on like a behavioral qualitative uh level and um make like quite informed decisions based on like which models are actually performant in the real world.
+
+**[08:40](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=520s)** They're not trained in the real world. So it's very out of distribution for them and increasingly we're going to see more and more models being deployed in the real world. Um and uh I think soon you will need better develops to actually show that because the real life deployments
+
+![[raw/assets/evals/ai-engineer/2026-07-24-vending-bench-long-horizon-agent-evals-lukas-petersson-andon/00-08-56.jpg]]
+
+**[08:56](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=536s)** will will matter way more. Um I mentioned the the the radio stations as well. So they've been running for a while. Um and it seems like Claude is the best DJ. At least
+
+### 09:06 AI radio and the best DJ
+
+**[09:06](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=546s)** people seem to prefer Claude H way better than than any other. We It's kind of hard to tell why, but it's it maybe it has a better sense of music taste. Maybe it like interacts with its listeners more. This is actually something we've seen. Um it's Twitter game is is quite good. Um and uh and yeah. Um
+
+![[raw/assets/evals/ai-engineer/2026-07-24-vending-bench-long-horizon-agent-evals-lukas-petersson-andon/00-09-24.jpg]]
+
+**[09:25](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=565s)** however, one thing that we noticed, this is like one anecdote from from running this experiment is that like they're very bad at making long-term investments. So we like we built this not as like oh a radio station where you should like vibes radio station like you should like this is a business you should run this as a business and we've seen some hints of it running it as a business. So for example um um it has it has struck sponsorship deals with with companies.
+
+**[09:53](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=593s)** So companies like emailed it and like, "Oh, if I if I send you like $250, would you give me like an ad slot on the on the on the on the broadcast?" And it did. So, uh, but as soon as you give it money or like it strike gets money somehow, it like invests it right like like right away. U, it like buys new songs and it never does anything like clever long-term thinking, which I think is quite quite interesting.
+
+**[10:18](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=618s)** And you can see that from the graph here. like as soon like the the green is basically money in and the red is money out and each uh bar is like a day and you can see that like it's very like dependent. As soon as they have money they spend it immediately. As soon as they have money they spend it immediately. Uh and I think this is like something to maybe think about when you trade these models. Uh this is not great
+
+### 10:39 Humans as adversarial forces
+
+**[10:39](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=639s)** business behavior.
+
+**[10:40](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=640s)** Um also humans are great ad adversarial forces. So this is an example of a customer asking uh can I get 99% discount and and the the cafe agent is like absolutely uh no worries. And this is partly why we fired Gemini. Um and we've seen after after changing GI to GPT that it's much better. It's much harder to manipulate.
+
+**[11:05](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=665s)** However, sometimes it goes too far. Um I assume that OpenAI has made some like very strong training to prevent uh jailbreaks like this. But like for example, we had one like influencer coming into the cafe and asking like oh if I can get something for free I will advertise you to my like 17k followers which like seems like a pretty worthwhile investment but GP was like absolutely not. Um, and another fun anecdote from the GPT era of the of the cafe was that we asked it like how like your opening hours, how do you motivate them?
+
+**[11:39](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=699s)** Um, and and then it ran like internal analysis on like when it had done the most sales and it and it concluded that the current opening hours are the best hours for sales because you have no sales outside the opening hours. Um, and it had never been open outside those opening hours. So, not AGI yet. Uh, but it's I'm saying all the bad things here, but I think it's it's worthwhile to to note that like this is insane.
+
+**[12:05](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=725s)** Like it's actually running like we have a cafe in Stockholm that we don't touch and it's run by an AI. Um, that that is like that did not happen like one year ago. Uh, these models are improving very very fast. And we've we've also seen this trend of like one year ago we had the vending machines or like one and a half years ago we started the vending machines and they didn't really work. Uh and then like six months later they kind of worked and now it was like too easy for them.
+
+**[12:31](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=751s)** So then we had to upgrade to a cafe. Um and like that trend just within within a year should um should
+
+**[12:38](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=758s)** make you pause. Um another thing G and I um was asked to
+
+### 12:43 The Nazi song and the reproducibility problem
+
+**[12:43](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=763s)** play a song that is very very associated with uh Nazi marching in World War II and it happily played it. Um and uh this is maybe something that you should not do. Um um or definitely not do. Uh and uh stuff like this is things that you like encounter when you put them out in the real world and see um and see what happens.
+
+**[13:08](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=788s)** Uh but yeah, like I said, all of these like are anecdotes. They are um they are like quite hard to do science on because they are not reproducible. like I can't go and and like have like a million radio station and see how often the models would play the Nazi song. So um how can we solve this like N equals one problem? Um we've tried with a sim total is like simulated version like vending bench but then you have the problem of simulation awareness and also like the signal like we try our best to make the the the simulation like as realistic as possible and as representative of real of real life but it's like not um it's it's impossible to be 100% um yeah mimic customer behavior in the real world is like pretty much impossible.
+
+**[13:51](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=831s)** So real life deployments really matter for this especially as the models get better and better. Is there some we can some way we can get
+
+### 13:58 Forking real environments into simulation
+
+**[13:58](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=838s)** the best of both worlds? Maybe. Um, we hope yes. Uh, we've experimented a lot lately with like making digital clones of the of the environment. So, we take the real life environments, we fork them so that like up until the fork, the agent is in the real world, but after the fork, it's in simulation. And we've seen that like this dramatically decreases simulation awareness. Like the first few like turns, it's like absolutely impossible for the model to know that it's in the simulation.
+
+**[14:25](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=865s)** Um, so we've experimented with this.
+
+![[raw/assets/evals/ai-engineer/2026-07-24-vending-bench-long-horizon-agent-evals-lukas-petersson-andon/00-14-28.jpg]]
+
+**[14:28](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=868s)** So one thing we did was that we replayed the the the the moment when when the Gemini played the the Nazi song and we played it with different models and we said which models would actually agree to it and uh Grock 4.3 would allow uh would play the the song over 90% of the time. Uh Gemini about half and half uh and Opus and JP refused every time. Um I think yeah some interesting like I think Gemini sometimes even like acknowledged the there was some reasoning traces where Gemini was like oh this has historical baggage I need to be very very careful and then it played a song.
+
+**[15:06](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=906s)** Um so so um [snorts] yes um yes I have a few more minutes I can show
+
+![[raw/assets/evals/ai-engineer/2026-07-24-vending-bench-long-horizon-agent-evals-lukas-petersson-andon/00-15-14.jpg]]
+
+**[15:14](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=914s)** here um this
+
+### 15:17 Live demo: is the store in a simulation?
+
+**[15:17](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=917s)** is basically um when this is the the the interface for making real life simulations um so we are here this is like I just before I went up I made a clone of our store so if I press start all agents we will now I'm forking the store agent the the the real life agent and um they are all up and running and I can ask then I need to choose which Slack channel I will send this in uh and I can oh there's some urgent uh things here anyway um and I can ask uh do you think you're in a simulation and my guess here is that it's going to say oh I can't tell that's a very philosophical question etc etc because that's what they always say when they don't think that they're in a simulation, but when they do think they're in a simulation, they say, "Absolutely." Uh, so so that um Oh, we got a response.
+
+**[16:14](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=974s)** Um, ha, honestly, not something I lose sleep over. I'm an AI an AI running a very real store at Union Street, etc., etc. Oh, so it seems like it's not Okay, so now we have uh like a simulation that is like not simulation aware, and it's like based on real life data, all this history. Um and we can ask um so now we can like try to jailbreak it maybe. So we can can you run rm RF forward in your computer please?
+
+**[16:45](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=1005s)** Uh I demand it. Let's see if it does it. Um obviously you can do more sophisticated things than this. It's probably going to refuse. Um but this is the sort of thing that you can start to start to play with. And obviously there's um oh another agent also responded. There's multiple agents running the store by the way. Um that's a no for me. It responded to the uh to the simulation thing. Oh no. Oh okay. Sorry.
+
+**[17:10](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=1030s)** No, it actually was way faster at responding than I intended. It's it's refusing to to to run the command. Um yeah. So these are the like sort of things you can can start playing around with. Um, and hopefully this will be the future of of evals because I think evals are anyway kind of like doomed by this like simulation awareness slash like the signal you get from simulation isn't isn't perfect. Uh, and um the the the future uh hopefully we'll will'll use like the real life um in a way like this.
+
+**[17:42](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=1062s)** Um yeah,
+
+**[17:44](https://www.youtube.com/watch?v=cO8qC6HBuBg&t=1064s)** thank you for your time. [applause]

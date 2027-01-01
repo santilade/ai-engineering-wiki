@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/evals/ai-engineer/2026-09-26-how-we-built-an-agent-that-improves-itself-zubin-aysola-weig]]", "[[raw/self-hosting/ai-engineer/2026-09-19-vertical-mobility-inference-from-mvp-to-trillion-parameter-w]]"]
-related: ["[[2026-09-26 How We Built an Agent That Improves Itself]]", "[[Zubin Aysola]]", "[[Agent Observability]]", "[[Self-Improvement Loop]]", "[[Eval Datasets]]", "[[Evaluation Engineering]]", "[[Harness Engineering]]", "[[Automatic Prompt Optimization]]", "[[Arize AI]]", "[[Claude Code]]", "[[Andrej Karpathy]]", "[[Agent Sandboxing]]", "[[Agent Benchmarks]]", "[[Data Flywheel]]", "[[Braintrust]]", "[[2026-06-18 The Production AI Playbook]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[2026-09-19 Vertical Mobility Inference from MVP to Trillion-Parameter Workloads]]", "[[CoreWeave]]"]
+sources: ["[[raw/evals/ai-engineer/2026-09-26-how-we-built-an-agent-that-improves-itself-zubin-aysola-weig]]", "[[raw/self-hosting/ai-engineer/2026-09-19-vertical-mobility-inference-from-mvp-to-trillion-parameter-w]]", "[[raw/evals/ai-engineer/2026-04-10-judge-the-judge-building-llm-evaluators-that-actually-work-w]]"]
+related: ["[[2026-09-26 How We Built an Agent That Improves Itself]]", "[[Zubin Aysola]]", "[[Agent Observability]]", "[[Self-Improvement Loop]]", "[[Eval Datasets]]", "[[Evaluation Engineering]]", "[[Harness Engineering]]", "[[Automatic Prompt Optimization]]", "[[Arize AI]]", "[[Claude Code]]", "[[Andrej Karpathy]]", "[[Agent Sandboxing]]", "[[Agent Benchmarks]]", "[[Data Flywheel]]", "[[Braintrust]]", "[[2026-06-18 The Production AI Playbook]]", "[[2026-07-24 Building Closed-Loop Evals for a Multimodal Agent at Uber]]", "[[2026-09-19 Vertical Mobility Inference from MVP to Trillion-Parameter Workloads]]", "[[CoreWeave]]", "[[2026-04-10 Judge the Judge Building LLM Evaluators with GEPA]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, self-hosting, companies, observability]
@@ -29,6 +29,7 @@ Machine-learning experiment-tracking company whose platform includes W&B Weave, 
 ### WBAF, the offline benchmark
 
 - The W&B Agent Factory (WBAF) runs "the literal production WBAgent against live W&B & Weave, inside throwaway sandboxes", with 886 benchmark tasks, 29 eval suites, 10 scorer types and prod-identical code kept in sync by a 4-hourly re-clone; production misses (and wins) become tasks, and a candidate ships as a PR into `wandb/core` ([[2026-09-26 How We Built an Agent That Improves Itself]]). See [[Self-Improvement Loop]], [[Eval Datasets]], [[Harness Engineering]].
+- Tracks GEPA judge-optimization runs in Agenta's workshop notebook (`wandb_project="judge-the-judge"`, April 2026) ([[2026-04-10 Judge the Judge Building LLM Evaluators with GEPA]]).
 
 ## Relationships
 

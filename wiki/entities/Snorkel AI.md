@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/evals/ai-engineer/2026-07-25-from-agent-traces-to-agent-simulations-rustem-feyzkhanov-sno]]", "[[raw/software-factories/web/orlanski-slopcodebench-paper]]", "[[raw/software-factories/web/orlanski-can-agents-design-libraries-for-agents]]", "[[raw/self-hosting/ai-engineer/2026-10-10-small-models-big-results-training-a-finance-agent-for-under]]", "[[raw/self-hosting/ai-engineer/2026-06-02-task-fidelity-scaling-laws-kobie-crawdord-snorkel]]"]
-related: ["[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[Factory Benchmarks]]", "[[Agent Benchmarks]]", "[[Harbor]]", "[[Evaluation Engineering]]", "[[Arize AI]]", "[[Agent Observability]]", "[[Eval Datasets]]", "[[Harness Engineering]]", "[[Human Evaluation]]", "[[LLM-as-Judge]]", "[[Long-Running Agents]]", "[[Reward Hacking]]", "[[Self-Improvement Loop]]", "[[User Simulation]]", "[[2026-10-10 Small Models Big Results Training a Finance Agent for Under 500 Dollars]]", "[[2026-06-02 Task Fidelity Scaling Laws]]", "[[2026-09-26 Beating RL With Reflection GEPA and Optimize Anything]]"]
+sources: ["[[raw/evals/ai-engineer/2026-07-25-from-agent-traces-to-agent-simulations-rustem-feyzkhanov-sno]]", "[[raw/software-factories/web/orlanski-slopcodebench-paper]]", "[[raw/software-factories/web/orlanski-can-agents-design-libraries-for-agents]]", "[[raw/self-hosting/ai-engineer/2026-10-10-small-models-big-results-training-a-finance-agent-for-under]]", "[[raw/self-hosting/ai-engineer/2026-06-02-task-fidelity-scaling-laws-kobie-crawdord-snorkel]]", "[[raw/evals/ai-engineer/2026-07-24-everything-is-a-rollout-alex-shaw-ryan-marten-terminal-bench]]"]
+related: ["[[2026-07-25 From Agent Traces to Agent Simulations]]", "[[Factory Benchmarks]]", "[[Agent Benchmarks]]", "[[Harbor]]", "[[Evaluation Engineering]]", "[[Arize AI]]", "[[Agent Observability]]", "[[Eval Datasets]]", "[[Harness Engineering]]", "[[Human Evaluation]]", "[[LLM-as-Judge]]", "[[Long-Running Agents]]", "[[Reward Hacking]]", "[[Self-Improvement Loop]]", "[[User Simulation]]", "[[2026-10-10 Small Models Big Results Training a Finance Agent for Under 500 Dollars]]", "[[2026-06-02 Task Fidelity Scaling Laws]]", "[[2026-09-26 Beating RL With Reflection GEPA and Optimize Anything]]", "[[2026-07-24 Everything Is a Rollout]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, benchmarks, companies, self-hosting]
@@ -23,6 +23,7 @@ Snorkel AI is a data company ("The Frontier AI Data Lab" on its slides) that sel
 - Open Benchmarks Grants: funded [[SlopCodeBench]] ([[2026-03-25 SlopCodeBench Paper]]) and LibraryDesignBench ([[2026-09-30 LibraryDesignBench Paper and Launch Post]]).
 - Research (June 2026): with UC Berkeley's Sky Computing Lab it built FinQA from 10-K filings and trained rLLM-FinQA-4B, a Qwen3-4B RL run under $500 that beat Qwen3-235B-A22B on its benchmark; Charles Dickens presented it at the World's Fair, and data, scripts and model are released on GitHub and Hugging Face. Snorkel describes its work as open research and benchmarks, frontier lab data and environments, and enterprise deployments ([[2026-10-10 Small Models Big Results Training a Finance Agent for Under 500 Dollars]]).
 - Task quality research (AI Engineer Europe 2026, Kobie Crawford, developer advocate): four acceptance criteria for Terminal-Bench-style tasks, a failure taxonomy showing accepted tasks fail more cleanly, and a 1% vs 6% RL uplift from rejected vs accepted tasks on Qwen3-8B; it also runs an agentic coding leaderboard at snorkel.ai/leaderboard. Snorkel started in 2019 from a Stanford AI lab and an open-source library from the CEO's PhD work ([[2026-06-02 Task Fidelity Scaling Laws]]).
+- Senior SWE-Bench (July 2026), a Harbor-native benchmark for agents working under ambiguity with behavioural feedback; launch slide: Claude Opus 4.8 24.0%, Claude Sonnet 5 19.4%, GPT-5.5 16.0% (Snorkel-reported) ([[2026-07-24 Everything Is a Rollout]]).
 
 ## Relationships
 
