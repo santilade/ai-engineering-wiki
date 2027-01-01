@@ -5,10 +5,10 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-05-19-what-breaks-when-you-build-ai-under-sovereignty-constraints]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-19-what-breaks-when-you-build-ai-under-sovereignty-constraints/00-02-22.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-19-what-breaks-when-you-build-ai-under-sovereignty-constraints/00-03-26.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-19-what-breaks-when-you-build-ai-under-sovereignty-constraints/00-06-30.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-19-what-breaks-when-you-build-ai-under-sovereignty-constraints/00-11-32.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-19-what-breaks-when-you-build-ai-under-sovereignty-constraints/00-14-52.jpg]]"]
-related: ["[[AI Sovereignty]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Agent Observability]]", "[[Human-in-the-Loop]]", "[[Prompt Injection]]", "[[Deterministic Agent Guardrails]]", "[[Tool Search]]", "[[Model Context Protocol]]", "[[Model Gateway]]", "[[Retrieval-Augmented Generation]]", "[[NVIDIA]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[Guardrail Classifiers]]"]
+related: ["[[AI Sovereignty]]", "[[Self-Hosted Inference]]", "[[Open-Weight Models]]", "[[Agent Observability]]", "[[Human-in-the-Loop]]", "[[Prompt Injection]]", "[[Deterministic Agent Guardrails]]", "[[Tool Search]]", "[[Model Context Protocol]]", "[[Model Gateway]]", "[[Retrieval-Augmented Generation]]", "[[NVIDIA]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[Guardrail Classifiers]]", "[[Enterprise AI Adoption]]"]
 supersedes: []
 superseded_by: []
-tags: [self-hosting, sovereignty, compliance, agents, observability]
+tags: [self-hosting, sovereignty, compliance, agents, observability, enterprise]
 aliases: [What Breaks When You Build AI Under Sovereignty Constraints]
 ---
 

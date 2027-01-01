@@ -4,11 +4,11 @@ created: 2026-12-30
 updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-12-04.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]", "[[raw/security/ai-engineer/2026-10-27-300-agents-60-people-how-we-secured-our-own-ai-agents-aiden]]", "[[raw/security/ai-engineer/2026-07-20-agentic-security-permissions-provenance-and-the-agent-supply]]"]
-related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Michael Patterson]]", "[[Coder]]", "[[Lethal Trifecta]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Model Gateway]]", "[[Agent Security]]", "[[2026-10-27 300 Agents 60 People How We Secured Our Own AI Agents]]", "[[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte]]", "[[raw/assets/software-factories/ai-engineer/2026-10-10-the-lethal-trifecta-is-already-on-your-laptops-michael-patte/00-12-04.jpg]]", "[[raw/software-factories/ai-engineer/2026-10-28-how-anthropic-merges-30000-code-changes-a-day-manish-kapur-s]]", "[[raw/security/ai-engineer/2026-10-27-300-agents-60-people-how-we-secured-our-own-ai-agents-aiden]]", "[[raw/security/ai-engineer/2026-07-20-agentic-security-permissions-provenance-and-the-agent-supply]]", "[[raw/enterprise/ai-engineer/2026-11-20-how-to-build-an-agent-that-builds-the-culture-zach-bruggeman]]"]
+related: ["[[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]", "[[Michael Patterson]]", "[[Coder]]", "[[Lethal Trifecta]]", "[[Agent Sandboxing]]", "[[Agent Permissions]]", "[[2026-10-28 How Anthropic Merges 30000 Code Changes a Day]]", "[[Model Gateway]]", "[[Agent Security]]", "[[2026-10-27 300 Agents 60 People How We Secured Our Own AI Agents]]", "[[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]", "[[Enterprise AI Adoption]]", "[[2026-11-20 How to Build an Agent That Builds the Culture]]", "[[Ramp Inspect]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, agent-security, enterprise-adoption, security]
+tags: [software-factories, agent-security, enterprise-adoption, security, enterprise]
 aliases: [Shadow AI Usage, Unauthorized AI]
 ---
 
@@ -28,6 +28,7 @@ Shadow AI is unauthorized, decentralized use of AI tools at work: developers who
 
 - [[Steve Yegge]] (June 2026) warns that without an in-house design for supervising agents, "your non-engineers are going to spin up a bunch of agents with way too many permissions" ([[2026-07-20 Agentic Security Permissions Provenance and the Agent Supply Chain]]).
 
+- The other side (Ramp, November 2026): a shared internal agent that is "always available as a very solid baseline" meant Ramp "never needed to mandate usage", and people rarely reached for their own setups; personal tuning stays allowed (self-reported) ([[2026-11-20 How to Build an Agent That Builds the Culture]]). Inference: a good sanctioned default is the counterpart to blocking rollouts that push people to shadow tools.
 ## Related Ideas
 
 - [[Lethal Trifecta]]: the risk shadow AI puts on unmanaged laptops ([[2026-10-10 The Lethal Trifecta Is Already on Your Laptops]]).

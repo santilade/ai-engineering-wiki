@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/evals/ai-engineer/2026-10-23-dont-trust-your-ai-agents-test-them-like-a-scientist-stephan]]"]
-related: ["[[2026-10-23 Don't Trust Your AI Agents Test Them Like a Scientist]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Harness Engineering]]", "[[Agent Observability]]", "[[Agentic Search]]", "[[Deterministic Agent Guardrails]]", "[[Human-in-the-Loop]]", "[[Progressive Autonomy]]", "[[Jediah Katz]]", "[[2026-05-25 Agentic Evaluations at Scale for Everybody]]"]
+related: ["[[2026-10-23 Don't Trust Your AI Agents Test Them Like a Scientist]]", "[[Evaluation Engineering]]", "[[Agent Benchmarks]]", "[[Harness Engineering]]", "[[Agent Observability]]", "[[Agentic Search]]", "[[Deterministic Agent Guardrails]]", "[[Human-in-the-Loop]]", "[[Progressive Autonomy]]", "[[Jediah Katz]]", "[[2026-05-25 Agentic Evaluations at Scale for Everybody]]", "[[Amp]]"]
 supersedes: []
 superseded_by: []
 tags: [evals, people]
@@ -35,7 +35,7 @@ Stephanie Jarmak is an AI engineer at Omni Analytics, where she joined "a couple
 
 ## Relationships
 
-- Employer: Omni Analytics (a governed semantic-layer platform for business data). Previous employer: Sourcegraph (Amp) ([[2026-10-23 Don't Trust Your AI Agents Test Them Like a Scientist]]).
+- Employer: Omni Analytics (a governed semantic-layer platform for business data). Previous employer: Sourcegraph ([[Amp]]) ([[2026-10-23 Don't Trust Your AI Agents Test Them Like a Scientist]]).
 - Her harness-swap chart puts her with the sources that find large harness effects in [[Harness Engineering]] and [[Agent Benchmarks]], against [[Jediah Katz]]'s "barely moved" studies ([[2026-10-19 Is the Agent Harness Dead]]).
 - See also: [[2026-05-25 Agentic Evaluations at Scale for Everybody]].
 

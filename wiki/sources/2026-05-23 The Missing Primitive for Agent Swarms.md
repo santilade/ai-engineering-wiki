@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-05-23-the-missing-primitive-for-agent-swarms-lou-bichard-ona]]"]
-related: ["[[Software Factory]]", "[[Agents as Distributed Systems]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Agent Sandboxing]]", "[[Worktree Isolation]]", "[[Harness Engineering]]", "[[Durable Execution]]", "[[Context Rot]]", "[[Stripe Minions]]", "[[Factory Metrics]]", "[[Human-in-the-Loop]]", "[[Phase Boundaries]]", "[[Agent Client Protocol]]"]
+related: ["[[Software Factory]]", "[[Agents as Distributed Systems]]", "[[Multi-Agent Systems]]", "[[Orchestration Engineering]]", "[[Agent Sandboxing]]", "[[Worktree Isolation]]", "[[Harness Engineering]]", "[[Durable Execution]]", "[[Context Rot]]", "[[Stripe Minions]]", "[[Factory Metrics]]", "[[Human-in-the-Loop]]", "[[Phase Boundaries]]", "[[Agent Client Protocol]]", "[[Ramp Inspect]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, background-agents, multi-agent, coordination, vendor]
@@ -57,7 +57,7 @@ An 18-minute talk by Lou Bichard (field CTO at Ona, formerly a principal and pla
 
 ## Entities
 
-- [[Stripe Minions]]. Ona, Lou Bichard, Ramp Inspect, Symphony: no pages (Ona single source; Ramp and Symphony are mentioned elsewhere in passing).
+- [[Stripe Minions]], [[Ramp Inspect]]. Ona, Lou Bichard, Symphony: no pages (Ona single source; Symphony is mentioned elsewhere in passing).
 
 ## Concepts
 

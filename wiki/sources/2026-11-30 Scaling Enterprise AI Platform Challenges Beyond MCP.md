@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-11-30-scaling-enterprise-ai-platform-challenges-beyond-mcp-utkarsh]]"]
-related: ["[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Tool Engineering]]", "[[Semantic Layer]]", "[[Agent Permissions]]", "[[Eval Datasets]]", "[[Evaluation Engineering]]", "[[Model Routing]]", "[[Human-in-the-Loop]]", "[[Agent Observability]]"]
+related: ["[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Tool Engineering]]", "[[Semantic Layer]]", "[[Agent Permissions]]", "[[Eval Datasets]]", "[[Evaluation Engineering]]", "[[Model Routing]]", "[[Human-in-the-Loop]]", "[[Agent Observability]]", "[[Enterprise AI Adoption]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, evals, mcp, enterprise]

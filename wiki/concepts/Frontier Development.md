@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-01-40.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-05-48.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]", "[[raw/software-factories/ai-engineer/2026-11-08-what-ai-coding-leaders-do-differently-martin-harrysson-shilp]]"]
-related: ["[[2026-08-28 From AI-Assisted to AI-Native]]", "[[Clare Liguori]]", "[[Kiro]]", "[[Agent Instruction Files]]", "[[Context Engineering]]", "[[Tool Engineering]]", "[[Human-in-the-Loop]]", "[[Long-Running Agents]]", "[[Spec-Driven Development]]", "[[Feedback Loops]]", "[[Theory of Constraints]]", "[[One-Way and Two-Way Doors]]", "[[Factory Metrics]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Charlie Holtz]]", "[[2026-11-08 What AI Coding Leaders Do Differently]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-01-40.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-05-48.jpg]]", "[[raw/software-factories/ai-engineer/2026-09-27-orchestras-not-factories-how-the-fastest-builders-work-charl]]", "[[raw/software-factories/ai-engineer/2026-11-08-what-ai-coding-leaders-do-differently-martin-harrysson-shilp]]", "[[raw/enterprise/ai-engineer/2026-11-25-how-21-people-built-a-100m-agent-company-quinn-slack-amp]]"]
+related: ["[[2026-08-28 From AI-Assisted to AI-Native]]", "[[Clare Liguori]]", "[[Kiro]]", "[[Agent Instruction Files]]", "[[Context Engineering]]", "[[Tool Engineering]]", "[[Human-in-the-Loop]]", "[[Long-Running Agents]]", "[[Spec-Driven Development]]", "[[Feedback Loops]]", "[[Theory of Constraints]]", "[[One-Way and Two-Way Doors]]", "[[Factory Metrics]]", "[[2026-09-27 Orchestras Not Factories]]", "[[Charlie Holtz]]", "[[2026-11-08 What AI Coding Leaders Do Differently]]", "[[2026-11-25 How 21 People Built a 100M Agent Company]]", "[[Amp]]", "[[Enterprise AI Adoption]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, ai-adoption, organizational-change]
+tags: [software-factories, ai-adoption, organizational-change, enterprise]
 aliases: [Frontier Developer, Frontier Developers, Frontier Engineering, Frontier Development Team, Five Habits of Frontier Developers, AI-Native Development]
 ---
 
@@ -45,6 +45,7 @@ Amazon's internal name, as presented by [[Clare Liguori]] (June 2026), for the e
 - Burnout: "FOMAT: Fear Of Missing Agent Time"; cognitive load grows with parallel agents; reviewing AI output is harder than writing it for early-career engineers ([[2026-08-28 From AI-Assisted to AI-Native]]).
 - Organizations must accept the initial slowdown (about two months per team), avoid going too broad too fast, and expect new bottlenecks: decisions to build and launch approvals become "the long pole" once code takes one to two months ([[2026-08-28 From AI-Assisted to AI-Native]]). See [[Theory of Constraints]], [[One-Way and Two-Way Doors]].
 - [[McKinsey]] (October 2026) makes a similar case from consulting clients: published wins come from pilots and greenfield front-runner teams ("10x productivity in like 6 days, whereas it would have taken 9 months"), and the hard part is scaling across the organisation; it targets "2x capacity at flat headcount within 18–24 months" with 2-to-4-person pods ([[2026-11-08 What AI Coding Leaders Do Differently]]). Like Amazon's figures, these are self-reported and unaudited.
+- Outside Amazon, [[Amp]] (Quinn Slack, November 2026) is an extreme case: as CEO of the 200-person Sourcegraph he could not get the company to change its processes, so a 20-person team was carved out and spun out; with no hiring for most of a year, it dropped code review, the task tracker, PMs and most meetings (self-reported) ([[2026-11-25 How 21 People Built a 100M Agent Company]]). See [[Enterprise AI Adoption]].
 
 ## Related Ideas
 

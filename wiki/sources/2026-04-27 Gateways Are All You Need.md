@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-04-27-gateways-are-all-you-need-karan-sampath-anthropic]]"]
-related: ["[[Model Gateway]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Agent Identity]]", "[[Agent Security]]", "[[Agent Observability]]", "[[Anthropic]]", "[[Claude Managed Agents]]", "[[Claude Agent SDK]]", "[[2026-04-19 The Future of MCP]]"]
+related: ["[[Model Gateway]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[Agent Identity]]", "[[Agent Security]]", "[[Agent Observability]]", "[[Anthropic]]", "[[Claude Managed Agents]]", "[[Claude Agent SDK]]", "[[2026-04-19 The Future of MCP]]", "[[Enterprise AI Adoption]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, mcp, security, enterprise, identity]

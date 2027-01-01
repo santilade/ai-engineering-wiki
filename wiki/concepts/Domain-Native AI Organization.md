@@ -5,10 +5,10 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/product/ai-engineer/2026-05-16-how-to-leverage-domain-expertise-chris-lovejoy-notius-labs]]"]
-related: ["[[2026-05-16 How to Leverage Domain Expertise]]", "[[Chris Lovejoy]]", "[[AI Product Engineering]]", "[[Evaluation Engineering]]", "[[Human Evaluation]]", "[[Self-Improvement Loop]]", "[[Taste]]", "[[Product Engineer]]"]
+related: ["[[2026-05-16 How to Leverage Domain Expertise]]", "[[Chris Lovejoy]]", "[[AI Product Engineering]]", "[[Evaluation Engineering]]", "[[Human Evaluation]]", "[[Self-Improvement Loop]]", "[[Taste]]", "[[Product Engineer]]", "[[Enterprise AI Adoption]]"]
 supersedes: []
 superseded_by: []
-tags: [product, evals, vertical-ai, org-design]
+tags: [product, evals, vertical-ai, org-design, enterprise]
 aliases: [Oracle-Evaluator-Architect, Oracle Evaluator Architect, Domain Expertise in AI Products, Domain Experts, Principal Domain Expert, Vertical AI]
 ---
 

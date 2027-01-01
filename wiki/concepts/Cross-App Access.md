@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/tools/ai-engineer/2026-04-28-one-login-to-rule-them-all-cross-app-access-for-mcp-garrett]]", "[[raw/tools/ai-engineer/2026-04-19-the-future-of-mcp-david-soria-parra-anthropic]]"]
-related: ["[[2026-04-28 Cross-App Access for MCP]]", "[[2026-04-19 The Future of MCP]]", "[[Agent Identity]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[WorkOS]]", "[[Model Gateway]]", "[[Agent Security]]"]
+related: ["[[2026-04-28 Cross-App Access for MCP]]", "[[2026-04-19 The Future of MCP]]", "[[Agent Identity]]", "[[Model Context Protocol]]", "[[Agent Tool Protocols]]", "[[WorkOS]]", "[[Model Gateway]]", "[[Agent Security]]", "[[Enterprise AI Adoption]]"]
 supersedes: []
 superseded_by: []
 tags: [tools, security, mcp, identity, enterprise]

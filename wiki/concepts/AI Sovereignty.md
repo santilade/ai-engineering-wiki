@@ -1,14 +1,14 @@
 ---
 type: concept
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/self-hosting/ai-engineer/2026-05-19-what-breaks-when-you-build-ai-under-sovereignty-constraints]]", "[[raw/self-hosting/ai-engineer/2026-07-11-state-of-the-union-why-local-why-now-nvidia-osmantic-roboflo]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/self-hosting/ai-engineer/2026-10-29-how-revolut-cut-ai-coding-costs-90-with-self-hosted-open-mod]]", "[[raw/self-hosting/ai-engineer/2026-09-27-glm-52-open-weights-near-frontier-intelligence-zixuan-li-zai]]", "[[raw/assets/self-hosting/ai-engineer/2026-05-19-what-breaks-when-you-build-ai-under-sovereignty-constraints/00-03-26.jpg]]", "[[raw/self-hosting/ai-engineer/2026-10-19-the-model-swap-workshop-gpt-55-vs-kimi-vs-deepseek-vs-mistra]]"]
-related: ["[[2026-05-19 What Breaks When You Build AI Under Sovereignty Constraints]]", "[[Self-Hosted Inference]]", "[[Local Inference]]", "[[Open-Weight Models]]", "[[Agent Observability]]", "[[Human-in-the-Loop]]", "[[Model Gateway]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-09-27 GLM-5.2 Open Weights Near-Frontier Intelligence]]", "[[Z.ai]]", "[[Revolut]]", "[[2026-10-19 The Model Swap Workshop]]"]
+related: ["[[2026-05-19 What Breaks When You Build AI Under Sovereignty Constraints]]", "[[Self-Hosted Inference]]", "[[Local Inference]]", "[[Open-Weight Models]]", "[[Agent Observability]]", "[[Human-in-the-Loop]]", "[[Model Gateway]]", "[[2026-07-11 State of the Union Why Local Why Now]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-10-29 How Revolut Cut AI Coding Costs 90 Percent]]", "[[2026-09-27 GLM-5.2 Open Weights Near-Frontier Intelligence]]", "[[Z.ai]]", "[[Revolut]]", "[[2026-10-19 The Model Swap Workshop]]", "[[Enterprise AI Adoption]]"]
 supersedes: []
 superseded_by: []
-tags: [self-hosting, sovereignty, compliance]
+tags: [self-hosting, sovereignty, compliance, enterprise]
 aliases: [Sovereign AI, Data Sovereignty, Model Sovereignty, Infrastructure Sovereignty, Operational Sovereignty, Vendor Lock-In]
 ---
 

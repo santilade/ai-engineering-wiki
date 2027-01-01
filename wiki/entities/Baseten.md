@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-14-42.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-16-32.jpg]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/self-hosting/ai-engineer/2026-12-13-keep-the-harness-own-your-inference-francisco-javier-arceo-b]]"]
-related: ["[[2026-09-19 What's New in Inference Engineering]]", "[[Philip Kiely]]", "[[Self-Hosted Inference]]", "[[Speculative Decoding]]", "[[Quantization]]", "[[Prompt Caching]]", "[[Context Compaction]]", "[[Together AI]]", "[[NVIDIA]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[FriendliAI]]", "[[Continual Learning]]", "[[Data Flywheel]]", "[[Local Inference]]", "[[2026-12-13 Keep the Harness Own Your Inference]]", "[[Prefill-Decode Disaggregation]]", "[[CoreWeave]]"]
+sources: ["[[raw/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-14-42.jpg]]", "[[raw/assets/self-hosting/ai-engineer/2026-09-19-whats-new-in-inference-engineering-philip-kiely-baseten/00-16-32.jpg]]", "[[raw/self-hosting/ai-engineer/2026-08-07-local-models-trust-control-optimization-carter-abdallah-nvid]]", "[[raw/self-hosting/ai-engineer/2026-12-13-keep-the-harness-own-your-inference-francisco-javier-arceo-b]]", "[[raw/product/ai-engineer/2026-07-23-notions-token-town-sarah-sachs-notion]]"]
+related: ["[[2026-09-19 What's New in Inference Engineering]]", "[[Philip Kiely]]", "[[Self-Hosted Inference]]", "[[Speculative Decoding]]", "[[Quantization]]", "[[Prompt Caching]]", "[[Context Compaction]]", "[[Together AI]]", "[[NVIDIA]]", "[[2026-08-07 Local Models Trust Control Optimization]]", "[[2026-09-19 The Frontier AI Inference Cloud for Agents]]", "[[FriendliAI]]", "[[Continual Learning]]", "[[Data Flywheel]]", "[[Local Inference]]", "[[2026-12-13 Keep the Harness Own Your Inference]]", "[[Prefill-Decode Disaggregation]]", "[[CoreWeave]]", "[[2026-07-23 Notion's Token Town]]"]
 supersedes: []
 superseded_by: []
 tags: [self-hosting, inference, company, baseten]
@@ -23,6 +23,8 @@ Inference provider (baseten.co) for open and custom models, employer of [[Philip
 - Named with Fireworks and [[Together AI]] as providers through which open models already run enterprises (July 2026 panel) ([[2026-08-07 Local Models Trust Control Optimization]]).
 
 - Francisco Javier Arceo, forward deployed engineer, maintains the open-source vLLM Agentic API, which lets Codex and Claude Code run against self-hosted open models with server-side state, compaction and tools (November 2026) ([[2026-12-13 Keep the Harness Own Your Inference]]). See [[Self-Hosted Inference]].
+
+- A Baseten chart by [[Philip Kiely]] on open versus closed model capability over time is reused by Notion's Sarah Sachs (July 2026) ([[2026-07-23 Notion's Token Town]]).
 
 ## Relationships
 

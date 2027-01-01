@@ -1,14 +1,14 @@
 ---
 type: source
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-01-26.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-01-40.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-02-22.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-03-28.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-05-02.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-05-48.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-08-26.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-11-08.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-12-34.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-13-54.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-15-44.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-08-28-from-ai-assisted-to-ai-native-building-a-frontier-developmen/00-16-44.jpg]]"]
-related: ["[[Clare Liguori]]", "[[Frontier Development]]", "[[Kiro]]", "[[Factory Metrics]]", "[[Theory of Constraints]]", "[[One-Way and Two-Way Doors]]", "[[Agent Instruction Files]]", "[[Context Engineering]]", "[[Spec-Driven Development]]", "[[Feedback Loops]]", "[[Human-in-the-Loop]]", "[[Long-Running Agents]]", "[[Tool Engineering]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]"]
+related: ["[[Clare Liguori]]", "[[Frontier Development]]", "[[Kiro]]", "[[Factory Metrics]]", "[[Theory of Constraints]]", "[[One-Way and Two-Way Doors]]", "[[Agent Instruction Files]]", "[[Context Engineering]]", "[[Spec-Driven Development]]", "[[Feedback Loops]]", "[[Human-in-the-Loop]]", "[[Long-Running Agents]]", "[[Tool Engineering]]", "[[2026-12-06 Faros AI Engineering Report 2026]]", "[[2026-10-24 AI Writes the Code So What's Left for Engineers]]", "[[2026-01-09 Spec-Driven Development at FAANG Scale]]", "[[Enterprise AI Adoption]]"]
 supersedes: []
 superseded_by: []
-tags: [software-factories, talk, ai-adoption, metrics, organizational-change]
+tags: [software-factories, talk, ai-adoption, metrics, organizational-change, enterprise]
 aliases: [From AI-Assisted to AI-Native, Building a Frontier Development Team, Clare Liguori Frontier Development Talk]
 ---
 
