@@ -52,7 +52,7 @@ Tool engineering is the design of the functions an agent can call: their names, 
 ### Layer 2: the tool set
 
 - Keep the starting set small: OpenAI says "Aim for fewer than 20 functions available at the start of a turn." ([[2026-11-30 Tool Engineering Research]]).
-- Defer the rest with [[Tool Search]] above about 10K tokens of definitions, 10+ tools or several MCP servers; use namespaces for similar tools from different systems; retrieve tools per query; remove tools (Vercel removed 80% of its agent's tools; [[Manus]] refactored its harness five times in six months, both reported by [[Philipp Schmid]]) ([[2026-11-30 Tool Engineering Research]]).
+- Defer the rest with [[Tool Search]] above about 10K tokens of definitions, 10+ tools or several MCP servers; use namespaces for similar tools from different systems; retrieve tools per query; remove tools (Vercel removed 80% of its agent's tools; [[Manus]] refactored its harness five times in six months, both reported by [[Philipp Schmid]]; the Manus post itself says four rebuilds ([[2026-11-30 Context Engineering Research]]); see [[Manus#Open Questions]]) ([[2026-11-30 Tool Engineering Research]]).
 - Token cost: a five-server MCP setup (58 tools) used about 55K tokens before the conversation started; Jira alone about 17K ([[2026-11-30 Tool Engineering Research]]).
 - Bloated tool sets with ambiguous decision points are a common failure; good tools are token-efficient, self-contained, robust to error and have minimal overlap ([[2025-09-29 Effective Context Engineering for AI Agents]]).
 - RAG over tool descriptions fetches only relevant tools; papers report a 3-fold gain in tool selection accuracy ([[2025-07-02 LangChain Context Engineering for Agents]]).

@@ -32,3 +32,4 @@ Amp is a coding agent and the company that builds it. It started in January 2025
 
 - All operating and revenue numbers come from the CEO's talk; no revert rate, incident rate or independent revenue figure is published.
 - Whether Sourcegraph (code search) continues as a separate company after the spin-out is not stated in the wiki's sources.
+  - Partly answered (2027-01-01): Slack says investors and employees have "ownership in both" companies after the spin-out (04:46), which implies Sourcegraph continues separately (Inference); who leads it now is not stated ([[2026-11-25 How 21 People Built a 100M Agent Company]]).

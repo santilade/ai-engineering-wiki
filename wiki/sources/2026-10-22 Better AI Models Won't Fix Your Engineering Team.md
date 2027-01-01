@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/enterprise/ai-engineer/2026-10-22-better-ai-models-wont-fix-your-engineering-team-nicholas-arc]]"]
-related: ["[[Enterprise AI Adoption]]", "[[Factory Metrics]]", "[[Agent Skills]]", "[[Token Efficiency]]", "[[Model Routing]]", "[[Cursor]]", "[[Claude Code]]", "[[2026-09-30 The State of AI in Software Development]]", "[[2026-08-11 Agents Codebases and Teams]]"]
+related: ["[[Enterprise AI Adoption]]", "[[Factory Metrics]]", "[[Agent Skills]]", "[[Token Efficiency]]", "[[Model Routing]]", "[[Cursor]]", "[[Claude Code]]", "[[2026-09-30 The State of AI in Software Development]]", "[[2026-08-11 Agents Codebases and Teams]]", "[[SpaceX AI]]"]
 supersedes: []
 superseded_by: []
 tags: [enterprise, metrics, leadership, agent-skills]

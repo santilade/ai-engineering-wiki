@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-11-10-60-of-our-data-prs-now-merge-with-no-human-review-chetas-jos]]", "[[raw/assets/software-factories/ai-engineer/2026-11-10-60-of-our-data-prs-now-merge-with-no-human-review-chetas-jos/00-03-22.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-10-60-of-our-data-prs-now-merge-with-no-human-review-chetas-jos/00-04-40.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-10-60-of-our-data-prs-now-merge-with-no-human-review-chetas-jos/00-07-48.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-10-60-of-our-data-prs-now-merge-with-no-human-review-chetas-jos/00-09-04.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-10-60-of-our-data-prs-now-merge-with-no-human-review-chetas-jos/00-15-54.jpg]]", "[[raw/assets/software-factories/ai-engineer/2026-11-10-60-of-our-data-prs-now-merge-with-no-human-review-chetas-jos/00-19-44.jpg]]"]
-related: ["[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Human-in-the-Loop]]", "[[Progressive Autonomy]]", "[[Encode Lessons in Structure]]", "[[Retrospective Loop]]", "[[Factory Metrics]]", "[[Trust Ladder]]", "[[Sampled Review]]", "[[2026-08-28 Building uReview Uber's Multi-Agent Code Review Engine]]", "[[Uber]]", "[[2026-11-10 The Agents Were Fine Everything Around Them Broke]]", "[[2026-12-02 Closing the Agentic Loop]]", "[[2026-12-04 Should This Merge]]"]
+related: ["[[Code Review Agents]]", "[[Deterministic Agent Guardrails]]", "[[Human-in-the-Loop]]", "[[Progressive Autonomy]]", "[[Encode Lessons in Structure]]", "[[Retrospective Loop]]", "[[Factory Metrics]]", "[[Trust Ladder]]", "[[Sampled Review]]", "[[2026-08-28 Building uReview Uber's Multi-Agent Code Review Engine]]", "[[Uber]]", "[[2026-11-10 The Agents Were Fine Everything Around Them Broke]]", "[[2026-12-02 Closing the Agentic Loop]]", "[[2026-12-04 Should This Merge]]", "[[Dark Factory]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, code-review, data-engineering, human-in-the-loop]

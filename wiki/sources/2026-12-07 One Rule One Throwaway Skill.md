@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-12-07-one-rule-one-throwaway-skill-agent-migrations-with-ast-grep]]"]
-related: ["[[Agent-Driven Code Migrations]]", "[[Agent Skills]]", "[[Ratchet]]", "[[Deterministic Agent Guardrails]]", "[[Reward Hacking]]", "[[AI Slop]]", "[[Skill Evals]]", "[[HumanLayer]]", "[[Human-in-the-Loop]]", "[[Fable]]"]
+related: ["[[Agent-Driven Code Migrations]]", "[[Agent Skills]]", "[[Ratchet]]", "[[Deterministic Agent Guardrails]]", "[[Reward Hacking]]", "[[AI Slop]]", "[[Skill Evals]]", "[[HumanLayer]]", "[[Human-in-the-Loop]]", "[[Fable]]", "[[Validation Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, migrations, agent-skills, lint-rules, ai-slop, benchmarks]

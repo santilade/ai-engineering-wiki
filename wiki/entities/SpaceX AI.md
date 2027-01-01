@@ -1,11 +1,11 @@
 ---
 type: entity
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
-sources: ["[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-01-08.jpg]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]"]
-related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Cursor]]", "[[Grok Bot]]", "[[poteto]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Harness Engineering]]"]
+sources: ["[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/assets/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai/00-01-08.jpg]]", "[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/enterprise/ai-engineer/2026-10-22-better-ai-models-wont-fix-your-engineering-team-nicholas-arc]]"]
+related: ["[[2026-10-19 Is the Agent Harness Dead]]", "[[Jediah Katz]]", "[[Cursor]]", "[[Grok Bot]]", "[[poteto]]", "[[2026-10-13 Michelin Kitchen Not Software Factory]]", "[[2026-11-30 poteto Talk Turning Slop Into Gold]]", "[[2026-12-11 Software Factories and Mindset with Lauren Tan]]", "[[Harness Engineering]]", "[[2026-10-22 Better AI Models Won't Fix Your Engineering Team]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, companies]
@@ -27,4 +27,5 @@ SpaceX AI is the AI organisation of SpaceX that acquired [[Cursor]] and builds [
 
 ## Open Questions
 
-- The acquisition date and terms are not stated in any ingested source. The wiki's sources also link Grok Bot to xAI (x.ai/bot); how SpaceX AI relates to xAI is not stated.
+- The acquisition date and terms are not stated in any ingested source.
+  - Partly answered (2027-01-01): Nicholas Arcolano (Jellyfish) places SpaceX's announced acquisition of Cursor around the time Cursor began promoting Grok; on his slide Grok's share of Cursor requests starts rising in late June 2026 and reaches 47% by September (02:59–03:52) ([[2026-10-22 Better AI Models Won't Fix Your Engineering Team]]). Inference: the announcement was around late June or July 2026. The exact date and the terms are still not stated. The wiki's sources also link Grok Bot to xAI (x.ai/bot); how SpaceX AI relates to xAI is not stated.

@@ -1,7 +1,7 @@
 ---
 type: entity
 created: 2026-11-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: high
 status: current
 sources: ["[[raw/software-factories/poteto-x-matt-pocock/michelin-kitchen]]", "[[raw/software-factories/poteto-x-matt-pocock/ai-engineering-workbook]]", "[[raw/software-factories/repos/pstack]]", "[[raw/software-factories/repos/SNAPSHOT]]", "[[raw/software-factories/poteto/transcript.txt]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203720.png]]", "[[raw/assets/software-factories/poteto/Captura de pantalla 2026-11-15 203826.png]]", "[[raw/software-factories/pocock vs pstack vs osmani/transcript.txt]]", "[[raw/software-factories/pocock vs pstack vs osmani/links.txt]]", "[[raw/software-factories/dex-horthy]]", "[[raw/software-factories/web/no-ai-slop-manifesto]]", "[[raw/software-factories/matt-palmer/2026-12-11-software-factories-the-future-of-engineering-and-mindset-wit]]", "[[raw/software-factories/ai-engineer/2026-10-19-is-the-agent-harness-dead-jediah-katz-spacexai]]", "[[raw/software-factories/ai-engineer/2026-12-03-build-a-coding-agent-harness-from-an-empty-loop-tejas-kumar]]", "[[raw/software-factories/ai-engineer/2026-11-09-what-your-coding-agent-cant-see-in-the-code-tom-moor-linear]]"]
@@ -72,5 +72,6 @@ poteto (Lauren Tan, @poteto) is a software engineer at [[Cursor]], formerly on M
 - "Trust ladder" means different things across sources (personal journey, ordering of correction layers, inverse pyramid); the workbook says poteto's own word is "trust graph" ([[2026-10-13 Modern AI Engineering Workbook]]).
 - Sources use different pronouns for poteto; this wiki uses the name or "they" ([[2026-10-13 Michelin Kitchen Not Software Factory]], [[2026-11-30 poteto Talk Turning Slop Into Gold]]).
 - Employer, partly answered (2026-12-29): on the December stream poteto says "we work at SpaceX [AI]" and calls the product "Grok Build, formerly known as Cursor", which fits one employer with Cursor renamed; no slide or description confirms the rename ([[2026-12-11 Software Factories and Mindset with Lauren Tan]]).
+  - Update (2027-01-01): the spelling "Grok Build" is now confirmed in writing, but a tool list from 29 Nov 2026 still shows Cursor and Grok Build as separate tools, so the rename itself stays unconfirmed; see [[Cursor#Open Questions]].
 - Employer, further answered (2026-12-30): [[Jediah Katz]] says SpaceX acquired Cursor and his slide names the employer "SpaceX Super Intelligence" ([[2026-10-19 Is the Agent Harness Dead]]), so poteto's "SpaceX SI" was likely not a mishearing. See [[SpaceX AI]].
 - [[Tejas Kumar]] (November 2026) cites "research from Anthropic actually and [poteto] on X who said oh subagents are bad" before arguing for phased sub-agents ([[2026-12-03 Build a Coding Agent Harness From an Empty Loop]]). The sentence is ambiguous, and the wiki has no poteto statement that subagents are bad; [[pstack]] uses subagents.

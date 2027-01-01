@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "4daffd906603e102",
+        "id": "84d111617f8d799a",
         "type": "tabs",
         "children": [
           {
-            "id": "e4264ab22bd0f6ab",
+            "id": "0091a23fb6bbc65f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "concepts/Self-Improvement Loop.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Self-Improvement Loop"
             }
           }
         ]
@@ -91,6 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "concepts/Self-Improvement Loop.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -100,7 +105,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for Self-Improvement Loop"
             }
           },
           {
@@ -177,6 +182,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "e4264ab22bd0f6ab",
-  "lastOpenFiles": []
+  "active": "0091a23fb6bbc65f",
+  "lastOpenFiles": [
+    "raw/assets/tools/ai-engineer/2026-08-02-mcp-tasks-async-why-arent-any-agents-supporting-them-corneli/00-03-30.jpg.md",
+    "raw/assets/tools/ai-engineer/2026-08-02-mcp-tasks-async-why-arent-any-agents-supporting-them-corneli",
+    "raw/assets/tools/ai-engineer",
+    "raw/assets/tools",
+    "raw/assets",
+    "raw"
+  ]
 }

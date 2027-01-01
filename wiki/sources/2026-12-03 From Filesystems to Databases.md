@@ -5,7 +5,7 @@ updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs]]", "[[raw/assets/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs/00-04-04.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs/00-12-30.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs/00-16-02.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-12-03-from-filesystems-to-databases-joe-zein-soal-labs/00-25-10.jpg]]"]
-related: ["[[Retrieval Engineering]]", "[[Entity Resolution]]", "[[Document Parsing]]", "[[Structured Outputs]]", "[[Context Graphs]]", "[[Graph RAG]]", "[[Model Context Protocol]]", "[[Agent Skills]]", "[[Human-in-the-Loop]]", "[[Sampled Review]]", "[[Ontology Engineering]]", "[[LLM Wiki]]", "[[Text-to-Query]]", "[[Retrieval-Augmented Generation]]", "[[Vector Databases]]", "[[Andrej Karpathy]]", "[[Claude Code]]", "[[Harvey]]", "[[Legora]]"]
+related: ["[[Retrieval Engineering]]", "[[Entity Resolution]]", "[[Document Parsing]]", "[[Structured Outputs]]", "[[Context Graphs]]", "[[Graph RAG]]", "[[Model Context Protocol]]", "[[Agent Skills]]", "[[Human-in-the-Loop]]", "[[Sampled Review]]", "[[Ontology Engineering]]", "[[LLM Wiki]]", "[[Text-to-Query]]", "[[Retrieval-Augmented Generation]]", "[[Vector Databases]]", "[[Andrej Karpathy]]", "[[Claude Code]]", "[[Harvey]]", "[[Legora]]", "[[Memory Engineering]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, document-parsing, entity-resolution, knowledge-graphs, mcp]

@@ -53,4 +53,5 @@ Prefill-decode (PD) disaggregation serves one model with two pools of workers: p
 
 - No source in the wiki gives a measured gain or the KV-transfer cost of disaggregation on a named workload; Kiely's "excellent early gains" and Arceo's demo are both unquantified.
   - Partly answered (2026-12-31): EXO's live demo reports about 7.2 s to 4.8 s TTFT on one long prompt across two local machines, without controlled runs (self-reported) ([[2026-05-26 Run Frontier AI at Home]]). Data-center figures are still missing.
+  - Partly answered (2027-01-01): a paper-reported data-center figure exists: DistServe serves 7.4x more requests within SLO on the same silicon, relayed on [[Ahmad Osman]]'s slide (49:36) ([[2026-11-21 What Runs Where Local AI in Production]]). The KV-transfer cost on a named workload is still unmeasured.
 - Which workloads is it not worth it for? [[CoreWeave]] says it "is not cheap for every type of use case" without naming them ([[2026-09-19 Vertical Mobility Inference from MVP to Trillion-Parameter Workloads]]); Kiely reports "really excellent early gains" (vendor view) ([[2026-09-19 What's New in Inference Engineering]]).

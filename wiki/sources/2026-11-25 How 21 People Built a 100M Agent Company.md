@@ -45,6 +45,7 @@ This is the first source of the wiki's `enterprise` line; see [[Enterprise AI Ad
 ### The spin-out constraint
 
 - Timeline slide: January 2025 Amp starts; September 2025 spin-out decided; November 2025 "on our own"; May 2026 spin-off done; today 21 co-founders. During the legal spin-off they could not hire or grant options and made do with the 21 people they brought over; there was no time for mandatory pull requests, meetings or enterprise deals that take months (04:46–05:39) ([[raw/enterprise/ai-engineer/2026-11-25-how-21-people-built-a-100m-agent-company-quinn-slack-amp]]).
+- The spin-out kept both companies owned by the same people: "we, you know, did the right thing by investors and employees and everyone has ownership in both, but we actually spun out" (04:46) ([[raw/enterprise/ai-engineer/2026-11-25-how-21-people-built-a-100m-agent-company-quinn-slack-amp]]). Inference: Sourcegraph continues as a separate company.
 - Everyone holds a large stake ("take 100% divide it by 21"), and he credits that "skin in the game" with making people better and faster; he predicts companies like this will "crush everyone else" (05:39–06:06, 15:42) ([[raw/enterprise/ai-engineer/2026-11-25-how-21-people-built-a-100m-agent-company-quinn-slack-amp]]).
 - While competitors hired (a log-scale headcount chart), Amp stayed at 21, which he calls a forcing function to find out how much more one can do with an agent (06:16–06:48) ([[raw/enterprise/ai-engineer/2026-11-25-how-21-people-built-a-100m-agent-company-quinn-slack-amp]]).
 

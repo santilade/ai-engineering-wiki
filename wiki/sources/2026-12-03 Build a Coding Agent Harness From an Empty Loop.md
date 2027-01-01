@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: high
 status: current
 sources: ["[[raw/software-factories/ai-engineer/2026-12-03-build-a-coding-agent-harness-from-an-empty-loop-tejas-kumar]]"]
-related: ["[[Tejas Kumar]]", "[[IBM]]", "[[Claude Code]]", "[[Claude Managed Agents]]", "[[Anthropic]]", "[[Pi Coding Agent]]", "[[Codex]]", "[[poteto]]", "[[Harness Engineering]]", "[[Tool Engineering]]", "[[Bash Is All You Need]]", "[[Deterministic Agent Guardrails]]", "[[Agent Permissions]]", "[[Context Compaction]]", "[[Prompt Caching]]", "[[Token Efficiency]]", "[[Context Rot]]", "[[Loop Engineering]]", "[[Multi-Agent Systems]]", "[[Phase Boundaries]]", "[[Durable Execution]]", "[[Computer Use]]", "[[Model Routing]]", "[[Software Factory]]", "[[Evaluation Engineering]]", "[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[2026-10-09 Building on the Codex Harness]]", "[[2026-10-05 Evals in AI a Deep Dive]]", "[[Long Context]]", "[[Ollama]]"]
+related: ["[[Tejas Kumar]]", "[[IBM]]", "[[Claude Code]]", "[[Claude Managed Agents]]", "[[Anthropic]]", "[[Pi Coding Agent]]", "[[Codex]]", "[[poteto]]", "[[Harness Engineering]]", "[[Tool Engineering]]", "[[Bash Is All You Need]]", "[[Deterministic Agent Guardrails]]", "[[Agent Permissions]]", "[[Context Compaction]]", "[[Prompt Caching]]", "[[Token Efficiency]]", "[[Context Rot]]", "[[Loop Engineering]]", "[[Multi-Agent Systems]]", "[[Phase Boundaries]]", "[[Durable Execution]]", "[[Computer Use]]", "[[Model Routing]]", "[[Software Factory]]", "[[Evaluation Engineering]]", "[[2026-05-17 Harnesses in AI a Deep Dive]]", "[[2026-10-19 Is the Agent Harness Dead]]", "[[2026-10-09 Building on the Codex Harness]]", "[[2026-10-05 Evals in AI a Deep Dive]]", "[[Long Context]]", "[[Ollama]]", "[[Long-Running Agents]]"]
 supersedes: []
 superseded_by: []
 tags: [software-factories, agent-harness, harness-engineering, workshop, context-management, guardrails]

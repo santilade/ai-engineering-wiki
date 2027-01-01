@@ -1,11 +1,11 @@
 ---
 type: source
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 confidence: medium
 status: current
 sources: ["[[raw/retrieval/ai-engineer/2026-06-03-benchmarking-semantic-code-retrieval-on-claude-code-kuba-rog]]", "[[raw/assets/retrieval/ai-engineer/2026-06-03-benchmarking-semantic-code-retrieval-on-claude-code-kuba-rog/00-00-44.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-06-03-benchmarking-semantic-code-retrieval-on-claude-code-kuba-rog/00-02-32.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-06-03-benchmarking-semantic-code-retrieval-on-claude-code-kuba-rog/00-04-08.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-06-03-benchmarking-semantic-code-retrieval-on-claude-code-kuba-rog/00-07-32.jpg]]", "[[raw/assets/retrieval/ai-engineer/2026-06-03-benchmarking-semantic-code-retrieval-on-claude-code-kuba-rog/00-09-18.jpg]]"]
-related: ["[[turbopuffer]]", "[[Kuba Rogut]]", "[[Agentic Search]]", "[[Claude Code]]", "[[Cursor]]", "[[Hybrid Search]]", "[[Retrieval Engineering]]", "[[Agent Benchmarks]]", "[[Token Efficiency]]", "[[2026-06-09 RAG Is Dead Right]]", "[[2026-10-05 Agentic Search vs Vector Search for Coding Agents]]", "[[2026-06-28 We Cut 94 Percent of AI Coding Tokens With a Local Code Index]]"]
+related: ["[[turbopuffer]]", "[[Kuba Rogut]]", "[[Agentic Search]]", "[[Claude Code]]", "[[Cursor]]", "[[Hybrid Search]]", "[[Retrieval Engineering]]", "[[Agent Benchmarks]]", "[[Token Efficiency]]", "[[2026-06-09 RAG Is Dead Right]]", "[[2026-10-05 Agentic Search vs Vector Search for Coding Agents]]", "[[2026-06-28 We Cut 94 Percent of AI Coding Tokens With a Local Code Index]]", "[[Retrieval-Augmented Generation]]"]
 supersedes: []
 superseded_by: []
 tags: [retrieval, agentic-search, coding-agents, vector-search, benchmarks]
